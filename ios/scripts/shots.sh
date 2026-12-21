@@ -52,4 +52,30 @@ for kind in "iPhone 16 Pro Max" "iPad Pro 13-inch"; do
   xcrun simctl shutdown "$UDID"
 done
 
-ls -lh shots/
+# Prepare App Store Connect opaque RGB screenshots (no alpha channel!) in exact required slots:
+# - iPhone 6.3" required slot: 1206x2622
+# - iPhone 6.9" slot: 1320x2868
+# - iPad 13" required slot: 2064x2752
+python3 - << 'PY'
+from pathlib import Path
+import subprocess
+
+shots = Path("shots")
+for sub, w, h, prefix in [
+    ("appstore/iphone-6.3", 1206, 2622, "iphone-"),
+    ("appstore/iphone-6.9", 1320, 2868, "iphone-"),
+    ("appstore/ipad-13", 2064, 2752, "ipad-"),
+]:
+    out_dir = shots / sub
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for src in sorted(shots.glob(f"{prefix}*.png")):
+        dst_jpg = out_dir / (src.stem + ".jpg")
+        dst_png = out_dir / src.name
+        # Convert through sips JPEG/BMP or Pillow if present to guarantee zero alpha channel and exact pixel dimensions
+        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "98", "-z", str(h), str(w), str(src), "--out", str(dst_jpg)], check=True)
+        subprocess.run(["sips", "-s", "format", "png", str(dst_jpg), "--out", str(dst_png)], check=True)
+        dst_jpg.unlink(missing_ok=True)
+print("Prepared opaque RGB App Store Connect screenshots in shots/appstore/")
+PY
+
+ls -lh shots/ shots/appstore/*

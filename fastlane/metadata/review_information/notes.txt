@@ -1,0 +1,5 @@
+2. Purpose & Audience: Reader's Poems is a free, offline daily poetry reader for general readers and students of literature. It presents one public-domain poem per day of the year across six original-language canons (English, French, German, Spanish, Portuguese, Russian), with home-screen/lock-screen WidgetKit widgets and plain-text/PDF sharing.
+3. Account & Access: No login, registration, subscription, or in-app purchase exists. Every feature opens immediately on launch.
+4. External Services & Content Provenance: Zero external servers, APIs, or network calls. All 2,190 poems are bundled locally inside the app and belong strictly to the worldwide public domain (authors deceased <= 1955 / <= 1945 in Spain, works published <= 1930).
+5. Regional Differences: None. Functionality and content are identical across all territories.
+6. Regulated Industries: None (not financial, medical, health, gambling, or children-specific).

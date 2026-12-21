@@ -1,7 +1,7 @@
 workflows:
-  # ── Simulator build, iOS 27 scene-lifecycle launch check, and iPhone + iPad screenshots ──
+  # ── Simulator build, iOS 27 scene-lifecycle launch check, and App Store screenshots (6.3", 6.9", iPad 13") ──
   ios-simulator:
-    name: iOS Simulator Launch Check & Screenshots
+    name: iOS Simulator Launch Check & App Store Screenshots
     max_build_duration: 40
     instance_type: mac_mini_m2
     environment:
@@ -13,27 +13,29 @@ workflows:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           cd ios
           xcodegen generate
-      - name: Build, verify live launch, and take screenshots
+      - name: Build, verify live launch, and take App Store screenshots
         script: |
           set -e
           chmod +x ios/scripts/shots.sh
           ios/scripts/shots.sh
     artifacts:
-      - ios/shots/*
+      - ios/shots/**/*
       - ios/build.log
 
-  # ── Signed IPA uploaded to App Store Connect (TestFlight) ──
+  # ── Auto-provisioned signed IPA uploaded to App Store Connect (TestFlight & App Store) ──
   ios-testflight:
-    name: iOS TestFlight Upload
+    name: iOS App Store / TestFlight Upload
     max_build_duration: 30
     instance_type: mac_mini_m2
     integrations:
       app_store_connect: codemagic
     environment:
       xcode: latest
+      vars:
+        CERT_ID: "UV32QNP69H"
       ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.freedomfighter.readerspoems
+        certificates:
+          - iphone-dist
     scripts:
       - name: Generate Xcode project
         script: |
@@ -41,9 +43,12 @@ workflows:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           cd ios
           xcodegen generate
-      - name: Set up code signing
-        script: xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
-      - name: Build IPA
+      - name: Register Bundle IDs and install App Store profiles (App + WidgetKit)
+        script: |
+          set -e
+          python3 ios/scripts/setup_apple_signing.py
+          xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
+      - name: Build signed IPA
         script: |
           set -e
           xcode-project build-ipa --project ios/ReadersPoems.xcodeproj --scheme ReadersPoems
@@ -55,7 +60,7 @@ workflows:
         auth: integration
         submit_to_testflight: false
 
-  # ── Signed IPA archive only (verifies app + WidgetKit signing without uploading) ──
+  # ── Auto-provisioned signed IPA archive only (proves app + WidgetKit signing before ASC record exists) ──
   ios-signed-build:
     name: iOS Signed Build (No Upload)
     max_build_duration: 30
@@ -64,9 +69,11 @@ workflows:
       app_store_connect: codemagic
     environment:
       xcode: latest
+      vars:
+        CERT_ID: "UV32QNP69H"
       ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.freedomfighter.readerspoems
+        certificates:
+          - iphone-dist
     scripts:
       - name: Generate Xcode project
         script: |
@@ -74,9 +81,12 @@ workflows:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           cd ios
           xcodegen generate
-      - name: Set up code signing
-        script: xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
-      - name: Build IPA
+      - name: Register Bundle IDs and install App Store profiles (App + WidgetKit)
+        script: |
+          set -e
+          python3 ios/scripts/setup_apple_signing.py
+          xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
+      - name: Build signed IPA
         script: |
           set -e
           xcode-project build-ipa --project ios/ReadersPoems.xcodeproj --scheme ReadersPoems
@@ -84,7 +94,7 @@ workflows:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
 
-  # ── One-off helper: registers both app and WidgetKit bundle IDs & creates App Store profiles ──
+  # ── Standalone Linux helper: registers both Bundle IDs and creates App Store profiles ──
   apple-profiles:
     name: "Apple: Register Bundle IDs & App Store Profiles"
     max_build_duration: 10
