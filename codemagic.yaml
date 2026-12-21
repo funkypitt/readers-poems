@@ -1,0 +1,122 @@
+workflows:
+  # ── Simulator build, iOS 27 scene-lifecycle launch check, and iPhone + iPad screenshots ──
+  ios-simulator:
+    name: iOS Simulator Launch Check & Screenshots
+    max_build_duration: 40
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Generate Xcode project
+        script: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          cd ios
+          xcodegen generate
+      - name: Build, verify live launch, and take screenshots
+        script: |
+          set -e
+          chmod +x ios/scripts/shots.sh
+          ios/scripts/shots.sh
+    artifacts:
+      - ios/shots/*
+      - ios/build.log
+
+  # ── Signed IPA uploaded to App Store Connect (TestFlight) ──
+  ios-testflight:
+    name: iOS TestFlight Upload
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.freedomfighter.readerspoems
+    scripts:
+      - name: Generate Xcode project
+        script: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          cd ios
+          xcodegen generate
+      - name: Set up code signing
+        script: xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
+      - name: Build IPA
+        script: |
+          set -e
+          xcode-project build-ipa --project ios/ReadersPoems.xcodeproj --scheme ReadersPoems
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+
+  # ── Signed IPA archive only (verifies app + WidgetKit signing without uploading) ──
+  ios-signed-build:
+    name: iOS Signed Build (No Upload)
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.freedomfighter.readerspoems
+    scripts:
+      - name: Generate Xcode project
+        script: |
+          set -e
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          cd ios
+          xcodegen generate
+      - name: Set up code signing
+        script: xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
+      - name: Build IPA
+        script: |
+          set -e
+          xcode-project build-ipa --project ios/ReadersPoems.xcodeproj --scheme ReadersPoems
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+
+  # ── One-off helper: registers both app and WidgetKit bundle IDs & creates App Store profiles ──
+  apple-profiles:
+    name: "Apple: Register Bundle IDs & App Store Profiles"
+    max_build_duration: 10
+    instance_type: linux_x2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      vars:
+        APP_BUNDLE_ID: "com.freedomfighter.readerspoems"
+        WIDGET_BUNDLE_ID: "com.freedomfighter.readerspoems.widget"
+        CERT_ID: "UV32QNP69H"
+    scripts:
+      - name: Register bundle IDs and create App Store profiles
+        script: |
+          set -e
+          register_and_profile() {
+            local bid_str="$1"
+            local bname="$2"
+            local bid
+            bid=$(app-store-connect list-bundle-ids --bundle-id-identifier "$bid_str" --platform IOS --strict-match-identifier 2>/dev/null | sed -n 's/^Id: //p' | head -1)
+            if [ -z "$bid" ]; then
+              app-store-connect create-bundle-id --platform IOS --name "$bname" "$bid_str"
+              bid=$(app-store-connect list-bundle-ids --bundle-id-identifier "$bid_str" --platform IOS --strict-match-identifier 2>/dev/null | sed -n 's/^Id: //p' | head -1)
+            fi
+            echo "$bid_str -> resource $bid"
+            test -n "$bid"
+            app-store-connect create-profile \
+              --certificate-ids "$CERT_ID" \
+              --type IOS_APP_STORE \
+              --name "$bid_str app store" \
+              "$bid" || echo "(profile already exists for $bid_str)"
+          }
+          register_and_profile "$APP_BUNDLE_ID" "Readers Poems"
+          register_and_profile "$WIDGET_BUNDLE_ID" "Readers Poems Widget"
+          app-store-connect list-profiles --type IOS_APP_STORE | grep -B2 -A6 "readerspoems" || true

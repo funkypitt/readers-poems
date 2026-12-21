@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Reader’s Poems</string>
+    <string name="app_title">poems</string>
+    <string name="action_ok">ok</string>
+    <string name="action_cancel">cancel</string>
+    <string name="settings">settings</string>
+    <string name="today">today</string>
+    <string name="yesterday">yesterday</string>
+    <string name="pair">%1$s · %2$s</string>
+    <string name="previous_days">previous days</string>
+    <string name="share_text">share text</string>
+    <string name="share_pdf">share as PDF</string>
+    <string name="previous_day">previous day</string>
+    <string name="next_day">next day</string>
+    <string name="poem_language">poem languages</string>
+    <string name="colours">colours</string>
+    <string name="font">font</string>
+    <string name="font_serif">serif</string>
+    <string name="font_sans">sans</string>
+    <string name="font_mono">mono</string>
+    <string name="text_size">text size</string>
+    <string name="size_small">small</string>
+    <string name="size_medium">medium</string>
+    <string name="size_large">large</string>
+    <string name="widget_name">poem of the day</string>
+    <string name="widget_desc">Today’s poem title and author</string>
+    <string name="about_line">One public-domain poem each day of the year · Literata font (SIL OFL)</string>
+    <string name="theme_dark">white on black</string>
+    <string name="theme_light">black on white</string>
+    <string name="theme_system">as the phone</string>
+    <string name="theme_lavande">lavender</string>
+    <string name="theme_sauge">sage</string>
+    <string name="theme_nordique">nordic</string>
+    <string name="theme_terracotta">terracotta</string>
+    <string name="theme_coquette">coquette</string>
+    <string name="theme_militante">militant</string>
+    <string name="theme_torride">torrid</string>
+    <string name="theme_nature">nature</string>
+</resources>

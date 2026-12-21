@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">стихи</string>
+    <string name="action_ok">ок</string>
+    <string name="action_cancel">отмена</string>
+    <string name="settings">настройки</string>
+    <string name="today">сегодня</string>
+    <string name="yesterday">вчера</string>
+    <string name="pair">%1$s · %2$s</string>
+    <string name="previous_days">прошедшие дни</string>
+    <string name="share_text">поделиться текстом</string>
+    <string name="share_pdf">поделиться PDF</string>
+    <string name="previous_day">предыдущий день</string>
+    <string name="next_day">следующий день</string>
+    <string name="poem_language">языки стихов</string>
+    <string name="colours">цвета</string>
+    <string name="font">шрифт</string>
+    <string name="font_serif">с засечками</string>
+    <string name="font_sans">без засечек</string>
+    <string name="font_mono">моноширинный</string>
+    <string name="text_size">размер текста</string>
+    <string name="size_small">мелкий</string>
+    <string name="size_medium">средний</string>
+    <string name="size_large">крупный</string>
+    <string name="widget_name">стихотворение дня</string>
+    <string name="widget_desc">Название и автор стихотворения дня</string>
+    <string name="about_line">Одно стихотворение из общественного достояния на каждый день года · шрифт Literata (SIL OFL)</string>
+    <string name="theme_dark">белый на чёрном</string>
+    <string name="theme_light">чёрный на белом</string>
+    <string name="theme_system">как в телефоне</string>
+    <string name="theme_lavande">лаванда</string>
+    <string name="theme_sauge">шалфей</string>
+    <string name="theme_nordique">северный</string>
+    <string name="theme_terracotta">терракота</string>
+    <string name="theme_coquette">кокетка</string>
+    <string name="theme_militante">боевой</string>
+    <string name="theme_torride">знойный</string>
+    <string name="theme_nature">природа</string>
+</resources>

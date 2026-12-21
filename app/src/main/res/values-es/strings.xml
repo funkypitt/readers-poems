@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">poemas</string>
+    <string name="action_ok">ok</string>
+    <string name="action_cancel">cancelar</string>
+    <string name="settings">ajustes</string>
+    <string name="today">hoy</string>
+    <string name="yesterday">ayer</string>
+    <string name="pair">%1$s · %2$s</string>
+    <string name="previous_days">días anteriores</string>
+    <string name="share_text">compartir el texto</string>
+    <string name="share_pdf">compartir en PDF</string>
+    <string name="previous_day">día anterior</string>
+    <string name="next_day">día siguiente</string>
+    <string name="poem_language">idiomas de los poemas</string>
+    <string name="colours">colores</string>
+    <string name="font">fuente</string>
+    <string name="font_serif">serif</string>
+    <string name="font_sans">sans</string>
+    <string name="font_mono">mono</string>
+    <string name="text_size">tamaño del texto</string>
+    <string name="size_small">pequeño</string>
+    <string name="size_medium">mediano</string>
+    <string name="size_large">grande</string>
+    <string name="widget_name">poema del día</string>
+    <string name="widget_desc">El título y el autor del poema del día</string>
+    <string name="about_line">Un poema de dominio público cada día del año · fuente Literata (SIL OFL)</string>
+    <string name="theme_dark">blanco sobre negro</string>
+    <string name="theme_light">negro sobre blanco</string>
+    <string name="theme_system">como el teléfono</string>
+    <string name="theme_lavande">lavanda</string>
+    <string name="theme_sauge">salvia</string>
+    <string name="theme_nordique">nórdico</string>
+    <string name="theme_terracotta">terracota</string>
+    <string name="theme_coquette">coqueta</string>
+    <string name="theme_militante">militante</string>
+    <string name="theme_torride">tórrido</string>
+    <string name="theme_nature">naturaleza</string>
+</resources>

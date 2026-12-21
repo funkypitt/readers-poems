@@ -1,0 +1,91 @@
+name: ReadersPoems
+options:
+  bundleIdPrefix: com.freedomfighter
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+targets:
+  ReadersPoems:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources:
+      - path: Shared
+      - path: ReadersPoems
+      - path: ../poems
+        buildPhase: resources
+    dependencies:
+      - target: ReadersPoemsWidget
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freedomfighter.readerspoems
+        PRODUCT_NAME: ReadersPoems
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: "NO"
+    info:
+      path: ReadersPoems/Info.plist
+      properties:
+        CFBundleDisplayName: "Reader’s Poems"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, fr, de, es, pt, ru]
+        CFBundleAllowMixedLocalizations: true
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIAppFonts:
+          - literata_regular.ttf
+          - roboto_light.ttf
+          - roboto_mono_regular.ttf
+        CFBundleURLTypes:
+          - CFBundleURLName: com.freedomfighter.readerspoems
+            CFBundleURLSchemes:
+              - readerspoems
+        ITSAppUsesNonExemptEncryption: false
+
+  ReadersPoemsWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: ReadersPoemsWidget
+      - path: ../poems
+        buildPhase: resources
+      - path: ReadersPoems/Fonts
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freedomfighter.readerspoems.widget
+        PRODUCT_NAME: ReadersPoemsWidget
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: "YES"
+        GENERATE_INFOPLIST_FILE: "NO"
+    info:
+      path: ReadersPoemsWidget/Info.plist
+      properties:
+        CFBundleDisplayName: "Reader’s Poems"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, fr, de, es, pt, ru]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        UIAppFonts:
+          - literata_regular.ttf
+          - roboto_light.ttf
+          - roboto_mono_regular.ttf

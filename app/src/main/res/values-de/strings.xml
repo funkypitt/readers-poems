@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Gedichte</string>
+    <string name="action_ok">ok</string>
+    <string name="action_cancel">abbrechen</string>
+    <string name="settings">Einstellungen</string>
+    <string name="today">heute</string>
+    <string name="yesterday">gestern</string>
+    <string name="pair">%1$s · %2$s</string>
+    <string name="previous_days">vergangene Tage</string>
+    <string name="share_text">Text teilen</string>
+    <string name="share_pdf">als PDF teilen</string>
+    <string name="previous_day">voriger Tag</string>
+    <string name="next_day">nächster Tag</string>
+    <string name="poem_language">Sprachen der Gedichte</string>
+    <string name="colours">Farben</string>
+    <string name="font">Schrift</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_sans">Sans</string>
+    <string name="font_mono">Mono</string>
+    <string name="text_size">Schriftgröße</string>
+    <string name="size_small">klein</string>
+    <string name="size_medium">mittel</string>
+    <string name="size_large">groß</string>
+    <string name="widget_name">Gedicht des Tages</string>
+    <string name="widget_desc">Titel und Autor des Gedichts des Tages</string>
+    <string name="about_line">Jeden Tag im Jahr ein gemeinfreies Gedicht · Schrift Literata (SIL OFL)</string>
+    <string name="theme_dark">weiß auf schwarz</string>
+    <string name="theme_light">schwarz auf weiß</string>
+    <string name="theme_system">wie das Telefon</string>
+    <string name="theme_lavande">Lavendel</string>
+    <string name="theme_sauge">Salbei</string>
+    <string name="theme_nordique">nordisch</string>
+    <string name="theme_terracotta">Terrakotta</string>
+    <string name="theme_coquette">kokett</string>
+    <string name="theme_militante">militant</string>
+    <string name="theme_torride">glühend</string>
+    <string name="theme_nature">Natur</string>
+</resources>
