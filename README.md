@@ -4,7 +4,7 @@ One public-domain poem a day, 365 days a year, in English, French, German, Spani
 
 ## Key points
 
-- Opens straight onto today’s poem in Literata serif (sans and mono optional), white on black, black on white, or the eight Plume colour palettes.
+- Opens straight onto today’s poem on a warm laid-paper book page in Literata serif (sans and mono optional), with a discreet `◐` theme button in the top bar to switch between **paper**, **white on black**, **black on white**, and the eight Plume colour palettes.
 - Six independent 365-poem anthologies (`en`, `fr`, `de`, `es`, `pt`, `ru`); one or several languages can be ticked, with a discreet inline switcher (`fr · en`) when more than one is active.
 - Tapping the date or `⋯` → *previous days* opens up to the last seven past days without unveiling upcoming days.
 - `⋯` → *share text* and *share as PDF* (`readers-poems-<author>-<title>.pdf`, typeset in Literata on A4) hand the poem to the system share sheet.

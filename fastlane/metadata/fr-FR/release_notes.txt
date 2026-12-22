@@ -1,1 +1,1 @@
-Première version : 365 poèmes du domaine public dans chacune des six langues (français, anglais, allemand, espagnol, portugais, russe), widgets écran d’accueil et écran verrouillé, partage texte et PDF.
+Nouveau thème « papier » par défaut évoquant la page d’un livre avec bouton discret de changement de thème, et révision éditoriale et typographique intégrale des six anthologies de 365 poèmes (français, anglais, allemand, espagnol, portugais, russe).

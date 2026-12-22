@@ -25,6 +25,8 @@
     <string name="widget_name">Gedicht des Tages</string>
     <string name="widget_desc">Titel und Autor des Gedichts des Tages</string>
     <string name="about_line">Jeden Tag im Jahr ein gemeinfreies Gedicht · Schrift Literata (SIL OFL)</string>
+    <string name="change_theme">Design wechseln</string>
+    <string name="theme_paper">Papier</string>
     <string name="theme_dark">weiß auf schwarz</string>
     <string name="theme_light">schwarz auf weiß</string>
     <string name="theme_system">wie das Telefon</string>

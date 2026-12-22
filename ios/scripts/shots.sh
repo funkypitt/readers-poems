@@ -36,7 +36,7 @@ for kind in "iPhone 16 Pro Max" "iPad Pro 13-inch"; do
   xcrun simctl spawn "$UDID" launchctl list | grep -F "$BUNDLE"
   xcrun simctl io "$UDID" screenshot "shots/${TAG}-fr-today.png"
 
-  for scene in yesterday previous languages menu settings terracotta; do
+  for scene in yesterday previous languages menu settings dark terracotta; do
     xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
     xcrun simctl launch "$UDID" "$BUNDLE" -poemLang fr,en -scene "$scene" -AppleLanguages "(fr)" -AppleLocale "fr_CH"
     sleep 4

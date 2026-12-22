@@ -1,0 +1,1 @@
+New default “paper” book-page theme with a discreet theme button in the top bar, and a complete editorial and typographic revision of all six 365-poem anthologies (English, French, German, Spanish, Portuguese, Russian).

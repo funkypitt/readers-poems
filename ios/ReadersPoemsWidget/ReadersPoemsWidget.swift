@@ -73,16 +73,18 @@ struct PoemWidgetEntryView: View {
             .soberWidgetBackground(.clear)
 
         default:
+            let paperBg = Color(red: 0.969, green: 0.945, blue: 0.890)
+            let paperInk = Color(red: 0.133, green: 0.118, blue: 0.102)
             VStack(alignment: .leading, spacing: 6) {
                 Spacer(minLength: 0)
                 Text(entry.title)
                     .font(Font.custom("Literata-Regular", size: family == .systemSmall ? 17 : 20))
-                    .foregroundColor(.white)
+                    .foregroundColor(paperInk)
                     .lineLimit(family == .systemSmall ? 3 : 2)
                 if !entry.author.isEmpty {
                     Text(entry.author)
-                        .font(Font.custom("Roboto-Light", size: 13.5))
-                        .foregroundColor(.white.opacity(0.58))
+                        .font(Font.custom("Literata-Regular", size: 13.5))
+                        .foregroundColor(paperInk.opacity(0.60))
                         .lineLimit(1)
                 }
                 Spacer(minLength: 0)
@@ -91,7 +93,7 @@ struct PoemWidgetEntryView: View {
             .padding(.horizontal, 16)
             .padding(.vertical, 12)
             .widgetURL(URL(string: "readerspoems://today"))
-            .soberWidgetBackground(.black)
+            .soberWidgetBackground(paperBg)
         }
     }
 }

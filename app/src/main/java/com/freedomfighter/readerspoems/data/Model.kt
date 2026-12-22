@@ -5,7 +5,7 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 
 enum class ThemeMode {
-    DARK, LIGHT, SYSTEM,
+    PAPER, DARK, LIGHT, SYSTEM,
     LAVANDE, SAUGE, NORDIQUE, TERRACOTTA, COQUETTE, MILITANTE, TORRIDE, NATURE
 }
 
@@ -45,7 +45,7 @@ enum class PoemLang(val code: String, val nativeName: String) {
 data class Settings(
     val selectedLangs: List<PoemLang> = listOf(PoemLang.defaultForDevice()),
     val activeLang: PoemLang = PoemLang.defaultForDevice(),
-    val theme: ThemeMode = ThemeMode.DARK,
+    val theme: ThemeMode = ThemeMode.PAPER,
     val font: FontChoice = FontChoice.SERIF,
     val textSize: TextSize = TextSize.MEDIUM,
 ) {
@@ -61,12 +61,19 @@ data class Poem(
     val year: Int?,
     val collection: String,
     val text: String,
+    val prose: Boolean = false,
 ) {
-    fun colophon(): String = when {
-        collection.isNotBlank() && year != null -> "$collection, $year"
-        collection.isNotBlank() -> collection
-        year != null -> year.toString()
-        else -> ""
+    fun colophon(): String {
+        val col = collection.trim().takeUnless {
+            it.isEmpty() || it.equals("null", ignoreCase = true) || it.equals("none", ignoreCase = true)
+        } ?: ""
+        val y = year?.takeIf { it > 0 }
+        return when {
+            col.isNotEmpty() && y != null -> "$col, $y"
+            col.isNotEmpty() -> col
+            y != null -> y.toString()
+            else -> ""
+        }
     }
 }
 

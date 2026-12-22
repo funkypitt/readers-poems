@@ -72,4 +72,20 @@ class PoemsScheduleTest {
         assertEquals(listOf(PoemLang.DE), langs2)
         assertEquals(PoemLang.DE, active2)
     }
+
+    @Test
+    fun paperIsDefaultThemeAndColophonStripsPlaceholders() {
+        assertEquals(ThemeMode.PAPER, Settings().theme)
+        assertEquals(ThemeMode.PAPER, Palettes.parse(null))
+        assertEquals(ThemeMode.DARK, Palettes.next(ThemeMode.PAPER))
+        assertTrue(Palettes.of(ThemeMode.PAPER, systemDark = false).paper)
+        assertFalse(Palettes.of(ThemeMode.PAPER, systemDark = false).tiles)
+
+        val p1 = Poem(1, 1, 1, "T", "A", 1857, "None", "text")
+        assertEquals("1857", p1.colophon())
+        val p2 = Poem(1, 1, 1, "T", "A", null, "null", "text")
+        assertEquals("", p2.colophon())
+        val p3 = Poem(1, 1, 1, "T", "A", 1857, "Les Fleurs du mal", "text")
+        assertEquals("Les Fleurs du mal, 1857", p3.colophon())
+    }
 }

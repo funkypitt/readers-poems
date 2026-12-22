@@ -250,7 +250,8 @@ object PoemShare {
         val stanzas = poem.text.split("\n\n")
         stanzas.forEachIndexed { idx, stanza ->
             if (idx > 0) y += STANZA_GAP
-            drawBlock(makeLayout(stanza, versePaint, LINE_MULT))
+            val body = if (poem.prose) stanza.replace('\n', ' ').trim() else stanza
+            drawBlock(makeLayout(body, versePaint, LINE_MULT))
         }
 
         val col = poem.colophon()

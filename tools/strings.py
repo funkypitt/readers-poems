@@ -45,7 +45,9 @@ S = {
         "Um poema em domínio público em cada dia do ano · fonte Literata (SIL OFL)",
         "Одно стихотворение из общественного достояния на каждый день года · шрифт Literata (SIL OFL)",
     ],
-    # Shared Reader's colour theme names
+    "change_theme": ["change theme", "changer de thème", "Design wechseln", "cambiar de tema", "mudar de tema", "сменить тему"],
+    # Shared Reader's colour theme names (+ book-paper default)
+    "theme_paper": ["paper", "papier", "Papier", "papel", "papel", "бумага"],
     "theme_dark": ["white on black", "blanc sur noir", "weiß auf schwarz", "blanco sobre negro", "branco sobre preto", "белый на чёрном"],
     "theme_light": ["black on white", "noir sur blanc", "schwarz auf weiß", "negro sobre blanco", "preto sobre branco", "чёрный на белом"],
     "theme_system": ["as the phone", "comme le téléphone", "wie das Telefon", "como el teléfono", "como o telefone", "как в телефоне"],

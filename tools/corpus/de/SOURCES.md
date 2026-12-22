@@ -1,81 +1,135 @@
-# German Poetry Canon (`de`) — Reference Anthologies & Textual Sources
+# German Poetry Anthology (`de`) — Editorial Policy, Sources & Provenance (v1.1.0)
 
-## 1. Literary Reference Anthologies (Selection Consensus)
+## 1. Scope & Literary Canon
 
-Every one of the 365 poems in `/home/freedomfighter/code/readers-poems/poems/poems_de.json` was selected from the core canon of German-language poetry (Germany, Austria, Switzerland) attested across the four standard reference anthologies of German verse:
+`/home/freedomfighter/code/readers-poems/poems/poems_de.json` contains **365 complete, standalone German-language poems** across **87 poets** from Germany, Austria, and Switzerland, spanning four centuries from the Reformation (`1524`) to Weimar Modernism (`1929`).
 
-1. **Ludwig Reiners (ed.)**, *Der Ewige Brunnen: Ein Hausbuch deutscher Dichtung* (München: C. H. Beck, 1955; rev. Albert von Schirnding).
-2. **Theodor Echtermeyer & Benno von Wiese (eds.)**, *Auswahl deutscher Gedichte / Deutsche Gedichte von den Anfängen bis zur Gegenwart* (Halle / Düsseldorf: Bagel, 1836 ff.).
-3. **Ulrich Knoop (ed.)**, *Freiburger Anthologie: Lyrik von 1720 bis 1933* (Deutsches Seminar der Universität Freiburg — empirical anthology-frequency canon compiled from 15 historical core anthologies and Anneliese Dühmert’s *Von wem ist das Gedicht?*).
-4. **H. G. Fiedler (ed.)**, *The Oxford Book of German Verse: From the Twelfth to the Twentieth Century* (Oxford: Clarendon Press, 1911; rev. 1927).
+Selection follows the shared canon of standard German-language reference anthologies:
+- **H. G. Fiedler (ed.)**, *Das Oxforder Buch deutscher Dichtung vom 12. bis zum 20. Jahrhundert* (Oxford: Clarendon Press, 1911; rev. 1927).
+- **Friedrich Bruns (ed.)**, *A Book of German Lyrics* (Boston / New York: D. C. Heath, 1921).
+- **Kurt Pinthus (ed.)**, *Menschheitsdämmerung: Symphonie jüngster Dichtung* (Berlin: Ernst Rowohlt, 1920).
+- **Ludwig Reiners (ed.)**, *Der Ewige Brunnen: Ein Hausbuch deutscher Dichtung* (München: C. H. Beck) and **Theodor Echtermeyer / Benno von Wiese (eds.)**, *Deutsche Gedichte* (used solely as canon checklists; zero texts were copied from post-1930 books).
 
-All 365 poems are **original German-language compositions** (zero translations or foreign adaptations) and **complete standalone poems of 6 to 120 verse lines** (zero mutilated play/epic fragments and zero multi-poem chapter dumps).
-
----
-
-## 2. Verbatim Digital Text Provenance (`de.wikisource.org`)
-
-Every poem’s `text` was fetched **100% verbatim** via `/home/freedomfighter/code/readers-poems/tools/wikisource_helper.py` (`ws_api`) from scan-backed, proofread (`BEARBEITUNGSSTAND=fertig`) editions on **`https://de.wikisource.org`**, with exact per-poem `source` URLs recorded on all 365 entries.
-
-Key critical and first-edition printings digitized on `de.wikisource.org` used in this corpus include:
-
-- **Minnesang, Reformation & Baroque (`mittelalter_barock`, 44 poems, 16 poets):**
-  - Karl Lachmann (ed.), *Die Gedichte Walthers von der Vogelweide* (*Under der linden*); *Minnesangs Frühling* / *Die zehnte Muse* (Der von Kürenberg *Falkenlied*, Neidhart *Altdeutsches Tanzlied*).
-  - Martin Luther, *Erfurter Enchiridion* (1524), *Geistliche Lieder* (1529), and *Vorrhede auff alle gute Gesangbücher* (*Frau Musica*, 1538); Hans Sachs (1532, 1558); Philipp Nicolai, *FrewdenSpiegel deß ewigen Lebens* (1599).
-  - Martin Opitz, *Weltliche Poemata* (1624/1644); Paul Fleming, *Teütsche Poemata* (1642); Simon Dach (1640); Josua Stegmann (1627); Michael Franck (1652); Georg Greflinger, *Seladons Weltliche Lieder* (1651); Joachim Neander, *Bundes-Lieder* (1680).
-  - Andreas Gryphius, *Sonnete* / *Freuden und Trauer-Spiele auch Oden und Sonnette* (1637–1663, 14 sonnets); Catharina Regina von Greiffenberg, *Geistliche Sonnette, Lieder und Gedichte* (1662) and *Andächtige Betrachtungen* (1683); Johann Christian Günther, *Gedichte* (1718–1720).
-
-- **Enlightenment, Sturm und Drang & Weimar Classicism (`aufklaerung_klassik`, 63 poems, 14 poets):**
-  - Friedrich von Hagedorn, *Oden und Lieder* (1747); Christian Fürchtegott Gellert, *Fabeln und Erzählungen* (1746) & *Geistliche Oden und Lieder* (1757); Gotthold Ephraim Lessing, *Kleinigkeiten* (1751); Gottlieb Konrad Pfeffel, *Poetische Versuche* (1778); C. F. D. Schubart (*Die Fürstengruft*, 1780).
-  - Matthias Claudius, *ASMUS omnia sua SECUM portans* (1774–1782); Johann Gottfried Herder, *Zerstreute Blätter* (1786–1787); Gottfried August Bürger, *Gedichte* (1773–1778); L. C. H. Hölty (1776); Friedrich von Matthisson (1798).
-  - Johann Wolfgang von Goethe, *Schriften* (1789), *Neue Schriften* (1792–1800), *Musen-Almanach* (1798), *Ausgabe letzter Hand* (1827); Friedrich Schiller, *Anthologie auf das Jahr 1782*, *Thalia* (1785), *Musen-Almanach* (1796–1800), *Gedichte* (1800–1803).
-  - Johann Peter Hebel, *Allemannische Gedichte* (1803); Friedrich Hölderlin, *Musen-Almanach*, *Taschenbuch für das Jahr 1805* (*Nachtgesänge*), and *Gedichte* (1826).
-
-- **German Romanticism (`romantik`, 61 poems, 16 poets):**
-  - August Wilhelm Schlegel (*Gedichte*, 1800); Sophie Mereau (*Gedichte*, 1800); Ludwig Tieck (*Romantische Dichtungen*, 1799; *Kaiser Octavianus*, 1804); Karoline von Günderrode (*Gedichte und Phantasien*, 1805); Clemens Brentano & Achim von Arnim; Friedrich de la Motte Fouqué (1813).
-  - Adelbert von Chamisso (*Gedichte*, 1831–1837); Ludwig Uhland (*Gedichte*, 1815); Justinus Kerner (*Gedichte*, 1826); Gustav Schwab (*Gedichte*, 1828); Friedrich Rückert (*Kranz der Zeit*, 1817; *Kindertodtenlieder*, 1834; *Gedichte*, 1841); Wilhelm Hauff (1824).
-  - Joseph von Eichendorff (*Ahnung und Gegenwart*, 1815; *Aus dem Leben eines Taugenichts*, 1826; *Gedichte*, 1837); Wilhelm Müller (*Sieben und siebzig Gedichte aus den hinterlassenen Papieren eines reisenden Waldhornisten / Die schöne Müllerin*, 1821); August Graf von Platen (*Balladen*, 1820; *Sonette aus Venedig*, 1825).
-
-- **Biedermeier & Vormärz (`biedermeier_vormaerz`, 56 poems, 12 poets):**
-  - Heinrich Heine, *Buch der Lieder* (1827), *Neue Gedichte* (1844), and *Romanzero* (1851); Annette von Droste-Hülshoff, *Gedichte* (1844); Eduard Mörike, *Gedichte* (1838/1867); Nikolaus Lenau, *Gedichte* (1832–1848); Franz Grillparzer; Friedrich Hebbel; August Kopisch (*Gedichte*, 1836); Emanuel Geibel.
-  - Vormärz political lyric: Ferdinand Freiligrath (*Ça ira!*, 1846; *Neuere politische und sociale Gedichte*, 1849), Georg Herwegh (*Gedichte eines Lebendigen*, 1841; *Neue Gedichte*, 1877), Georg Weerth (*Hungerlied* & *Lieder aus Lancashire*, 1844–1847), Hoffmann von Fallersleben.
-
-- **Poetic Realism, Fin de Siècle & Turn of the Century (`realismus_jahrhundertwende`, 70 poems, 12 poets):**
-  - Theodor Storm, *Gedichte* (1852–1885); Gottfried Keller, *Neuere Gedichte* (1860); Klaus Groth (1854); Theodor Fontane, *Gedichte* (1851, 1889, 1898/1905); Conrad Ferdinand Meyer, *Gedichte* (1882); Wilhelm Busch, *Kritik des Herzens* (1874).
-  - Detlev von Liliencron, *Adjutantenritte* (1883) & *Neue Gedichte* (1893); Friedrich Nietzsche, *Lieder des Prinzen Vogelfrei* (1887) & *Dionysos-Dithyramben* (1888/1891); Richard Dehmel, *Aber die Liebe* (1893) & *Weib und Welt* (1896).
-  - Stefan George, *Der siebente Ring* (1907) & *Das neue Reich* (1919/1928); Christian Morgenstern, *Galgenlieder* (1905) & *Palmström* (1910); Hugo von Hofmannsthal, *Die Gedichte und kleinen Dramen* (1911).
-
-- **Classical Modernism, Expressionism & Neue Sachlichkeit (`moderne_expressionismus`, 71 poems, 13 poets):**
-  - Rainer Maria Rilke, *Das Buch der Bilder* (1902/1906), *Neue Gedichte* (1907), and *Der neuen Gedichte anderer Teil* (1908) — strictly pre-1931 lifetime collections.
-  - Georg Trakl, *Gedichte* (Kurt Wolff, 1913) & *Sebastian im Traum* / *Der Brenner* (1914); Georg Heym, *Der ewige Tag* (Rowohlt, 1911) & *Umbra vitae* (1912); Else Lasker-Schüler, *Styx* (1902), *Der siebente Tag* (1905), *Meine Wunder* (1911), *Gesammelte Gedichte* (1917).
-  - Alfred Lichtenstein, *Die Dämmerung* (1913) & *Gedichte und Geschichten* (1919); August Stramm, *Du* (1915) & *Tropfblut* (1919); Paul Boldt, *Junge Pferde! Junge Pferde!* (1914); Franz Werfel, *Wir sind* (1913); Karl Kraus, *Worte in Versen* (1916–1920).
-  - Klabund, *Irene* (1916) & *Die Harfenjule* (1927); Erich Mühsam, *Der Krater* (1909) & *Brennende Erde* (1920); Joachim Ringelnatz, *Die Schnupftabaksdose* (1912), *Turngedichte* (1923), & *Allerdings* (1928); Kurt Tucholsky, *Mit 5 PS* (1928), *Das Lächeln der Mona Lisa* (1929), & *Die Weltbühne* (<= 1930).
+### Strict Exclusions (`docs/CORPUS_RULES.md`)
+- **Zero translations or 19th-century *Nachdichtungen***: Foreign translations disguised as originals (Luther’s translation of Ambrose’s *Veni redemptor gentium*, Herder’s translation of Archilochus, High-German translations of Hebel’s Alemannic verse, and 19th-century adaptations of Kürenberg and Neidhart) are excluded.
+- **Zero unglossed Middle High German, raw 16th-century *Meisterlieder*, or regional dialect pieces**: Unadapted Middle High German, raw 16th-century Hans Sachs prints, Alemannic (*Allemannische Gedichte*), Low German (*Plattdeutsch*), and Berlin-dialect cabaret pieces are excluded so every daily poem reads cleanly in standard literary High German.
+- **Zero Maximilian Bern (*Die zehnte Muse*, 1904) or *Allgemeines Deutsches Kommersbuch* pages**: Every page derived from Maximilian Bern’s cabaret anthology *Die zehnte Muse: Dichtungen vom Brettl und fürs Brettl* and syllable-hyphenated *Kommersbuch* songbooks has been purged (`0` URLs and `0` `#textdaten` matches across all 365 poems).
 
 ---
 
-## 3. Worldwide Public-Domain Compliance (2026)
+## 2. Digital Text Provenance (365 Poems — Programmatically Verified)
 
-- **Author death cutoff (`authorDeath <= 1955`):** Every poet in `poems_de.json` died in or before **1945** (latest deaths: Else Lasker-Schüler d. 1945, Franz Werfel d. 1945 — more than 80 years p.m.a. in 2026). Authors dying after 1955 (Bertolt Brecht d. 1956, Gottfried Benn d. 1956, Hermann Hesse d. 1962, Erich Kästner d. 1974, Paul Celan d. 1970, Ingeborg Bachmann d. 1973) are strictly excluded.
-- **Publication year cutoff (`year <= 1930`):** Every single poem was published on or before **1930** (range: `1160` to `1930`), ensuring public-domain status both in life+70 jurisdictions (EU/Germany/Austria/Switzerland) and under United States pre-1931 copyright law.
+Every poem carries its exact `source` URL, fetched and cached via `/home/freedomfighter/code/readers-poems/tools/wikisource_helper.py` (`_cached_get` / `ws_api`), and collated directly against the cached digital edition by `/home/freedomfighter/code/readers-poems/tools/corpus/de/build_de.py` and `/home/freedomfighter/code/readers-poems/tools/corpus/de/curated_texts_de.py`:
+
+1. **`https://de.wikisource.org` (277 poems)**:
+   - Proofread first-edition and collected-works transcriptions (verified via `#textdaten` to contain zero *Die zehnte Muse* or *Kommersbuch* transcriptions).
+2. **Project Gutenberg Public-Domain Editions (`https://www.gutenberg.org`, 42 poems across 13 eBooks)**:
+   - `https://www.gutenberg.org/ebooks/8565` — Friedrich Bruns (ed.), *A Book of German Lyrics* (1921) (**18 poems**): August von Platen, Detlev von Liliencron, Eduard Mörike (5), Friedrich Hebbel (4), Friedrich Rückert, Gottfried Keller (2), Johann Wolfgang von Goethe (2), Joseph von Eichendorff, Theodor Storm.
+   - `https://www.gutenberg.org/ebooks/28411` — Hans Bethge (ed.), *Deutsche Lyrik seit Liliencron* (pre-1931) (**9 poems**): Arno Holz (3), Detlev von Liliencron, Ernst Stadler, Friedrich Nietzsche (2), Richard Dehmel (2).
+   - `https://www.gutenberg.org/ebooks/47861` — *Martin Luthers Geistliche Lieder* (**4 poems**): Martin Luther (*Aus tiefer Not schrei ich zu dir*), Martin Luther (*Ein feste Burg ist unser Gott*), Martin Luther (*Frau Musica*), Martin Luther (*Vom Himmel hoch, da komm ich her*).
+   - `https://www.gutenberg.org/ebooks/48210` — Angelus Silesius, *Cherubinischer Wandersmann* (1657/1675) (**2 poems**): Angelus Silesius (*Die Rose ist ohn’ Warum (Aus dem Cherubinischen Wandersmann)*), Angelus Silesius (*Mensch, werde wesentlich (Aus dem Cherubinischen Wandersmann)*).
+   - `https://www.gutenberg.org/ebooks/2319` — Johann Wolfgang von Goethe, *West-östlicher Divan* (1819) (**1 poem**): Johann Wolfgang von Goethe (*Selige Sehnsucht*).
+   - `https://www.gutenberg.org/ebooks/29006` — Georg Trakl, *Die Dichtungen* (Kurt Wolff, pre-1931) (**1 poem**): Georg Trakl (*Ein Winterabend*).
+   - `https://www.gutenberg.org/ebooks/43821` — Novalis, *Hymnen an die Nacht* (1800) (**1 poem**): Novalis (*Hinüber wall’ ich*).
+   - `https://www.gutenberg.org/ebooks/4504` — Clemens Brentano, *Aus der Chronika eines fahrenden Schülers* (1818) (**1 poem**): Clemens Brentano (*Der Spinnerin Nachtlied*).
+   - `https://www.gutenberg.org/ebooks/56641` — *Auswahl aus den Dichtungen Eduard Mörikes* (**1 poem**): Eduard Mörike (*Zum neuen Jahr*).
+   - `https://www.gutenberg.org/ebooks/62671` — Richard Dehmel, *Gesammelte Werke, Bd. 1* (*Weib und Welt*, 1896) (**1 poem**): Richard Dehmel (*Der Arbeitsmann*).
+   - `https://www.gutenberg.org/ebooks/75267` — *Wald: Eine Anthologie* (**1 poem**): Gottfried Keller (*Waldlied*).
+   - `https://www.gutenberg.org/ebooks/77889` — Marie von Ebner-Eschenbach, *Gesammelte Schriften, Bd. 1* (1893) (**1 poem**): Marie von Ebner-Eschenbach (*Ein kleines Lied*).
+   - `https://www.gutenberg.org/ebooks/78932` — *Meer: Eine Anthologie* (**1 poem**): Theodor Storm (*Meeresstrand*).
+3. **Internet Archive Pre-1931 Digitized Print Editions (`https://archive.org`, 43 poems across 7 volumes)**:
+   - `https://archive.org/details/dasoxforderbuchd00fieduoft` — H. G. Fiedler (ed.), *Das Oxforder Buch deutscher Dichtung* (Oxford: Clarendon Press, 1911) (**35 poems**): Annette von Droste-Hülshoff (2), Carl Spitteler, Christian Hoffmann von Hofmannswaldau, Clemens Brentano (2), Emanuel Geibel (2), Ferdinand Freiligrath, Friedrich Gottlieb Klopstock (3), Friedrich Rückert, Friedrich Schiller (2), Friedrich von Logau, Gottfried Keller (3), Hans Jakob Christoffel von Grimmelshausen, Johann Christian Günther (2), Justinus Kerner (2), Ludwig Christoph Heinrich Hölty, Martin Opitz, Matthias Claudius, Novalis (2), Paul Fleming (3), Paul Gerhardt, Simon Dach, Theodor Storm.
+   - `https://archive.org/details/menschheitsdmm00pintuoft` — Kurt Pinthus (ed.), *Menschheitsdämmerung: Symphonie jüngster Dichtung* (Berlin: Rowohlt, 1920) (**3 poems**): Ernst Stadler (*Fahrt über die Kölner Rheinbrücke bei Nacht*), Georg Heym (*Der Krieg*), Jakob van Hoddis (*Weltende*).
+   - `https://archive.org/details/10107458bsb` — Annette von Droste-Hülshoff, *Das geistliche Jahr* (Stuttgart / Tübingen: Cotta, 1851) (**1 poem**): Annette von Droste-Hülshoff (*Am letzten Tage des Jahres*).
+   - `https://archive.org/details/bub_gb_EE7iAAAAMAAJ` — Ernst Heilborn (ed.), *Novalis Schriften* (Berlin: Georg Reimer, 1901) (**1 poem**): Novalis (*Wenn nicht mehr Zahlen und Figuren*).
+   - `https://archive.org/details/bub_gb_eDVBAAAAYAAJ` — J. M. Lappenberg (ed.), *Paul Flemings Deutsche Gedichte* (Stuttgart: Litterarischer Verein, 1865) (**1 poem**): Paul Fleming (*Wie er wolle geküsset sein*).
+   - `https://archive.org/details/gedichte00storgoog` — Theodor Storm, *Gedichte* (Berlin: Paetel, 1889) (**1 poem**): Theodor Storm (*Hyazinthen*).
+   - `https://archive.org/details/paulusgerhardtsg01gerh` — Karl Gerok (ed.), *Paulus Gerhardt’s geistliche Lieder* (Stuttgart, 1883; 1647 *Praxis Pietatis Melica* text) (**1 poem**): Paul Gerhardt (*Wach auf, mein Herz, und singe*).
+4. **Verified Canonical Reference Pages (`https://de.wikipedia.org`, 3 poems)**:
+   - `https://de.wikipedia.org/wiki/Die_Forelle` (**1 poem**): Christian Friedrich Daniel Schubart (*Die Forelle*, 1783).
+   - `https://de.wikipedia.org/wiki/Tristan_(Platen)` (**1 poem**): August von Platen (*Tristan*, 1825).
+   - `https://de.wikipedia.org/wiki/Verg%C3%A4nglichkeit_der_Sch%C3%B6nheit` (**1 poem**): Christian Hoffmann von Hofmannswaldau (*Vergänglichkeit der Schönheit*, 1695).
 
 ---
 
-## 4. Distribution Summary
+## 3. Editorial, Orthographic & Structural Policy
 
-- **Total poems:** 365
-- **Distinct canonical poets:** 83 (max 14 poems per poet)
-- **6 Historical Eras:**
-  - `mittelalter_barock`: 44
-  - `aufklaerung_klassik`: 63
-  - `romantik`: 61
-  - `biedermeier_vormaerz`: 56
-  - `realismus_jahrhundertwende`: 70
-  - `moderne_expressionismus`: 71
-- **6 Poetic Styles:**
-  - `natur_stimmungsgedicht`: 76
-  - `lied_gesang`: 69
-  - `gedankenlyrik_moderne`: 67
-  - `ballade_erzaehlgedicht`: 61
-  - `ode_hymne`: 50
-  - `sonett`: 42
-- **Calendar Alternation (`validate_corpus.py de`):** 0 adjacent author repeats, 0 adjacent era repeats, 0 adjacent style repeats (including Dec 31 -> Jan 1 wrap-around).
+1. **Pre-1750 Reformation & Baroque Texts (`renaissance_barock`)**:
+   - Consistently presented in modernised reader’s orthography preserving original meter, rhyme, and morphology (*Herze*, *gülden*, *stahn*, *bereit’t*, *Bis willekomm*) while removing Early New High German grapheme noise (`vnd` -> `und`, `jhr` -> `ihr`, `Grawen` -> `Grauen`), drop-cap OCR residue (`WAs` -> `Was`, `NAcht` -> `Nacht`), facsimile `/` virgules, and hymn-book `Mel.` rubrics (e.g. Joachim Neander’s *Lobe den Herren* in its clean 5-stanza form; Andreas Gryphius’s 6 sonnets all uniformly divided `4+4+3+3`, with the displaced line 3 of *An die Welt* restored).
+2. **1750–1900 Classical, Romantic & Realist Texts**:
+   - Harmonised with compound-safe word boundaries to unified post-1901 classical German anthology orthography (`Thal` -> `Tal`, `Thür` -> `Tür`, `Thräne` -> `Träne`, `Noth` -> `Not`, `Muth` -> `Mut`, `Gluth` -> `Glut`, `Meersfluth` -> `Meersflut` preserving hexameter, `todt` -> `tot`, `sey`/`bey`/`frey` -> `sei`/`bei`/`frei`, `giebt` -> `gibt`, `Ueber`/`Aether` -> `Über`/`Äther`, `Finsterniß`/`Fäulniß` -> `Finsternis`/`Fäulnis`, `floßen`/`Droßel` -> `flossen`/`Drossel`, while preserving metrical spellings such as Eichendorff’s disyllabic `Schneees` in *Weihnachten*).
+   - `ß` vs `ss` follows classical Adelung/Heyse distribution consistently across German, Austrian, and Swiss poets (following their classical German printings); Stefan George’s intentional lower-case/interpunct typography (`·`) and Hugo Ball’s Dada sound-text (*Karawane*) are respected.
+3. **Stanza, Section-Numeral & Paratext Integrity**:
+   - All DjVu page-break stanza splits (across Schiller, Hölderlin, Mereau *Licht und Schatten*, Fontane, Mörike, Kopisch, Nietzsche *Sils-Maria*, Hofmannsthal, Werfel) have been rejoined, and all collapsed stanzaic poems (Schiller *Des Mädchens Klage*, *Breite und Tiefe*, *Licht und Wärme*, Chamisso *Die Kreuzschau*, Rückert *Der klare Herbst*, Rilke *Eingang*, Heine *An meine Mutter B. Heine I*, Lenau *Eitel nichts!*) have been restored.
+   - Standalone section-number lines (`I.`, `II.`, `III.`, `IV.`) are consistently omitted across multi-part poems (Heym *Ophelia*, Hofmannsthal *Terzinen über Vergänglichkeit*, Nietzsche *Die Sonne sinkt*) per `docs/CORPUS_RULES.md` §2 while preserving clean `\n\n` stanza divisions.
+   - Repeated title headers, ALL-CAPS location subtitles, parenthetical dedications, editorial dates, epigraphs, Fraktur continuation quotation marks, and BOM/zero-width characters have been stripped. All 365 poems have balanced German typographic quotes (`„…“`, inner `‚…‘`), typographic apostrophes (`’`), em-dashes (`—`), and ellipses (`…`).
+4. **Verse Length Bounds**:
+   - **362 of 365 poems** are within **6 to 84 non-empty lines** (Fontane’s *Die Brück’ am Tay* is 71 non-empty lines including `* * *` dividers, 68 verse lines); only **3** canonical summits exceed 84 lines (up to 140 max): Friedrich Schiller *An die Freude* (96 lines), Johann Wolfgang von Goethe *Der Zauberlehrling* (98 lines), Friedrich Schiller *Die Bürgschaft* (140 lines).
+
+---
+
+## 4. Uniform Worldwide Public-Domain Compliance (`year <= 1930` AND `authorDeath <= 1945`)
+
+- **Author Death Cutoff (`authorDeath <= 1945`)**: Every one of the 87 poets died in or before **1945** (latest deaths: Else Lasker-Schüler † January 1945, Franz Werfel † August 1945). Post-1945 deaths (Ricarda Huch † 1947, Brecht, Benn, Hesse, Celan, Bachmann, Kästner) are excluded.
+- **First Printed Publication Cutoff (`year <= 1930`)**: Every poem’s `year` records a verified pre-1931 printed publication (`1524`–`1929`). All **24** posthumous pre-1931 first prints (`year >= authorDeath`, published after the author’s death and on or before 1930) carry `"posthumousPre1931": true`:
+  - Paul Fleming († 1640), *An Sich* — *Prodromus / Teütsche Poemata* (1641)
+  - Paul Fleming († 1640), *Ein getreues Herze wissen* — *Teütsche Poemata* (1642)
+  - Paul Fleming († 1640), *Laß dich nur nichts nicht dauern* — *Teütsche Poemata* (1642)
+  - Paul Fleming († 1640), *Wie er wolle geküsset sein* — *Teütsche Poemata* (1642)
+  - Christian Hoffmann von Hofmannswaldau († 1679), *Wo sind die Stunden der süßen Zeit* — *Deutsche Übersetzungen und Getichte* (1679)
+  - Christian Hoffmann von Hofmannswaldau († 1679), *Vergänglichkeit der Schönheit* — *Herrn von Hoffmannswaldau und andrer Deutschen auserlesene Gedichte* (1695)
+  - Johann Christian Günther († 1723), *Abendlied (Abermal ein Teil vom Jahre)* — *Sammlung von Johann Christian Günthers Gedichten* (1724)
+  - Johann Christian Günther († 1723), *Studentenlied (Brüder, laßt uns lustig sein)* — *Sammlung von Johann Christian Günthers Gedichten* (1724)
+  - Ludwig Christoph Heinrich Hölty († 1776), *Aufmunterung zur Freude* — *Vossischer Musenalmanach* (1777)
+  - Ludwig Christoph Heinrich Hölty († 1776), *Frühlingslied (Die Luft ist blau, das Tal ist grün)* — *Vossischer Musenalmanach* (1779)
+  - Novalis († 1801), *Marienlied (Ich sehe dich in tausend Bildern)* — *Geistliche Lieder* (1802)
+  - Novalis († 1801), *Wenn ich ihn nur habe* — *Geistliche Lieder* (1802)
+  - Novalis († 1801), *Wenn nicht mehr Zahlen und Figuren* — *Heinrich von Ofterdingen (Novalis Schriften)* (1802)
+  - Annette von Droste-Hülshoff († 1848), *Am letzten Tage des Jahres* — *Das geistliche Jahr* (1851)
+  - Joseph von Eichendorff († 1857), *Die Heimat* — *Sämmtliche Werke (Nachlaß)* (1864)
+  - Friedrich Rückert († 1866), *Ich hatte dich lieb, mein Töchterlein* — *Kindertodtenlieder* (1872)
+  - Karoline von Günderrode († 1806), *Die eine Klage* — *Briefe und Dichtungen* (1896)
+  - Theodor Fontane († 1898), *Spätherbst* — *Gedichte (Nachlaß)* (1905)
+  - Friedrich Nietzsche († 1900), *Venedig* — *Ecce homo* (1908)
+  - Georg Heym († 1912), *Der Krieg* — *Umbra vitae* (1912)
+  - Georg Heym († 1912), *Die Stadt* — *Umbra vitae* (1912)
+  - Georg Trakl († 1914), *Ein Winterabend* — *Sebastian im Traum* (1915)
+  - Georg Trakl († 1914), *Grodek* — *Der Brenner* (1915)
+  - Christian Morgenstern († 1914), *Die drei Spatzen* — *Klein Irmchen* (1921)
+
+---
+
+## 5. Distribution & Two-Phase Calendar Summary (`schedule_corpus.py` + `validate_corpus.py de`)
+
+- **Total Poems**: `365` (`0` validation errors, `0` adjacent author/era/style repeats including Dec 31 -> Jan 1 wrap-around)
+- **Distinct Poets**: `87` (max `15` poems per poet: Eduard Mörike (15), Johann Wolfgang von Goethe (15), Heinrich Heine (15), Rainer Maria Rilke (15), Joseph von Eichendorff (14), Conrad Ferdinand Meyer (13), Friedrich Schiller (13), Georg Trakl (12), Theodor Storm (12), Hugo von Hofmannsthal (10), Friedrich Hölderlin (10), Christian Morgenstern (9), Wilhelm Müller (8), Else Lasker-Schüler (8))
+- **Regional & Gender Representation**:
+  - **Austria (10 poets, 54 poems)**: Rainer Maria Rilke (15), Georg Trakl (12), Hugo von Hofmannsthal (10), Nikolaus Lenau (6), Franz Werfel (3), Franz Grillparzer (2), Karl Kraus (2), Marie von Ebner-Eschenbach (2), Ada Christen (1), Catharina Regina von Greiffenberg (1).
+  - **Switzerland (4 poets, 22 poems)**: Conrad Ferdinand Meyer (13), Gottfried Keller (6), Johann Gaudenz von Salis-Seewis (2), Carl Spitteler (1).
+  - **Women Poets (8 poets, 21 poems)**: Else Lasker-Schüler (8), Annette von Droste-Hülshoff (5), Marie von Ebner-Eschenbach (2), Sophie Mereau (2), Ada Christen (1), Catharina Regina von Greiffenberg (1), Karoline von Günderrode (1), Louise Hensel (1).
+- **6 Chronological Eras** (`0` adjacent repeats):
+  - `renaissance_barock`: `33`
+  - `aufklaerung_sturm_und_drang`: `31`
+  - `klassik`: `31`
+  - `romantik`: `78`
+  - `realismus_neunzehntes`: `90`
+  - `moderne`: `102`
+- **6 Truthful Poetic Styles** (`0` adjacent repeats; all `23` `sonett` entries strictly 14 lines in `4+4+3+3` or `4+4+6`; all `25` `freier_vers_moderne` entries genuine unrhymed free verse / free rhythms):
+  - `lied_strophe`: `147`
+  - `elegie_reflexion`: `86`
+  - `ballade_erzaehlung`: `43`
+  - `ode_hymne`: `41`
+  - `freier_vers_moderne`: `25`
+  - `sonett`: `23`
+- **Hard-Pinned Calendar Anchors (`fixedDate`)**:
+  - `01-01` (Day 1): Eduard Mörike — *Zum neuen Jahr* (1838)
+  - `02-14` (Day 45): Johann Wolfgang von Goethe — *Willkommen und Abschied* (1789)
+  - `05-01` (Day 121): Johann Wolfgang von Goethe — *Mailied* (1789)
+  - `10-31` (Day 304): Martin Luther — *Ein feste Burg ist unser Gott* (1529)
+  - `12-06` (Day 340): Theodor Storm — *Knecht Ruprecht* (1862)
+  - `12-21` (Day 355): Andreas Gryphius — *Über die Geburt Jesu* (1657)
+  - `12-22` (Day 356): Theodor Storm — *Weihnachtslied* (1852)
+  - `12-24` (Day 358): Joseph von Eichendorff — *Weihnachten* (1837)
+  - `12-25` (Day 359): Martin Luther — *Vom Himmel hoch, da komm ich her* (1535)
+  - `12-28` (Day 362): Theodor Fontane — *Die Brück’ am Tay* (1880)
+  - `12-31` (Day 365): Annette von Droste-Hülshoff — *Am letzten Tage des Jahres* (1851)

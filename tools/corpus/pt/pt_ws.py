@@ -27,48 +27,9 @@ _LAST_NET_TIME = 0.0
 MIN_INTERVAL = 0.65  # Polite spacing between uncached network calls
 
 
-def cached_get(url: str, retries: int = 6) -> str:
-    global _LAST_NET_TIME
-    key = hashlib.sha256(url.encode("utf-8")).hexdigest()
-    # Check shared cache first, then local cache
-    shared_path = ws.CACHE_DIR / f"{key}.cache"
-    if shared_path.exists():
-        return shared_path.read_text(encoding="utf-8")
-    local_path = CACHE_DIR / f"{key}.cache"
-    if local_path.exists():
-        return local_path.read_text(encoding="utf-8")
-
-    last_err = None
-    for attempt in range(retries):
-        elapsed = time.time() - _LAST_NET_TIME
-        if elapsed < MIN_INTERVAL:
-            time.sleep(MIN_INTERVAL - elapsed)
-        try:
-            _LAST_NET_TIME = time.time()
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                raw = resp.read()
-                # Try utf-8, fallback latin-1 if Gutenberg older file
-                try:
-                    body = raw.decode("utf-8")
-                except UnicodeDecodeError:
-                    body = raw.decode("latin-1", errors="replace")
-            tmp = CACHE_DIR / f"{key}.{os.getpid()}.tmp"
-            tmp.write_text(body, encoding="utf-8")
-            tmp.replace(local_path)
-            return body
-        except urllib.error.HTTPError as e:
-            last_err = e
-            if e.code == 429:
-                retry_after = e.headers.get("Retry-After")
-                wait = float(retry_after) if (retry_after and retry_after.isdigit()) else (2.5 * (attempt + 1))
-                time.sleep(min(wait, 20.0))
-            else:
-                time.sleep(1.2 * (attempt + 1))
-        except Exception as e:
-            last_err = e
-            time.sleep(1.2 * (attempt + 1))
-    raise RuntimeError(f"GET failed for {url}: {last_err}")
+def cached_get(url: str, retries: int = 5) -> str:
+    """Delegate all HTTP/cache reads to wikisource_helper._cached_get (checks all local caches + fcntl 1.6s rate lock)."""
+    return ws._cached_get(url, retries=retries)
 
 
 def api(params: dict) -> dict:

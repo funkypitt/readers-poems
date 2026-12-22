@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Shared Wikisource, PoetryDB, and Project Gutenberg helper with per-file disk caching."""
 
+import fcntl
 import hashlib
 import html
 import json
@@ -15,28 +16,71 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 CACHE_DIR = Path(__file__).resolve().parent / ".cache"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
+EXTRA_CACHE_DIRS = [
+    Path(__file__).resolve().parent / "corpus" / "pt" / ".cache",
+    Path(__file__).resolve().parent.parent / "docs" / "audit-2026-12-22" / "cache",
+]
 
-UA = "ReadersPoemsCorpusBuilder/1.0 (https://gallaz.ch; public-domain anthology)"
+UA = "ReadersPoemsCorpusBuilder/1.1 (https://gallaz.ch; public-domain anthology; gentle rate)"
+_LOCK_FILE = CACHE_DIR / ".net_rate.lock"
+_MIN_NET_GAP = 1.6
 
 
-def _cached_get(url: str, retries: int = 3) -> str:
-    key = hashlib.sha256(url.encode("utf-8")).hexdigest()
-    path = CACHE_DIR / f"{key}.cache"
+def _cached_get(url: str, retries: int = 5) -> str:
+    sha256_key = hashlib.sha256(url.encode("utf-8")).hexdigest()
+    sha1_key = hashlib.sha1(url.encode("utf-8")).hexdigest()
+    path = CACHE_DIR / f"{sha256_key}.cache"
     if path.exists():
         return path.read_text(encoding="utf-8")
+    for extra in EXTRA_CACHE_DIRS:
+        for candidate in (extra / f"{sha256_key}.cache", extra / sha1_key):
+            if candidate.exists():
+                return candidate.read_text(encoding="utf-8")
+
     last_err = None
+    wait_429 = 20.0
     for attempt in range(retries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                body = resp.read().decode("utf-8", errors="replace")
-            tmp = CACHE_DIR / f"{key}.{os.getpid()}.tmp"
-            tmp.write_text(body, encoding="utf-8")
-            tmp.replace(path)
-            return body
-        except Exception as e:
-            last_err = e
-            time.sleep(0.6 * (attempt + 1))
+        with open(_LOCK_FILE, "a+", encoding="utf-8") as lf:
+            fcntl.flock(lf.fileno(), fcntl.LOCK_EX)
+            lf.seek(0)
+            raw_ts = lf.read().strip()
+            last_ts = float(raw_ts) if raw_ts else 0.0
+            gap = time.time() - last_ts
+            if gap < _MIN_NET_GAP:
+                time.sleep(_MIN_NET_GAP - gap)
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=35) as resp:
+                    body = resp.read().decode("utf-8", errors="replace")
+                lf.seek(0)
+                lf.truncate()
+                lf.write(f"{time.time():.3f}\n")
+                lf.flush()
+                tmp = CACHE_DIR / f"{sha256_key}.{os.getpid()}.tmp"
+                tmp.write_text(body, encoding="utf-8")
+                tmp.replace(path)
+                return body
+            except urllib.error.HTTPError as e:
+                lf.seek(0)
+                lf.truncate()
+                lf.write(f"{time.time():.3f}\n")
+                lf.flush()
+                last_err = e
+                if e.code == 429:
+                    ra = e.headers.get("Retry-After")
+                    sleep_s = float(ra) if (ra and ra.isdigit()) else wait_429
+                    time.sleep(min(sleep_s, 90.0))
+                    wait_429 = min(wait_429 * 2.0, 90.0)
+                    continue
+                if e.code == 404:
+                    raise
+            except Exception as e:
+                lf.seek(0)
+                lf.truncate()
+                lf.write(f"{time.time():.3f}\n")
+                lf.flush()
+                last_err = e
+        time.sleep(2.0 * (attempt + 1))
     raise RuntimeError(f"GET failed for {url}: {last_err}")
 
 
@@ -129,6 +173,18 @@ def _extract_poem_div(div: Tag) -> str:
         ".mw-editsection, .linenum, .ws-line-number, .noprint, style, script, .footnote"
     ):
         bad.decompose()
+    # Preserve intentional verse indentation ({{indent}}, margin-left/padding-left spans, <dd>) as \u2003
+    for dd in div.find_all("dd"):
+        dd.insert_before("\u2003")
+        dd.unwrap()
+    for sp in div.find_all("span"):
+        st = (sp.get("style") or "").lower()
+        m_em = re.search(r"(?:margin-left|padding-left|text-indent)\s*:\s*([0-9.]+)\s*em", st)
+        if m_em and "margin-left:-" not in st.replace(" ", ""):
+            val = float(m_em.group(1))
+            if val >= 0.8:
+                n_em = min(4, max(1, round(val / 1.5)))
+                sp.insert_before("\u2003" * n_em)
     # Unwrap <p> tags (never iterate find_all("p"), because block-level line-number divs close <p> and leave every 5th line outside <p>!)
     for p in div.find_all("p"):
         p.unwrap()
@@ -140,7 +196,19 @@ def _extract_poem_div(div: Tag) -> str:
         else:
             br.replace_with("\n")
     t = div.get_text()
-    lines = [ln.rstrip() for ln in t.split("\n")]
+    lines = []
+    for raw_ln in t.split("\n"):
+        # Convert leading runs of 3+ non-breaking spaces (&nbsp;) into \u2003 em-spaces before stripping regular padding
+        m_nb = re.match(r"^([\u00a0\u2003 ]+)(.*)$", raw_ln.rstrip())
+        if m_nb:
+            lead, rest = m_nb.group(1), m_nb.group(2)
+            em_n = lead.count("\u2003") + (lead.count("\u00a0") // 3)
+            if em_n > 0 and rest:
+                lines.append(("\u2003" * min(4, em_n)) + rest.strip())
+            else:
+                lines.append(rest.strip())
+        else:
+            lines.append(raw_ln.strip())
     while lines and not lines[0].strip():
         lines.pop(0)
     while lines and not lines[-1].strip():
@@ -150,8 +218,7 @@ def _extract_poem_div(div: Tag) -> str:
         lines.pop()
         while lines and not lines[-1].strip():
             lines.pop()
-    normalized = [ln.lstrip() if not ln.startswith("\u2003") else ln for ln in lines]
-    return clean_poem_text("\n".join(normalized))
+    return clean_poem_text("\n".join(lines))
 
 
 def strip_leading_title(text: str, title: str) -> str:

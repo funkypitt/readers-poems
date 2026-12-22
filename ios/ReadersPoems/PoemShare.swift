@@ -44,10 +44,10 @@ enum PoemShare {
         let contentW = pageW - 2 * side
         let limitY = pageH - bottom
 
-        func measureAndBuild(_ text: String, font: UIFont, color: UIColor, lineSpacing: CGFloat) -> (NSAttributedString, CGFloat) {
+        func measureAndBuild(_ text: String, font: UIFont, color: UIColor, lineSpacing: CGFloat, hanging: Bool = false) -> (NSAttributedString, CGFloat) {
             let para = NSMutableParagraphStyle()
             para.lineSpacing = lineSpacing
-            para.headIndent = 14
+            para.headIndent = hanging ? 14 : 0
             para.firstLineHeadIndent = 0
             let attr = NSAttributedString(string: text, attributes: [
                 .font: font,
@@ -76,7 +76,8 @@ enum PoemShare {
 
         let stanzas = poem.text.components(separatedBy: "\n\n")
         for (idx, stanza) in stanzas.enumerated() {
-            let (sAttr, sH) = measureAndBuild(stanza, font: verseFont, color: .black, lineSpacing: 5)
+            let body = poem.isProse ? stanza.replacingOccurrences(of: "\n", with: " ") : stanza
+            let (sAttr, sH) = measureAndBuild(body, font: verseFont, color: .black, lineSpacing: 5, hanging: !poem.isProse)
             blocks.append(Block(attr: sAttr, height: sH, gapBefore: idx == 0 ? 24 : 14))
         }
         if !poem.colophon.isEmpty {

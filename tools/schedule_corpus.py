@@ -1,234 +1,319 @@
 #!/usr/bin/env python3
 """
-Deterministic 365-day scheduler for Reader's Poems:
-Arranges 365 validated poems across Jan 1 .. Dec 31 so that:
-- Consecutive days NEVER share the same author (wide author dispersion across the year)
-- Consecutive days alternate historical eras (era[d] != era[d-1])
-- Consecutive days alternate poetic styles/forms (style[d] != style[d-1])
-- Wrap-around from Dec 31 (day 365) to Jan 1 (day 1) also alternates author, era, and style
-- Subtle seasonal resonance when a poem clearly evokes winter, spring, summer, or autumn
+Two-phase constrained 365-day calendar solver for Reader's Poems (v1.1):
+1. Hard-pins fixed-date poems (`fixedDate: [month, day]`) and consecutive literary pairs (`pairedAfter`).
+2. Enforces `allowedMonths: [m1, m2, ...]` (derived automatically from season/month keywords for
+   northern-hemisphere languages `fr`, `en`, `de`, `ru`, plus explicit `allowedMonths` overrides,
+   while keeping `es` and `pt` seasonally neutral except on explicit universal festivities).
+3. Optimizes the 365-day ring (including Dec 31 -> Jan 1 wrap-around) so ZERO adjacent days
+   share `author`, `era`, or `style`, and same-author occurrences are well-spaced across the year.
 """
 
 import json
+import math
 import random
 import re
 import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-MONTH_LENGTHS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+NORTHERN_SEASON_MONTHS = {
+    "winter": [12, 1, 2],
+    "spring": [3, 4, 5],
+    "summer": [6, 7, 8],
+    "autumn": [9, 10, 11],
+}
 
-SEASON_KEYWORDS = {
+# Explicit month-name detectors in titles/opening lines for northern-hemisphere languages
+MONTH_DETECTORS = {
+    "fr": [
+        (r"\bjanvier\b", [1]), (r"\bfévrier\b", [2]), (r"\bmars\b", [3]), (r"\bavril\b", [4]),
+        (r"\b(?:mois de )?mai\b", [5]), (r"\bjuin\b", [6]), (r"\bjuillet\b", [7]), (r"\baoût\b", [8]),
+        (r"\bseptembre\b", [9]), (r"\boctobre\b", [10]), (r"\bnovembre\b", [11]), (r"\bdécembre\b", [12]),
+    ],
+    "en": [
+        (r"\bjanuary\b", [1]), (r"\bfebruary\b", [2]), (r"\bmarch\b", [3]), (r"\bapril\b", [4]),
+        (r"\bmay(?:-day| morning|ing)?\b", [5]), (r"\bjune\b", [6]), (r"\bjuly\b", [7]), (r"\baugust\b", [8]),
+        (r"\bseptember\b", [9]), (r"\boctober\b", [10]), (r"\bnovember\b", [11]), (r"\bdecember\b", [12]),
+    ],
+    "de": [
+        (r"\bjanuar\b", [1]), (r"\bfebruar\b", [2]), (r"\bmärz\b", [3]), (r"\bapril\b", [4]),
+        (r"\b(?:monat )?mai(?:lied|en)?\b", [5]), (r"\bjuni\b", [6]), (r"\bjuli\b", [7]), (r"\baugust\b", [8]),
+        (r"\bseptember\w*\b", [9]), (r"\boktober\w*\b", [10]), (r"\bnovember\w*\b", [11]), (r"\bdezember\w*\b", [12]),
+    ],
+    "ru": [
+        (r"\bянвар\w*\b", [1]), (r"\bфеврал\w*\b", [2]), (r"\bмарт\w*\b", [3]), (r"\bапрел\w*\b", [4]),
+        (r"\b(?:в начале )?мая\b|\bмайск\w*\b", [5]), (r"\bиюн\w*\b", [6]), (r"\bиюл\w*\b", [7]), (r"\bавгуст\w*\b", [8]),
+        (r"\bсентябр\w*\b", [9]), (r"\bоктябр\w*\b", [10]), (r"\bноябр\w*\b", [11]), (r"\bдекабр\w*\b", [12]),
+    ],
+}
+
+SEASON_TITLE_DETECTORS = {
     "winter": [
-        r"\bwinter\b", r"\bsnow\b", r"\bfrost\b", r"\bdecember\b", r"\bjanuary\b",
-        r"\bhiver\b", r"\bneige\b", r"\bgivre\b", r"\bdécembre\b", r"\bjanvier\b",
-        r"\bschnee\b", r"\bfrost\b", r"\bdezember\b", r"\bjanuar\b",
-        r"\binvierno\b", r"\bnieve\b", r"\bdiciembre\b", r"\benero\b",
-        r"\binverno\b", r"\bneve\b", r"\bdezembro\b", r"\bjaneiro\b",
-        r"\bзим[аеуыо]\b", r"\bснег\b", r"\bмороз\b", r"\bдекабр", r"\bянвар",
+        r"\bwinter\w*\b", r"\bsnow\w*\b", r"\bfrost\b", r"\bicicles?\b",
+        r"\bhiver\b", r"\bneiges?\b", r"\bgivre\b", r"\bneiger\b",
+        r"\bschnee\w*\b", r"\bwinternacht\b",
+        r"\bзим[аеуыо]\b", r"\bзимн\w+\b", r"\bснег\w*\b", r"\bснежин\w*\b", r"\bметел\w*\b", r"\bмороз\w*\b",
     ],
     "spring": [
-        r"\bspring\b", r"\bapril\b", r"\bmay\b", r"\bblossom",
-        r"\bprintemps\b", r"\bavril\b", r"\bmai\b", r"\bourgeon",
-        r"\bfrühling\b", r"\blenz\b", r"\bapril\b", r"\bmai\b",
-        r"\bprimavera\b", r"\babril\b", r"\bmayo\b", r"\bmaio\b",
-        r"\bвесн[аеуыо]\b", r"\bапрел", r"\bмай\b",
+        r"\bspring\b", r"\bdaffodils?\b", r"\beaster\b",
+        r"\bprintemps\b", r"\bpâques\b",
+        r"\bfrühling\w*\b", r"\blenz\w*\b", r"\bvorfrühling\b", r"\bostern?\b",
+        r"\bвесн[аеуыо]\b", r"\bвесенн\w+\b", r"\bвербочк\w*\b",
     ],
     "summer": [
-        r"\bsummer\b", r"\bjune\b", r"\bjuly\b", r"\baugust\b",
-        r"\bété\b", r"\bjuin\b", r"\bjuillet\b", r"\baoût\b", r"\bmoisson",
-        r"\bsommer\b", r"\bjuni\b", r"\bjuli\b",
-        r"\bverano\b", r"\bestío\b", r"\bjunio\b", r"\bjulio\b",
-        r"\bverão\b", r"\bjunho\b", r"\bjulho\b",
-        r"\bлет[оау]\b", r"\bиюн", r"\bиюл",
+        r"\bsummer\b", r"\bmidsummer\b",
+        r"\bété\b", r"\bmoissons?\b",
+        r"\bsommer\w*\b",
+        r"\bлет[оау]\b", r"\bлетн\w+\b", r"\bсенокос\b",
     ],
     "autumn": [
-        r"\bautumn\b", r"\boctober\b", r"\bnovember\b",
-        r"\bautomne\b", r"\boctobre\b", r"\bnovembre\b",
-        r"\bherbst\b", r"\boktober\b", r"\bnovember\b",
-        r"\botoño\b", r"\boctubre\b", r"\bnoviembre\b",
-        r"\boutono\b", r"\boutubro\b", r"\bnovembro\b",
-        r"\bосен[ьию]\b", r"\bоктябр", r"\bноябр",
+        r"\bautumn\b", r"\bharvest\b",
+        r"\bautomne\b", r"\bcolchiques\b", r"\bvendanges?\b",
+        r"\bherbst\w*\b",
+        r"\bосен[ьию]\b", r"\bосенн\w+\b", r"\bлистопад\b",
     ],
 }
 
 
-def day_to_month_day(day_idx_0: int) -> tuple[int, int]:
-    d = date(2026, 1, 1) + timedelta(days=day_idx_0)
+def md_to_day0(month: int, dom: int) -> int:
+    return (date(2026, month, dom) - date(2026, 1, 1)).days
+
+
+def day0_to_md(day0: int) -> tuple[int, int]:
+    d = date(2026, 1, 1) + timedelta(days=day0)
     return d.month, d.day
 
 
-def season_of_month(month: int) -> str:
-    if month in (12, 1, 2):
-        return "winter"
-    if month in (3, 4, 5):
-        return "spring"
-    if month in (6, 7, 8):
-        return "summer"
-    return "autumn"
+def infer_allowed_months(poem: dict, lang: str) -> list[int]:
+    if poem.get("fixedDate"):
+        return [poem["fixedDate"][0]]
+    if poem.get("allowedMonths"):
+        return list(poem["allowedMonths"])
+    if poem.get("season") in NORTHERN_SEASON_MONTHS and lang in ("fr", "en", "de", "ru"):
+        return list(NORTHERN_SEASON_MONTHS[poem["season"]])
+
+    title_low = poem.get("title", "").lower()
+    if lang in ("fr", "en", "de", "ru"):
+        for pat, months in MONTH_DETECTORS.get(lang, []):
+            if pat != r"\bmay(?:-day| morning|ing)?\b" or "may " not in title_low or "on may" in title_low or "a-maying" in title_low:
+                if re.search(pat, title_low):
+                    return list(months)
+        hits = []
+        for s, pats in SEASON_TITLE_DETECTORS.items():
+            if s == "spring" and "spring and fall" in title_low:
+                continue
+            if any(re.search(p, title_low) for p in pats):
+                hits.append(s)
+        if len(hits) == 1:
+            return list(NORTHERN_SEASON_MONTHS[hits[0]])
+
+    return list(range(1, 13))
 
 
-def detect_season(poem: dict) -> str | None:
-    if poem.get("season") in ("winter", "spring", "summer", "autumn"):
-        return poem["season"]
-    sample = (poem.get("title", "") + "\n" + poem.get("text", "")[:400]).lower()
-    scores = {}
-    for s, pats in SEASON_KEYWORDS.items():
-        hits = sum(1 for p in pats if re.search(p, sample))
-        if hits:
-            scores[s] = hits
-    if len(scores) == 1:
-        return next(iter(scores))
-    return None
-
-
-def schedule_poems(poems: list[dict], lang: str, seed: int = 20261221) -> list[dict]:
+def schedule_poems(poems: list[dict], lang: str, seed: int = 20261222) -> list[dict]:
     if len(poems) != 365:
         raise ValueError(f"Expected 365 poems for {lang}, got {len(poems)}")
 
     rng = random.Random(seed + sum(ord(c) for c in lang))
-    pool = list(poems)
-    rng.shuffle(pool)
+    pool = [dict(p) for p in poems]
 
-    poem_seasons = [detect_season(p) for p in pool]
-    remaining = set(range(365))
-    chosen_indices: list[int] = []
+    allowed_days_per_poem: list[set[int]] = []
+    day_months = [day0_to_md(d)[0] for d in range(365)]
 
-    author_counts = {}
-    era_counts = {}
-    style_counts = {}
-    for idx in remaining:
-        p = pool[idx]
-        author_counts[p["author"]] = author_counts.get(p["author"], 0) + 1
-        era_counts[p["era"]] = era_counts.get(p["era"], 0) + 1
-        style_counts[p["style"]] = style_counts.get(p["style"], 0) + 1
+    for p in pool:
+        months = infer_allowed_months(p, lang)
+        p["_allowedMonths"] = months
+        valid_d = {d for d in range(365) if day_months[d] in months}
+        if p.get("allowedDays"):
+            valid_d &= set(p["allowedDays"])
+        allowed_days_per_poem.append(valid_d)
 
-    last_author_day: dict[str, int] = {}
+    # 1. Place hard fixedDate pins (and pairedAfter pins attached to a fixedDate)
+    slots: list[int | None] = [None] * 365
+    locked: list[bool] = [False] * 365
+    placed: set[int] = set()
 
-    for day0 in range(365):
-        month, _ = day_to_month_day(day0)
-        target_season = season_of_month(month)
-        prev_p = pool[chosen_indices[-1]] if chosen_indices else None
-        prev2_p = pool[chosen_indices[-2]] if len(chosen_indices) >= 2 else None
-        prev3_p = pool[chosen_indices[-3]] if len(chosen_indices) >= 3 else None
-        first_p = pool[chosen_indices[0]] if day0 == 364 and chosen_indices else None
+    title_to_idx = {p["title"]: i for i, p in enumerate(pool)}
 
-        best_idx = None
-        best_score = -1e18
-        days_left = 365 - day0
+    for idx, p in enumerate(pool):
+        if p.get("fixedDate"):
+            m, dom = p["fixedDate"]
+            d0 = md_to_day0(m, dom)
+            if slots[d0] is not None:
+                other = pool[slots[d0]]
+                raise ValueError(
+                    f"[{lang}] Duplicate fixedDate {m:02d}-{dom:02d}: '{p['title']}' vs '{other['title']}'"
+                )
+            slots[d0] = idx
+            locked[d0] = True
+            placed.add(idx)
 
-        for idx in remaining:
-            p = pool[idx]
-            a = p["author"]
-            e = p["era"]
-            s = p["style"]
-            score = 0.0
+    # Handle pairedAfter (e.g. Raleigh right after Marlowe, Odoevsky right after Pushkin)
+    for idx, p in enumerate(pool):
+        target_title = p.get("pairedAfter")
+        if not target_title or idx in placed:
+            continue
+        lead_idx = title_to_idx.get(target_title)
+        if lead_idx is None:
+            raise ValueError(f"[{lang}] pairedAfter target '{target_title}' not found for '{p['title']}'")
+        if lead_idx in placed:
+            lead_day = slots.index(lead_idx)
+            follow_day = (lead_day + 1) % 365
+            if slots[follow_day] is not None:
+                raise ValueError(f"[{lang}] pairedAfter slot {follow_day+1} already occupied!")
+            slots[follow_day] = idx
+            locked[follow_day] = True
+            placed.add(idx)
+        else:
+            # Place both lead_idx and idx together on an open 2-day window matching both allowed_days
+            common_starts = [
+                d for d in range(365)
+                if slots[d] is None and slots[(d + 1) % 365] is None
+                and d in allowed_days_per_poem[lead_idx]
+                and ((d + 1) % 365) in allowed_days_per_poem[idx]
+            ]
+            if not common_starts:
+                raise ValueError(f"[{lang}] No valid 2-day window for pair '{target_title}' -> '{p['title']}'")
+            chosen_d = rng.choice(common_starts)
+            slots[chosen_d] = lead_idx
+            slots[(chosen_d + 1) % 365] = idx
+            locked[chosen_d] = True
+            locked[(chosen_d + 1) % 365] = True
+            placed.add(lead_idx)
+            placed.add(idx)
 
-            # Hard penalties for consecutive repetition
-            if prev_p:
-                if a == prev_p["author"]:
-                    score -= 1_000_000
-                if e == prev_p["era"]:
-                    score -= 50_000
-                if s == prev_p["style"]:
-                    score -= 50_000
-            if first_p:
-                if a == first_p["author"]:
-                    score -= 1_000_000
-                if e == first_p["era"]:
-                    score -= 50_000
-                if s == first_p["style"]:
-                    score -= 50_000
+    # Verify locked neighbors don't violate adjacency
+    for d in range(365):
+        nd = (d + 1) % 365
+        if slots[d] is not None and slots[nd] is not None:
+            pa, pb = pool[slots[d]], pool[slots[nd]]
+            if pa["author"] == pb["author"] or pa["era"] == pb["era"] or pa["style"] == pb["style"]:
+                raise ValueError(
+                    f"[{lang}] Locked days {d+1} ('{pa['title']}') and {nd+1} ('{pb['title']}') "
+                    f"share author/era/style: ({pa['author']},{pa['era']},{pa['style']}) vs ({pb['author']},{pb['era']},{pb['style']})"
+                )
 
-            # Medium penalties for recent 2-3 day window
-            if prev2_p:
-                if e == prev2_p["era"]:
-                    score -= 400
-                if s == prev2_p["style"]:
-                    score -= 400
-            if prev3_p:
-                if e == prev3_p["era"]:
-                    score -= 100
-                if s == prev3_p["style"]:
-                    score -= 100
+    # 2. Place remaining poems most-constrained-first (smallest allowed_days set first)
+    unplaced = [i for i in range(365) if i not in placed]
+    rng.shuffle(unplaced)
+    unplaced.sort(key=lambda i: len(allowed_days_per_poem[i]))
 
-            # Author spacing penalty
-            if a in last_author_day:
-                gap = day0 - last_author_day[a]
-                if gap < 12:
-                    score -= (12 - gap) * 2_000
+    for idx in unplaced:
+        candidates = [d for d in allowed_days_per_poem[idx] if slots[d] is None]
+        if not candidates:
+            raise ValueError(
+                f"[{lang}] No open day left in allowedMonths={pool[idx]['_allowedMonths']} for '{pool[idx]['title']}'"
+            )
+        # Pick candidate minimizing immediate neighbor conflict
+        best_d = min(
+            candidates,
+            key=lambda d: sum(
+                (100 if pool[slots[nb]]["author"] == pool[idx]["author"] else 0)
+                + (20 if pool[slots[nb]]["era"] == pool[idx]["era"] else 0)
+                + (20 if pool[slots[nb]]["style"] == pool[idx]["style"] else 0)
+                for nb in ((d - 1) % 365, (d + 1) % 365)
+                if slots[nb] is not None
+            ) + rng.random(),
+        )
+        slots[best_d] = idx
+        placed.add(idx)
 
-            # Urgency: prioritize authors/eras/styles with high remaining share so end-of-year never jams
-            score += (author_counts[a] / days_left) * 1_200
-            score += (era_counts[e] / days_left) * 900
-            score += (style_counts[s] / days_left) * 900
+    order: list[int] = [s for s in slots if s is not None]
+    assert len(order) == 365
 
-            # Seasonal harmony
-            ps = poem_seasons[idx]
-            if ps is not None:
-                if ps == target_season:
-                    score += 180
-                else:
-                    score -= 220
+    # 3. Constraint-preserving optimizer (only swaps unlocked positions i, j where both poems allow the new day!)
+    unlocked_days = [d for d in range(365) if not locked[d]]
 
-            if score > best_score:
-                best_score = score
-                best_idx = idx
-
-        assert best_idx is not None
-        chosen_indices.append(best_idx)
-        remaining.remove(best_idx)
-        cp = pool[best_idx]
-        last_author_day[cp["author"]] = day0
-        author_counts[cp["author"]] -= 1
-        era_counts[cp["era"]] -= 1
-        style_counts[cp["style"]] -= 1
-
-    # Local swap pass to eliminate any residual era/style/author adjacency at end of year
-    def pair_bad(i: int, j: int) -> int:
-        pi, pj = pool[chosen_indices[i]], pool[chosen_indices[j]]
-        bad = 0
-        if pi["author"] == pj["author"]:
-            bad += 100
-        if pi["era"] == pj["era"]:
-            bad += 10
-        if pi["style"] == pj["style"]:
-            bad += 10
-        return bad
-
-    def local_cost(pos: int) -> int:
-        prev_pos = (pos - 1) % 365
-        next_pos = (pos + 1) % 365
-        c = pair_bad(prev_pos, pos) + pair_bad(pos, next_pos)
-        # Also penalize same author within +-6 days
-        a = pool[chosen_indices[pos]]["author"]
-        for delta in range(-6, 7):
-            if delta != 0 and pool[chosen_indices[(pos + delta) % 365]]["author"] == a:
-                c += 30
+    def adj_conflict(d1: int, d2: int) -> int:
+        p1, p2 = pool[order[d1]], pool[order[d2]]
+        c = 0
+        if p1["author"] == p2["author"]:
+            c += 1000
+        if p1["era"] == p2["era"]:
+            c += 200
+        if p1["style"] == p2["style"]:
+            c += 200
         return c
 
-    for _ in range(5):
-        improved = False
-        for i in range(365):
-            if local_cost(i) == 0:
-                continue
-            for j in range(365):
-                if abs(i - j) <= 1 or (i == 0 and j == 364) or (j == 0 and i == 364):
-                    continue
-                before = local_cost(i) + local_cost(j)
-                chosen_indices[i], chosen_indices[j] = chosen_indices[j], chosen_indices[i]
-                after = local_cost(i) + local_cost(j)
-                if after < before:
-                    improved = True
-                    break
-                chosen_indices[i], chosen_indices[j] = chosen_indices[j], chosen_indices[i]
-        if not improved:
+    def pos_cost(d: int) -> int:
+        prev_d = (d - 1) % 365
+        next_d = (d + 1) % 365
+        c = adj_conflict(prev_d, d) + adj_conflict(d, next_d)
+        a = pool[order[d]]["author"]
+        for delta in range(-9, 10):
+            if delta != 0 and pool[order[(d + delta) % 365]]["author"] == a:
+                c += (10 - abs(delta)) * 5
+        # Soft two-day era/style diversity bonus
+        for delta in (-2, 2):
+            other = pool[order[(d + delta) % 365]]
+            if other["era"] == pool[order[d]]["era"]:
+                c += 2
+            if other["style"] == pool[order[d]]["style"]:
+                c += 2
+        return c
+
+    def hard_violations() -> int:
+        v = 0
+        for d in range(365):
+            if adj_conflict(d, (d + 1) % 365) > 0:
+                v += 1
+        return v
+
+    # Simulated annealing + greedy polish
+    temp = 25.0
+    for step in range(45_000):
+        if step % 3000 == 0 and hard_violations() == 0 and step >= 15_000:
             break
+        i, j = rng.sample(unlocked_days, 2)
+        pi, pj = order[i], order[j]
+        if j not in allowed_days_per_poem[pi] or i not in allowed_days_per_poem[pj]:
+            continue
+        affected = {
+            (i - 1) % 365, i, (i + 1) % 365,
+            (j - 1) % 365, j, (j + 1) % 365,
+        }
+        before = sum(pos_cost(d) for d in affected)
+        order[i], order[j] = pj, pi
+        after = sum(pos_cost(d) for d in affected)
+        diff = after - before
+        if diff <= 0 or (temp > 0.1 and rng.random() < math.exp(-diff / temp)):
+            pass
+        else:
+            order[i], order[j] = pi, pj
+        temp = max(0.05, temp * 0.99985)
+
+    # Deterministic greedy zero-violation pass if any residual violation remains
+    if hard_violations() > 0:
+        for _ in range(40):
+            if hard_violations() == 0:
+                break
+            for i in unlocked_days:
+                if adj_conflict((i - 1) % 365, i) == 0 and adj_conflict(i, (i + 1) % 365) == 0:
+                    continue
+                pi = order[i]
+                for j in unlocked_days:
+                    if i == j:
+                        continue
+                    pj = order[j]
+                    if j not in allowed_days_per_poem[pi] or i not in allowed_days_per_poem[pj]:
+                        continue
+                    affected = {(i - 1) % 365, i, (i + 1) % 365, (j - 1) % 365, j, (j + 1) % 365}
+                    before = sum(pos_cost(d) for d in affected)
+                    order[i], order[j] = pj, pi
+                    after = sum(pos_cost(d) for d in affected)
+                    if after < before:
+                        break
+                    order[i], order[j] = pi, pj
+
+    rem_v = hard_violations()
+    if rem_v > 0:
+        raise RuntimeError(f"[{lang}] Could not eliminate {rem_v} adjacent author/era/style conflicts; check era/style balance!")
 
     scheduled = []
-    for day0, idx in enumerate(chosen_indices):
+    for day0, idx in enumerate(order):
         p = pool[idx]
-        month, dom = day_to_month_day(day0)
+        month, dom = day0_to_md(day0)
         entry = {
             "id": f"{lang}-{day0 + 1:03d}",
             "day": day0 + 1,
@@ -242,10 +327,23 @@ def schedule_poems(poems: list[dict], lang: str, seed: int = 20261221) -> list[d
             "collection": (p.get("collection") or "").strip(),
             "era": p["era"].strip(),
             "style": p["style"].strip(),
-            "text": p["text"].strip(),
+            "text": p["text"].strip("\n"),
+            "source": p["source"].strip(),
         }
-        if p.get("source"):
-            entry["source"] = p["source"]
+        if p.get("prose"):
+            entry["prose"] = True
+        if p.get("posthumousPre1931"):
+            entry["posthumousPre1931"] = True
+        if p.get("allowMidSentenceBreak"):
+            entry["allowMidSentenceBreak"] = True
+        if p.get("allowLongSummit"):
+            entry["allowLongSummit"] = True
+        if p.get("allowSpecialSonnet"):
+            entry["allowSpecialSonnet"] = True
+        if p.get("fixedDate"):
+            entry["fixedDate"] = p["fixedDate"]
+        if len(p["_allowedMonths"]) < 12:
+            entry["allowedMonths"] = p["_allowedMonths"]
         scheduled.append(entry)
     return scheduled
 

@@ -67,6 +67,56 @@ def clean_wikitext_inline(line: str) -> str:
     return line.rstrip()
 
 
+def _strip_heading_only(text: str, title: str) -> str:
+    """
+    Strip a repeated title heading on line 1 ONLY when line 1 is genuinely a standalone title heading
+    (e.g. 'Soneto', 'NATAL', 'A QUEDA'), NEVER when title contains a parenthesized incipit '(«…»)'
+    matching line 1 or when line 1 is the opening verse of the poem.
+    """
+    if not title or not text.strip():
+        return text
+    lines = text.split("\n")
+    idx = 0
+    while idx < len(lines) and not lines[idx].strip():
+        idx += 1
+    if idx >= len(lines):
+        return text
+    first = lines[idx].strip()
+
+    def _norm(s: str) -> str:
+        import unicodedata
+        s = unicodedata.normalize("NFD", s).lower()
+        s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+        return re.sub(r"[^a-z0-9]+", "", s)
+
+    # 1. If title has a parenthesized incipit («...») and line 1 matches the incipit, NEVER strip line 1!
+    m_inc = re.search(r"\(«([^»]+)»\)", title)
+    if m_inc:
+        inc_n = _norm(m_inc.group(1))
+        first_n = _norm(first)
+        if inc_n and (first_n == inc_n or first_n.startswith(inc_n[:18])):
+            return text
+
+    # 2. Only compare against the base title BEFORE any parenthesized («incipit»)
+    base_title = title.split("(«")[0].strip()
+    base_n = _norm(base_title)
+    first_n = _norm(first)
+    if not base_n or first_n != base_n:
+        return text
+
+    # 3. Guard untitled poems whose title IS the opening verse line:
+    #    Only strip if line 1 is ALL-CAPS or a short heading (<= 4 words without verse-ending punctuation)
+    #    followed by a blank line.
+    has_blank_after = idx + 1 < len(lines) and not lines[idx + 1].strip()
+    is_all_caps = any(c.isalpha() for c in first) and first == first.upper()
+    if is_all_caps or (has_blank_after and len(base_title.split()) <= 4 and not first.endswith((".", ",", ";", ":", "!", "?", "…"))):
+        rest = lines[idx + 1 :]
+        while rest and not rest[0].strip():
+            rest.pop(0)
+        return "\n".join(rest)
+    return text
+
+
 def postclean_verse_block(text: str, title: str = "") -> str:
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     # Remove long-s ligatures if any slipped in
@@ -108,7 +158,7 @@ def postclean_verse_block(text: str, title: str = "") -> str:
 
     res = ws.clean_poem_text("\n".join(cleaned))
     if title:
-        res = ws.strip_leading_title(res, title)
+        res = _strip_heading_only(res, title)
     return res.strip()
 
 

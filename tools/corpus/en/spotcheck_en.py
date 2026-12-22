@@ -8,10 +8,10 @@ data = json.loads(Path("/home/freedomfighter/code/readers-poems/poems/poems_en.j
 by_len = sorted(data, key=lambda p: len([x for x in p["text"].splitlines() if x.strip()]))
 
 special_titles = {
-    "The Unquiet Grave", "The Three Ravens", "Jabberwocky", "The New Colossus",
-    "Sailing to Byzantium", "She Weeps Over Rahoon", "The Emperor of Ice-Cream",
-    "If We Must Die", "Jerusalem («And did those feet in ancient time»)",
-    "Cuckoo Song («Sumer is icumen in»)", "Peter Quince at the Clavier", "In the Bleak Midwinter",
+    "Elegy Written in a Country Churchyard", "The Owl and the Pussy-Cat", "Jabberwocky",
+    "Sailing to Byzantium", "Lean Out of the Window", "London Snow", "Snake", "Piano",
+    "Jerusalem («And did those feet in ancient time»)", "The Charge of the Light Brigade",
+    "Our Casuarina Tree", "In the Bleak Midwinter", "Ring Out, Wild Bells", "Auld Lang Syne",
 }
 
 sample = []

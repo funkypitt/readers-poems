@@ -26,6 +26,8 @@
     <string name="widget_name">poem of the day</string>
     <string name="widget_desc">Today’s poem title and author</string>
     <string name="about_line">One public-domain poem each day of the year · Literata font (SIL OFL)</string>
+    <string name="change_theme">change theme</string>
+    <string name="theme_paper">paper</string>
     <string name="theme_dark">white on black</string>
     <string name="theme_light">black on white</string>
     <string name="theme_system">as the phone</string>

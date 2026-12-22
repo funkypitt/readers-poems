@@ -25,6 +25,8 @@
     <string name="widget_name">poème du jour</string>
     <string name="widget_desc">Le titre et l’auteur du poème du jour</string>
     <string name="about_line">Un poème du domaine public chaque jour de l’année · police Literata (SIL OFL)</string>
+    <string name="change_theme">changer de thème</string>
+    <string name="theme_paper">papier</string>
     <string name="theme_dark">blanc sur noir</string>
     <string name="theme_light">noir sur blanc</string>
     <string name="theme_system">comme le téléphone</string>

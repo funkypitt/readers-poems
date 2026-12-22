@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
@@ -31,7 +32,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextIndent
@@ -89,13 +100,37 @@ fun T(
 }
 
 @Composable
-fun VerseLine(text: String, modifier: Modifier = Modifier) {
+fun VerseLine(text: String, prose: Boolean = false, modifier: Modifier = Modifier) {
     val typo = LocalTypo.current
     val colors = LocalColors.current
+    if (prose) {
+        BasicText(
+            text = text.trim(),
+            modifier = modifier.fillMaxWidth(),
+            style = TextStyle(
+                color = colors.fg,
+                fontFamily = typo.poemFamily,
+                fontWeight = typo.poemWeight,
+                fontSize = typo.verse,
+                lineHeight = typo.verse * 1.58f,
+                textAlign = TextAlign.Start,
+            ),
+        )
+        return
+    }
+    var emCount = 0
+    var idx = 0
+    while (idx < text.length && text[idx] == '\u2003') {
+        emCount++
+        idx++
+    }
+    val clampedEm = emCount.coerceAtMost(5)
+    val clean = if (idx > 0) text.substring(idx) else text
+    val firstIndent = (typo.verse.value * 0.95f * clampedEm).sp
     // Hanging indent so a long verse wrapping on a narrow screen never looks like a new verse line
-    val hang = (typo.verse.value * 1.45f).sp
+    val hang = (typo.verse.value * (0.95f * clampedEm + 1.45f)).sp
     BasicText(
-        text = text,
+        text = clean,
         modifier = modifier.fillMaxWidth(),
         style = TextStyle(
             color = colors.fg,
@@ -104,7 +139,7 @@ fun VerseLine(text: String, modifier: Modifier = Modifier) {
             fontSize = typo.verse,
             lineHeight = typo.verse * 1.56f,
             textAlign = TextAlign.Start,
-            textIndent = TextIndent(firstLine = 0.sp, restLine = hang),
+            textIndent = TextIndent(firstLine = firstIndent, restLine = hang),
         ),
     )
 }
@@ -188,6 +223,46 @@ fun TextRow(
 }
 
 @Composable
+fun DiscreetThemeButton(
+    contentDesc: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val ink = LocalColors.current.dim.copy(alpha = 0.72f)
+    Box(
+        modifier
+            .semantics {
+                contentDescription = contentDesc
+                role = Role.Button
+            }
+            .noRippleClickable(onClick = onClick)
+            .padding(start = 8.dp, end = 2.dp, top = 6.dp, bottom = 6.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        // Crisp 13.5dp vector half-shaded contrast emblem (◐), matched to ⋯ visual weight
+        Canvas(Modifier.size(13.5.dp)) {
+            val r = size.minDimension / 2f
+            val center = Offset(size.width / 2f, size.height / 2f)
+            val strokeW = 1.05.dp.toPx()
+            drawCircle(
+                color = ink,
+                radius = r - strokeW / 2f,
+                center = center,
+                style = Stroke(width = strokeW),
+            )
+            drawArc(
+                color = ink,
+                startAngle = 90f,
+                sweepAngle = 180f,
+                useCenter = true,
+                topLeft = Offset(center.x - r + strokeW / 2f, center.y - r + strokeW / 2f),
+                size = Size((r - strokeW / 2f) * 2f, (r - strokeW / 2f) * 2f),
+            )
+        }
+    }
+}
+
+@Composable
 fun ScreenTitle(
     title: String,
     onBack: (() -> Unit)?,
@@ -196,13 +271,15 @@ fun ScreenTitle(
     onTitle: (() -> Unit)? = null,
     middle: (@Composable () -> Unit)? = null,
     drawRule: Boolean = true,
+    insetRule: Boolean = false,
 ) {
     val colors = LocalColors.current
+    val topInset = if (colors.paper) Modifier else Modifier.windowInsetsPadding(WindowInsets.statusBars)
     Row(
         Modifier
             .fillMaxWidth()
-            .windowInsetsPadding(WindowInsets.statusBars)
-            .padding(horizontal = rowPadH, vertical = 14.dp),
+            .then(topInset)
+            .padding(horizontal = rowPadH, vertical = if (colors.paper) 13.dp else 14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Row(
@@ -219,7 +296,13 @@ fun ScreenTitle(
                 T("←", size = LocalTypo.current.title, color = colors.dim)
                 Spacer(Modifier.padding(horizontal = 8.dp))
             }
-            T(title, size = LocalTypo.current.title, color = colors.dim, maxLines = 1)
+            T(
+                text = title,
+                size = if (colors.paper) LocalTypo.current.title * 0.90f else LocalTypo.current.title,
+                color = colors.dim,
+                maxLines = 1,
+                poemFace = colors.paper,
+            )
         }
         if (middle != null) {
             middle()
@@ -228,7 +311,7 @@ fun ScreenTitle(
             T(
                 trailing,
                 Modifier
-                    .padding(start = 16.dp)
+                    .padding(start = 14.dp)
                     .then(if (onTrailing != null) Modifier.noRippleClickable(onClick = onTrailing) else Modifier),
                 size = LocalTypo.current.title,
                 color = colors.dim,
@@ -236,12 +319,116 @@ fun ScreenTitle(
             )
         }
     }
-    if (drawRule) Rule()
+    if (drawRule) {
+        if (insetRule) {
+            Rule(Modifier.padding(horizontal = rowPadH))
+        } else {
+            Rule()
+        }
+    }
 }
 
 @Composable
 fun Page(content: @Composable () -> Unit) {
-    Box(Modifier.fillMaxSize().background(LocalColors.current.bg)) { content() }
+    val colors = LocalColors.current
+    if (!colors.paper) {
+        Box(
+            Modifier
+                .fillMaxSize()
+                .background(colors.bg)
+                .windowInsetsPadding(WindowInsets.navigationBars),
+        ) { content() }
+        return
+    }
+    // Book-page framing: warm fore-edge surround, stacked-leaf lines, gutter shadow & laid-paper vergures
+    val surround = colors.tile2
+    val leaf = colors.bg
+    val ink = colors.fg
+    Box(
+        Modifier
+            .fillMaxSize()
+            .background(surround)
+            .windowInsetsPadding(WindowInsets.statusBars)
+            .windowInsetsPadding(WindowInsets.navigationBars)
+            .padding(start = 7.dp, end = 10.dp, top = 4.dp, bottom = 6.dp)
+            .drawBehind {
+                val w = size.width
+                val h = size.height
+                val corner = CornerRadius(2.5.dp.toPx(), 2.5.dp.toPx())
+                // Stacked pages visible along the right fore-edge and bottom edge
+                val step1 = 2.2.dp.toPx()
+                val step2 = 4.2.dp.toPx()
+                drawRoundRect(
+                    color = leaf.copy(alpha = 0.72f),
+                    topLeft = Offset(step2, step2),
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                )
+                drawRoundRect(
+                    color = ink.copy(alpha = 0.10f),
+                    topLeft = Offset(step2, step2),
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                    style = Stroke(width = 0.6.dp.toPx()),
+                )
+                drawRoundRect(
+                    color = leaf.copy(alpha = 0.88f),
+                    topLeft = Offset(step1, step1),
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                )
+                drawRoundRect(
+                    color = ink.copy(alpha = 0.12f),
+                    topLeft = Offset(step1, step1),
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                    style = Stroke(width = 0.6.dp.toPx()),
+                )
+                // Top open leaf
+                drawRoundRect(
+                    color = leaf,
+                    topLeft = Offset.Zero,
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                )
+                // Laid-paper horizontal vergures & vertical chain lines (pontuseaux)
+                val vergureStep = 3.5.dp.toPx()
+                val vergureColor = ink.copy(alpha = 0.017f)
+                var y = vergureStep
+                while (y < h) {
+                    drawLine(vergureColor, Offset(0f, y), Offset(w, y), strokeWidth = 0.6.dp.toPx())
+                    y += vergureStep
+                }
+                val chainStep = 44.dp.toPx()
+                val chainColor = ink.copy(alpha = 0.013f)
+                var x = chainStep
+                while (x < w) {
+                    drawLine(chainColor, Offset(x, 0f), Offset(x, h), strokeWidth = 0.7.dp.toPx())
+                    x += chainStep
+                }
+                // Subtle left book-gutter / spine shadow
+                val spineW = 16.dp.toPx()
+                drawRect(
+                    brush = Brush.horizontalGradient(
+                        colors = listOf(ink.copy(alpha = 0.055f), Color.Transparent),
+                        startX = 0f,
+                        endX = spineW,
+                    ),
+                    topLeft = Offset.Zero,
+                    size = Size(spineW, h),
+                )
+                // Crisp printers' page border
+                drawRoundRect(
+                    color = ink.copy(alpha = 0.15f),
+                    topLeft = Offset.Zero,
+                    size = Size(w, h),
+                    cornerRadius = corner,
+                    style = Stroke(width = 0.75.dp.toPx()),
+                )
+            }
+    ) {
+        content()
+    }
 }
 
 data class MenuItem(val label: String, val secondary: String? = null, val action: () -> Unit)
@@ -275,7 +462,16 @@ fun TextMenu(
                     .noRippleClickable { }
                     .windowInsetsPadding(WindowInsets.navigationBars)
             ) {
-                if (tiles) Spacer(Modifier.height(10.dp)) else Rule(color = colors.fg)
+                if (tiles) {
+                    Spacer(Modifier.height(10.dp))
+                } else if (colors.paper) {
+                    // Classic bookmaker's double-filet (Venetian rubric + fine sepia hairline)
+                    Canvas(Modifier.fillMaxWidth().height(1.dp)) { drawRect(colors.accent.copy(alpha = 0.62f)) }
+                    Spacer(Modifier.height(2.5.dp))
+                    Canvas(Modifier.fillMaxWidth().height(0.6.dp)) { drawRect(colors.fg.copy(alpha = 0.18f)) }
+                } else {
+                    Rule(color = colors.fg)
+                }
                 if (title != null) {
                     Small(title, Modifier.padding(horizontal = rowPadH).padding(top = 14.dp, bottom = 2.dp))
                 }

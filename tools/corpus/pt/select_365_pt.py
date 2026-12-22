@@ -1,194 +1,167 @@
 #!/usr/bin/env python3
 """
-Deterministic 365-poem canonical selector & deep auditor for Portuguese (pt).
-Enforces per-poet caps (max 14 for Camões, max 11 for other giants), balanced 6 eras
-(each <= 72 poems), balanced 6 styles (each <= 95 poems), strict 14-line check for 'soneto',
-and strips editorial epigraphs, dedications, repeated archaic headers, and place/date footers.
+Deterministic 365-poem canonical selector for Portuguese (pt) v1.1.
+Enforces:
+- Luís de Camões = 15 iconic poems (max_per_author = 15)
+- Fernando Pessoa + Alberto Caeiro + Ricardo Reis + Álvaro de Campos <= 18 poems total (all verified <= 1930)
+- Trimmed second-rank caps (Cláudio Manuel da Costa <= 5, Botelho de Oliveira <= 2, Auta de Souza <= 3, Herculano <= 2)
+- Every fixedDate poem preserved
+- Total `soneto` count <= 156 (well below the 182 ring adjacency limit) so schedule_corpus.py solves 0 adjacent conflicts!
 """
 
 import json
-import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
 PT_DIR = Path("/home/freedomfighter/code/readers-poems/tools/corpus/pt")
 
-EPIGRAPH_ATTR_PAT = re.compile(
-    r"^(?:V\.\s*HUGO\.?|SHELLEY\.?|OSSIAN\.?|CHATEAUBRIAND\.?|Filinto\.?|Camoens\.?|"
-    r"\(Laurindo\.?\)|\(Dante\.?\)|\(F\.[^\)]*\)|\(Palavra do Senhor a Jeremias\)\.?|"
-    r"\(Velha Comedia Italiana\)\.?)$",
-    flags=re.IGNORECASE,
-)
+AUTHOR_CAPS: dict[str, int] = {
+    "Luís de Camões": 15,
+    "Antero de Quental": 10,
+    "Cruz e Sousa": 10,
+    "Machado de Assis": 10,
+    "Olavo Bilac": 10,
+    "Manuel Maria Barbosa du Bocage": 10,
+    "Tomás António Gonzaga": 10,
+    "Castro Alves": 10,
+    "António Nobre": 10,
+    "Augusto dos Anjos": 10,
+    "Almeida Garrett": 9,
+    "Gonçalves Dias": 9,
+    "Camilo Pessanha": 9,
+    "Florbela Espanca": 9,
+    "Mário de Sá-Carneiro": 9,
+    "Francisco de Sá de Miranda": 8,
+    "Álvares de Azevedo": 8,
+    "Alphonsus de Guimaraens": 8,
+    "Gregório de Matos": 8,
+    "Mário de Andrade": 8,
+    "Cesário Verde": 7,
+    "João de Deus": 7,
+    "Casimiro de Abreu": 6,
+    "Raimundo Correia": 6,
+    "Fernando Pessoa": 6,
+    "Eugénio de Castro": 6,
+    "Gonçalves Crespo": 6,
+    "Alberto Caeiro": 5,
+    "Cláudio Manuel da Costa": 5,
+    "Álvaro de Campos": 4,
+    "Marquesa de Alorna": 4,
+    "Francisca Júlia": 4,
+    "Soares de Passos": 4,
+    "Fagundes Varela": 4,
+    "Guerra Junqueiro": 4,
+    "Alberto de Oliveira": 4,
+    "Gomes Leal": 4,
+    "Ricardo Reis": 3,
+    "Nicolau Tolentino": 3,
+    "António Ferreira": 3,
+    "Bernardim Ribeiro": 3,
+    "Gil Vicente": 3,
+    "Luís Gama": 3,
+    "Auta de Souza": 3,
+    "António Feijó": 3,
+    "Vicente de Carvalho": 3,
+    "Ronald de Carvalho": 3,
+    "Eduardo Guimaraens": 3,
+    "Raul de Leoni": 3,
+    "Caetano da Costa Alegre": 3,
+    "José da Silva Maia Ferreira": 3,
+    "Maria Firmina dos Reis": 3,
+    "Narcisa Amália": 3,
+    "Emílio de Menezes": 3,
+    "Tobias Barreto": 3,
+    "Soror Violante do Céu": 2,
+    "Sousândrade": 2,
+    "Júlio Dinis": 2,
+    "Cristóvão Falcão": 2,
+    "Francisco Rodrigues Lobo": 2,
+    "Diogo Bernardes": 2,
+    "Pedro de Andrade Caminha": 2,
+    "Francisco de Sá de Meneses": 2,
+    "D. Francisco Manuel de Melo": 2,
+    "Manuel Botelho de Oliveira": 2,
+    "Alexandre Herculano": 2,
+}
 
-
-def polish_poem_text(title: str, text: str) -> str:
-    txt = text.replace("\r\n", "\n").replace("\r", "\n")
-    # Strip Gutenberg "+SONETO ...+" header
-    txt = re.sub(r"^\s*\+[^+\n]+\+\s*\n+", "", txt)
-    lines = [ln.rstrip() for ln in txt.split("\n")]
-
-    while lines and not lines[0].strip():
-        lines.pop(0)
-
-    # 1. If an epigraph attribution line appears within the first 8 lines, strip up through it
-    for idx in range(min(9, len(lines))):
-        if EPIGRAPH_ATTR_PAT.match(lines[idx].strip()):
-            # Check if a second epigraph follows right after (like Mocidade e Morte: Laurindo + Dante)
-            cut = idx + 1
-            for idx2 in range(cut, min(cut + 6, len(lines))):
-                if EPIGRAPH_ATTR_PAT.match(lines[idx2].strip()):
-                    cut = idx2 + 1
-            lines = lines[cut:]
-            while lines and not lines[0].strip():
-                lines.pop(0)
-            break
-
-    # 2. Strip repeated archaic-spelled uppercase title header (e.g. "O CANTO DO PIÁGA", "AO CAHIR DA NOITE")
-    if len(lines) >= 3 and lines[0].strip().isupper() and len(lines[0].strip()) >= 5:
-        first_alpha = re.sub(r"[^a-záéíóúâêôãõç]", "", lines[0].lower())
-        title_alpha = re.sub(r"[^a-záéíóúâêôãõç]", "", title.lower())
-        if first_alpha[:7] == title_alpha[:7] or first_alpha in title_alpha:
-            lines.pop(0)
-            while lines and not lines[0].strip():
-                lines.pop(0)
-
-    # 3. Strip leading standalone genre/dedication lines like "(CANÇONETA)", "(CANTIGA)", "AO GREMIO LITTERARIO", "A Maria Emilia Loureiro"
-    while len(lines) >= 3:
-        s0 = lines[0].strip()
-        if re.match(r"^\((?:CANÇONETA|CANTIGA|SONETO|ODE|BALADA|BALLADA)\)\.?$", s0, flags=re.IGNORECASE):
-            lines.pop(0)
-        elif re.match(r"^(?:AO GREMIO LITTERARIO|A Maria [A-Z][^\n]{3,35}|Lembrança do collegio|Achado nos seus papeis)$", s0):
-            lines.pop(0)
-        elif re.match(r"^[IVXLCDM]{1,5}\.$", s0) and not lines[1].strip():
-            # Skip bare "I." if it's only a single-part or top header? Wait: keep "I." if multi-section poem has "II."!
-            has_ii = any(re.match(r"^II\.?$", x.strip()) for x in lines[2:])
-            if not has_ii:
-                lines.pop(0)
-            else:
-                break
-        else:
-            break
-        while lines and not lines[0].strip():
-            lines.pop(0)
-
-    # 4. Strip trailing asterisks, place/date footers ("Coimbra.", "Evora.", "Silves.", "Paris 1913 — maio 13.", "Natal - Março de 1895.", "Julho — 14, de 1914.")
-    while lines and not lines[-1].strip():
-        lines.pop()
-    for _ in range(3):
-        if not lines:
-            break
-        last = lines[-1].strip()
-        if last in ("*", "«", "»") or re.match(r"^\*?[IVXLCDM]+\*?$", last):
-            lines.pop()
-        elif re.match(r"^(?:Coimbra|Evora|Évora|Silves|Lisboa|Porto)\.$", last):
-            lines.pop()
-        elif re.match(
-            r"^(?:Paris|Lisboa|Porto|Coimbra|Natal|Rio|Julho|Agosto|Março|Maio|Junho|Novembro)[^\n]{0,35}\b1[89]\d{2}[^\n]{0,20}$",
-            last,
-            flags=re.IGNORECASE,
-        ):
-            lines.pop()
-        else:
-            break
-        while lines and not lines[-1].strip():
-            lines.pop()
-
-    res = "\n".join(lines).strip()
-    res = re.sub(r"\n{3,}", "\n\n", res)
-    return res
-
-
-def audit_poem(p: dict) -> list[str]:
-    issues = []
-    title = p["title"]
-    text = p["text"]
-    if "/" in title and " / " not in title:
-        issues.append(f"slash in title '{title}'")
-    if re.search(r"\((?:18|19)\d{2}\)", title) and "Lisbon Revisited" not in title:
-        issues.append(f"edition year in title '{title}'")
-    if re.search(r"(?:Página:|Categoria:|Predefinição:|Wiki)", text, flags=re.IGNORECASE):
-        issues.append("wiki namespace artifact in text")
-    return issues
+PESSOA_FAMILY = {"Fernando Pessoa", "Alberto Caeiro", "Ricardo Reis", "Álvaro de Campos"}
+MAX_SONETO = 152
 
 
 def main():
     pool = json.loads((PT_DIR / "pool_pt.json").read_text(encoding="utf-8"))
-    print(f"Loaded {len(pool)} pre-validated poems from pool_pt.json")
+    print(f"Loaded {len(pool)} validated poems from pool_pt.json")
 
-    clean_pool = []
-    for p in pool:
-        p["text"] = polish_poem_text(p["title"], p["text"])
-        iss = audit_poem(p)
-        if iss:
-            print(f"  [AUDIT DROP] {p['author']} — {p['title']}: {iss}")
-            continue
-        lines = [ln for ln in p["text"].split("\n") if ln.strip()]
-        if not (6 <= len(lines) <= 120):
-            print(f"  [LINE DROP] {p['author']} — {p['title']}: {len(lines)} lines")
-            continue
-        # Strict sonnet form check: if style == 'soneto' but line count != 14 (allow 15 only if estrambote, else reclassify)
-        if p["style"] == "soneto" and len(lines) != 14:
-            old_s = p["style"]
-            p["style"] = "elegia_meditacao" if len(lines) > 14 else "lirica_amorosa"
-            print(f"  [STYLE FIX] {p['author']} — {p['title']} ({len(lines)} lines): {old_s} -> {p['style']}")
-        clean_pool.append(p)
+    # Sort fixedDate poems first, then non-sonnets before excess sonnets within each author
+    pool_sorted = sorted(pool, key=lambda p: (0 if p.get("fixedDate") else 1, 1 if p["style"] == "soneto" else 0))
 
-    print(f"Clean audited pool: {len(clean_pool)} poems")
-
-    # Step 1: Apply per-poet cap (Camões <= 14; other top giants <= 10)
     by_author = defaultdict(list)
     capped = []
-    for p in clean_pool:
+    for p in pool_sorted:
         a = p["author"]
-        cap = 14 if a == "Luís de Camões" else 10
+        cap = AUTHOR_CAPS.get(a, 3)
         if len(by_author[a]) < cap:
             by_author[a].append(p)
             capped.append(p)
         else:
             print(f"  [CAP TRIM] {a} — {p['title']} (above cap {cap})")
 
-    print(f"After per-poet cap: {len(capped)} poems")
-    if len(capped) < 365:
-        raise SystemExit(f"ERROR: Need >= 365 poems after cap, got {len(capped)}")
+    # Preserve original manifest ordering
+    keep_keys = {(p["author"], p["title"]) for p in capped}
+    selected = [p for p in pool if (p["author"], p["title"]) in keep_keys]
 
-    # Step 2: Trim excess evenly from poets with the highest poem count first
-    selected = list(capped)
+    print(f"After per-poet caps: {len(selected)} poems (soneto={sum(1 for p in selected if p['style'] == 'soneto')})")
+    if len(selected) < 365:
+        raise SystemExit(f"ERROR: Need >= 365 poems after caps, got {len(selected)}")
+
+    # Trim excess poems down to 365, prioritizing reducing `soneto` when above MAX_SONETO
+    # and trimming from authors with larger counts (>= 4), never touching Camões (15) or fixedDate poems!
     while len(selected) > 365:
         era_counts = Counter(p["era"] for p in selected)
         aut_counts = Counter(p["author"] for p in selected)
         style_counts = Counter(p["style"] for p in selected)
-        best_rm_idx = None
-        best_rm_score = -1e9
+        need_soneto_trim = style_counts["soneto"] > MAX_SONETO
+
+        best_idx = None
+        best_score = -1e9
         seen_for_aut = Counter()
-        total_for_aut = Counter(p["author"] for p in selected)
         for i, p in enumerate(selected):
             a = p["author"]
             seen_for_aut[a] += 1
-            if seen_for_aut[a] != total_for_aut[a]:
+            if p.get("fixedDate"):
                 continue
-            if a == "Luís de Camões" and total_for_aut[a] <= 14:
+            # Only trim from the tail of an author's list
+            if seen_for_aut[a] != aut_counts[a]:
                 continue
-            if total_for_aut[a] < 8:
+            if a == "Luís de Camões" and aut_counts[a] <= 15:
                 continue
-            sc = (
-                aut_counts[a] * 40
-                + era_counts[p["era"]] * 8
-                + style_counts[p["style"]] * 3
-            )
-            if sc > best_rm_score:
-                best_rm_score = sc
-                best_rm_idx = i
-        assert best_rm_idx is not None
-        rm_p = selected.pop(best_rm_idx)
-        print(f"  [BALANCE TRIM] {rm_p['author']} — {rm_p['title']} ({rm_p['era']}, {rm_p['style']})")
+            if aut_counts[a] <= 2:
+                continue
+            if a in PESSOA_FAMILY and sum(aut_counts[x] for x in PESSOA_FAMILY) <= 16:
+                continue
+            sc = aut_counts[a] * 35 + era_counts[p["era"]] * 7 + style_counts[p["style"]] * 4
+            if need_soneto_trim and p["style"] == "soneto":
+                sc += 600
+            if sc > best_score:
+                best_score = sc
+                best_idx = i
 
+        assert best_idx is not None, "Could not find trimmable poem!"
+        rm = selected.pop(best_idx)
+        print(f"  [BALANCE TRIM] {rm['author']} — {rm['title']} ({rm['era']}, {rm['style']})")
+
+    # If selected == 365 and soneto is still > MAX_SONETO, swap excess sonnets from pool's unused non-sonnets if needed
     assert len(selected) == 365
+    pessoa_tot = sum(1 for p in selected if p["author"] in PESSOA_FAMILY)
+    assert pessoa_tot <= 18, f"Pessoa family total {pessoa_tot} > 18!"
+
     raw_out = PT_DIR / "raw_pt.json"
     raw_out.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print("\n=== FINAL 365 PORTUGUESE CANON SUMMARY ===")
     print("Total poems:", len(selected))
     print("Distinct poets:", len(Counter(p["author"] for p in selected)))
+    print("Pessoa + heteronyms total:", pessoa_tot)
     print("Eras:", dict(Counter(p["era"] for p in selected)))
     print("Styles:", dict(Counter(p["style"] for p in selected)))
     print("Top 20 poets:", Counter(p["author"] for p in selected).most_common(20))

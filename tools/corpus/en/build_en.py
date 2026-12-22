@@ -1,685 +1,837 @@
 #!/usr/bin/env python3
 """
-Build, verify, clean, and assemble the 365-poem English public-domain canon (`en`).
-Fetches all poem texts 100% verbatim from cached PoetryDB and en.wikisource.org,
-verifying every single entry against its canonical incipit and [6, 120] line bounds.
+Build, normalise, verify, and schedule the 365-poem English (`en`) public-domain anthology (v1.1).
+
+Enforces every philological, orthographic, legal, and calendar rule in:
+- `docs/CORPUS_RULES.md`
+- `problemes_critiques.md`
+- `docs/audit-2026-12-22/review_en.md`
+- `tools/validate_corpus.py` & `tools/schedule_corpus.py`
 """
 
 import json
 import re
 import subprocess
 import sys
-import unicodedata
 from collections import Counter
 from pathlib import Path
-from bs4 import BeautifulSoup, NavigableString, Tag
 
 TOOLS_DIR = Path("/home/freedomfighter/code/readers-poems/tools")
 CORPUS_DIR = TOOLS_DIR / "corpus" / "en"
-OUT_POEMS = Path("/home/freedomfighter/code/readers-poems/poems/poems_en.json")
 RAW_OUT = CORPUS_DIR / "raw_en.json"
+OUT_POEMS = Path("/home/freedomfighter/code/readers-poems/poems/poems_en.json")
 
 sys.path.insert(0, str(TOOLS_DIR))
 sys.path.insert(0, str(CORPUS_DIR))
 
-import wikisource_helper as wh
+import sources_en as se
 from manifest_en import MANIFEST
 
-ARABIC_TO_ROMAN = {
-    "1": "I", "2": "II", "3": "III", "4": "IV", "5": "V",
-    "6": "VI", "7": "VII", "8": "VIII", "9": "IX", "10": "X",
-    "11": "XI", "12": "XII", "13": "XIII", "14": "XIV", "15": "XV",
+AMERICAN_POETS = {
+    "Anne Bradstreet",
+    "Philip Freneau",
+    "Phillis Wheatley",
+    "William Cullen Bryant",
+    "Ralph Waldo Emerson",
+    "Edgar Allan Poe",
+    "Henry Wadsworth Longfellow",
+    "John Greenleaf Whittier",
+    "Oliver Wendell Holmes",
+    "Julia Ward Howe",
+    "Herman Melville",
+    "Walt Whitman",
+    "Emily Dickinson",
+    "Emma Lazarus",
+    "Edwin Arlington Robinson",
+    "Stephen Crane",
+    "James Weldon Johnson",
+    "Paul Laurence Dunbar",
+    "Amy Lowell",
+    "Vachel Lindsay",
+    "Sara Teasdale",
+    "Elinor Wylie",
+    "Alan Seeger",
+    "Hart Crane",
 }
 
-BAD_PATTERNS = [
-    r"\[\[", r"\]\]", r"\{\{", r"\}\}",
-    r"<poem", r"</poem", r"<div", r"<span", r"<br", r"<ref", r"</p>",
-    r"&nbsp;", r"&#\d+;", r"https?://",
-    r"wikisource", r"викитека", r"gutenberg",
-    r"\[\.\.\.\]", r"\[…\]",
-    r"\[\d+\]",
-]
+SCOTS_POETS = {
+    "Robert Burns",
+    "Jean Elliot",
+    "Carolina Oliphant, Lady Nairne",
+}
+
+# Exact whole-word pre-1700 spelling modernisations (case-preserving; preserves metrical elisions & Scots).
+# IMPORTANT: NEVER include any key that is itself a valid modern English noun/verb (no bee/clime/doe/dyes/hew/humane/wee)!
+PRE1700_WORD_MAP = {
+    "againe": "again", "agayne": "again", "alwaies": "always", "alwayes": "always",
+    "angells": "angels", "appeares": "appears", "armes": "arms", "aske": "ask",
+    "ayre": "air", "barkes": "barks", "beene": "been", "beginne": "begin",
+    "bloud": "blood", "bloudy": "bloody", "blowe": "blow", "breake": "break",
+    "burne": "burn", "chast": "chaste", "childe": "child", "clene": "clean",
+    "colde": "cold", "conceaving": "conceiving", "cordiall": "cordial",
+    "countrey": "country", "crouds": "crowds", "cry’d": "cried",
+    "daies": "days", "dayes": "days", "deare": "dear", "dearely": "dearly",
+    "debarrs": "debars", "delphick": "Delphic", "deny’d": "denied",
+    "desarts": "deserts", "desart": "desert", "despaire": "despair",
+    "doest": "dost", "doeth": "doth", "dreame": "dream", "dreadfull": "dreadful",
+    "drie": "dry", "easie": "easy", "ecchoing": "echoing", "eevn": "ev’n",
+    "enclin’d": "inclin’d", "enemie": "enemy", "enlightned": "enlighten’d",
+    "entertayne": "entertain", "e’re": "ere", "errours": "errors", "eies": "eyes",
+    "faine": "fain", "falne": "fallen", "feare": "fear", "finde": "find",
+    "flie": "fly", "flowry": "flowery", "fornace": "furnace", "freinds": "friends",
+    "glasse": "glass", "goe": "go", "greene": "green", "groanes": "groans",
+    "grosnes": "grossness", "guiltie": "guilty", "harmes": "harms",
+    "harrowd": "harrow’d", "hee": "he", "hed": "head",
+    "hemispheares": "hemispheres", "houre": "hour",
+    "imbrace": "embrace", "indu’th": "endu’th", "itt": "it", "joyes": "joys",
+    "joyn": "join", "kinde": "kind", "knocke": "knock", "lesse": "less",
+    "lidds": "lids", "liefe": "life", "lyfe": "life", "lyke": "like",
+    "looke": "look", "mee": "me", "meerly": "merely", "merth": "mirth",
+    "milde": "mild", "minde": "mind", "mistresse": "mistress",
+    "mone": "moan", "mourne": "mourn", "musick": "music", "musicke": "music",
+    "neere": "near", "ne’r": "ne’er", "nie": "nigh", "nimph": "nymph",
+    "numberlesse": "numberless", "onely": "only", "opress’d": "oppress’d",
+    "o’re": "o’er", "ouerspreads": "overspreads", "pallace": "palace",
+    "paralel": "parallel", "paynes": "pains", "peacefull": "peaceful",
+    "persue": "pursue", "pettie": "petty", "plaine": "plain", "poore": "poor",
+    "poyson": "poison", "pitty": "pity", "publique": "public", "raggs": "rags",
+    "reliques": "relics", "reply’d": "replied", "restlesnesse": "restlessness",
+    "ripenes": "ripeness", "roome": "room", "ruine": "ruin", "runne": "run",
+    "satt": "sat", "sayes": "says", "scattred": "scattered", "seaven": "seven",
+    "seeke": "seek", "selve": "self", "senceless": "senseless",
+    "sepulcher’d": "sepulchred", "shakespear": "Shakespeare", "sharpe": "sharp",
+    "shee": "she", "shew": "show", "shewn": "shown", "shewne": "shown",
+    "showne": "shown", "shiveringe": "shivering", "sinne": "sin", "sinnes": "sins",
+    "slaine": "slain", "slayn": "slain", "sleepe": "sleep", "sodayne": "sudden",
+    "som": "some", "soule": "soul", "soules": "souls", "stedfast": "steadfast",
+    "stoln": "stol’n", "stroake": "stroke", "subdew": "subdue", "sunne": "sun",
+    "suttle": "subtle", "tast": "taste", "theef": "thief", "thinne": "thin",
+    "thinke": "think", "tyger": "Tyger", "towne": "town", "trudg": "trudge",
+    "turne": "turn", "twentith": "twentieth", "tyrannick": "tyrannic",
+    "ungratefull": "ungrateful", "unkindely": "unkindly", "usurpt": "usurp’d",
+    "vail’d": "veil’d", "vaine": "vain", "vertue": "virtue", "victorie": "victory",
+    "waite": "wait", "warre": "war", "washt": "wash’d", "weake": "weak",
+    "welcom": "welcome", "whan": "when", "wher": "where", "whoom": "whom",
+    "wilde": "wild", "winde": "wind", "witnes": "witness", "wo": "woe",
+    "wooe": "woo", "worke": "work", "wyped": "wiped", "ydly": "idly",
+    "yeare": "year", "yeer": "year", "yeers": "years", "yett": "yet", "yoak": "yoke",
+}
+
+# US-reprint to British spelling fixes for British/Irish/Commonwealth poets
+US_TO_UK_WORD_MAP = {
+    "caroling": "carolling",
+    "carolings": "carollings",
+    "center": "centre",
+    "centers": "centres",
+    "color": "colour",
+    "colors": "colours",
+    "colored": "coloured",
+    "defense": "defence",
+    "favor": "favour",
+    "favored": "favoured",
+    "fervor": "fervour",
+    "fervorless": "fervourless",
+    "gray": "grey",
+    "grayish": "greyish",
+    "honor": "honour",
+    "honors": "honours",
+    "honored": "honoured",
+    "self-honored": "self-honoured",
+    "labor": "labour",
+    "labors": "labours",
+    "labored": "laboured",
+    "neighbor": "neighbour",
+    "neighbors": "neighbours",
+    "odor": "odour",
+    "odors": "odours",
+    "pajamas": "pyjamas",
+    "plow": "plough",
+    "plowman": "ploughman",
+    "plows": "ploughs",
+    "plowed": "ploughed",
+    "saber": "sabre",
+    "sabers": "sabres",
+    "saber-stroke": "sabre-stroke",
+    "splendor": "splendour",
+    "splendors": "splendours",
+    "theater": "theatre",
+    "vapor": "vapour",
+    "vapors": "vapours",
+}
+
+# Poems strictly protected against any balance trimming
+PROTECTED_TITLES = {
+    # All calendar pins & paired poems
+    "Ring Out, Wild Bells",
+    "A Man’s a Man for a’ That",
+    "Abraham Lincoln Walks at Midnight",
+    "Sonnets from the Portuguese XLIII (“How do I love thee? Let me count the ways”)",
+    "Work Without Hope",
+    "The Convergence of the Twain",
+    "To the Memory of My Beloved, the Author Mr. William Shakespeare",
+    "Corinna’s Going A-Maying",
+    "The Passionate Shepherd to His Love",
+    "The Nymph’s Reply to the Shepherd",
+    "Song: On May Morning",
+    "The Rhodora",
+    "His Golden Locks Time Hath to Silver Turned",
+    "Helen of Kirkconnell",
+    "Sonnet 18 (“Shall I compare thee to a summer’s day?”)",
+    "Adlestrop",
+    "Concord Hymn",
+    "Snake",
+    "Composed upon Westminster Bridge, September 3, 1802",
+    "The Charge of the Light Brigade",
+    "The Raven",
+    "In Flanders Fields",
+    "For the Fallen",
+    "The Burning Babe",
+    "The Oxen",
+    "In the Bleak Midwinter",
+    "The Darkling Thrush",
+    "Auld Lang Syne",
+    # Newly requested & repaired masterpieces
+    "Elegy Written in a Country Churchyard",
+    "Ode on the Death of a Favourite Cat, Drowned in a Tub of Gold Fishes",
+    "Blow, Blow, Thou Winter Wind",
+    "Winter (“When icicles hang by the wall”)",
+    "Full Fathom Five",
+    "Lean Out of the Window",
+    "Ozymandias",
+    "Kubla Khan",
+    "Frost at Midnight",
+    "Youth and Age",
+    "The Minstrel Boy",
+    "The Harp That Once Through Tara’s Halls",
+    "Ae Fond Kiss",
+    "Scots Wha Hae",
+    "The Banks o’ Doon",
+    "A Red, Red Rose",
+    "To a Mouse",
+    "A Description of the Morning",
+    "A Description of a City Shower",
+    "Our God, Our Help in Ages Past",
+    "Piano",
+    "A Litany in Time of Plague",
+    "They Flee from Me",
+    "Forget Not Yet",
+    "My Lute, Awake!",
+    "Shiloh: A Requiem",
+    "The Maldive Shark",
+    "The Owl and the Pussy-Cat",
+    "News (“News from a foreign country came”)",
+    "An Epitaph upon Husband and Wife",
+    "O Black and Unknown Bards",
+    "Mother Night",
+    "London Snow",
+    "The Donkey",
+    "Leisure",
+    "To His Love",
+    "Severn Meadows",
+    "The Voice",
+    "During Wind and Rain",
+    "Afterwards",
+    "Crossing the Bar",
+    "Ulysses",
+    "Home-Thoughts, from Abroad",
+    "Meeting at Night",
+    "My Last Duchess",
+    "A Toccata of Galuppi’s",
+    "Up-Hill",
+    "The Woodspurge",
+    "Sudden Light",
+    "My Heart Leaps Up",
+    "Surprised by Joy",
+    "I Wandered Lonely as a Cloud",
+    "The Solitary Reaper",
+    "Proud Maisie",
+    "Renouncement",
+    "The Shepherdess",
+    "A Thrush Before Dawn",
+    "The Song My Paddle Sings",
+    "Heat",
+    "Clancy of the Overflow",
+    "Andy’s Gone with Cattle",
+    "Our Casuarina Tree",
+    "Patterns",
+    "My Grandmother’s Love Letters",
+    "Chaplinesque",
+    "Jabberwocky",
+    "To His Coy Mistress",
+    "The Garden",
+    "Love (III)",
+    "The Pulley",
+    "The Collar",
+    "Easter Wings",
+    "Virtue",
+    "The Tyger",
+    "London",
+    "Holy Thursday (“’Twas on a Holy Thursday, their innocent faces clean”)",
+    "Jerusalem (“And did those feet in ancient time”)",
+    "Ode to a Nightingale",
+    "Ode on a Grecian Urn",
+    "Ode on Melancholy",
+    "To Autumn",
+    "La Belle Dame sans Merci",
+    "Bright Star, Would I Were Steadfast as Thou Art",
+    "Ode to the West Wind",
+    "To a Skylark",
+    "England in 1819",
+    "Hymn to Intellectual Beauty",
+    "Dover Beach",
+    "The Garden of Proserpine",
+    "The Windhover",
+    "Pied Beauty",
+    "Felix Randal",
+    "Spring and Fall: to a young child",
+    "Dulce et Decorum Est",
+    "Anthem for Doomed Youth",
+    "Strange Meeting",
+    "Disabled",
+    "Sailing to Byzantium",
+    "The Second Coming",
+    "Easter, 1916",
+    "The Wild Swans at Coole",
+    "The Lake Isle of Innisfree",
+    "Reconciliation",
+    "A Noiseless Patient Spider",
+    "When I Heard the Learn’d Astronomer",
+    "O Captain! My Captain!",
+    "When I Consider How My Light Is Spent",
+    "When I Have Fears That I May Cease to Be",
+    "Since There’s No Help, Come Let Us Kiss and Part",
+    "Fear No More the Heat o’ the Sun",
+    "So, We’ll Go No More a-Roving",
+    "Why So Pale and Wan, Fond Lover?",
+    "Hope is the thing with feathers",
+    "Wild Nights! Wild Nights!",
+    "Success is counted sweetest",
+    "When You Are Old",
+    "Music, When Soft Voices Die",
+    "She Dwelt among the Untrodden Ways",
+    "There’s a certain Slant of light",
+    "I’m Nobody! Who are you?",
+    "The Soul selects her own Society",
+    "The Lamb",
+    "The Sick Rose",
+    "A Slumber Did My Spirit Seal",
+    "A Birthday",
+    "Break, Break, Break",
+    "Lines Written in Early Spring",
+}
 
 
-def norm(s: str) -> str:
-    s = unicodedata.normalize("NFKC", s).lower()
-    s = s.replace("æ", "ae").replace("œ", "oe")
-    return re.sub(r"[\W_]+", "", s)
+def _apply_case_word(orig: str, repl: str) -> str:
+    if orig.isupper() and len(orig) > 1:
+        return repl.upper()
+    if orig[0].isupper():
+        return repl[0].upper() + repl[1:]
+    return repl
 
 
-def incipit_matches(text: str, incipit: str) -> bool:
-    n_inc = norm(incipit)
-    head = norm(text[:500])
-    if n_inc in head:
-        return True
+def _replace_word_map(text: str, wmap: dict[str, str]) -> str:
+    if not wmap:
+        return text
+    pat = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(wmap, key=len, reverse=True)) + r")\b", re.I)
 
-    def arch(s: str) -> str:
-        # Normalize common early-modern / British-American orthographic variants for incipit matching ONLY
-        s = s.replace("tyger", "tiger").replace("stedfast", "steadfast").replace("plough", "plow")
-        s = s.replace("amyntas", "amyintas").replace("dumferling", "dunfermline")
-        s = s.replace("ied", "yd").replace("ies", "yes").replace("churches", "churchs")
-        s = re.sub(r"e?d\b", "d", s)
-        s = s.replace("ed", "d")
-        return s
+    def _sub(m: re.Match) -> str:
+        w = m.group(0)
+        target = wmap[w.lower()]
+        return _apply_case_word(w, target)
 
-    if arch(n_inc) in arch(head):
-        return True
-    # Also check first 22 normalized chars if incipit is long
-    if len(n_inc) >= 24 and arch(n_inc[:20]) in arch(head):
-        return True
-    return False
+    return pat.sub(_sub, text)
 
 
-def polish_poem_text(raw: str, title: str, incipit: str, author: str = "") -> str:
-    text = wh.clean_poem_text(raw)
-    text = wh.strip_leading_title(text, title)
-    lines = [ln.strip() for ln in text.split("\n")]
+def _deshout_first_line(line: str) -> str:
+    """Convert Victorian/Gutenberg small-caps opening words (e.g. 'BRIGHT star', 'I MUST', 'FELIX RANDAL',
+    'WHENAS', 'SWeet') into normal capitalised case without touching 'I', 'O', or 'A'."""
+    lead = ""
+    s = line
+    while s.startswith("\u2003"):
+        lead += "\u2003"
+        s = s[1:]
 
-    # Strip leading blank lines, title echoes, or parenthetical dedication lines before incipit
-    while lines and not lines[0]:
-        lines.pop(0)
-    for _ in range(4):
-        if len(lines) >= 2 and not incipit_matches(lines[0], incipit) and incipit_matches("\n".join(lines[1:6]), incipit):
-            first = lines[0]
-            if (
-                first.startswith("(")
-                or first.isupper()
-                or re.match(r"^(?:sonnet|song|ode|rima|poem|stanzas?|hymn|no\.|number)\b", first, re.I)
-                or re.match(r"^[IVXLCDM\d]+\.?$", first)
-                or norm(first) in norm(title)
-            ):
-                lines.pop(0)
-                while lines and not lines[0]:
-                    lines.pop(0)
-            else:
-                break
+    # Fix 2-capital drop-caps anywhere on line 1 (e.g. SWeet -> Sweet, PRayer -> Prayer, WHat -> What)
+    s = re.sub(r"\b([A-Z])([A-Z])([a-z’']+)\b", lambda m: m.group(1) + m.group(2).lower() + m.group(3), s)
 
-    # Strip trailing date/place/edition/publication/author-signature lines
-    author_last = author.split()[-1].lower() if author and author != "Anonymous" else ""
-    for _ in range(4):
-        while lines and not lines[-1]:
-            lines.pop()
-        if not lines:
-            break
-        last = lines[-1]
-        is_meta = False
-        if re.match(r"^\[.*\]$", last) or re.match(r"^\((?:composed|written|published|dated|from)\b.*\)$", last, re.I):
-            is_meta = True
-        elif re.match(r"^\d{4}\s+Edition\.?$", last, re.I) or re.match(r"^[A-Z][A-Za-z\s'’.-]{1,35}\s+Text\.?$", last):
-            is_meta = True
-        elif re.match(
-            r"^(?:[A-Z][a-z]+,?\s+)?(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z.]*\s+\d{1,2}\s*,?\s*)?[‹<\[\(]?\d{4}(?:[–-]\d{2,4})?[›>\]\)]?\.?$",
-            last,
-        ):
-            is_meta = True
-        elif re.match(r"^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z.]*\s+\d{1,2}\s*\.?$", last):
-            is_meta = True
-        elif author_last:
-            # Standalone poet attribution signature line (e.g. "William Shakespeare.", "C. Marlowe", "—Lieutenant-Colonel John McCrae")
-            clean_sig = re.sub(r"^[—–\-\s]+", "", last).rstrip(".")
-            words = clean_sig.split()
-            if 1 <= len(words) <= 4 and words[-1].lower() == author_last and all(w[0].isupper() for w in words if w[0].isalpha()):
-                if norm(clean_sig) == norm(author) or len(words) <= 3 or "colonel" in clean_sig.lower():
-                    is_meta = True
-        if is_meta:
-            lines.pop()
+    # Leading quote before shouting word
+    q_prefix = ""
+    if s and s[0] in "“‘\"'":
+        q_prefix = s[0]
+        s = s[1:]
+
+    tokens = s.split(" ")
+    if not tokens:
+        return line
+
+    # Case 1: "I MUST", "O WORLD", "A SNAKE" -> second word is ALL-CAPS
+    if tokens[0] in ("I", "O", "A") and len(tokens) >= 2:
+        m2 = re.match(r"^([A-Z’']{2,})([,;:!?.—]*)$", tokens[1])
+        if m2:
+            w2 = m2.group(1).lower()
+            tokens[1] = w2 + m2.group(2)
+            return lead + q_prefix + " ".join(tokens)
+
+    # Case 2: First 1 or 2 words are ALL-CAPS (e.g. "FELIX RANDAL", "CHRISTMAS EVE,", "ONCE", "CONDEMN’D")
+    # Preserve proper names in title-case if 2 words ("Felix Randal", "Christmas Eve")
+    if len(tokens) >= 2:
+        m1 = re.match(r"^([A-Z’']{2,})([,;:!?.—]*)$", tokens[0])
+        m2 = re.match(r"^([A-Z’']{2,})([,;:!?.—]*)$", tokens[1])
+        if m1 and m2 and not m1.group(2):
+            t1 = m1.group(1)[0] + m1.group(1)[1:].lower()
+            t2 = m2.group(1)[0] + m2.group(1)[1:].lower() + m2.group(2)
+            tokens[0], tokens[1] = t1, t2
+            return lead + q_prefix + " ".join(tokens)
+
+    m1 = re.match(r"^([A-Z’']{2,})([,;:!?.—]*)$", tokens[0])
+    if m1 and m1.group(1) not in ("II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII"):
+        w1 = m1.group(1)
+        # Keep "'TIS" / "’TIS" -> "’Tis"
+        if w1.startswith(("’", "'")) and len(w1) >= 3:
+            fixed = w1[0] + w1[1] + w1[2:].lower()
         else:
-            break
+            fixed = w1[0] + w1[1:].lower()
+        tokens[0] = fixed + m1.group(2)
+        return lead + q_prefix + " ".join(tokens)
 
-    while lines and not lines[-1]:
-        lines.pop()
-
-    # Convert bare Arabic section numbers ("1", "2.") to Roman numerals ("I", "II") and strip margin line numbers
-    fixed_lines = []
-    for ln in lines:
-        m = re.match(r"^(\d{1,2})\.?$", ln)
-        if m and m.group(1) in ARABIC_TO_ROMAN:
-            fixed_lines.append(ARABIC_TO_ROMAN[m.group(1)])
-        else:
-            # Strip leading hymn stanza numbering like "1. In the bleak mid-winter"
-            ln = re.sub(r"^\d{1,2}\.\s+(?=[A-Z'\"‘“])", "", ln)
-            # Strip editorial "Refrain:" prefix in Child ballad apparatus
-            ln = re.sub(r"^Refrain:\s*", "", ln)
-            # Fix PoetryDB trailing ",." OCR artifact
-            ln = re.sub(r",\.(\s*)$", r".\1", ln)
-            # Strip inline footnote bracket numbers "[1]" and margin line numbers (even 0-space or 1-space trailing digits)
-            ln = re.sub(r"\s*\[\d+\]\s*", " ", ln).strip()
-            ln = re.sub(r"(?<=[a-zA-Z.!?;:,'\"’”—–\-)])\s*\d{1,3}$", "", ln).strip()
-            fixed_lines.append(ln)
-
-    out = "\n".join(fixed_lines)
-    out = re.sub(r"\n{3,}", "\n\n", out).strip()
-    return out
+    return lead + q_prefix + s
 
 
-def extract_block_center(div: Tag) -> str:
-    for bad in div.select(
-        ".ws-noexport, .pagenum, .PageNumber, .pr1pn, .reference, sup.reference, sup, "
-        ".mw-editsection, .linenum, .ws-line-number, .noprint, style, script, link, "
-        ".wst-center, .wst-heading, .wst-dhr, hr"
-    ):
-        bad.decompose()
-    stanzas = []
-    ps = div.find_all("p")
-    if ps:
-        for p in ps:
-            for br in p.find_all("br"):
-                nxt = br.next_sibling
-                if isinstance(nxt, NavigableString) and str(nxt).startswith("\n"):
-                    br.decompose()
-                else:
-                    br.replace_with("\n")
-            st_lines = [ln.strip() for ln in p.get_text().split("\n") if ln.strip()]
-            if st_lines:
-                stanzas.append("\n".join(st_lines))
-        return "\n\n".join(stanzas)
-    for br in div.find_all("br"):
-        br.replace_with("\n")
-    return "\n".join(ln.strip() for ln in div.get_text().split("\n") if ln.strip())
-
-
-def en_ws_fetch(page_spec: str, title: str, incipit: str, author: str = "", _depth: int = 0) -> str | None:
-    single_section = "#" in page_spec
-    page, _, section_hint = page_spec.partition("#")
-
-    try:
-        data = wh.ws_api("en", {"action": "parse", "page": page, "prop": "text", "redirects": "1"})
-    except Exception:
-        return None
-    if "parse" not in data:
-        return None
-
-    raw_html = data["parse"]["text"]["*"]
-    soup = BeautifulSoup(raw_html, "html.parser")
-    for bad in soup.select(
-        ".ws-noexport, .pagenum, .PageNumber, .pr1pn, .reference, sup.reference, sup, "
-        ".mw-editsection, .linenum, .ws-line-number, .ws-poem-linenum, .line-number, "
-        "[style*='float:right'], [style*='float: right'], .noprint, style, script, "
-        "table.navbox, table.ambox, table.metadata, .ambox, .mbox-text, .sister-project, "
-        "#ws-data, #textdaten, .ws-summary, .headertemplate, .wst-header, .footertemplate, "
-        ".quality-msg, .interwiki-info, link, audio, .audiolink, .listen, figure, .thumb, hr, .licenseContainer"
-    ):
-        bad.decompose()
-
-    # Handle Wikisource {{versions}} disambiguation pages by following the first mainspace edition link
-    if _depth == 0:
-        plain_preview = soup.get_text(" ", strip=True)[:300].lower()
-        if "versions of " in plain_preview and " include:" in plain_preview:
-            for li_a in soup.select("ul li a[href^='/wiki/']"):
-                sub_title = li_a.get("title") or ""
-                if sub_title and ":" not in sub_title and sub_title != page:
-                    res = en_ws_fetch(sub_title, title, incipit, author=author, _depth=1)
-                    if res:
-                        return res
-
-    # 1. Explicit #divs:start-end (e.g. Jabberwocky split across Tenniel illustrations in Chapter I)
-    poem_divs = [d for d in soup.select(".poem") if not d.find_parent(class_="poem")]
-    if section_hint.startswith("divs:") and poem_divs:
-        rng = section_hint.split(":", 1)[1]
-        s_i, e_i = [int(x) for x in rng.split("-")]
-        parts = [wh._extract_poem_div(d) for d in poem_divs[s_i : e_i + 1]]
-        cand = polish_poem_text("\n\n".join(p for p in parts if p), title, incipit, author)
-        if incipit_matches(cand, incipit):
-            return cand
-        return None
-
-    # 1b. Explicit #block inside multi-poem chapter page (.wst-block-center or .ws-poem)
-    if section_hint == "block":
-        for d in soup.select(".wst-block-center, .ws-poem"):
-            if d.find_parent(class_=["wst-block-center", "ws-poem"]):
-                continue
-            if "ws-poem" in (d.get("class") or []):
-                stanzas = []
-                for st in d.select(".ws-poem-stanza"):
-                    for br in st.select(".ws-poem-break, .ws-poem-indent"):
-                        br.decompose()
-                    lns = [sp.get_text().strip() for sp in st.select(".ws-poem-line") if sp.get_text().strip()]
-                    if lns:
-                        stanzas.append("\n".join(lns))
-                raw_b = "\n\n".join(stanzas)
-            else:
-                raw_b = extract_block_center(d)
-            cand = polish_poem_text(raw_b, title, incipit, author)
-            ne = [x for x in cand.split("\n") if x.strip()]
-            if incipit_matches(cand, incipit) and 6 <= len(ne) <= 120:
-                return cand
-        return None
-
-    # 1c. If single_section (e.g. Chamber Music#V or Pomes Penyeach#SHE WEEPS OVER RAHOON)
-    if single_section and section_hint != "first_block" and poem_divs:
-        for d in poem_divs:
-            part = wh._extract_poem_div(d)
-            if len(poem_divs) > 1 and incipit_matches(part, incipit):
-                return polish_poem_text(part, title, incipit, author)
-            if section_hint and section_hint.lower() in part.lower():
-                idx = part.lower().find(section_hint.lower())
-                sub = part[idx:]
-                blocks = sub.split("\n\n")
-                kept = []
-                for bi, blk in enumerate(blocks):
-                    b_lines = [x.strip() for x in blk.split("\n") if x.strip()]
-                    if not b_lines:
-                        continue
-                    if bi > 0 and b_lines[0].isupper() and len(b_lines[0]) >= 4:
-                        break
-                    kept.append("\n".join(b_lines))
-                cand = polish_poem_text("\n\n".join(kept), title, incipit, author)
-                if incipit_matches(cand, incipit):
-                    return cand
-        return None
-
-    # 2. Proofread {{ppoem}} (.ws-poem-stanza / .ws-poem-line)
-    stanzas_els = soup.select(".ws-poem-stanza")
-    if stanzas_els:
-        stanzas = []
-        for st in stanzas_els:
-            for br in st.select(".ws-poem-break, .ws-poem-indent"):
-                br.decompose()
-            line_spans = st.select(".ws-poem-line")
-            if line_spans:
-                lines = [sp.get_text().strip() for sp in line_spans if sp.get_text().strip()]
-                if lines:
-                    stanzas.append("\n".join(lines))
-        if stanzas:
-            cand = polish_poem_text("\n\n".join(stanzas), title, incipit, author)
-            if incipit_matches(cand, incipit):
-                return cand
-
-    # 3. Standard <poem> (.poem)
-    if poem_divs:
-        parts = [wh._extract_poem_div(d) for d in poem_divs]
-        parts = [p for p in parts if p]
-        if parts:
-            joined = polish_poem_text("\n\n".join(parts), title, incipit, author)
-            ne = [x for x in joined.split("\n") if x.strip()]
-            if incipit_matches(joined, incipit) and 6 <= len(ne) <= 120:
-                return joined
-            if len(parts) > 1:
-                for pt in parts:
-                    cand = polish_poem_text(pt, title, incipit, author)
-                    c_ne = [x for x in cand.split("\n") if x.strip()]
-                    if incipit_matches(cand, incipit) and 6 <= len(c_ne) <= 120:
-                        return cand
-
-    # 4. Proofread {{block center}} (.wst-block-center across ALL .prp-pages-output pages!)
-    bc_divs = [d for d in soup.select(".wst-block-center") if not d.find_parent(class_="wst-block-center")]
-    if bc_divs:
-        chunks = []
-        for el in list(soup.find_all(["div", "p"], recursive=True)):
-            if getattr(el, "attrs", None) is None:
-                continue
-            cls = el.get("class") or []
-            if "wst-center" in cls and not el.find_parent(class_="wst-block-center"):
-                txt = el.get_text().strip()
-                if re.match(r"^[IVXLCDM]+$", txt):
-                    chunks.append(txt)
-            elif "wst-block-center" in cls and not el.find_parent(class_="wst-block-center"):
-                chunks.append(extract_block_center(el))
-        if chunks:
-            if section_hint == "first_block":
-                chunks = [chunks[0].split("\n\n")[0]]
-            cand = polish_poem_text("\n\n".join(c for c in chunks if c), title, incipit, author)
-            ne = [x for x in cand.split("\n") if x.strip()]
-            if incipit_matches(cand, incipit) and 6 <= len(ne) <= 120:
-                return cand
-            for ch in chunks:
-                c1 = polish_poem_text(ch, title, incipit, author)
-                c1_ne = [x for x in c1.split("\n") if x.strip()]
-                if incipit_matches(c1, incipit) and 6 <= len(c1_ne) <= 120:
-                    return c1
-
-    # 5. <dl><dd>...</dd></dl> wiki-indented verse stanzas (e.g. Jerusalem (Blake))
-    dls = [dl for dl in soup.select("dl") if not dl.find_parent("dl")]
-    if dls:
-        dl_stanzas = []
-        for dl in dls:
-            dds = [dd.get_text(" ", strip=True) for dd in dl.find_all("dd", recursive=False)]
-            dds = [re.sub(r"\s{2,}", " ", x).strip() for x in dds if x.strip()]
-            if dds:
-                dl_stanzas.append("\n".join(dds))
-        if dl_stanzas:
-            cand = polish_poem_text("\n\n".join(dl_stanzas), title, incipit, author)
-            if incipit_matches(cand, incipit):
-                return cand
-
-    # 6. Plain <p>...<br/>...</p> stanzas inside .prp-pages-output or .mw-parser-output
-    p_stanzas = []
-    for p in soup.select(".prp-pages-output > p, .mw-parser-output > p"):
-        if p.find("br"):
-            for br in p.find_all("br"):
-                nxt = br.next_sibling
-                if isinstance(nxt, NavigableString) and str(nxt).startswith("\n"):
-                    br.decompose()
-                else:
-                    br.replace_with("\n")
-            st_lines = [ln.strip() for ln in p.get_text().split("\n") if ln.strip()]
-            if st_lines:
-                p_stanzas.append("\n".join(st_lines))
-    if p_stanzas:
-        if section_hint == "first_block":
-            p_stanzas = [p_stanzas[0]]
-        cand = polish_poem_text("\n\n".join(p_stanzas), title, incipit, author)
-        if incipit_matches(cand, incipit):
-            return cand
-
-    return None
-
-
-_PDB_MEMO: dict[str, list[dict]] = {}
-
-
-def pdb_fetch(pdb_author: str, title: str, incipit: str, author: str = "") -> str | None:
-    if pdb_author not in _PDB_MEMO:
-        try:
-            _PDB_MEMO[pdb_author] = wh.poetrydb_by_author(pdb_author)
-        except Exception:
-            _PDB_MEMO[pdb_author] = []
-    for p in _PDB_MEMO[pdb_author]:
-        raw = "\n".join(ln.strip() for ln in p.get("lines", []))
-        cand = polish_poem_text(raw, title, incipit, author)
-        ne = [x for x in cand.split("\n") if x.strip()]
-        if 6 <= len(ne) <= 120 and incipit_matches(cand, incipit):
-            return cand
-    return None
-
-
-def is_clean_valid(text: str) -> tuple[bool, str]:
-    ne = [ln for ln in text.split("\n") if ln.strip()]
-    if not (6 <= len(ne) <= 120):
-        return False, f"line_count={len(ne)}"
-    if "\n\n\n" in text:
-        return False, "triple_newline"
-    for pat in BAD_PATTERNS:
-        if re.search(pat, text, flags=re.I):
-            return False, f"bad_pat={pat}"
-    for ln in ne:
-        if re.search(r"(?<=\S)\s{3,}\d{1,3}\s*$", ln) or re.match(r"^\d{1,3}\s*$", ln.strip()):
-            return False, f"arabic_num={ln[:30]}"
-    return True, "ok"
-
-
-def resolve_entry(entry: tuple) -> tuple[dict | None, str]:
-    title, author, birth, death, year, collection, era, style, incipit, pdb_author, ws_pages = entry
-
-    # Prefer Wikisource proofread editions first when explicit ws_pages are provided, else PoetryDB, then fallback
-    sources_tried = []
-
-    for wp in ws_pages:
-        txt = en_ws_fetch(wp, title, incipit, author=author)
-        if txt:
-            ok, reason = is_clean_valid(txt)
-            if ok:
-                return {
-                    "title": title,
-                    "author": author,
-                    "authorBirth": birth,
-                    "authorDeath": death,
-                    "year": year,
-                    "collection": collection,
-                    "era": era,
-                    "style": style,
-                    "text": txt,
-                    "source": f"en.wikisource.org/wiki/{wp.split('#')[0]}",
-                }, "ws_direct"
-            sources_tried.append(f"ws:{wp}({reason})")
-
-    if pdb_author:
-        txt = pdb_fetch(pdb_author, title, incipit, author=author)
-        if txt:
-            ok, reason = is_clean_valid(txt)
-            if ok:
-                return {
-                    "title": title,
-                    "author": author,
-                    "authorBirth": birth,
-                    "authorDeath": death,
-                    "year": year,
-                    "collection": collection,
-                    "era": era,
-                    "style": style,
-                    "text": txt,
-                    "source": f"poetrydb.org ({pdb_author})",
-                }, "pdb"
-            sources_tried.append(f"pdb:{pdb_author}({reason})")
-
-    # Fallback: search en.wikisource.org by title + author last name, then by incipit (NEVER prose chapters/reviews!)
-    last_name = author.split()[-1] if author != "Anonymous" else ""
-    clean_t = re.sub(r"\s*\(«.*?»\)", "", title)
-    queries = [f"{clean_t} {last_name}".strip(), incipit]
-    seen_pages = set(wp.split("#")[0] for wp in ws_pages)
-    bad_page_words = (
-        "Encyclop", "Dictionary of National Biography", "Littell's", "/Chapter", "Review/",
-        "Life and Letters", "Fleshly School", "History of", "/Notes", "/Introduction",
-        "/Preface", "Popular Science", "Biography",
+def _convert_quotes_and_apostrophes(text: str) -> str:
+    """Convert straight apostrophes and double quotes to typographic ’ and “…” cleanly."""
+    # First collapse spaced contractions (`there 's` -> `there's`, `I 've` -> `I've`, `'T is` -> `'Tis`)
+    # BEFORE quote classification so `'ve` / `'d` never get misread as opening single quotes `‘ve` / `‘d`
+    text = re.sub(
+        r"\b(there|it|that|what|who|he|she|we|they|you|I|all|here|where|how|one)\s+['’‘]\s*(s|ve|ll|d|m|re)\b",
+        r"\1’\2",
+        text,
+        flags=re.I,
     )
-    for q in queries:
-        try:
-            hits = wh.ws_search("en", q, limit=5)
-        except Exception:
-            hits = []
-        for h in hits:
-            if h in seen_pages or any(skip in h for skip in bad_page_words):
+    text = re.sub(r"(['’‘])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
+
+    # Protect known leading elisions so they always get ’ (U+2019), NEVER ‘ (U+2018)
+    elisions = (
+        "tis", "twas", "twasn", "twere", "twill", "twould", "t",
+        "gainst", "mid", "midst", "mong", "mongst", "neath", "round",
+        "bout", "semblance", "s",
+        "scape", "scaped", "prentice", "em", "un", "cello",
+        "cause", "bus", "buses", "tangled", "fore", "strew",
+    )
+    el_pat = re.compile(r"(?<![A-Za-z])['‘](?=(?:" + "|".join(elisions) + r")\b)", re.I)
+    text = el_pat.sub("’", text)
+
+    # Contractions and possessives inside/after words
+    text = re.sub(r"(?<=[A-Za-z])'(?=[A-Za-z])", "’", text)
+    text = re.sub(r"(?<=[sxzSXZ])'(?!\w)", "’", text)
+    # Scots trailing apostrophes: a', o', wi', fu', ha', pu', ca', fa', an', thro', e'er, ne'er
+    text = re.sub(r"\b(a|o|wi|fu|ha|pu|ca|fa|an|thro|tae|gi|lo)'(?=\s|[,.;:!?—]|$)", r"\1’", text, flags=re.I)
+
+    # Convert straight double quotes "..." to balanced “...”
+    out_chars = []
+    open_dq = True
+    for i, ch in enumerate(text):
+        if ch == "“":
+            out_chars.append(ch)
+            open_dq = False
+        elif ch == "”":
+            out_chars.append(ch)
+            open_dq = True
+        elif ch == '"':
+            prev_c = text[i - 1] if i > 0 else " "
+            if prev_c in (" ", "\n", "\u2003", "(", "—", "["):
+                out_chars.append("“")
+                open_dq = False
+            elif prev_c.isalnum() or prev_c in ".!?,;:":
+                out_chars.append("”")
+                open_dq = True
+            elif not open_dq:
+                out_chars.append("”")
+                open_dq = True
+            else:
+                out_chars.append("“")
+                open_dq = False
+        elif ch == "'":
+            prev_c = text[i - 1] if i > 0 else " "
+            if prev_c in (" ", "\n", "\u2003", "(", "—"):
+                out_chars.append("‘")
+            else:
+                out_chars.append("’")
+        else:
+            out_chars.append(ch)
+    text = "".join(out_chars)
+    # Re-apply elision guard in case ‘Tis was already in source
+    text = el_pat.sub("’", text)
+    return text
+
+
+def _unwrap_gutenberg_lines(text: str) -> str:
+    """Rejoin Gutenberg 72-column continuation lines (indented by 2+ em-spaces and starting lowercase,
+    or hyphen-broken at line end)."""
+    raw_lines = text.split("\n")
+    out: list[str] = []
+    for ln in raw_lines:
+        s = ln.strip()
+        if not s:
+            out.append("")
+            continue
+        em_cnt = len(ln) - len(ln.lstrip("\u2003"))
+        if out and out[-1] != "":
+            prev = out[-1]
+            if prev.endswith("-") and s[0].islower():
+                out[-1] = prev[:-1] + s
                 continue
-            seen_pages.add(h)
-            txt = en_ws_fetch(h, title, incipit, author=author)
-            if txt:
-                ok, reason = is_clean_valid(txt)
-                if ok:
-                    return {
-                        "title": title,
-                        "author": author,
-                        "authorBirth": birth,
-                        "authorDeath": death,
-                        "year": year,
-                        "collection": collection,
-                        "era": era,
-                        "style": style,
-                        "text": txt,
-                        "source": f"en.wikisource.org/wiki/{h}",
-                    }, f"ws_search:{h}"
-                sources_tried.append(f"ws_search:{h}({reason})")
-
-    return None, "; ".join(sources_tried) or "not_found"
+            if em_cnt >= 2 or (em_cnt >= 1 and s[0].islower()):
+                out[-1] = prev.rstrip() + " " + s
+                continue
+        out.append(s)
+    return "\n".join(out)
 
 
-def main():
+def normalise_poem(raw: str, entry: dict) -> str:
+    title = entry["title"]
+    author = entry["author"]
+    year = entry["year"]
+    death = entry["authorDeath"]
+    style = entry["style"]
+
+    text = raw.replace("\r\n", "\n").replace("\r", "\n").replace("\u00a0", " ")
+
+    if entry.get("unwrapGutenberg"):
+        text = _unwrap_gutenberg_lines(text)
+
+    # Strip Gutenberg italics underscores `_..._` and any residual `_`
+    text = re.sub(r"_([^_\n]+)_", r"\1", text)
+    text = text.replace("_", "")
+
+    # Strip inline footnote references like `[1]`, `[240:2]`, `*`
+    text = re.sub(r"\s*\[\d+(?::\d+)?\]", "", text)
+    text = text.replace("*", "")
+
+    # Line-by-line paratext & artifact filtering
+    lines = text.split("\n")
+    cleaned_lines: list[str] = []
+    for ln in lines:
+        s = ln.strip()
+        if not s:
+            cleaned_lines.append("")
+            continue
+        # Drop Gutenberg `[Illustration]`, scene-break dots `.   .   .   .   .`, or `THE EPITAPH.` / `GRAND CHORUS.` subheadings
+        if re.match(r"^\[Illustration.*\]$", s, re.I):
+            continue
+        if re.match(r"^(?:\.\s+){3,}\.?$", s):
+            continue
+        if s.upper().rstrip(".") in ("THE EPITAPH", "GRAND CHORUS", "AMEN", "FINIS", "THE END", "ESPAÑOLA"):
+            continue
+        if s in ("I. The Sailing", "II. The Return", "1886 Edition.", "1568-", "Española.", "(TO QUEEN ELIZABETH)"):
+            continue
+        # Drop trailing signatures/places/dates/intro blurbs
+        if s in ("Ellis.", "Avignon.", "PENTARGAN BAY.", "F. H.") or re.match(r"^By\s+[A-Z][A-Za-z.\s]+$", s):
+            continue
+        if re.match(r"^(?:(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+)?\d{4}(?:[\-–—]\d{1,4})?\??\.?$", s):
+            continue
+        if "John Burroughs says:" in s or "unlike \"Casabianca\"" in s or "unlike “Casabianca”" in s:
+            continue
+        if s.lower() == "what the heart of the young man said to the psalmist":
+            continue
+        # Drop non-authorial Roman stanza numbers (`I.`, `II.`, `2`, etc.) unless keepSectionNums=True
+        if re.match(r"^(?:[IVXLCDM]+\.?|\d{1,2}\.?)$", s):
+            if entry.get("keepSectionNums"):
+                rom = s.rstrip(".")
+                cleaned_lines.append(rom)
+            continue
+        # Strip hymn stanza numbers like "1. Our God..." or "2 Under the shadow"
+        s_clean = re.sub(r"^\d{1,2}\.?\s+(?=[A-Z'\"‘“’\[])", "", s)
+        # Strip trailing margin line numbers (e.g. "flow, and that each heart    10" or "commend:10")
+        s_clean = re.sub(r"(?<=[a-zA-Z.!?;:,'\"’”—–\-)])\s*\d{1,3}$", "", s_clean).rstrip()
+        em_prefix = ln[: len(ln) - len(ln.lstrip("\u2003"))]
+        cleaned_lines.append(em_prefix + s_clean)
+
+    # Strip repeated title or "Sonnet LXXV" header line at the very top of extracted poem
+    while cleaned_lines and not cleaned_lines[0].strip():
+        cleaned_lines.pop(0)
+    if len(cleaned_lines) >= 3:
+        first_s = cleaned_lines[0].strip()
+        first_n = se.norm(first_s)
+        title_n = se.norm(re.sub(r"\s*\((?:«.*?»|“.*?”)\)", "", title))
+        inc_n = se.norm(entry["incipit"])
+        is_generic_num_header = bool(re.match(r"^(?:Sonnet|Song|Ode|Hymn|Poem|Stanzas?)\s+[IVXLCDM\d]+\.?$", first_s, re.I))
+        has_blank_after = not cleaned_lines[1].strip()
+        next_verse_n = se.norm(cleaned_lines[2]) if (has_blank_after and len(cleaned_lines) >= 3) else ""
+        is_echoed_in_next_line = bool(has_blank_after and first_n and title_n and first_n == title_n and first_n in next_verse_n)
+        if (
+            (has_blank_after and is_generic_num_header)
+            or is_echoed_in_next_line
+            or (first_n and title_n and first_n == title_n and inc_n[:14] not in first_n and (has_blank_after or first_s.isupper()))
+        ):
+            cleaned_lines.pop(0)
+            while cleaned_lines and not cleaned_lines[0].strip():
+                cleaned_lines.pop(0)
+
+    # Strip trailing poet attribution signature line (e.g. "Alfred Tennyson.")
+    while cleaned_lines and not cleaned_lines[-1].strip():
+        cleaned_lines.pop()
+    if cleaned_lines and author != "Anonymous":
+        last_n = se.norm(cleaned_lines[-1])
+        auth_n = se.norm(author)
+        auth_short = se.norm(" ".join([author.split()[0], author.split()[-1]])) if len(author.split()) >= 2 else auth_n
+        if last_n in (auth_n, auth_short):
+            cleaned_lines.pop()
+            while cleaned_lines and not cleaned_lines[-1].strip():
+                cleaned_lines.pop()
+
+    # Collapse 3+ newlines and trim outer blank lines
+    text = "\n".join(cleaned_lines)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+
+    # If keepSectionNums=True (West Wind I–V, Byzantium I–IV, Convergence I–XI), ensure `I` is present at top
+    if entry.get("keepSectionNums"):
+        first_ln = text.split("\n", 1)[0].strip()
+        if first_ln != "I" and re.search(r"(?m)^II$", text):
+            text = "I\n" + text
+        # Ensure consistent blank line before II, III, ... and NO blank line between numeral and its stanza
+        text = re.sub(r"(?m)^([IVXLCDM]+)\n\n+", r"\1\n", text)
+        text = re.sub(r"(?<!\A)\n+([IVXLCDM]+)\n", r"\n\n\1\n", text)
+        text = re.sub(r"\n{3,}", "\n\n", text)
+
+    # Apply poem-specific verified philological fixes BEFORE general typography
+    for old_s, new_s in entry.get("fixes", []):
+        text = text.replace(old_s, new_s)
+
+    # Dash & ellipsis normalisation
+    text = re.sub(r"\.\s*\.\s*\.", "…", text)
+    text = re.sub(r"\.{2,}", "…", text)
+    text = text.replace("---", "—").replace("--", "—").replace("–", "—")
+    # Convert spaced hyphen ` - ` or punctuation-hyphen `,-` / `;-` / `!-` / `?-` / ` -` at EOL to em-dash `—`
+    # Preserve enjambed word-split hyphens across line breaks when the next line starts lowercase (e.g. Hopkins `king-\ndom`)
+    text = re.sub(r"[ \t]+-[ \t]+", "—", text)
+    text = re.sub(r"([,;!?])[ \t]*-[ \t]*", r"\1—", text)
+    text = re.sub(r"(?<=[A-Za-z])-[ \t]*(?!\n[ \t\u2003]*[a-z])(?=\n|$)", "—", text)
+    text = re.sub(r"^[ \t]*-[ \t]*(?=[A-Z“‘'])", "—", text, flags=re.M)
+    # Normalise horizontal spaces around em-dashes ` — ` -> `—` (NEVER across newlines!) and collapse `——`
+    text = re.sub(r"[ \t]*—[ \t]*", "—", text)
+    text = re.sub(r"—{2,}", "—", text)
+
+    # Restore dropped leading apostrophe on print drop-caps (`Twas ` -> `’Twas `, `Tis ` -> `’Tis `)
+    text = re.sub(r"(?<![’'‘A-Za-z])\b(Twas|Tis|Twere|Twill|Twould)\b", r"’\1", text)
+
+    # Quotes and apostrophes
+    text = _convert_quotes_and_apostrophes(text)
+
+    # Fix spaced contractions (Dickinson 1890s & Victorian scans: `there ’s` -> `there’s`, `’T is` -> `’Tis`)
+    text = re.sub(
+        r"\b(there|it|that|what|who|he|she|we|they|you|I|all|here|where|how|one)\s+’\s*(s|ve|ll|d|m|re)\b",
+        r"\1’\2",
+        text,
+        flags=re.I,
+    )
+    text = re.sub(r"([’'])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
+
+    # Fix spacing before punctuation and collapse internal double spaces
+    text = re.sub(r"[ \t]+([;:!?.,])", r"\1", text)
+    norm_lines = []
+    for i, ln in enumerate(text.split("\n")):
+        if not ln.strip():
+            norm_lines.append("")
+            continue
+        em = ln[: len(ln) - len(ln.lstrip("\u2003"))]
+        rest = re.sub(r" {2,}", " ", ln.lstrip("\u2003").strip())
+        # Fix drop-caps on any line (`SWeet` -> `Sweet`)
+        rest = re.sub(
+            r"\b([A-Z])([A-Z])([a-z’']+)\b",
+            lambda m: m.group(1) + m.group(2).lower() + m.group(3),
+            rest,
+        )
+        norm_lines.append(em + rest)
+
+    # De-shout ALL-CAPS first word on first non-empty verse line (skipping section numeral `I`)
+    for idx_l, ln in enumerate(norm_lines):
+        if ln.strip() and not re.match(r"^[IVXLCDM]+$", ln.strip()):
+            norm_lines[idx_l] = _deshout_first_line(ln)
+            break
+
+    text = "\n".join(norm_lines)
+
+    # Pre-1700 uniform spelling modernisation (excluding Scots!)
+    birth = entry["authorBirth"]
+    is_pre1700 = (year is not None and year < 1700) or (death is not None and death < 1705) or (birth is not None and birth < 1675)
+    if is_pre1700 and author not in SCOTS_POETS:
+        text = _replace_word_map(text, PRE1700_WORD_MAP)
+        # Comparative "then" -> "than" in clear comparative contexts ("Vaster then empires", "more then")
+        text = re.sub(r"\b(more|less|vaster|fairer|sweeter|better|worse|other|rather|higher|lower)\s+then\b", r"\1 than", text, flags=re.I)
+        text = re.sub(r"\bit\s+self\b", "itself", text)
+        text = re.sub(r"\bthy\s+self\b", "thyself", text)
+        text = re.sub(r"\bmy\s+self\b", "myself", text)
+        text = re.sub(r"\bhim\s+self\b", "himself", text)
+        text = re.sub(r"\bher\s+self\b", "herself", text)
+
+    # Fix archaic possessive "it’s" -> "its" in 18th/19th-c. verse (where not contraction "it is")
+    if author in ("Samuel Taylor Coleridge", "William Wordsworth", "Percy Bysshe Shelley"):
+        text = re.sub(r"\bit’s\s+(majesty|brother|secret|own|head|place|sweet)\b", r"its \1", text)
+
+    # Enforce British spelling for non-American, non-Scots poets
+    if author not in AMERICAN_POETS and author not in SCOTS_POETS:
+        text = _replace_word_map(text, US_TO_UK_WORD_MAP)
+        text = text.replace("gunnery practise", "gunnery practice")
+        text = text.replace("Forever ", "For ever ").replace(" forever", " for ever") if author == "John Keats" else text
+
+    # Re-apply poem-specific fixes once more in case typography altered quotes/apostrophes
+    for old_s, new_s in entry.get("fixes", []):
+        text = text.replace(old_s, new_s)
+
+    # Sonnet uniform formatting: solid 14-line block (or authorial 8+6 for Hopkins's Windhover), capitalised line starts
+    # (never capitalising the lowercase second half of a hyphen-split word like Hopkins's `king-\ndom`)
+    ne_lines = [ln for ln in text.split("\n") if ln.strip()]
+    if style == "sonnet" and len(ne_lines) == 14 and not entry.get("allowSpecialSonnet"):
+        cap_lines = []
+        for idx_s, ln in enumerate(ne_lines):
+            em = ln[: len(ln) - len(ln.lstrip("\u2003"))]
+            body_l = ln.lstrip("\u2003")
+            prev_hyphen_split = idx_s > 0 and ne_lines[idx_s - 1].rstrip().endswith("-")
+            if body_l and body_l[0].islower() and not prev_hyphen_split:
+                body_l = body_l[0].upper() + body_l[1:]
+            cap_lines.append(em + body_l)
+        if author == "Gerard Manley Hopkins":
+            text = "\n".join(cap_lines[:8]) + "\n\n" + "\n".join(cap_lines[8:])
+        else:
+            text = "\n".join(cap_lines)
+
+    if entry.get("stanzaEvery"):
+        k = int(entry["stanzaEvery"])
+        ne_all = [ln for ln in text.split("\n") if ln.strip()]
+        if len(ne_all) % k == 0 and "\n\n" not in text:
+            chunks_k = ["\n".join(ne_all[i : i + k]) for i in range(0, len(ne_all), k)]
+            text = "\n\n".join(chunks_k)
+
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
+def resolve_manifest() -> tuple[list[dict], list[tuple[str, str, str]]]:
     resolved = []
     failed = []
     seen_ta = set()
-    seen_text = set()
-    seen_open = set()
+    seen_tx = set()
 
-    for idx, entry in enumerate(MANIFEST, 1):
-        item, status = resolve_entry(entry)
-        if item is None:
-            failed.append((entry[0], entry[1], entry[6], status))
+    for entry in MANIFEST:
+        title = entry["title"]
+        author = entry["author"]
+        incipit = entry["incipit"]
+        min_l, max_l = entry["lines"]
+
+        picked_text = None
+        picked_url = None
+        reasons = []
+
+        for spec in entry["sources"]:
+            raw, url = se.fetch_from_spec(spec, title, incipit)
+            if not raw:
+                reasons.append(f"{spec}->empty")
+                continue
+            cand = normalise_poem(raw, entry)
+            ne = [ln for ln in cand.split("\n") if ln.strip()]
+            # Verify incipit (allowing Tyger/Tiger, gray/grey, wander'd/wandered)
+            n_head = se.norm(cand[:320]).replace("tyger", "tiger").replace("grey", "gray").replace("wanderd", "wandered").replace("travld", "travelled").replace("travelld", "travelled").replace("unravishd", "unravished")
+            n_inc = se.norm(incipit).replace("tyger", "tiger").replace("grey", "gray").replace("wanderd", "wandered").replace("travelled", "travelld")
+            if n_inc[:14] not in n_head:
+                reasons.append(f"{spec}->incipit_mismatch({cand[:45]!r})")
+                continue
+            if not (min_l <= len(ne) <= max_l):
+                reasons.append(f"{spec}->lines={len(ne)} not in [{min_l},{max_l}]")
+                continue
+            picked_text = cand
+            picked_url = url
+            break
+
+        if not picked_text or not picked_url:
+            failed.append((author, title, "; ".join(reasons)))
             continue
-        ta_k = (norm(item["author"]), norm(item["title"]))
-        tx_k = norm(item["text"])
-        op_k = tx_k[:55]
-        if ta_k in seen_ta or tx_k in seen_text or (len(op_k) >= 30 and op_k in seen_open):
-            failed.append((entry[0], entry[1], entry[6], "duplicate"))
+
+        ta_k = (se.norm(author), se.norm(title))
+        tx_k = se.norm(picked_text)
+        if ta_k in seen_ta or tx_k in seen_tx:
+            failed.append((author, title, "duplicate"))
             continue
         seen_ta.add(ta_k)
-        seen_text.add(tx_k)
-        seen_open.add(op_k)
+        seen_tx.add(tx_k)
+
+        item = {
+            "title": title,
+            "author": author,
+            "authorBirth": entry["authorBirth"],
+            "authorDeath": entry["authorDeath"],
+            "year": entry["year"],
+            "collection": entry["collection"],
+            "era": entry["era"],
+            "style": entry["style"],
+            "text": picked_text,
+            "source": picked_url,
+        }
+        if entry["year"] is not None and entry["authorDeath"] is not None and entry["year"] > entry["authorDeath"]:
+            item["posthumousPre1931"] = True
+        for opt_k in ("fixedDate", "allowedMonths", "pairedAfter", "allowLongSummit", "allowSpecialSonnet"):
+            if entry.get(opt_k) is not None:
+                item[opt_k] = entry[opt_k]
         resolved.append(item)
 
-    print(f"Resolved cleanly: {len(resolved)} / {len(MANIFEST)} (failed: {len(failed)})")
-    for t, a, e, st in failed:
-        print(f"  MISS [{e}] {a} — {t} :: {st}")
+    return resolved, failed
 
-    eras = Counter(p["era"] for p in resolved)
-    styles = Counter(p["style"] for p in resolved)
-    authors = Counter(p["author"] for p in resolved)
-    print("\nResolved Era counts:", dict(eras))
-    print("Resolved Style counts:", dict(styles))
-    print(f"Distinct poets: {len(authors)}; top 10:", authors.most_common(10))
 
-    # Monumental Tier-1 poems that must NEVER be trimmed when balancing down to 365
-    NEVER_TRIM = {
-        "Sonnet 18 («Shall I compare thee to a summer's day?»)",
-        "Sonnet 29 («When, in disgrace with fortune and men's eyes»)",
-        "Sonnet 30 («When to the sessions of sweet silent thought»)",
-        "Sonnet 73 («That time of year thou mayst in me behold»)",
-        "Sonnet 116 («Let me not to the marriage of true minds»)",
-        "Sonnet 130 («My mistress' eyes are nothing like the sun»)",
-        "Fear No More the Heat o' the Sun",
-        "Full Fathom Five",
-        "The Good-Morrow",
-        "The Sun Rising",
-        "The Canonization",
-        "A Valediction: Forbidding Mourning",
-        "The Flea",
-        "Holy Sonnet X («Death, be not proud»)",
-        "Holy Sonnet XIV («Batter my heart, three-person'd God»)",
-        "To the Virgins, to Make Much of Time",
-        "The Collar",
-        "The Pulley",
-        "Love (III)",
-        "When I Consider How My Light Is Spent",
-        "To His Coy Mistress",
-        "The Garden",
-        "The Tyger",
-        "The Lamb",
-        "London",
-        "The Sick Rose",
-        "A Poison Tree",
-        "Jerusalem («And did those feet in ancient time»)",
-        "A Red, Red Rose",
-        "To a Mouse",
-        "Auld Lang Syne",
-        "I Wandered Lonely as a Cloud",
-        "The Solitary Reaper",
-        "A Slumber Did My Spirit Seal",
-        "She Dwelt among the Untrodden Ways",
-        "Composed upon Westminster Bridge, September 3, 1802",
-        "The World Is Too Much with Us",
-        "London, 1802",
-        "Kubla Khan",
-        "Frost at Midnight",
-        "She Walks in Beauty",
-        "So, We'll Go No More a-Roving",
-        "Darkness",
-        "Ozymandias",
-        "Ode to the West Wind",
-        "To a Skylark",
-        "On First Looking into Chapman's Homer",
-        "When I Have Fears That I May Cease to Be",
-        "Bright Star, Would I Were Stedfast as Thou Art",
-        "La Belle Dame sans Merci",
-        "Ode to a Nightingale",
-        "Ode on a Grecian Urn",
-        "Ode on Melancholy",
-        "To Autumn",
-        "The Raven",
-        "Annabel Lee",
-        "To Helen",
-        "Sonnets from the Portuguese XLIII («How do I love thee? Let me count the ways»)",
-        "Ulysses",
-        "Crossing the Bar",
-        "The Eagle",
-        "Break, Break, Break",
-        "Tears, Idle Tears",
-        "The Charge of the Light Brigade",
-        "My Last Duchess",
-        "Porphyria's Lover",
-        "O Captain! My Captain!",
-        "When I Heard the Learn'd Astronomer",
-        "A Noiseless Patient Spider",
-        "I Hear America Singing",
-        "Dover Beach",
-        "Because I could not stop for Death",
-        "I heard a Fly buzz – when I died",
-        "Hope is the thing with feathers",
-        "I'm Nobody! Who are you?",
-        "Success is counted sweetest",
-        "Wild Nights – Wild Nights!",
-        "There's a certain Slant of light",
-        "The Soul selects her own Society",
-        "Remember",
-        "Song («When I am dead, my dearest»)",
-        "In the Bleak Midwinter",
-        "Jabberwocky",
-        "The Darkling Thrush",
-        "Neutral Tones",
-        "The Convergence of the Twain",
-        "In Time of 'The Breaking of Nations'",
-        "God's Grandeur",
-        "The Windhover",
-        "Pied Beauty",
-        "Spring and Fall",
-        "The New Colossus",
-        "Loveliest of trees, the cherry now",
-        "To an Athlete Dying Young",
-        "Into my heart an air that kills",
-        "If—",
-        "Recessional",
-        "We Wear the Mask",
-        "Sympathy",
-        "The Lake Isle of Innisfree",
-        "When You Are Old",
-        "The Song of Wandering Aengus",
-        "The Wild Swans at Coole",
-        "An Irish Airman Foresees His Death",
-        "Easter, 1916",
-        "The Second Coming",
-        "Leda and the Swan",
-        "Sailing to Byzantium",
-        "Richard Cory",
-        "Miniver Cheevy",
-        "In Flanders Fields",
-        "Adlestrop",
-        "The Snow Man",
-        "Thirteen Ways of Looking at a Blackbird",
-        "The Emperor of Ice-Cream",
-        "Anecdote of the Jar",
-        "There Will Come Soft Rains",
-        "Velvet Shoes",
-        "The Soldier",
-        "If We Must Die",
-        "America",
-        "What lips my lips have kissed, and where, and why",
-        "Recuerdo",
-        "Euclid alone has looked on Beauty bare",
-        "Dulce et Decorum Est",
-        "Anthem for Doomed Youth",
-        "Strange Meeting",
-        "Futility",
-        "Yet Do I Marvel",
-        "Incident",
-    }
+def select_365(resolved: list[dict]) -> list[dict]:
+    if len(resolved) < 365:
+        raise RuntimeError(f"Only resolved {len(resolved)} poems (< 365)!")
+    selected = list(resolved)
+    while len(selected) > 365:
+        auth_c = Counter(p["author"] for p in selected)
+        era_c = Counter(p["era"] for p in selected)
+        style_c = Counter(p["style"] for p in selected)
 
-    if len(resolved) >= 365:
-        selected = list(resolved)
-        while len(selected) > 365:
-            era_c = Counter(p["era"] for p in selected)
-            auth_c = Counter(p["author"] for p in selected)
-            style_c = Counter(p["style"] for p in selected)
-            best_drop = None
-            best_score = -1e9
-            for i in range(len(selected) - 1, -1, -1):
-                p = selected[i]
-                if p["title"] in NEVER_TRIM or auth_c[p["author"]] <= 2:
-                    continue
-                sc = auth_c[p["author"]] * 10 + era_c[p["era"]] * 2 + style_c[p["style"]] * 2
-                if sc > best_score:
-                    best_score = sc
-                    best_drop = i
-            assert best_drop is not None
-            dropped = selected.pop(best_drop)
-            print(f"  Trimmed for 365 balance: {dropped['author']} — {dropped['title']} ({dropped['era']}, {dropped['style']})")
+        best_idx = None
+        best_score = -1e9
+        for i in range(len(selected) - 1, -1, -1):
+            p = selected[i]
+            if p["title"] in PROTECTED_TITLES:
+                continue
+            if p.get("fixedDate") or p.get("pairedAfter"):
+                continue
+            # Never trim any poet with <= 3 poems so all 135+ poets stay represented!
+            if auth_c[p["author"]] <= 3:
+                continue
+            score = auth_c[p["author"]] * 18 + era_c[p["era"]] * 2.5 + style_c[p["style"]] * 2.0
+            if score > best_score:
+                best_score = score
+                best_idx = i
+        if best_idx is None:
+            raise RuntimeError("Cannot trim further without touching protected or <=3-poem authors!")
+        dropped = selected.pop(best_idx)
+        print(f"  [TRIM] {dropped['author']} — {dropped['title']} ({dropped['era']}, {dropped['style']})")
+    return selected
 
-        RAW_OUT.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"\nWrote 365 poems to {RAW_OUT}")
-        subprocess.run(
-            [sys.executable, str(TOOLS_DIR / "schedule_corpus.py"), "en", str(RAW_OUT), str(OUT_POEMS)],
-            check=True,
-        )
-        subprocess.run(
-            [sys.executable, str(TOOLS_DIR / "validate_corpus.py"), "en"],
-            check=True,
-        )
+
+def main():
+    resolved, failed = resolve_manifest()
+    print(f"Resolved: {len(resolved)} / {len(MANIFEST)} | Failed: {len(failed)}")
+    for a, t, r in failed:
+        print(f"  FAIL: {a} — {t} :: {r}")
+
+    if len(resolved) < 365:
+        sys.exit(1)
+
+    selected = select_365(resolved)
+    print(f"\nSelected exact {len(selected)} poems!")
+    print("Eras:", dict(Counter(p["era"] for p in selected)))
+    print("Styles:", dict(Counter(p["style"] for p in selected)))
+    authors = Counter(p["author"] for p in selected)
+    print(f"Distinct authors: {len(authors)} | Top 12:", authors.most_common(12))
+
+    RAW_OUT.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    subprocess.run(
+        [sys.executable, str(TOOLS_DIR / "schedule_corpus.py"), "en", str(RAW_OUT), str(OUT_POEMS)],
+        check=True,
+    )
+    subprocess.run(
+        [sys.executable, str(TOOLS_DIR / "validate_corpus.py"), "en"],
+        check=True,
+    )
 
 
 if __name__ == "__main__":

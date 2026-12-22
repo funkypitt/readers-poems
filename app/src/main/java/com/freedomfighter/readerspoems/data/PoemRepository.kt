@@ -44,8 +44,9 @@ object PoemRepository {
                     title = o.getString("title"),
                     author = o.getString("author"),
                     year = if (o.isNull("year")) null else o.optInt("year").takeIf { it > 0 },
-                    collection = o.optString("collection", ""),
+                    collection = if (o.isNull("collection")) "" else o.optString("collection", "").trim(),
                     text = o.getString("text"),
+                    prose = o.optBoolean("prose", false),
                 )
             )
         }

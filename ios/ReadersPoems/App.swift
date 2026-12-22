@@ -82,7 +82,7 @@ final class AppState: ObservableObject {
         if let rawTheme = defaults.string(forKey: "theme"), let th = ThemeMode(rawValue: rawTheme) {
             self.theme = th
         } else {
-            self.theme = .dark
+            self.theme = .paper
         }
 
         if let rawFont = defaults.string(forKey: "font"), let fc = FontChoice(rawValue: rawFont) {
@@ -130,6 +130,8 @@ final class AppState: ObservableObject {
                 self.route = .settings
             case "terracotta":
                 self.theme = .terracotta
+            case "dark":
+                self.theme = .dark
             default:
                 self.route = .poem
             }

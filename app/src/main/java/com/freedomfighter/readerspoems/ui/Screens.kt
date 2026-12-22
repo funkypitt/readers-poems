@@ -1,6 +1,7 @@
 package com.freedomfighter.readerspoems.ui
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
@@ -99,6 +101,7 @@ fun RootScreen(app: App, todayJumpRequests: Int) {
                         selectedDate = next
                     }
                 },
+                onOpenThemeMenu = { showThemeMenu = true },
                 onOpenMenu = { showMenu = true },
             )
 
@@ -190,7 +193,8 @@ fun RootScreen(app: App, todayJumpRequests: Int) {
 
         if (showThemeMenu) {
             val themeItems = Palettes.ALL.map { pal ->
-                val label = themeName(pal.mode)
+                val mark = if (pal.mode == settings.theme) "✓  " else "    "
+                val label = mark + themeName(pal.mode)
                 MenuItem(label) { app.prefs.setTheme(pal.mode) }
             }
             TextMenu(
@@ -211,17 +215,20 @@ private fun InlineLanguageSwitch(
 ) {
     if (langs.size <= 1) return
     val colors = LocalColors.current
-    val size = LocalTypo.current.title * 0.88f
+    val dense = langs.size >= 5
+    val size = LocalTypo.current.title * (if (dense) 0.76f else 0.88f)
+    val dotPad = if (dense) 1.5.dp else 4.dp
+    val codePad = if (dense) 2.dp else 3.dp
     Row(verticalAlignment = Alignment.CenterVertically) {
         langs.forEachIndexed { idx, lg ->
             if (idx > 0) {
-                T("·", Modifier.padding(horizontal = 4.dp), size = size, color = colors.dim)
+                T("·", Modifier.padding(horizontal = dotPad), size = size, color = colors.dim)
             }
             T(
                 text = lg.code,
                 modifier = Modifier
                     .noRippleClickable { onSelect(lg) }
-                    .padding(horizontal = 3.dp, vertical = 2.dp),
+                    .padding(horizontal = codePad, vertical = 2.dp),
                 size = size,
                 color = if (lg == active) colors.fg else colors.dim,
             )
@@ -241,6 +248,7 @@ private fun PoemScreen(
     onBackToToday: () -> Unit,
     onOpenPreviousDays: () -> Unit,
     onStepDate: (LocalDate) -> Unit,
+    onOpenThemeMenu: () -> Unit,
     onOpenMenu: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -249,6 +257,7 @@ private fun PoemScreen(
     val poem = remember(activeLang, date) { PoemRepository.forDate(context, activeLang, date) }
     val scroll = rememberScrollState()
     val isPast = date != today
+    val changeThemeLabel = stringResource(R.string.change_theme)
 
     if (isPast) {
         BackHandler(onBack = onBackToToday)
@@ -264,12 +273,21 @@ private fun PoemScreen(
                 title = PoemCalendar.formatDayMonth(date),
                 onBack = if (isPast) onBackToToday else null,
                 onTitle = if (!isPast && hasPastDays) onOpenPreviousDays else null,
-                middle = if (selectedLangs.size > 1) {
-                    { InlineLanguageSwitch(selectedLangs, activeLang, onSelectLang) }
-                } else null,
+                middle = {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        if (selectedLangs.size > 1) {
+                            InlineLanguageSwitch(selectedLangs, activeLang, onSelectLang)
+                        }
+                        DiscreetThemeButton(
+                            contentDesc = changeThemeLabel,
+                            onClick = onOpenThemeMenu,
+                        )
+                    }
+                },
                 trailing = "⋯",
                 onTrailing = onOpenMenu,
-                drawRule = false,
+                drawRule = colors.paper,
+                insetRule = colors.paper,
             )
 
             Column(
@@ -279,8 +297,8 @@ private fun PoemScreen(
                     .padding(
                         start = rowPadH,
                         end = rowPadH,
-                        top = 18.dp,
-                        bottom = listBottom(36.dp),
+                        top = if (colors.paper) 22.dp else 18.dp,
+                        bottom = if (colors.paper) 32.dp else listBottom(36.dp),
                     )
             ) {
                 if (poem != null) {
@@ -297,24 +315,46 @@ private fun PoemScreen(
                                 text = poem.author,
                                 size = typo.title * 0.86f,
                                 color = colors.dim,
-                                poemFace = false,
+                                poemFace = colors.paper,
                             )
-                            Spacer(Modifier.height(28.dp))
+                            if (colors.paper) {
+                                Spacer(Modifier.height(14.dp))
+                                Canvas(Modifier.width(34.dp).height(1.dp)) {
+                                    drawRect(colors.accent.copy(alpha = 0.58f))
+                                }
+                                Spacer(Modifier.height(22.dp))
+                            } else {
+                                Spacer(Modifier.height(28.dp))
+                            }
 
                             val stanzas = remember(poem.text) { poem.text.split("\n\n") }
                             stanzas.forEachIndexed { sIdx, stanza ->
-                                if (sIdx > 0) Spacer(Modifier.height(20.dp))
-                                val lines = stanza.split("\n")
-                                lines.forEachIndexed { lIdx, verse ->
-                                    if (lIdx > 0) Spacer(Modifier.height(2.dp))
-                                    VerseLine(verse)
+                                if (sIdx > 0) Spacer(Modifier.height(if (poem.prose) 16.dp else 20.dp))
+                                if (poem.prose) {
+                                    VerseLine(stanza.replace('\n', ' '), prose = true)
+                                } else {
+                                    val lines = stanza.split("\n")
+                                    lines.forEachIndexed { lIdx, verse ->
+                                        if (lIdx > 0) Spacer(Modifier.height(2.dp))
+                                        VerseLine(verse, prose = false)
+                                    }
                                 }
                             }
 
                             val colophon = poem.colophon()
                             if (colophon.isNotBlank()) {
                                 Spacer(Modifier.height(28.dp))
-                                Small(colophon, color = colors.dim)
+                                if (colors.paper) {
+                                    T(
+                                        text = "— $colophon",
+                                        size = typo.small,
+                                        color = colors.dim,
+                                        maxLines = 2,
+                                        poemFace = true,
+                                    )
+                                } else {
+                                    Small(colophon, color = colors.dim)
+                                }
                             }
                         }
                     }

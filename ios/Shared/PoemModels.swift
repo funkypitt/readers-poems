@@ -24,6 +24,7 @@ enum PoemLang: String, CaseIterable, Identifiable {
 }
 
 enum ThemeMode: String, CaseIterable, Identifiable {
+    case paper = "PAPER"
     case dark = "DARK"
     case light = "LIGHT"
     case lavande = "LAVANDE"
@@ -39,7 +40,7 @@ enum ThemeMode: String, CaseIterable, Identifiable {
 
     var next: ThemeMode {
         let all = Self.allCases
-        guard let idx = all.firstIndex(of: self) else { return .dark }
+        guard let idx = all.firstIndex(of: self) else { return .paper }
         return all[(idx + 1) % all.count]
     }
 }
@@ -91,13 +92,16 @@ struct Palette {
     let accentHex: UInt32
     let onAccentHex: UInt32
     let tileHex: UInt32
+    var surroundHex: UInt32? = nil
     let pressHex: UInt32
     let tiles: Bool
+    var paper: Bool = false
 
     var bg: Color { Color(hex: bgHex) }
+    var surround: Color { Color(hex: surroundHex ?? bgHex) }
     var fg: Color { Color(hex: fgHex) }
-    var dim: Color { Color(hex: fgHex).opacity(0.55) }
-    var rule: Color { Color(hex: fgHex).opacity(0.22) }
+    var dim: Color { Color(hex: fgHex).opacity(paper ? 0.58 : 0.55) }
+    var rule: Color { Color(hex: fgHex).opacity(paper ? 0.16 : 0.22) }
     var accent: Color { Color(hex: accentHex) }
     var onAccent: Color { Color(hex: onAccentHex) }
     var tile: Color { Color(hex: tileHex) }
@@ -122,6 +126,7 @@ extension Color {
 
 enum Palettes {
     static let all: [Palette] = [
+        Palette(mode: .paper, bgHex: 0xF7F1E3, fgHex: 0x221E1A, accentHex: 0x8C3B2B, onAccentHex: 0xFAF6EC, tileHex: 0xF7F1E3, surroundHex: 0xE6DDCB, pressHex: 0xEAE0CE, tiles: false, paper: true),
         Palette(mode: .dark, bgHex: 0x000000, fgHex: 0xFFFFFF, accentHex: 0xFFFFFF, onAccentHex: 0x000000, tileHex: 0x000000, pressHex: 0x000000, tiles: false),
         Palette(mode: .light, bgHex: 0xFFFFFF, fgHex: 0x000000, accentHex: 0x000000, onAccentHex: 0xFFFFFF, tileHex: 0xFFFFFF, pressHex: 0xFFFFFF, tiles: false),
         Palette(mode: .lavande, bgHex: 0x1F1A2E, fgHex: 0xF4EFFF, accentHex: 0xB8A4FF, onAccentHex: 0x1F1A2E, tileHex: 0x3B3352, pressHex: 0x5A4F78, tiles: true),
@@ -148,11 +153,14 @@ struct Poem: Codable, Identifiable {
     let year: Int?
     let collection: String?
     let text: String
+    let prose: Bool?
 
     var id: Int { day }
+    var isProse: Bool { prose ?? false }
 
     var colophon: String {
-        let col = (collection ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        let raw = (collection ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        let col = (raw.lowercased() == "none" || raw.lowercased() == "null") ? "" : raw
         if !col.isEmpty, let y = year, y > 0 { return "\(col), \(y)" }
         if !col.isEmpty { return col }
         if let y = year, y > 0 { return String(y) }

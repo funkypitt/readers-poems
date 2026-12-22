@@ -25,6 +25,8 @@
     <string name="widget_name">poema del día</string>
     <string name="widget_desc">El título y el autor del poema del día</string>
     <string name="about_line">Un poema de dominio público cada día del año · fuente Literata (SIL OFL)</string>
+    <string name="change_theme">cambiar de tema</string>
+    <string name="theme_paper">papel</string>
     <string name="theme_dark">blanco sobre negro</string>
     <string name="theme_light">negro sobre blanco</string>
     <string name="theme_system">como el teléfono</string>

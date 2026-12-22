@@ -1,46 +1,149 @@
 #!/usr/bin/env python3
 """
-Curates and fetches the 365-poem German public-domain canon (`de`)
-100% verbatim from de.wikisource.org via wikisource_helper.ws_api.
+Builds the philologically verified 365-poem German public-domain anthology (`de`)
+for Reader's Poems v1.1.0 (`tools/corpus/de/raw_de.json`).
 
-Every poem belongs to the core German anthology canon established by:
-- Der Ewige Brunnen: Ein Hausbuch deutscher Dichtung (ed. Ludwig Reiners)
-- Echtermeyer / Benno von Wiese: Auswahl deutscher Gedichte / Deutsche Gedichte
-- Freiburger Anthologie (ed. Ulrich Knoop, Universität Freiburg, 1720–1933)
-- The Oxford Book of German Verse (ed. H. G. Fiedler, Clarendon Press)
+Sources (100% local-cache backed via `wikisource_helper`, zero `Die zehnte Muse` / `poetrydb.org`):
+1. `curated_texts_de.py`: 114 proofread, orthographically harmonised pre-1750 Reformation & Baroque
+   masterpieces and newly added canonical German/Austrian/Swiss anthology poems from public-domain
+   editions (`de.wikisource.org`, Project Gutenberg, and pre-1931 Internet Archive editions).
+2. `de.wikisource.org` (`WIKISOURCE_ITEMS`): 251 verified poems from scholarly/first-edition
+   Wikisource transcriptions, with systematic repair of DjVu page-break stanza splits, collapsed
+   stanzas, paratext/dedication headers, Fraktur continuation quotes, typography, and 18th/19th-c.
+   orthographic inconsistencies.
+
+Uniform worldwide copyright compliance:
+- Every poet has `authorDeath <= 1945`.
+- Every poem has verified first printed publication `year <= 1930` (with `posthumousPre1931: True`
+  whenever `year > authorDeath`).
 """
 
 import json
 import re
 import sys
 import unicodedata
+import urllib.parse
 from collections import Counter
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
 
 sys.path.insert(0, "/home/freedomfighter/code/readers-poems/tools")
+sys.path.insert(0, "/home/freedomfighter/code/readers-poems/tools/corpus/de")
+
 from wikisource_helper import ws_api, clean_poem_text
+from curated_texts_de import CURATED_POEMS
 
 OUT_DIR = Path("/home/freedomfighter/code/readers-poems/tools/corpus/de")
 RAW_OUT = OUT_DIR / "raw_de.json"
 
-BAD_PATTERNS = [
-    r"\[\[", r"\]\]", r"\{\{", r"\}\}",
-    r"<poem", r"</poem", r"<div", r"<span", r"<br", r"<ref", r"</p>",
-    r"&nbsp;", r"&#\d+;", r"https?://",
-    r"wikisource", r"gutenberg",
-    r"\[\.\.\.\]", r"\[…\]",
-    r"\[\d+\]",
-]
+# Complete poet biographical registry (ALL authorDeath <= 1945)
+POETS: dict[str, tuple[int, int]] = {
+    # Renaissance, Reformation & Barock
+    "Martin Luther": (1483, 1546),
+    "Philipp Nicolai": (1556, 1608),
+    "Josua Stegmann": (1588, 1632),
+    "Martin Opitz": (1597, 1639),
+    "Friedrich von Logau": (1605, 1655),
+    "Simon Dach": (1605, 1659),
+    "Paul Gerhardt": (1607, 1676),
+    "Paul Fleming": (1609, 1640),
+    "Michael Franck": (1609, 1667),
+    "Andreas Gryphius": (1616, 1664),
+    "Christian Hoffmann von Hofmannswaldau": (1616, 1679),
+    "Hans Jakob Christoffel von Grimmelshausen": (1622, 1676),
+    "Angelus Silesius": (1624, 1677),
+    "Catharina Regina von Greiffenberg": (1633, 1694),
+    "Joachim Neander": (1650, 1680),
+    "Johann Christian Günther": (1695, 1723),
+
+    # Aufklärung, Empfindsamkeit, Sturm und Drang & Klassik
+    "Christian Fürchtegott Gellert": (1715, 1769),
+    "Friedrich Gottlieb Klopstock": (1724, 1803),
+    "Gotthold Ephraim Lessing": (1729, 1781),
+    "Gottlieb Konrad Pfeffel": (1736, 1809),
+    "Christian Friedrich Daniel Schubart": (1739, 1791),
+    "Matthias Claudius": (1740, 1815),
+    "Johann Gottfried Herder": (1744, 1803),
+    "Gottfried August Bürger": (1747, 1794),
+    "Ludwig Christoph Heinrich Hölty": (1748, 1776),
+    "Johann Wolfgang von Goethe": (1749, 1832),
+    "Friedrich Schiller": (1759, 1805),
+    "Johann Gaudenz von Salis-Seewis": (1762, 1834),
+    "Friedrich Hölderlin": (1770, 1843),
+
+    # Romantik
+    "Sophie Mereau": (1770, 1806),
+    "Novalis": (1772, 1801),
+    "Ludwig Tieck": (1773, 1853),
+    "Clemens Brentano": (1778, 1842),
+    "Karoline von Günderrode": (1780, 1806),
+    "Adelbert von Chamisso": (1781, 1838),
+    "Justinus Kerner": (1786, 1862),
+    "Ludwig Uhland": (1787, 1862),
+    "Joseph von Eichendorff": (1788, 1857),
+    "Friedrich Rückert": (1788, 1866),
+    "Gustav Schwab": (1792, 1850),
+    "Wilhelm Müller": (1794, 1827),
+    "August von Platen": (1796, 1835),
+    "Louise Hensel": (1798, 1876),
+    "Wilhelm Hauff": (1802, 1827),
+
+    # Biedermeier, Vormärz, Realismus & Neunzehntes Jahrhundert
+    "Franz Grillparzer": (1791, 1872),
+    "Annette von Droste-Hülshoff": (1797, 1848),
+    "Heinrich Heine": (1797, 1856),
+    "August Heinrich Hoffmann von Fallersleben": (1798, 1874),
+    "August Kopisch": (1799, 1853),
+    "Nikolaus Lenau": (1802, 1850),
+    "Eduard Mörike": (1804, 1875),
+    "Ferdinand Freiligrath": (1810, 1876),
+    "Friedrich Hebbel": (1813, 1863),
+    "Emanuel Geibel": (1815, 1884),
+    "Theodor Storm": (1817, 1888),
+    "Georg Herwegh": (1817, 1875),
+    "Gottfried Keller": (1819, 1890),
+    "Theodor Fontane": (1819, 1898),
+    "Georg Weerth": (1822, 1856),
+    "Conrad Ferdinand Meyer": (1825, 1898),
+    "Marie von Ebner-Eschenbach": (1830, 1916),
+    "Wilhelm Busch": (1832, 1908),
+    "Ada Christen": (1839, 1901),
+    "Detlev von Liliencron": (1844, 1909),
+    "Friedrich Nietzsche": (1844, 1900),
+    "Carl Spitteler": (1845, 1924),
+
+    # Moderne & Expressionismus (ALL authorDeath <= 1945, ALL poems <= 1930)
+    "Arno Holz": (1863, 1929),
+    "Richard Dehmel": (1863, 1920),
+    "Stefan George": (1868, 1933),
+    "Else Lasker-Schüler": (1869, 1945),
+    "Christian Morgenstern": (1871, 1914),
+    "Hugo von Hofmannsthal": (1874, 1929),
+    "Karl Kraus": (1874, 1936),
+    "August Stramm": (1874, 1915),
+    "Rainer Maria Rilke": (1875, 1926),
+    "Erich Mühsam": (1878, 1934),
+    "Joachim Ringelnatz": (1883, 1934),
+    "Ernst Stadler": (1883, 1914),
+    "Paul Boldt": (1885, 1921),
+    "Hugo Ball": (1886, 1927),
+    "Georg Heym": (1887, 1912),
+    "Georg Trakl": (1887, 1914),
+    "Jakob van Hoddis": (1887, 1942),
+    "Alfred Lichtenstein": (1889, 1914),
+    "Klabund": (1890, 1928),
+    "Franz Werfel": (1890, 1945),
+    "Kurt Tucholsky": (1890, 1935),
+}
 
 
 def norm_key(s: str) -> str:
-    s = unicodedata.normalize("NFKC", s).lower()
+    s = unicodedata.normalize("NFD", s).lower()
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
     return re.sub(r"[\W_]+", "", s)
 
 
 def fuzzy_title_key(s: str) -> str:
-    """Orthography-tolerant key for matching historical title echoes (Ue->ü, Th->t, c->k, æ->ä)."""
     s = unicodedata.normalize("NFKC", s).lower()
     s = (
         s.replace("æ", "ae")
@@ -57,20 +160,24 @@ def fuzzy_title_key(s: str) -> str:
 
 
 def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None:
-    try:
-        data = ws_api("de", {
-            "action": "parse",
-            "page": page,
-            "prop": "text",
-            "redirects": "1",
-        })
-    except Exception:
-        return None
+    data = ws_api("de", {
+        "action": "parse",
+        "page": page,
+        "prop": "text",
+        "redirects": "1",
+    })
     if "parse" not in data:
         return None
     raw_html = data["parse"]["text"]["*"]
 
-    # Safely remove single inline/block line-number divs without spanning across multiple divs
+    # Check #textdaten to guarantee zero Maximilian Bern / Die zehnte Muse contamination
+    soup_meta = BeautifulSoup(raw_html, "html.parser")
+    td = soup_meta.select_one("#textdaten")
+    if td:
+        td_txt = td.get_text(" ", strip=True).lower()
+        if "zehnte muse" in td_txt or "maximilian bern" in td_txt:
+            raise RuntimeError(f"BANNED SOURCE (Die zehnte Muse) detected on page '{page}'!")
+
     raw_html = re.sub(
         r'(?:</p>\s*)?<div[^>]*class="[^"]*ws-noexport[^"]*"[^>]*>\s*<span[^>]*class="[^"]*zeilennummer[^"]*"[^>]*>[^<]*</span>\s*</div>\s*(?:<p>)?',
         "",
@@ -148,29 +255,35 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
     while changed and len(lines) >= 2:
         changed = False
         l0 = lines[0].strip()
-        has_blank_after = (len(lines) >= 3 and not lines[1].strip())
+        has_blank_after = len(lines) >= 3 and not lines[1].strip()
 
-        # 1. Multi-line title block above the first blank line (up to 3 short lines)
         if "" in lines[:4]:
             b_idx = lines.index("")
             if 1 <= b_idx <= 3:
                 block_text = " ".join(lines[:b_idx])
-                # Strip trailing genre word like "Ballade." or "Erzählung." or "von Theobald Tiger"
                 block_clean = re.sub(r"\b(?:Ballade|Erzählung|Ode|Lied|Sonett)\.?$", "", block_text, flags=re.IGNORECASE).strip()
-                block_clean = re.sub(r"\s+von\s+(?:Theobald Tiger|Kaspar Hauser|Peter Panter|Ignaz Wrobel|[A-ZÄÖÜ][\w\.\s-]+)$", "", block_clean, flags=re.IGNORECASE).strip()
+                block_clean = re.sub(
+                    r"\s+von\s+(?:Theobald Tiger|Kaspar Hauser|Peter Panter|Ignaz Wrobel|[A-ZÄÖÜ][\w\.\s-]+)$",
+                    "",
+                    block_clean,
+                    flags=re.IGNORECASE,
+                ).strip()
                 block_clean = re.sub(r"^[IVXLCDM]+[\.\)]\s*", "", block_clean).strip()
                 fb = fuzzy_title_key(block_clean)
                 if fb and (
                     fb in (ft, fp)
-                    or (len(fb) >= 5 and (fb in ft or ft in fb or fb in fp or fp in fb) and len(block_clean) <= max(len(clean_title), len(kp_base)) + 16)
+                    or (
+                        len(fb) >= 5
+                        and (fb in ft or ft in fb or fb in fp or fp in fb)
+                        and len(block_clean) <= max(len(clean_title), len(kp_base)) + 16
+                    )
                 ):
-                    lines = lines[b_idx + 1:]
+                    lines = lines[b_idx + 1 :]
                     changed = True
                     while lines and not lines[0].strip():
                         lines.pop(0)
                     continue
 
-        # 2. Numbered or Roman-prefixed title heading like "254. Ach wie flüchtig..." or "II. Mittag."
         m_num = re.match(r"^(?:\d+|[IVXLCDM]+)[\.\)]\s+(.+)$", l0)
         if m_num:
             f_rest = fuzzy_title_key(m_num.group(1))
@@ -181,7 +294,6 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
                     lines.pop(0)
                 continue
 
-        # 3. ALL-CAPS single-line title echo even without blank line (e.g. Trakl "AN DEN KNABEN ELIS")
         if len(l0) >= 4 and l0 == l0.upper() and any(c.isalpha() for c in l0):
             f0 = fuzzy_title_key(l0)
             if f0 and (f0 in (ft, fp) or ft in f0 or fp in f0):
@@ -191,36 +303,36 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
                     lines.pop(0)
                 continue
 
-        # 4. Editorial / rubric / genre / date / byline headers at line 0
         if (
-            l0 in (
-                "Der Lobsanck Christ ist erstanden / Gebessert.",
-                "Der. cxxix. Psalm De profundis.",
+            l0
+            in (
                 "Aus dem Wallenstein.",
                 "GAZELLA DORCAS",
                 "CAPRI. PICCOLA MARINA",
+                "IM JARDIN DES PLANTES, PARIS",
+                "JARDIN DU LUXEMBOURG",
+                "PARIS, JARDIN DES PLANTES",
+                "Im Walde bei Lubowitz.",
+                "An meinen Bruder.",
+                "Der deutschen Sozialdemokratie gewidmet",
                 "(Erneuert.)",
                 "(Vom Dichter revidirt.)",
                 "(Reinschrift, in Entwurf übergehend)",
+                "(September 1844.)",
+                "(28. December 1879.)",
                 "Ein Fragment.",
                 "Erzählung.",
                 "Ballade.",
                 "Ode.",
                 "Ode",
                 "Lied.",
-                "Sängerlohn.",
-                "Erklärung des Kupffer-Bilds.",
-                "Erklärung des Kupffer-Titels.",
-                "Erklärung des Tittel-Kupfers.",
-                "Sinnbilds-Erklärung.",
-                "Hymnus. Veni redemptor gentium.",
-                "Eyn deutsch hymnus oder Lobsang.",
+                "Nach einem schwäbischen Volkslied.",
             )
+            or re.match(r"^\((?:Für|Meinem|Meiner|Zwei Freunden|Dir, Sascha|H\. W\. Wilhelm)[^)]*\)$", l0)
             or re.match(r"^[‹<\[\(]?(?:[A-ZÄÖÜa-zäöü]+\s+)?1[1-9]\d{2}[›>\]\)]?\.?$", l0)
             or re.match(r"^(?:[Vv]on\s+)(?:Theobald Tiger|Kaspar Hauser|Peter Panter|Ignaz Wrobel)\.?$", l0)
             or (author_last and len(author_last) >= 4 and re.match(r"^[Vv]on\s+.+$", l0) and author_last in l0.lower())
             or re.match(r"^\((?:Aus der Cantate|Weise):.*\)$", l0)
-            or l0 == "Nach einem schwäbischen Volkslied."
         ):
             lines = lines[1:]
             changed = True
@@ -228,7 +340,6 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
                 lines.pop(0)
             continue
 
-        # 5. Title + inline Tucholsky pseudonym on same line ("Ideal und Wirklichkeit      von Theobald Tiger")
         if re.search(r"\bvon\s+(?:Theobald Tiger|Kaspar Hauser|Peter Panter|Ignaz Wrobel)\b", l0, flags=re.IGNORECASE):
             lines = lines[1:]
             changed = True
@@ -236,7 +347,6 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
                 lines.pop(0)
             continue
 
-        # 6. Standalone single Roman numeral cycle header (e.g. "XII.") when no "II." follows
         if re.match(r"^[IVXLCDM]+\.?$", l0) and (has_blank_after or len(lines) > 6):
             later_two = any(re.match(r"^II\.?$", x.strip()) for x in lines[1:])
             if not later_two:
@@ -246,22 +356,26 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
                     lines.pop(0)
                 continue
 
-        # 7. Short title echo without blank line ONLY when ending in '.' or explicit verified header
         f0 = fuzzy_title_key(l0)
         if (
-            len(l0.split()) <= 4
+            len(l0.split()) <= 5
             and not l0.endswith((",", ";", ":", "!", "?", "–", "—", "-"))
             and f0 in (ft, fp)
-            and (has_blank_after or l0.endswith(".") or l0 in ("Mein stilles Lied", "Parc Monceau", "Abendlied"))
             and f0 != fuzzy_title_key(lines[1] if len(lines) > 1 else "")
+            and page not in ("Das Knie", "Der Seufzer", "Das Nasobēm", "Der Lattenzaun")
         ):
-            lines = lines[1:]
-            changed = True
-            while lines and not lines[0].strip():
-                lines.pop(0)
-            continue
+            # Strip repeated title line even when glued without blank line (e.g. Lasker-Schüler, Gellert, Heym)
+            # ONLY if line 0 is an exact title match (not an incipit sentence like "Im wunderschönen Monat Mai")
+            if has_blank_after or l0.endswith(".") or l0 in (
+                "Der Tanzbär", "Weltende", "Mein Volk", "Heimweh", "Ein Liebeslied",
+                "Die Stadt", "Mein stilles Lied", "Parc Monceau", "Abendlied",
+            ):
+                lines = lines[1:]
+                changed = True
+                while lines and not lines[0].strip():
+                    lines.pop(0)
+                continue
 
-    # Strip bare Arabic stanza numbers ("1.", "2.", "1", "2") on their own lines
     cleaned_lines = []
     for ln in lines:
         st = ln.strip()
@@ -272,7 +386,6 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
     res = "\n".join(cleaned_lines)
     res = re.sub(r"\n{3,}", "\n\n", res).strip()
 
-    # Strip trailing author signatures, place+date lines, standalone years, and * * * ornaments
     res_lines = res.split("\n")
     while res_lines:
         last = res_lines[-1].strip()
@@ -281,8 +394,11 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
             continue
         if (
             re.match(r"^[\*\s·•]+$", last)
-            or re.match(r"^[‹<\[\(]?(?:[A-ZÄÖÜa-zäöü,\.\s\d]{0,30}\b)?1[1-9]\d{2}(?:[–\-]\d{4})?[›>\]\)]?\.?$", last)
-            and (len(last) <= 32 and not any(v in last.lower() for v in ("und ", "noch ", "ist ", "war ", "sein ")))
+            or (
+                re.match(r"^[‹<\[\(]?(?:[A-ZÄÖÜa-zäöü,\.\s\d]{0,30}\b)?1[1-9]\d{2}(?:[–\-]\d{4})?[›>\]\)]?\.?$", last)
+                and len(last) <= 32
+                and not any(v in last.lower() for v in ("und ", "noch ", "ist ", "war ", "sein "))
+            )
             or re.match(r"^(?:Theobald Tiger|Kaspar Hauser|Peter Panter|Ignaz Wrobel|Florens)\.?$", last)
             or (
                 author_last
@@ -299,564 +415,1080 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
     return "\n".join(res_lines).strip()
 
 
-POETS = {
-    # 1. mittelalter_barock (18 poets)
-    "Der von Kürenberg": (1130, 1170, "mittelalter_barock"),
-    "Dietmar von Aist": (1115, 1171, "mittelalter_barock"),
-    "Heinrich von Morungen": (1150, 1222, "mittelalter_barock"),
-    "Walther von der Vogelweide": (1170, 1230, "mittelalter_barock"),
-    "Neidhart": (1180, 1240, "mittelalter_barock"),
-    "Martin Luther": (1483, 1546, "mittelalter_barock"),
-    "Hans Sachs": (1494, 1576, "mittelalter_barock"),
-    "Philipp Nicolai": (1556, 1608, "mittelalter_barock"),
-    "Josua Stegmann": (1588, 1632, "mittelalter_barock"),
-    "Martin Opitz": (1597, 1639, "mittelalter_barock"),
-    "Simon Dach": (1605, 1659, "mittelalter_barock"),
-    "Paul Fleming": (1609, 1640, "mittelalter_barock"),
-    "Michael Franck": (1609, 1667, "mittelalter_barock"),
-    "Andreas Gryphius": (1616, 1664, "mittelalter_barock"),
-    "Georg Greflinger": (1620, 1677, "mittelalter_barock"),
-    "Catharina Regina von Greiffenberg": (1633, 1694, "mittelalter_barock"),
-    "Joachim Neander": (1650, 1680, "mittelalter_barock"),
-    "Johann Christian Günther": (1695, 1723, "mittelalter_barock"),
-
-    # 2. aufklaerung_klassik (14 poets)
-    "Friedrich von Hagedorn": (1708, 1754, "aufklaerung_klassik"),
-    "Christian Fürchtegott Gellert": (1715, 1769, "aufklaerung_klassik"),
-    "Gotthold Ephraim Lessing": (1729, 1781, "aufklaerung_klassik"),
-    "Gottlieb Konrad Pfeffel": (1736, 1809, "aufklaerung_klassik"),
-    "Christian Friedrich Daniel Schubart": (1739, 1791, "aufklaerung_klassik"),
-    "Matthias Claudius": (1740, 1815, "aufklaerung_klassik"),
-    "Johann Gottfried Herder": (1744, 1803, "aufklaerung_klassik"),
-    "Gottfried August Bürger": (1747, 1794, "aufklaerung_klassik"),
-    "Ludwig Christoph Heinrich Hölty": (1748, 1776, "aufklaerung_klassik"),
-    "Johann Wolfgang von Goethe": (1749, 1832, "aufklaerung_klassik"),
-    "Friedrich Schiller": (1759, 1805, "aufklaerung_klassik"),
-    "Johann Peter Hebel": (1760, 1826, "aufklaerung_klassik"),
-    "Friedrich von Matthisson": (1761, 1831, "aufklaerung_klassik"),
-    "Friedrich Hölderlin": (1770, 1843, "aufklaerung_klassik"),
-
-    # 3. romantik (16 poets)
-    "August Wilhelm Schlegel": (1767, 1845, "romantik"),
-    "Sophie Mereau": (1770, 1806, "romantik"),
-    "Ludwig Tieck": (1773, 1853, "romantik"),
-    "Friedrich de la Motte Fouqué": (1777, 1843, "romantik"),
-    "Clemens Brentano": (1778, 1842, "romantik"),
-    "Karoline von Günderrode": (1780, 1806, "romantik"),
-    "Achim von Arnim": (1781, 1831, "romantik"),
-    "Adelbert von Chamisso": (1781, 1838, "romantik"),
-    "Justinus Kerner": (1786, 1862, "romantik"),
-    "Ludwig Uhland": (1787, 1862, "romantik"),
-    "Joseph von Eichendorff": (1788, 1857, "romantik"),
-    "Friedrich Rückert": (1788, 1866, "romantik"),
-    "Gustav Schwab": (1792, 1850, "romantik"),
-    "Wilhelm Müller": (1794, 1827, "romantik"),
-    "August von Platen": (1796, 1835, "romantik"),
-    "Wilhelm Hauff": (1802, 1827, "romantik"),
-
-    # 4. biedermeier_vormaerz (12 poets)
-    "Franz Grillparzer": (1791, 1872, "biedermeier_vormaerz"),
-    "Annette von Droste-Hülshoff": (1797, 1848, "biedermeier_vormaerz"),
-    "Heinrich Heine": (1797, 1856, "biedermeier_vormaerz"),
-    "August Heinrich Hoffmann von Fallersleben": (1798, 1874, "biedermeier_vormaerz"),
-    "August Kopisch": (1799, 1853, "biedermeier_vormaerz"),
-    "Nikolaus Lenau": (1802, 1850, "biedermeier_vormaerz"),
-    "Eduard Mörike": (1804, 1875, "biedermeier_vormaerz"),
-    "Ferdinand Freiligrath": (1810, 1876, "biedermeier_vormaerz"),
-    "Friedrich Hebbel": (1813, 1863, "biedermeier_vormaerz"),
-    "Emanuel Geibel": (1815, 1884, "biedermeier_vormaerz"),
-    "Georg Herwegh": (1817, 1875, "biedermeier_vormaerz"),
-    "Georg Weerth": (1822, 1856, "biedermeier_vormaerz"),
-
-    # 5. realismus_jahrhundertwende (13 poets)
-    "Theodor Storm": (1817, 1888, "realismus_jahrhundertwende"),
-    "Gottfried Keller": (1819, 1890, "realismus_jahrhundertwende"),
-    "Klaus Groth": (1819, 1899, "realismus_jahrhundertwende"),
-    "Theodor Fontane": (1819, 1898, "realismus_jahrhundertwende"),
-    "Conrad Ferdinand Meyer": (1825, 1898, "realismus_jahrhundertwende"),
-    "Wilhelm Busch": (1832, 1908, "realismus_jahrhundertwende"),
-    "Ada Christen": (1839, 1901, "realismus_jahrhundertwende"),
-    "Detlev von Liliencron": (1844, 1909, "realismus_jahrhundertwende"),
-    "Friedrich Nietzsche": (1844, 1900, "realismus_jahrhundertwende"),
-    "Richard Dehmel": (1863, 1920, "realismus_jahrhundertwende"),
-    "Stefan George": (1868, 1933, "realismus_jahrhundertwende"),
-    "Christian Morgenstern": (1871, 1914, "realismus_jahrhundertwende"),
-    "Hugo von Hofmannsthal": (1874, 1929, "realismus_jahrhundertwende"),
-
-    # 6. moderne_expressionismus (13 poets — ALL authorDeath <= 1945, ALL poems <= 1930)
-    "Else Lasker-Schüler": (1869, 1945, "moderne_expressionismus"),
-    "Karl Kraus": (1874, 1936, "moderne_expressionismus"),
-    "August Stramm": (1874, 1915, "moderne_expressionismus"),
-    "Rainer Maria Rilke": (1875, 1926, "moderne_expressionismus"),
-    "Erich Mühsam": (1878, 1934, "moderne_expressionismus"),
-    "Joachim Ringelnatz": (1883, 1934, "moderne_expressionismus"),
-    "Paul Boldt": (1885, 1921, "moderne_expressionismus"),
-    "Georg Heym": (1887, 1912, "moderne_expressionismus"),
-    "Georg Trakl": (1887, 1914, "moderne_expressionismus"),
-    "Alfred Lichtenstein": (1889, 1914, "moderne_expressionismus"),
-    "Klabund": (1890, 1928, "moderne_expressionismus"),
-    "Franz Werfel": (1890, 1945, "moderne_expressionismus"),
-    "Kurt Tucholsky": (1890, 1935, "moderne_expressionismus"),
-}
-
-# EXACT 365 CANONICAL GERMAN POEMS (44 + 63 + 61 + 57 + 70 + 70 = 365)
-CANDIDATES = [
-    # =========================================================================
-    # ERA 1: MITTELALTER & BAROCK (44 poems)
-    # =========================================================================
-    ("Der von Kürenberg", "Lied (Kürenberg)", "Falkenlied", 1160, "Minnesangs Frühling", "lied_gesang"),
-    ("Walther von der Vogelweide", "Under der linden (Lachmann)", "Under der linden", 1205, "Lieder", "lied_gesang"),
-    ("Neidhart", "Altdeutsches Tanzlied", "Altdeutsches Tanzlied", 1230, "Lieder", "lied_gesang"),
-    ("Martin Luther", "Ein feste Burg ist unser Gott", "Ein feste Burg ist unser Gott", 1529, "Geistliche Lieder", "ode_hymne"),
-    ("Martin Luther", "Aus tieffer not schrey ich zu dir", "Aus tiefer Not schrei ich zu dir", 1524, "Eyn Enchiridion", "ode_hymne"),
-    ("Martin Luther", "Christ lag yn todes banden", "Christ lag in Todes Banden", 1524, "Eyn Enchiridion", "ode_hymne"),
-    ("Martin Luther", "Nu kom der Heyden heyland", "Nun komm, der Heiden Heiland", 1524, "Eyn Enchiridion", "ode_hymne"),
-    ("Martin Luther", "Ach Gott vom Himmel sieh darein!", "Ach Gott, vom Himmel sieh darein", 1524, "Geistliche Lieder", "lied_gesang"),
-    ("Martin Luther", "Vorrhede auff alle gute Gesangbücher", "Frau Musica", 1538, "Geistliche Lieder", "gedankenlyrik_moderne"),
-    ("Hans Sachs", "Der Waldbruder mit dem Esel", "Der Waldbruder mit dem Esel", 1558, "Schwänke und Fabeln", "ballade_erzaehlgedicht"),
-    ("Hans Sachs", "Der Babst mit dem Kind", "Der Babst mit dem Kind", 1532, "Spruchgedichte", "ballade_erzaehlgedicht"),
-    ("Philipp Nicolai", "Wachet auff rufft vns die Stimme", "Wachet auf, ruft uns die Stimme", 1599, "FrewdenSpiegel deß ewigen Lebens", "ode_hymne"),
-    ("Philipp Nicolai", "Wie schön leuchtet der Morgenstern", "Wie schön leuchtet der Morgenstern", 1599, "FrewdenSpiegel deß ewigen Lebens", "ode_hymne"),
-    ("Josua Stegmann", "Ach bleib mit deiner Gnade", "Ach bleib mit deiner Gnade", 1627, "Ernewerte Hertzen-Seufftzer", "lied_gesang"),
-    ("Martin Opitz", "Ode „Ich empfinde fast ein Grawen“", "Ich empfinde fast ein Grauen", 1624, "Teutsche Poemata", "ode_hymne"),
-    ("Martin Opitz", "Eile der Liebe", "Ach Liebste, laß uns eilen", 1624, "Teutsche Poemata", "lied_gesang"),
-    ("Martin Opitz", "Ich liebe meine Schäferin", "Wohl dem, der weit von hohen Dingen", 1624, "Teutsche Poemata", "natur_stimmungsgedicht"),
-    ("Martin Opitz", "Das Fieberliedlin", "Das Fieberliedlin", 1624, "Teutsche Poemata", "lied_gesang"),
-    ("Simon Dach", "Es stünde auf der Erden", "Freundschaftslied (Es stünde auf der Erden)", 1640, "Gedichte", "lied_gesang"),
-    ("Paul Fleming", "Ein getreues Herze", "Ein getreues Herze wissen", 1642, "Teütsche Poemata", "lied_gesang"),
-    ("Paul Fleming", "Kusslied", "Wie er wolle geküsset sein", 1642, "Teütsche Poemata", "lied_gesang"),
-    ("Michael Franck", "Ach wie flüchtig, ach wie nichtig", "Ach wie flüchtig, ach wie nichtig", 1652, "Geistliche Lieder", "gedankenlyrik_moderne"),
-    ("Andreas Gryphius", "Es ist alles eitel", "Es ist alles eitel", 1637, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Thränen deß Vaterlandes Anno 1636", "Thränen des Vaterlandes (Anno 1636)", 1637, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Die Hölle", "Die Hölle", 1663, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Abend (Gryphius)", "Abend", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Morgen Sonnet", "Morgen-Sonett", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Mittag (Gryphius)", "Mittag", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Mitternacht (Gryphius)", "Mitternacht", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Einsamkeit (Gryphius)", "Einsamkeit", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Menschliches Elende", "Menschliches Elende", 1637, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "An die Sternen", "An die Sternen", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "An die Welt", "An die Welt", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Thränen in schwerer Kranckheit", "Thränen in schwerer Krankheit", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Ebenbild unsers Lebens", "Ebenbild unsers Lebens", 1650, "Sonnete", "sonett"),
-    ("Andreas Gryphius", "Vber die Geburt Jesu", "Über die Geburt Jesu", 1657, "Sonnete", "sonett"),
-    ("Georg Greflinger", "Aufmunterung", "Aufmunterung", 1651, "Seladons Weltliche Lieder", "lied_gesang"),
-    ("Catharina Regina von Greiffenberg", "Auf den Kornschnitt", "Auf den Kornschnitt", 1662, "Geistliche Sonnette, Lieder und Gedichte", "sonett"),
-    ("Catharina Regina von Greiffenberg", "Je tieffer, je Höher", "Je tiefer, je höher", 1683, "Andächtige Betrachtungen", "gedankenlyrik_moderne"),
-    ("Catharina Regina von Greiffenberg", "Nichts als Jesus", "Nichts als Jesus", 1683, "Andächtige Betrachtungen", "gedankenlyrik_moderne"),
-    ("Joachim Neander", "Lobe den Herren", "Lobe den Herren, den mächtigen König der Ehren", 1680, "Bundes-Lieder und Danck-Psalmen", "ode_hymne"),
-    ("Johann Christian Günther", "Lebensgenuss", "Brüder, laßt uns fröhlich sein", 1718, "Gedichte", "lied_gesang"),
-    ("Johann Christian Günther", "Der Geliebten", "Der Geliebten", 1720, "Gedichte", "lied_gesang"),
-    ("Johann Christian Günther", "In Ewigkeit", "In Ewigkeit", 1720, "Gedichte", "lied_gesang"),
-
-    # =========================================================================
-    # ERA 2: AUFKLÄRUNG, STURM UND DRANG & KLASSIK (63 poems)
-    # =========================================================================
-    ("Friedrich von Hagedorn", "Der Wunsch (Hagedorn)", "Der Wunsch", 1747, "Oden und Lieder", "ode_hymne"),
-    ("Christian Fürchtegott Gellert", "Der Tanzbär", "Der Tanzbär", 1746, "Fabeln und Erzählungen", "ballade_erzaehlgedicht"),
-    ("Christian Fürchtegott Gellert", "Der Blinde und der Lahme", "Der Blinde und der Lahme", 1746, "Fabeln und Erzählungen", "ballade_erzaehlgedicht"),
-    ("Christian Fürchtegott Gellert", "Die Geschichte von dem Hute", "Die Geschichte von dem Hute", 1746, "Fabeln und Erzählungen", "ballade_erzaehlgedicht"),
-    ("Christian Fürchtegott Gellert", "Der Maler", "Der Maler", 1746, "Fabeln und Erzählungen", "ballade_erzaehlgedicht"),
-    ("Christian Fürchtegott Gellert", "Die Himmel rühmen des Ewigen Ehre", "Die Ehre Gottes aus der Natur", 1757, "Geistliche Oden und Lieder", "ode_hymne"),
-    ("Gotthold Ephraim Lessing", "Die lügenhafte Phyllis", "Die lügenhafte Phyllis", 1751, "Kleinigkeiten", "lied_gesang"),
-    ("Gottlieb Konrad Pfeffel", "Das Johanniswürmchen", "Das Johanniswürmchen", 1778, "Poetische Versuche", "ballade_erzaehlgedicht"),
-    ("Christian Friedrich Daniel Schubart", "Die Gruft der Fürsten", "Die Fürstengruft", 1780, "Gedichte aus dem Kerker", "ode_hymne"),
-    ("Matthias Claudius", "Abendlied (Matthias Claudius)", "Abendlied (Der Mond ist aufgegangen)", 1779, "Asmus omnia sua secum portans", "natur_stimmungsgedicht"),
-    ("Matthias Claudius", "Kriegslied (Matthias Claudius)", "Kriegslied", 1778, "Asmus omnia sua secum portans", "gedankenlyrik_moderne"),
-    ("Matthias Claudius", "Der Mensch (Claudius)", "Der Mensch", 1782, "Asmus omnia sua secum portans", "gedankenlyrik_moderne"),
-    ("Matthias Claudius", "Ein Lied hinterm Ofen zu singen", "Ein Lied hinterm Ofen zu singen", 1782, "Asmus omnia sua secum portans", "natur_stimmungsgedicht"),
-    ("Matthias Claudius", "Phidile", "Phidile", 1774, "Asmus omnia sua secum portans", "lied_gesang"),
-    ("Matthias Claudius", "Rheinweinlied", "Rheinweinlied", 1775, "Asmus omnia sua secum portans", "lied_gesang"),
-    ("Johann Gottfried Herder", "An sein Herz", "An sein Herz", 1786, "Gedichte", "ode_hymne"),
-    ("Johann Gottfried Herder", "Bilder und Träume", "Bilder und Träume", 1787, "Zerstreute Blätter", "gedankenlyrik_moderne"),
-    ("Gottfried August Bürger", "Der Bauer", "Der Bauer an seinen durchlauchtigen Tyrannen", 1773, "Gedichte", "gedankenlyrik_moderne"),
-    ("Gottfried August Bürger", "Das Lied vom braven Manne", "Das Lied vom braven Manne", 1777, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Gottfried August Bürger", "Die Weiber von Weinsberg (Bürger)", "Die Weiber von Weinsberg", 1775, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Gottfried August Bürger", "Abendfantasie eines Liebenden", "Abendphantasie eines Liebenden", 1774, "Gedichte", "natur_stimmungsgedicht"),
-    ("Ludwig Christoph Heinrich Hölty", "Aufmunterung zur Freude", "Aufmunterung zur Freude", 1776, "Gedichte", "lied_gesang"),
-    ("Friedrich von Matthisson", "Feenreigen", "Feenreigen", 1798, "Gedichte", "lied_gesang"),
-    ("Johann Wolfgang von Goethe", "Erlkönig", "Erlkönig", 1782, "Balladen", "ballade_erzaehlgedicht"),
-    ("Johann Wolfgang von Goethe", "Heidenröslein", "Heidenröslein", 1771, "Lieder", "lied_gesang"),
-    ("Johann Wolfgang von Goethe", "Ein Gleiches", "Wandrers Nachtlied II (Über allen Gipfeln)", 1780, "Lieder", "natur_stimmungsgedicht"),
-    ("Johann Wolfgang von Goethe", "Wandrers Nachtlied", "Wandrers Nachtlied I (Der du von dem Himmel bist)", 1776, "Lieder", "natur_stimmungsgedicht"),
-    ("Johann Wolfgang von Goethe", "An den Mond", "An den Mond", 1778, "Lieder", "natur_stimmungsgedicht"),
-    ("Johann Wolfgang von Goethe", "Auf dem See", "Auf dem See", 1775, "Lieder", "natur_stimmungsgedicht"),
-    ("Johann Wolfgang von Goethe", "Willkommen und Abschied (1775)", "Willkommen und Abschied", 1775, "Sesenheimer Lieder", "lied_gesang"),
-    ("Johann Wolfgang von Goethe", "Mayfest (Johann Wolfgang von Goethe)", "Mailied", 1771, "Sesenheimer Lieder", "natur_stimmungsgedicht"),
-    ("Johann Wolfgang von Goethe", "Prometheus (Gedicht, späte Fassung)", "Prometheus", 1774, "Hymnen", "ode_hymne"),
-    ("Johann Wolfgang von Goethe", "Das Göttliche", "Das Göttliche", 1783, "Hymnen", "ode_hymne"),
-    ("Johann Wolfgang von Goethe", "Der Zauberlehrling (1827)", "Der Zauberlehrling", 1797, "Balladen", "ballade_erzaehlgedicht"),
-    ("Johann Wolfgang von Goethe", "Der König von Thule", "Der König in Thule", 1774, "Balladen", "ballade_erzaehlgedicht"),
-    ("Johann Wolfgang von Goethe", "Kennst du das Land, wo die Citronen blühn", "Mignon (Kennst du das Land)", 1782, "Wilhelm Meisters Lehrjahre", "lied_gesang"),
-    ("Johann Wolfgang von Goethe", "Mächtiges Überraschen", "Mächtiges Überraschen", 1807, "Sonette", "sonett"),
-    ("Friedrich Schiller", "An die Freude (Schiller)", "An die Freude", 1785, "Gedichte", "ode_hymne"),
-    ("Friedrich Schiller", "Der Handschuh", "Der Handschuh", 1797, "Balladen", "ballade_erzaehlgedicht"),
-    ("Friedrich Schiller", "Der Ring des Polykrates", "Der Ring des Polykrates", 1797, "Balladen", "ballade_erzaehlgedicht"),
-    ("Friedrich Schiller", "Die Teilung der Erde", "Die Teilung der Erde", 1795, "Gedichte", "gedankenlyrik_moderne"),
-    ("Friedrich Schiller", "Das Mädchen aus der Fremde", "Das Mädchen aus der Fremde", 1796, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Friedrich Schiller", "Die Worte des Glaubens", "Die Worte des Glaubens", 1797, "Gedichte", "gedankenlyrik_moderne"),
-    ("Friedrich Schiller", "Breite und Tiefe", "Breite und Tiefe", 1797, "Gedichte", "gedankenlyrik_moderne"),
-    ("Friedrich Schiller", "Licht und Wärme", "Licht und Wärme", 1797, "Gedichte", "gedankenlyrik_moderne"),
-    ("Friedrich Schiller", "Ritter Toggenburg", "Ritter Toggenburg", 1797, "Balladen", "ballade_erzaehlgedicht"),
-    ("Friedrich Schiller", "Pegasus im Joche", "Pegasus im Joche", 1795, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Friedrich Schiller", "Des Mädchens Klage (Schiller)", "Des Mädchens Klage", 1798, "Gedichte", "lied_gesang"),
-    ("Friedrich Schiller", "Die Macht des Gesanges", "Die Macht des Gesanges", 1795, "Gedichte", "ode_hymne"),
-    ("Friedrich Schiller", "Columbus", "Kolumbus", 1795, "Gedichte", "gedankenlyrik_moderne"),
-    ("Johann Peter Hebel", "Erinnerung an Basel", "Erinnerung an Basel", 1803, "Allemannische Gedichte", "natur_stimmungsgedicht"),
-    ("Johann Peter Hebel", "Der Abendstern (hochdeutsch)", "Der Abendstern", 1803, "Gedichte", "natur_stimmungsgedicht"),
-    ("Johann Peter Hebel", "Auf einem Grabe", "Auf einem Grabe", 1803, "Allemannische Gedichte", "lied_gesang"),
-    ("Friedrich Hölderlin", "Hälfte des Lebens", "Hälfte des Lebens", 1804, "Nachtgesänge", "natur_stimmungsgedicht"),
-    ("Friedrich Hölderlin", "An die Parzen (Hölderlin)", "An die Parzen", 1798, "Oden", "ode_hymne"),
-    ("Friedrich Hölderlin", "Abendphantasie (Friedrich Hölderlin)", "Abendphantasie", 1799, "Oden", "ode_hymne"),
-    ("Friedrich Hölderlin", "Die Heimath", "Die Heimat", 1800, "Oden", "ode_hymne"),
-    ("Friedrich Hölderlin", "Sokrates und Alcibiades", "Sokrates und Alkibiades", 1798, "Oden", "ode_hymne"),
-    ("Friedrich Hölderlin", "An den Aether", "An den Äther", 1797, "Elegien und Hymnen", "ode_hymne"),
-    ("Friedrich Hölderlin", "Der Winkel von Hahrdt", "Der Winkel von Hardt", 1804, "Nachtgesänge", "natur_stimmungsgedicht"),
-    ("Friedrich Hölderlin", "Die Nacht (Hölderlin)", "Die Nacht", 1801, "Brot und Wein", "ode_hymne"),
-    ("Friedrich Hölderlin", "Abbitte", "Abbitte", 1798, "Oden", "ode_hymne"),
-    ("Friedrich Hölderlin", "Die Kürze", "Die Kürze", 1798, "Oden", "ode_hymne"),
-
-    # =========================================================================
-    # ERA 3: ROMANTIK (61 poems)
-    # =========================================================================
-    ("August Wilhelm Schlegel", "Zueignung des Trauerspiels Romeo und Julia", "Zueignung des Trauerspiels Romeo und Julia", 1797, "Gedichte", "sonett"),
-    ("August Wilhelm Schlegel", "Lebensmelodien", "Lebensmelodien", 1799, "Gedichte", "natur_stimmungsgedicht"),
-    ("Sophie Mereau", "Frühling (Mereau)", "Frühling", 1796, "Gedichte", "natur_stimmungsgedicht"),
-    ("Sophie Mereau", "Erinnerung und Phantasie", "Erinnerung und Phantasie", 1796, "Gedichte", "gedankenlyrik_moderne"),
-    ("Ludwig Tieck", "Wunder der Liebe", "Mondbeglänzte Zaubernacht", 1804, "Kaiser Octavianus", "natur_stimmungsgedicht"),
-    ("Ludwig Tieck", "Herbstlied (Tieck)", "Herbstlied", 1799, "Romantische Dichtungen", "natur_stimmungsgedicht"),
-    ("Ludwig Tieck", "Kunst und Liebe", "Kunst und Liebe", 1799, "Gedichte", "gedankenlyrik_moderne"),
-    ("Friedrich de la Motte Fouqué", "Sängerlohn", "Sängerlohn", 1813, "Gedichte", "lied_gesang"),
-    ("Clemens Brentano", "Nach großem Leid", "Nach großem Leid", 1835, "Gedichte", "lied_gesang"),
-    ("Clemens Brentano", "Nach Sevilla, nach Sevilla!", "Nach Sevilla", 1804, "Ponce de Leon", "lied_gesang"),
-    ("Karoline von Günderrode", "Der Dom zu Cölln", "Der Dom zu Cölln", 1805, "Gedichte und Phantasien", "sonett"),
-    ("Achim von Arnim", "Olivier’s Berchtolgadner Landschaft", "Oliviers Berchtesgadener Landschaft", 1818, "Sonette", "sonett"),
-    ("Adelbert von Chamisso", "„Du Ring an meinem Finger –“", "Du Ring an meinem Finger", 1830, "Frauen-Liebe und Leben", "lied_gesang"),
-    ("Adelbert von Chamisso", "Die Kreuzschau", "Die Kreuzschau", 1834, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Adelbert von Chamisso", "Das Riesen-Spielzeug (Chamisso)", "Das Riesenspielzeug", 1831, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Adelbert von Chamisso", "Tragische Geschichte", "Tragische Geschichte", 1822, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Adelbert von Chamisso", "Die Löwenbraut", "Die Löwenbraut", 1827, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Adelbert von Chamisso", "Das Dampfroß", "Das Dampfroß", 1830, "Gedichte", "gedankenlyrik_moderne"),
-    ("Justinus Kerner", "Der Geiger zu Gmünd", "Der Geiger zu Gmünd", 1816, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Justinus Kerner", "An Johannes Lämmerer", "An Johannes Lämmerer", 1818, "Sonette", "sonett"),
-    ("Ludwig Uhland", "Frühlingsglaube", "Frühlingsglaube", 1813, "Gedichte", "natur_stimmungsgedicht"),
-    ("Ludwig Uhland", "Der gute Kamerad (Uhland 1815)", "Der gute Kamerad", 1809, "Gedichte", "lied_gesang"),
-    ("Ludwig Uhland", "Des Sängers Fluch", "Des Sängers Fluch", 1814, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Das Glück von Edenhall (Uhland)", "Das Glück von Edenhall", 1834, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Schwäbische Kunde (Uhland 1815)", "Schwäbische Kunde", 1814, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Der Wirthin Töchterlein (Uhland)", "Der Wirtin Töchterlein", 1809, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Die Kapelle", "Die Kapelle", 1805, "Lieder", "natur_stimmungsgedicht"),
-    ("Ludwig Uhland", "Schäfers Sonntagslied", "Schäfers Sonntagslied", 1805, "Lieder", "ode_hymne"),
-    ("Ludwig Uhland", "Das Schloß am Meere (Uhland)", "Das Schloß am Meere", 1805, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Die Rache (Uhland)", "Die Rache", 1810, "Balladen und Romanzen", "ballade_erzaehlgedicht"),
-    ("Ludwig Uhland", "Die Bekehrung zum Sonett", "Die Bekehrung zum Sonett", 1815, "Sonette", "sonett"),
-    ("Joseph von Eichendorff", "Mondnacht", "Mondnacht", 1837, "Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Lied (Eichendorff)", "Das zerbrochene Ringlein", 1813, "Gedichte", "lied_gesang"),
-    ("Joseph von Eichendorff", "Sehnsucht (Eichendorff II)", "Sehnsucht", 1834, "Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Waldgespräch", "Waldgespräch", 1815, "Ahnung und Gegenwart", "ballade_erzaehlgedicht"),
-    ("Joseph von Eichendorff", "Zwielicht", "Zwielicht", 1815, "Ahnung und Gegenwart", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Abschied (Eichendorff)", "Abschied (O Täler weit, o Höhen)", 1815, "Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Frische Fahrt", "Frische Fahrt", 1815, "Ahnung und Gegenwart", "lied_gesang"),
-    ("Joseph von Eichendorff", "Frühlingsfahrt", "Die zwei Gesellen", 1818, "Wanderlieder", "lied_gesang"),
-    ("Joseph von Eichendorff", "Die Heimat (Eichendorff)", "Die Heimat", 1819, "Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Morgengebet (Eichendorff)", "Morgengebet", 1833, "Geistliche Gedichte", "ode_hymne"),
-    ("Joseph von Eichendorff", "Winternacht (Joseph von Eichendorff)", "Winternacht", 1837, "Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "Weihnachten (Eichendorff)", "Weihnachten", 1837, "Geistliche Gedichte", "natur_stimmungsgedicht"),
-    ("Joseph von Eichendorff", "In Danzig", "In Danzig", 1842, "Zeitlieder", "natur_stimmungsgedicht"),
-    ("Friedrich Rückert", "Barbarossa (Friedrich Rückert)", "Barbarossa", 1817, "Kranz der Zeit", "ballade_erzaehlgedicht"),
-    ("Friedrich Rückert", "Ich hatte dich lieb!", "Ich hatte dich lieb, mein Töchterlein", 1834, "Kindertodtenlieder", "lied_gesang"),
-    ("Friedrich Rückert", "Des fremden Kindes heiliger Christ", "Des fremden Kindes heiliger Christ", 1816, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Gustav Schwab", "Der Reiter und der Bodensee (Gedichte)", "Der Reiter und der Bodensee", 1826, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Gustav Schwab", "Das Gewitter (Schwab)", "Das Gewitter", 1828, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Gustav Schwab", "An August Grafen von Platen", "An August Grafen von Platen", 1828, "Sonette", "sonett"),
-    ("Wilhelm Müller", "Wanderschaft", "Das Wandern", 1821, "Die schöne Müllerin", "lied_gesang"),
-    ("Wilhelm Müller", "Wohin", "Wohin?", 1821, "Die schöne Müllerin", "lied_gesang"),
-    ("Wilhelm Müller", "Ungeduld", "Ungeduld", 1821, "Die schöne Müllerin", "lied_gesang"),
-    ("Wilhelm Müller", "Des Baches Wiegenlied", "Des Baches Wiegenlied", 1821, "Die schöne Müllerin", "lied_gesang"),
-    ("Wilhelm Müller", "Der Neugierige", "Der Neugierige", 1821, "Die schöne Müllerin", "lied_gesang"),
-    ("Wilhelm Müller", "April (Müller)", "April", 1824, "Sonette", "sonett"),
-    ("August von Platen", "Das Grab im Busento", "Das Grab im Busento", 1820, "Balladen", "ballade_erzaehlgedicht"),
-    ("August von Platen", "Sonett LXIV.", "Wer wüßte je das Leben recht zu fassen", 1826, "Sonette aus Venedig", "sonett"),
-    ("August von Platen", "Die Fischer auf Capri", "Die Fischer auf Capri", 1827, "Oden und Eklogen", "ode_hymne"),
-    ("Wilhelm Hauff", "Reuters Morgengesang", "Reiters Morgenlied", 1824, "Lieder", "lied_gesang"),
-    ("Wilhelm Hauff", "Soldatenliebe", "Soldatenliebe", 1824, "Lieder", "lied_gesang"),
-
-    # =========================================================================
-    # ERA 4: BIEDERMEIER & VORMÄRZ (56 poems)
-    # =========================================================================
-    ("Franz Grillparzer", "Abschied von Gastein", "Abschied von Gastein", 1818, "Gedichte", "ode_hymne"),
-    ("Franz Grillparzer", "Entsagung", "Entsagung", 1817, "Gedichte", "gedankenlyrik_moderne"),
-    ("Annette von Droste-Hülshoff", "Der Knabe im Moor", "Der Knabe im Moor", 1842, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Annette von Droste-Hülshoff", "Am Thurme", "Am Turme", 1842, "Gedichte", "gedankenlyrik_moderne"),
-    ("Annette von Droste-Hülshoff", "Das Fräulein von Rodenschild", "Das Fräulein von Rodenschild", 1841, "Balladen", "ballade_erzaehlgedicht"),
-    ("Annette von Droste-Hülshoff", "Locke und Lied", "Locke und Lied", 1844, "Gedichte", "lied_gesang"),
-    ("Heinrich Heine", "Ich weiß nicht, was soll es bedeuten", "Die Lorelei", 1824, "Buch der Lieder", "lied_gesang"),
-    ("Heinrich Heine", "Nachtgedanken (Heine)", "Nachtgedanken", 1843, "Neue Gedichte", "gedankenlyrik_moderne"),
-    ("Heinrich Heine", "Die schlesischen Weber", "Die schlesischen Weber", 1844, "Zeitgedichte", "gedankenlyrik_moderne"),
-    ("Heinrich Heine", "Belsatzar (1827)", "Belsatzar", 1820, "Buch der Lieder", "ballade_erzaehlgedicht"),
-    ("Heinrich Heine", "Die Grenadiere", "Die Grenadiere", 1820, "Buch der Lieder", "ballade_erzaehlgedicht"),
-    ("Heinrich Heine", "Im wunderschönen Monat Mai", "Im wunderschönen Monat Mai", 1822, "Buch der Lieder", "lied_gesang"),
-    ("Heinrich Heine", "Ein Fichtenbaum steht einsam", "Ein Fichtenbaum steht einsam", 1822, "Buch der Lieder", "natur_stimmungsgedicht"),
-    ("Heinrich Heine", "Auf Flügeln des Gesanges", "Auf Flügeln des Gesanges", 1823, "Buch der Lieder", "lied_gesang"),
-    ("Heinrich Heine", "Du bist wie eine Blume", "Du bist wie eine Blume", 1824, "Buch der Lieder", "lied_gesang"),
-    ("Heinrich Heine", "Leise zieht durch mein Gemüth", "Leise zieht durch mein Gemüt", 1831, "Neue Gedichte", "lied_gesang"),
-    ("Heinrich Heine", "Der Asra", "Der Asra", 1846, "Romanzero", "ballade_erzaehlgedicht"),
-    ("Heinrich Heine", "Enfant Perdu", "Enfant perdu", 1849, "Romanzero", "gedankenlyrik_moderne"),
-    ("Heinrich Heine", "Gedächtnißfeier", "Gedächtnisfeier", 1851, "Romanzero", "ode_hymne"),
-    ("Heinrich Heine", "Ich bin’s gewohnt den Kopf recht hoch zu tragen", "Sonett an die Mutter", 1821, "Buch der Lieder", "sonett"),
-    ("August Heinrich Hoffmann von Fallersleben", "Abendlied (Fallersleben)", "Abendlied (Abend wird es wieder)", 1837, "Gedichte", "natur_stimmungsgedicht"),
-    ("August Heinrich Hoffmann von Fallersleben", "Frühlings Ankunft", "Frühlings Ankunft", 1843, "Kinderlieder", "lied_gesang"),
-    ("August Kopisch", "Die Heinzelmännchen", "Die Heinzelmännchen", 1836, "Gedichte", "ballade_erzaehlgedicht"),
-    ("August Kopisch", "Historie von Noah", "Historie von Noah", 1836, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Nikolaus Lenau", "Winternacht (Nikolaus Lenau)", "Winternacht", 1848, "Gedichte", "natur_stimmungsgedicht"),
-    ("Nikolaus Lenau", "Blick in den Strom", "Blick in den Strom", 1844, "Gedichte", "natur_stimmungsgedicht"),
-    ("Nikolaus Lenau", "Herbstentschluss", "Herbstentschluß", 1834, "Gedichte", "natur_stimmungsgedicht"),
-    ("Nikolaus Lenau", "Herbst (Lenau)", "Herbst", 1836, "Gedichte", "natur_stimmungsgedicht"),
-    ("Nikolaus Lenau", "Eitel nichts!", "Eitel nichts!", 1844, "Gedichte", "gedankenlyrik_moderne"),
-    ("Nikolaus Lenau", "An meine Rose", "An meine Rose", 1838, "Gedichte", "natur_stimmungsgedicht"),
-    ("Eduard Mörike", "Er ist’s", "Er ist’s", 1829, "Gedichte", "natur_stimmungsgedicht"),
-    ("Eduard Mörike", "Septembermorgen", "Septembermorgen", 1827, "Gedichte", "natur_stimmungsgedicht"),
-    ("Eduard Mörike", "Im Frühling", "Im Frühling", 1828, "Gedichte", "natur_stimmungsgedicht"),
-    ("Eduard Mörike", "An einem Wintermorgen, vor Sonnenaufgang", "An einem Wintermorgen, vor Sonnenaufgang", 1825, "Gedichte", "ode_hymne"),
-    ("Eduard Mörike", "Der Feuerreiter", "Der Feuerreiter", 1832, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Eduard Mörike", "Gebet (Mörike)", "Gebet", 1832, "Gedichte", "gedankenlyrik_moderne"),
-    ("Eduard Mörike", "Elfenlied", "Elfenlied", 1832, "Gedichte", "lied_gesang"),
-    ("Eduard Mörike", "Citronenfalter im April", "Zitronenfalter im April", 1838, "Gedichte", "natur_stimmungsgedicht"),
-    ("Eduard Mörike", "Die Geister am Mummelsee", "Die Geister am Mummelsee", 1828, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Ferdinand Freiligrath", "Die Todten an die Lebenden", "Die Toten an die Lebenden", 1848, "Neuere politische und sociale Gedichte", "ode_hymne"),
-    ("Ferdinand Freiligrath", "Schwarz-Roth-Gold!", "Schwarz-Rot-Gold", 1848, "Neuere politische und sociale Gedichte", "lied_gesang"),
-    ("Ferdinand Freiligrath", "Von unten auf", "Von unten auf!", 1846, "Ça ira!", "gedankenlyrik_moderne"),
-    ("Ferdinand Freiligrath", "Requiescat!", "Requiescat!", 1846, "Neuere politische und sociale Gedichte", "ode_hymne"),
-    ("Ferdinand Freiligrath", "Meiner Frau zum Geburtstage", "O lieb, so lang du lieben kannst", 1844, "Gedichte", "lied_gesang"),
-    ("Friedrich Hebbel", "Rose und Lilie", "Rose und Lilie", 1842, "Gedichte", "natur_stimmungsgedicht"),
-    ("Friedrich Hebbel", "Schau’ ich in die tiefste Ferne ...", "Schau ich in die tiefste Ferne", 1857, "Gedichte", "gedankenlyrik_moderne"),
-    ("Emanuel Geibel", "An der Inselwiese", "Der Mai ist gekommen", 1841, "Juniuslieder", "lied_gesang"),
-    ("Emanuel Geibel", "Zu spät (Emanuel Geibel)", "Zu spät", 1856, "Neue Gedichte", "lied_gesang"),
-    ("Georg Herwegh", "Bundeslied für den Allgemeinen deutschen Arbeiterverein", "Bundeslied", 1863, "Neue Gedichte", "lied_gesang"),
-    ("Georg Herwegh", "Achtzehnter März", "Achtzehnter März", 1873, "Neue Gedichte", "ode_hymne"),
-    ("Georg Herwegh", "Die Schweiz", "Die Schweiz", 1841, "Gedichte eines Lebendigen", "sonett"),
-    ("Georg Herwegh", "Am Grabe Ferdinand Lassalle’s", "Am Grabe Ferdinand Lassalles", 1864, "Neue Gedichte", "sonett"),
-    ("Georg Weerth", "Das Hungerlied", "Das Hungerlied", 1844, "Gedichte", "lied_gesang"),
-    ("Georg Weerth", "Der Kanonengießer", "Der Kanonengießer", 1845, "Lieder aus Lancashire", "ballade_erzaehlgedicht"),
-    ("Georg Weerth", "Die hundert Männer von Haswell", "Die hundert Männer von Haswell", 1845, "Lieder aus Lancashire", "ballade_erzaehlgedicht"),
-    ("Georg Weerth", "Die rheinischen Weinbauern", "Die rheinischen Weinbauern", 1847, "Gedichte", "lied_gesang"),
-
-    # =========================================================================
-    # ERA 5: REALISMUS & JAHRHUNDERTWENDE (72 poems)
-    # =========================================================================
-    ("Theodor Storm", "Die Stadt (Storm)", "Die Stadt", 1852, "Gedichte", "natur_stimmungsgedicht"),
-    ("Theodor Storm", "Abseits (Storm II)", "Abseits", 1848, "Gedichte", "natur_stimmungsgedicht"),
-    ("Theodor Storm", "Schließe mir die Augen beide", "Schließe mir die Augen beide", 1851, "Gedichte", "lied_gesang"),
-    ("Theodor Storm", "Oktoberlied", "Oktoberlied", 1848, "Gedichte", "lied_gesang"),
-    ("Theodor Storm", "Ueber die Haide", "Über die Heide", 1875, "Gedichte", "natur_stimmungsgedicht"),
-    ("Theodor Storm", "Juli (Theodor Storm)", "Juli", 1860, "Gedichte", "natur_stimmungsgedicht"),
-    ("Theodor Storm", "Knecht Ruprecht", "Knecht Ruprecht", 1862, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Theodor Storm", "Gode Nacht", "Gode Nacht", 1852, "Gedichte", "lied_gesang"),
-    ("Theodor Storm", "Abschied (Storm)", "Abschied", 1853, "Gedichte", "gedankenlyrik_moderne"),
-    ("Gottfried Keller", "Wirklichkeit (Keller)", "Wirklichkeit", 1860, "Neuere Gedichte", "sonett"),
-    ("Klaus Groth", "Ihr Fenster", "Ihr Fenster", 1854, "Hundert Blätter", "lied_gesang"),
-    ("Theodor Fontane", "Herr von Ribbeck auf Ribbeck im Havelland (Fontane)", "Herr von Ribbeck auf Ribbeck im Havelland", 1889, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "John Maynard (Fontane)", "John Maynard", 1886, "Balladen", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "Die Brück’ am Tay (Fontane, 1905)", "Die Brück’ am Tay", 1880, "Balladen", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "Archibald Douglas (Fontane)", "Archibald Douglas", 1854, "Balladen", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "Gorm Grymme (Fontane)", "Gorm Grymme", 1864, "Balladen", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "Der alte Zieten (Fontane)", "Der alte Zieten", 1847, "Männer und Helden", "ballade_erzaehlgedicht"),
-    ("Theodor Fontane", "Ausgang (Fontane)", "Ausgang", 1895, "Gedichte", "gedankenlyrik_moderne"),
-    ("Theodor Fontane", "Aber es bleibt auf dem alten Fleck", "Aber es bleibt auf dem alten Fleck", 1889, "Gedichte", "gedankenlyrik_moderne"),
-    ("Theodor Fontane", "An meinem Fünfundsiebzigsten (Fontane)", "An meinem Fünfundsiebzigsten", 1894, "Gedichte", "gedankenlyrik_moderne"),
-    ("Theodor Fontane", "Mittag (Fontane)", "Mittag", 1851, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Der römische Brunnen", "Der römische Brunnen", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Zwei Segel", "Zwei Segel", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Die Füße im Feuer", "Die Füße im Feuer", 1882, "Gedichte", "ballade_erzaehlgedicht"),
-    ("Conrad Ferdinand Meyer", "Eingelegte Ruder", "Eingelegte Ruder", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Im Spätboot", "Im Spätboot", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Schwarzschattende Kastanie", "Schwarzschattende Kastanie", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Fülle", "Fülle", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Firnelicht", "Firnelicht", 1882, "Gedichte", "natur_stimmungsgedicht"),
-    ("Conrad Ferdinand Meyer", "Säerspruch", "Säerspruch", 1882, "Gedichte", "gedankenlyrik_moderne"),
-    ("Conrad Ferdinand Meyer", "Möwenflug", "Möwenflug", 1882, "Gedichte", "gedankenlyrik_moderne"),
-    ("Conrad Ferdinand Meyer", "Requiem (Meyer)", "Requiem", 1882, "Gedichte", "ode_hymne"),
-    ("Wilhelm Busch", "Es sitzt ein Vogel auf dem Leim", "Es sitzt ein Vogel auf dem Leim", 1874, "Kritik des Herzens", "gedankenlyrik_moderne"),
-    ("Wilhelm Busch", "Summa summarum", "Summa summarum", 1874, "Kritik des Herzens", "gedankenlyrik_moderne"),
-    ("Wilhelm Busch", "Dilemma", "Dilemma", 1874, "Kritik des Herzens", "gedankenlyrik_moderne"),
-    ("Detlev von Liliencron", "Pidder Lüng", "Pidder Lüng", 1893, "Neue Gedichte", "ballade_erzaehlgedicht"),
-    ("Detlev von Liliencron", "Trutz, Blanke Hans", "Trutz, Blanke Hans", 1883, "Adjutantenritte", "ballade_erzaehlgedicht"),
-    ("Detlev von Liliencron", "April (Liliencron)", "April", 1901, "Gedichte", "natur_stimmungsgedicht"),
-    ("Friedrich Nietzsche", "Sils-Maria", "Sils-Maria", 1887, "Lieder des Prinzen Vogelfrei", "gedankenlyrik_moderne"),
-    ("Friedrich Nietzsche", "Nach neuen Meeren", "Nach neuen Meeren", 1887, "Lieder des Prinzen Vogelfrei", "gedankenlyrik_moderne"),
-    ("Friedrich Nietzsche", "Die Sonne sinkt", "Die Sonne sinkt", 1888, "Dionysos-Dithyramben", "ode_hymne"),
-    ("Friedrich Nietzsche", "An den Mistral", "An den Mistral", 1887, "Lieder des Prinzen Vogelfrei", "ode_hymne"),
-    ("Friedrich Nietzsche", "Mein Glück!", "Mein Glück!", 1887, "Lieder des Prinzen Vogelfrei", "natur_stimmungsgedicht"),
-    ("Richard Dehmel", "Verklärte Nacht", "Verklärte Nacht", 1896, "Weib und Welt", "natur_stimmungsgedicht"),
-    ("Richard Dehmel", "Mädchenfrühling", "Mädchenfrühling", 1893, "Aber die Liebe", "natur_stimmungsgedicht"),
-    ("Richard Dehmel", "Wiegenlied für meinen Jungen", "Wiegenlied für meinen Jungen", 1893, "Aber die Liebe", "lied_gesang"),
-    ("Stefan George", "Entrückung", "Entrückung", 1907, "Der siebente Ring", "ode_hymne"),
-    ("Stefan George", "Das Wort", "Das Wort", 1919, "Das neue Reich", "gedankenlyrik_moderne"),
-    ("Stefan George", "Fenster wo ich einst mit dir", "Fenster wo ich einst mit dir", 1907, "Der siebente Ring", "natur_stimmungsgedicht"),
-    ("Stefan George", "Litanei", "Litanei", 1907, "Der siebente Ring", "ode_hymne"),
-    ("Stefan George", "Nietzsche (Stefan George)", "Nietzsche", 1907, "Der siebente Ring", "ode_hymne"),
-    ("Stefan George", "Die tote Stadt", "Die tote Stadt", 1907, "Der siebente Ring", "natur_stimmungsgedicht"),
-    ("Christian Morgenstern", "Der Lattenzaun", "Der Lattenzaun", 1905, "Galgenlieder", "gedankenlyrik_moderne"),
-    ("Christian Morgenstern", "Das aesthetische Wiesel", "Das ästhetische Wiesel", 1905, "Galgenlieder", "gedankenlyrik_moderne"),
-    ("Christian Morgenstern", "Die unmögliche Tatsache", "Die unmögliche Tatsache", 1910, "Palmström", "ballade_erzaehlgedicht"),
-    ("Christian Morgenstern", "Der Werwolf", "Der Werwolf", 1905, "Galgenlieder", "ballade_erzaehlgedicht"),
-    ("Christian Morgenstern", "Das Nasobēm", "Das Nasobēm", 1905, "Galgenlieder", "gedankenlyrik_moderne"),
-    ("Christian Morgenstern", "Der Seufzer", "Der Seufzer", 1905, "Galgenlieder", "ballade_erzaehlgedicht"),
-    ("Christian Morgenstern", "Das Knie", "Das Knie", 1905, "Galgenlieder", "gedankenlyrik_moderne"),
-    ("Christian Morgenstern", "Möwenlied", "Möwenlied", 1905, "Galgenlieder", "lied_gesang"),
-    ("Christian Morgenstern", "Die drei Spatzen", "Die drei Spatzen", 1910, "Gedichte", "natur_stimmungsgedicht"),
-    ("Hugo von Hofmannsthal", "Ballade des äußeren Lebens", "Ballade des äußeren Lebens", 1896, "Gedichte", "gedankenlyrik_moderne"),
-    ("Hugo von Hofmannsthal", "Terzinen über Vergänglichkeit (I–IV)", "Terzinen über Vergänglichkeit", 1894, "Gedichte", "gedankenlyrik_moderne"),
-    ("Hugo von Hofmannsthal", "Manche freilich", "Manche freilich …", 1896, "Gedichte", "gedankenlyrik_moderne"),
-    ("Hugo von Hofmannsthal", "Die beiden", "Die Beiden", 1896, "Gedichte", "sonett"),
-    ("Hugo von Hofmannsthal", "Vorfrühling (Hofmannsthal)", "Vorfrühling", 1892, "Gedichte", "natur_stimmungsgedicht"),
-    ("Hugo von Hofmannsthal", "Weltgeheimnis", "Weltgeheimnis", 1896, "Gedichte", "gedankenlyrik_moderne"),
-    ("Hugo von Hofmannsthal", "Reiselied", "Reiselied", 1898, "Gedichte", "lied_gesang"),
-    ("Hugo von Hofmannsthal", "Erlebnis", "Erlebnis", 1892, "Gedichte", "natur_stimmungsgedicht"),
-    ("Hugo von Hofmannsthal", "Ein Traum von großer Magie", "Ein Traum von großer Magie", 1896, "Gedichte", "ode_hymne"),
-
-    # =========================================================================
-    # ERA 6: MODERNE & EXPRESSIONISMUS <= 1930 (71 poems -> exact 365 total!)
-    # =========================================================================
-    ("Rainer Maria Rilke", "Der Panther", "Der Panther", 1907, "Neue Gedichte", "gedankenlyrik_moderne"),
-    ("Rainer Maria Rilke", "Herbsttag", "Herbsttag", 1902, "Das Buch der Bilder", "natur_stimmungsgedicht"),
-    ("Rainer Maria Rilke", "Archaïscher Torso Apollos", "Archaischer Torso Apollos", 1908, "Der neuen Gedichte anderer Teil", "sonett"),
-    ("Rainer Maria Rilke", "Das Karussell", "Das Karussell", 1907, "Neue Gedichte", "gedankenlyrik_moderne"),
-    ("Rainer Maria Rilke", "Römische Fontäne", "Römische Fontäne", 1907, "Neue Gedichte", "sonett"),
-    ("Rainer Maria Rilke", "Blaue Hortensie", "Blaue Hortensie", 1907, "Neue Gedichte", "sonett"),
-    ("Rainer Maria Rilke", "Die Flamingos", "Die Flamingos", 1908, "Der neuen Gedichte anderer Teil", "sonett"),
-    ("Rainer Maria Rilke", "Spanische Tänzerin (Neue Gedichte)", "Spanische Tänzerin", 1907, "Neue Gedichte", "gedankenlyrik_moderne"),
-    ("Rainer Maria Rilke", "Liebes-Lied", "Liebes-Lied", 1907, "Neue Gedichte", "lied_gesang"),
-    ("Rainer Maria Rilke", "Herbst (Rilke)", "Herbst", 1906, "Das Buch der Bilder", "natur_stimmungsgedicht"),
-    ("Rainer Maria Rilke", "Ernste Stunde", "Ernste Stunde", 1906, "Das Buch der Bilder", "gedankenlyrik_moderne"),
-    ("Rainer Maria Rilke", "Der Schwan (Rilke)", "Der Schwan", 1907, "Neue Gedichte", "gedankenlyrik_moderne"),
-    ("Rainer Maria Rilke", "Eingang (Rainer Maria Rilke)", "Eingang", 1902, "Das Buch der Bilder", "natur_stimmungsgedicht"),
-    ("Georg Trakl", "Grodek", "Grodek", 1914, "Sebastian im Traum", "ode_hymne"),
-    ("Georg Trakl", "Verklärter Herbst", "Verklärter Herbst", 1913, "Gedichte", "natur_stimmungsgedicht"),
-    ("Georg Trakl", "De profundis", "De profundis", 1913, "Gedichte", "ode_hymne"),
-    ("Georg Trakl", "Verfall", "Verfall", 1913, "Gedichte", "sonett"),
-    ("Georg Trakl", "An den Knaben Elis", "An den Knaben Elis", 1913, "Gedichte", "ode_hymne"),
-    ("Georg Trakl", "Musik im Mirabell", "Musik im Mirabell", 1913, "Gedichte", "natur_stimmungsgedicht"),
-    ("Georg Trakl", "Im Winter", "Im Winter", 1913, "Gedichte", "natur_stimmungsgedicht"),
-    ("Georg Trakl", "In ein altes Stammbuch", "In ein altes Stammbuch", 1913, "Gedichte", "natur_stimmungsgedicht"),
-    ("Georg Trakl", "Romanze zur Nacht", "Romanze zur Nacht", 1913, "Gedichte", "lied_gesang"),
-    ("Georg Trakl", "Menschheit", "Menschheit", 1913, "Gedichte", "ode_hymne"),
-    ("Georg Heym", "Der Gott der Stadt", "Der Gott der Stadt", 1910, "Der ewige Tag", "gedankenlyrik_moderne"),
-    ("Georg Heym", "Ophelia", "Ophelia", 1911, "Der ewige Tag", "natur_stimmungsgedicht"),
-    ("Georg Heym", "Die Stadt (Heym)", "Die Stadt", 1911, "Umbra vitae", "sonett"),
-    ("Georg Heym", "Berlin I", "Berlin I", 1911, "Der ewige Tag", "sonett"),
-    ("Georg Heym", "Die Dämonen der Städte", "Die Dämonen der Städte", 1911, "Der ewige Tag", "gedankenlyrik_moderne"),
-    ("Georg Heym", "Der Abend (Heym)", "Der Abend", 1911, "Der ewige Tag", "natur_stimmungsgedicht"),
-    ("Georg Heym", "Der Winter (Heym)", "Der Winter", 1911, "Der ewige Tag", "natur_stimmungsgedicht"),
-    ("Georg Heym", "Der Schläfer im Walde", "Der Schläfer im Walde", 1911, "Der ewige Tag", "sonett"),
-    ("Else Lasker-Schüler", "Weltende", "Weltende", 1905, "Der siebente Tag", "natur_stimmungsgedicht"),
-    ("Else Lasker-Schüler", "Mein Volk", "Mein Volk", 1905, "Der siebente Tag", "ode_hymne"),
-    ("Else Lasker-Schüler", "Heimweh (Lasker-Schüler)", "Heimweh", 1911, "Meine Wunder", "lied_gesang"),
-    ("Else Lasker-Schüler", "Ein Liebeslied (Lasker-Schüler)", "Ein Liebeslied", 1911, "Meine Wunder", "lied_gesang"),
-    ("Else Lasker-Schüler", "Gebet (Lasker-Schüler)", "Gebet (Ich suche allerlanden eine Stadt)", 1917, "Gesammelte Gedichte", "ode_hymne"),
-    ("Else Lasker-Schüler", "Versöhnung (Lasker-Schüler)", "Versöhnung", 1911, "Meine Wunder", "ode_hymne"),
-    ("Else Lasker-Schüler", "Weltflucht", "Weltflucht", 1902, "Styx", "gedankenlyrik_moderne"),
-    ("Alfred Lichtenstein", "Die Dämmerung", "Die Dämmerung", 1911, "Die Dämmerung", "gedankenlyrik_moderne"),
-    ("Alfred Lichtenstein", "Punkt", "Punkt", 1914, "Gedichte und Geschichten", "gedankenlyrik_moderne"),
-    ("Alfred Lichtenstein", "Die Stadt (Alfred Lichtenstein)", "Die Stadt", 1913, "Die Dämmerung", "gedankenlyrik_moderne"),
-    ("Alfred Lichtenstein", "Regennacht", "Regennacht", 1914, "Gedichte und Geschichten", "natur_stimmungsgedicht"),
-    ("August Stramm", "Patrouille", "Patrouille", 1915, "Tropfblut", "gedankenlyrik_moderne"),
-    ("August Stramm", "Sturmangriff", "Sturmangriff", 1915, "Tropfblut", "gedankenlyrik_moderne"),
-    ("August Stramm", "Schlachtfeld", "Schlachtfeld", 1915, "Tropfblut", "gedankenlyrik_moderne"),
-    ("August Stramm", "Sehnen", "Sehnen", 1914, "Du / Liebesgedichte", "lied_gesang"),
-    ("Paul Boldt", "Junge Pferde", "Junge Pferde", 1914, "Junge Pferde! Junge Pferde!", "natur_stimmungsgedicht"),
-    ("Paul Boldt", "Friedrichstraßenkroki 3 Uhr 20 Nachts", "Friedrichstraßenkroki 3 Uhr 20 Nachts", 1914, "Junge Pferde! Junge Pferde!", "sonett"),
-    ("Paul Boldt", "Der Schnellzug", "Der Schnellzug", 1914, "Junge Pferde! Junge Pferde!", "sonett"),
-    ("Franz Werfel", "Als mich dein Wandeln an den Tod verzückte", "Als mich dein Wandeln an den Tod verzückte", 1913, "Wir sind", "sonett"),
-    ("Franz Werfel", "Vater und Sohn (Werfel)", "Vater und Sohn", 1913, "Wir sind", "ode_hymne"),
-    ("Franz Werfel", "Ich bin ja noch ein Kind", "Ich bin ja noch ein Kind", 1913, "Wir sind", "ode_hymne"),
-    ("Franz Werfel", "Eine alte Frau geht", "Eine alte Frau geht", 1913, "Wir sind", "gedankenlyrik_moderne"),
-    ("Karl Kraus", "Bekenntnis (Kraus)", "Bekenntnis", 1920, "Worte in Versen", "gedankenlyrik_moderne"),
-    ("Karl Kraus", "Der Reim (Kraus)", "Der Reim", 1920, "Worte in Versen", "gedankenlyrik_moderne"),
-    ("Karl Kraus", "Flieder (Kraus)", "Flieder", 1920, "Worte in Versen", "natur_stimmungsgedicht"),
-    ("Klabund", "Der Deserteur (Klabund)", "Der Deserteur", 1916, "Irene / Soldatenlieder", "ballade_erzaehlgedicht"),
-    ("Klabund", "Davoser Elegie", "Davoser Elegie", 1927, "Die Harfenjule", "ode_hymne"),
-    ("Klabund", "Die Caro-Dame", "Die Caro-Dame", 1927, "Sonette des Spielers", "sonett"),
-    ("Erich Mühsam", "Der Revoluzzer", "Der Revoluzzer", 1907, "Der Krater", "ballade_erzaehlgedicht"),
-    ("Erich Mühsam", "Mensch sein", "Mensch sein", 1920, "Brennende Erde", "sonett"),
-    ("Joachim Ringelnatz", "Ich habe dich so lieb", "Ich habe dich so lieb", 1928, "Allerdings", "lied_gesang"),
-    ("Joachim Ringelnatz", "Bumerang", "Bumerang", 1923, "Turngedichte", "gedankenlyrik_moderne"),
-    ("Joachim Ringelnatz", "An den Mann im Spiegel", "An den Mann im Spiegel", 1928, "Allerdings", "gedankenlyrik_moderne"),
-    ("Joachim Ringelnatz", "Der Briefmark", "Der Briefmark", 1912, "Die Schnupftabaksdose", "ballade_erzaehlgedicht"),
-    ("Joachim Ringelnatz", "Es schneit", "Es schneit", 1928, "Allerdings", "natur_stimmungsgedicht"),
-    ("Kurt Tucholsky", "Der Graben", "Der Graben", 1926, "Mit 5 PS", "gedankenlyrik_moderne"),
-    ("Kurt Tucholsky", "Park Monceau", "Park Monceau", 1924, "Mit 5 PS", "natur_stimmungsgedicht"),
-    ("Kurt Tucholsky", "Fragen an eine Arbeiterfrau", "Fragen an eine Arbeiterfrau", 1929, "Das Lächeln der Mona Lisa", "gedankenlyrik_moderne"),
-    ("Kurt Tucholsky", "Ideal und Wirklichkeit", "Ideal und Wirklichkeit", 1929, "Das Lächeln der Mona Lisa", "gedankenlyrik_moderne"),
-    ("Kurt Tucholsky", "Abendlied (Tucholsky)", "Abendlied", 1930, "Die Weltbühne", "lied_gesang"),
+# Consistent post-1901 classical German anthology orthography replacements (preserves meter & rhyme 100%)
+_ORTHO_EXACT_WORDS: list[tuple[str, str]] = [
+    (r"\bUeber", "Über"),
+    (r"\bueber", "über"),
+    (r"\bAether(s)?\b", r"Äther\1"),
+    (r"\bAermeres\b", "Ärmeres"),
+    (r"\bAeste(n)?\b", r"Äste\1"),
+    (r"\bAeuglein\b", "Äuglein"),
+    (r"\bAehren\b", "Ähren"),
+    (r"\bAepfel\b", "Äpfel"),
+    (r"\bAestetrümmer\b", "Ästetrümmer"),
+    (r"\bAerzten\b", "Ärzten"),
+    (r"\bAechzt", "Ächzt"),
+    (r"\bOelbaums\b", "Ölbaums"),
+    (r"\bSey\b", "Sei"),
+    (r"\bsey\b", "sei"),
+    (r"\bSeyd(’s)?\b", r"Seid\1"),
+    (r"\bseyd\b", "seid"),
+    (r"\bSeyn\b", "Sein"),
+    (r"\bseyn\b", "sein"),
+    (r"\bfrey(\w*)\b", r"frei\1"),
+    (r"\bFrey(\w*)\b", r"Frei\1"),
+    (r"\bbey\b", "bei"),
+    (r"\bBey\b", "Bei"),
+    (r"\bbeyzustehen\b", "beizustehen"),
+    (r"\bherbey(gezogen)?\b", r"herbei\1"),
+    (r"\bbeym\b", "beim"),
+    (r"\bBeym\b", "Beim"),
+    (r"\bbeyd(e|en|er|es)\b", r"beid\1"),
+    (r"\bBeyd(e|en|er|es)\b", r"Beid\1"),
+    (r"\bdrey\b", "drei"),
+    (r"\bDrey\b", "Drei"),
+    (r"\bzwey(ten|tenmale)?\b", r"zwei\1"),
+    (r"\bZwey(ten)?\b", r"Zwei\1"),
+    (r"\bentzwey\b", "entzwei"),
+    (r"\bSklaverey\b", "Sklaverei"),
+    (r"\bEy\b", "Ei"),
+    (r"\bfeyern\b", "feiern"),
+    (r"\bMeynung\b", "Meinung"),
+    (r"\bMeynst\b", "Meinst"),
+    (r"\bmeynte\b", "meinte"),
+    (r"\bgiebt\b", "gibt"),
+    (r"\bGiebt\b", "Gibt"),
+    (r"\bgieb\b", "gib"),
+    (r"\bGieb\b", "Gib"),
+    (r"\bvergieb\b", "vergib"),
+    (r"\bfieng\b", "fing"),
+    (r"\bgieng\b", "ging"),
+    (r"\bhieng\b", "hing"),
+    (r"\bThal(e|es|s)?\b", r"Tal\1"),
+    (r"\bthal(e|es|s)?\b", r"tal\1"),
+    (r"\bNebelthal\b", "Nebeltal"),
+    (r"\bMummelseethal\b", "Mummelseetal"),
+    (r"\bThäler(n)?\b", r"Täler\1"),
+    (r"\bThür(e|en)?\b", r"Tür\1"),
+    (r"\bTapetenthür\b", "Tapetentür"),
+    (r"\bFallthür\b", "Falltür"),
+    (r"\bThor(e|en|es|s)?\b", r"Tor\1"),
+    (r"\bHimmelsthor\b", "Himmelstor"),
+    (r"\bThräne(n|nfluth|nflut)?\b", r"Träne\1"),
+    (r"\bThränlein\b", "Tränlein"),
+    (r"\bTränenfluth\b", "Tränenflut"),
+    (r"\bThränengeträufel\b", "Tränengeträufel"),
+    (r"\bthränend\b", "tränend"),
+    (r"\bthränenleer\b", "tränenleer"),
+    (r"\bThau(e|es|s|’s)?\b", r"Tau\1"),
+    (r"\bThier(e|en|es|s)?\b", r"Tier\1"),
+    (r"\bTigerthier\b", "Tigertier"),
+    (r"\bMuschelthier\b", "Muscheltier"),
+    (r"\bMaulthier\b", "Maultier"),
+    (r"\bThurm(e|es|s|gemach)?\b", r"Turm\1"),
+    (r"\bThürme(n|r)?\b", r"Türme\1"),
+    (r"\bSüderthurm\b", "Süderturm"),
+    (r"\bTheil(e|en|s|ung)?\b", r"Teil\1"),
+    (r"\btheil(t|te|en)\b", r"teil\1"),
+    (r"\bgetheilet\b", "geteilet"),
+    (r"\bVortheil\b", "Vorteil"),
+    (r"\bMeistentheils\b", "Meistenteils"),
+    (r"\btheuer\b", "teuer"),
+    (r"\btheur(e|en|er|es)\b", r"teur\1"),
+    (r"\bTheur(e|en|er|es)\b", r"Teur\1"),
+    (r"\bThun\b", "Tun"),
+    (r"\bthun\b", "tun"),
+    (r"\bThut\b", "Tut"),
+    (r"\bthut\b", "tut"),
+    (r"\bThust\b", "Tust"),
+    (r"\bthust\b", "tust"),
+    (r"\bThu’", "Tu’"),
+    (r"\bthu’", "tu’"),
+    (r"\bThat(en)?\b", r"Tat\1"),
+    (r"\bProletarierthaten\b", "Proletariertaten"),
+    (r"\bthat(en|en’s|st)?\b", r"tat\1"),
+    (r"\bthäten\b", "täten"),
+    (r"\bgethan\b", "getan"),
+    (r"\bWehgethan\b", "Wehgetan"),
+    (r"\baufgethan\b", "aufgetan"),
+    (r"\bAufthut\b", "Auftut"),
+    (r"\bNoth\b", "Not"),
+    (r"\bTodesnoth\b", "Todesnot"),
+    (r"\bNöthen\b", "Nöten"),
+    (r"\bHungersnöthen\b", "Hungersnöten"),
+    (r"\bnothwend’ge\b", "notwend’ge"),
+    (r"\bRoth(?!(?:aar|als|and|at|emd|irsch|olz|orn|uhn|ut))(\w*)\b", r"Rot\1"),
+    (r"\broth(?!(?:aar|als|and|at|emd|irsch|olz|orn|uhn|ut))(\w*)\b", r"rot\1"),
+    (r"\brosenroth(e|en|er|es)?\b", r"rosenrot\1"),
+    (r"\bAbendroth\b", "Abendrot"),
+    (r"\bMorgenroth\b", "Morgenrot"),
+    (r"\btodt(e|en|er|es)?\b", r"tot\1"),
+    (r"\bTodt(e|en|er|es|enbahr|engeleit)\b", r"Tot\1"),
+    (r"\btodtenblaß\b", "totenblaß"),
+    (r"\btödtlich(e|en|er|es)?\b", r"tödlich\1"),
+    (r"\bwerth\b", "wert"),
+    (r"\bWerth(s)?\b", r"Wert\1"),
+    (r"\bAhnenwerthes\b", "Ahnenwertes"),
+    (r"\bMuth(e|es|s|’ger|iger)?\b", r"Mut\1"),
+    (r"\bmuth(’ger|iger|willig)\b", r"mut\1"),
+    (r"\bdemuthvoll(e|en|er|es)?\b", r"demutvoll\1"),
+    (r"\bSchwermuth\b", "Schwermut"),
+    (r"\bWehmuth\b", "Wehmut"),
+    (r"\bUebermuth\b", "Übermut"),
+    (r"\bÜbermuth\b", "Übermut"),
+    (r"\bGemüth(e|es|s)?\b", r"Gemüt\1"),
+    (r"\bWuth\b", "Wut"),
+    (r"\bwüthend(er)?\b", r"wütend\1"),
+    (r"\bWüthend\b", "Wütend"),
+    (r"\bGluth\b", "Glut"),
+    (r"\bFeuersgluth\b", "Feuersglut"),
+    (r"\bFluth(en)?\b", r"Flut\1"),
+    (r"\bSündfluth\b", "Sintflut"),
+    (r"\bMeersfluth\b", "Meersflut"),
+    (r"\bfluthen\b", "fluten"),
+    (r"\bBlüth(?=’|\b)", "Blüt"),
+    (r"\bBlüthe(n|nzweigen|nhain|nträume|nregen)?\b", r"Blüte\1"),
+    (r"\bRath(e|s)?\b", r"Rat\1"),
+    (r"\brathen\b", "raten"),
+    (r"\bverrathen\b", "verraten"),
+    (r"\bGeräth\b", "Gerät"),
+    (r"\bverräth\b", "verrät"),
+    (r"\bräthselhaft(e|en|er|es)?\b", r"rätselhaft\1"),
+    (r"\bRuthe\b", "Rute"),
+    (r"\bAthem(zug)?\b", r"Atem\1"),
+    (r"\bathm(e|en|et|ete|end)\b", r"atm\1"),
+    (r"\bathmet’", "atmet’"),
+    (r"\bAthmen\b", "Atmen"),
+    (r"\bEntathmet\b", "Entatmet"),
+    (r"\bBrodt?\b", "Brot"),
+    (r"\bHaide(duft|rauche)?\b", r"Heide\1"),
+    (r"\bEdelhaide\b", "Edelheide"),
+    (r"\bWirthin\b", "Wirtin"),
+    (r"\bMährchen\b", "Märchen"),
+    (r"\bMähr\b", "Mär"),
+    (r"\bscheert\b", "schert"),
+    (r"\bDaseyn(s)?\b", r"Dasein\1"),
+    (r"\bBegränzt\b", "Begrenzt"),
+    (r"\bgebohren\b", "geboren"),
+    (r"\bGeschrey\b", "Geschrei"),
+    (r"\binnhaltschwer\b", "inhaltschwer"),
+    (r"\baussen\b", "außen"),
+    (r"\bMisbrauch\b", "Mißbrauch"),
+    (r"\bSclaven\b", "Sklaven"),
+    (r"\bTrefliches\b", "Treffliches"),
+    (r"\bAbentheuer\b", "Abenteuer"),
+    (r"\bpralend\b", "prahlend"),
+    (r"\böfnet\b", "öffnet"),
+    (r"\bgeöfnete\b", "geöffnete"),
+    (r"\bpakt\b", "packt"),
+    (r"\bSchaar\b", "Schar"),
+    (r"\bVogelschaar\b", "Vogelschar"),
+    (r"\bKnechtenschaar\b", "Knechtenschar"),
+    (r"\bStaar(e|en)?\b", r"Star\1"),
+    (r"\bDroßel\b", "Drossel"),
+    (r"\bfloßen\b", "flossen"),
+    (r"\bWaare\b", "Ware"),
+    (r"\bSchooß(e)?\b", r"Schoß\1"),
+    (r"\bSchoos\b", "Schoß"),
+    (r"\bLoos\b", "Los"),
+    (r"\bunterdeß\b", "unterdes"),
+    (r"\bdeß\b", "des"),
+    (r"\bWooge\b", "Woge"),
+    (r"\bSaame\b", "Same"),
+    (r"\bseeligen\b", "seligen"),
+    (r"\bWachsthum\b", "Wachstum"),
+    (r"\bEigenthum(e|s)?\b", r"Eigentum\1"),
+    (r"\bThöricht\b", "Töricht"),
+    (r"\bthöriger\b", "töriger"),
+    (r"\bHeimath\b", "Heimat"),
+    (r"\bheimathlich(e|en|er|es)?\b", r"heimatlich\1"),
+    (r"\breitzt\b", "reizt"),
+    (r"\bSeemöve\b", "Seemöwe"),
+    (r"\bMövenschrei\b", "Möwenschrei"),
+    (r"\bHonigerndten\b", "Honigernten"),
+    (r"\bgeerndtet\b", "geerntet"),
+    (r"\bKäthner\b", "Kätner"),
+    (r"\bCourier\b", "Kurier"),
+    (r"\bäch(t)\b", r"ech\1"),
+    (r"\bGothen(heere)?\b", r"Goten\1"),
+    (r"\bCitronen\b", "Zitronen"),
+    (r"\bMyrthe(n)?\b", r"Myrte\1"),
+    (r"\bQuaal\b", "Qual"),
+    (r"\bSyrenen\b", "Sirenen"),
+    (r"\bsammt\b", "samt"),
+    (r"\bBischen\b", "Bißchen"),
+    (r"\bbischen\b", "bißchen"),
+    (r"\bläugnen\b", "leugnen"),
+    (r"\bvacant\b", "vakant"),
+    (r"\beinmahl\b", "einmal"),
+    (r"\bStrohm\b", "Strom"),
+    (r"\bsizt\b", "sitzt"),
+    (r"\bizt\b", "itzt"),
+    (r"\bWolzufrieden\b", "Wohlzufrieden"),
+    (r"\bwol\b", "wohl"),
+    (r"\b([A-ZÄÖÜa-zäöü]{3,})niß\b", r"\1nis"),
 ]
 
 
-def main():
-    print(f"Total curated CANDIDATES: {len(CANDIDATES)}")
-    ok = []
-    failed = []
-    seen_ta = set()
-    seen_txt = set()
-    seen_open = set()
-    author_counts = Counter()
+def normalize_typography_and_spelling(text: str, author: str, page: str) -> str:
+    # 1. Strip BOM / zero-width / soft-hyphen characters
+    for ch in ("\ufeff", "\u00ad", "\u200b", "\u200c", "\u200d", "\u200e", "\u200f"):
+        text = text.replace(ch, "")
 
-    for author, page, title, year, coll, style in CANDIDATES:
-        if author_counts[author] >= 14:
-            failed.append((author, page, "cap_14"))
-            continue
-        birth, death, era = POETS[author]
-        ta = (norm_key(author), norm_key(title))
-        if ta in seen_ta:
-            failed.append((author, page, "dup_ta"))
-            continue
-        txt = extract_de_poem(page, title, author)
-        if not txt:
-            failed.append((author, page, "missing_or_no_poem"))
-            continue
-        vlines = [ln for ln in txt.split("\n") if ln.strip()]
-        if len(vlines) < 6 or len(vlines) > 120:
-            failed.append((author, page, f"lines={len(vlines)}"))
-            continue
-        bad_hit = None
-        for pat in BAD_PATTERNS:
-            if re.search(pat, txt, flags=re.IGNORECASE) or re.search(pat, title, flags=re.IGNORECASE):
-                bad_hit = pat
-                break
-        if bad_hit:
-            failed.append((author, page, f"bad_pat={bad_hit}"))
-            continue
-        tk = norm_key(txt)
-        ok_open = tk[:55]
-        if tk in seen_txt or (len(ok_open) >= 30 and ok_open in seen_open):
-            failed.append((author, page, "dup_text"))
-            continue
+    # 2. Ellipses: replace 2+ dots ("..", "...", "....") with single typographic ellipsis "…"
+    text = re.sub(r"\.{2,}", "…", text)
+
+    # 3. Apostrophes: straight ASCII "'" -> typographic "’"
+    text = text.replace("'", "’")
+
+    # 4. Guillemets -> German typographic quotes „…“
+    text = text.replace("»", "„").replace("«", "“").replace("›", "„").replace("‹", "“")
+
+    # 5. Dashes: unify en-dash, minus sign, double hyphen, and spaced ASCII hyphen to em-dash "—"
+    text = text.replace("\u2212", "—")  # minus sign −
+    text = text.replace("\u2015", "—")  # horizontal bar ―
+    text = text.replace("--", "—")
+    text = text.replace("–", "—")
+    text = re.sub(r"(?<=\s)-(?=\s|[!?.,;:])", "—", text)
+    text = re.sub(r"(?m)^-\s+", "— ", text)
+    text = re.sub(r"\s+-$", " —", text, flags=re.MULTILINE)
+
+    # 6. Collapse multiple internal spaces (e.g. spaced-out Sperrsatz residue) and remove spaces before ! ? ; :
+    out_lines = []
+    for ln in text.split("\n"):
+        s = ln.strip()
+        s = re.sub(r" {2,}", " ", s)
+        s = re.sub(r"\s+([!?;:])", r"\1", s)
+        out_lines.append(s)
+    text = "\n".join(out_lines)
+
+    # 7. Harmonise pre-1901 German spelling on pre-1905 non-Swiss/non-George poems
+    if author != "Stefan George":
+        for pat, rep in _ORTHO_EXACT_WORDS:
+            text = re.sub(pat, rep, text)
+
+    return text.strip()
+
+
+def apply_philological_repairs(text: str, author: str, page: str, clean_title: str) -> str:
+    """Exact poem-level textual, stanzaic, and punctuation repairs from review_de.md."""
+
+    # --- Gellert ---
+    if page == "Die Himmel rühmen des Ewigen Ehre":
+        text = re.sub(r"^Die Ehre Gottes\s*\naus der Natur\.\s*\n*", "", text).strip()
+
+    # --- Claudius ---
+    elif page == "Abendlied (Matthias Claudius)":
+        text = text.replace("Laß uns im Himmel kommen,", "Laß uns in Himmel kommen,")
+
+    # --- Hölty ---
+    elif page == "Aufmunterung zur Freude":
+        text = text.replace("Der Kuss auf", "Der Kuß auf")
+
+    # --- Pfeffel ---
+    elif page == "Diogen und der Bettler":
+        text = text.replace("Was ärgers noch", "Was Ärgers noch")
+
+    # --- Sophie Mereau ---
+    elif page == "Licht und Schatten":
+        text = (
+            text.replace("stralenden", "strahlenden")
+            .replace("Contrast", "Kontrast")
+            .replace("Schattirungen", "Schattierungen")
+            .replace("umgebe die Nacht\n", "umgebe die Nacht.\n")
+        )
+        # Rejoin fake page-break split between S. 292 and S. 293 into continuous 18-line elegiac poem
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 18, f"Expected 18 lines in Licht und Schatten, got {len(lines)}"
+        text = "\n".join(lines)
+
+    # --- Goethe ---
+    elif page == "Der König von Thule":
+        if text.startswith("„") and text.endswith("“"):
+            text = text[1:-1].strip()
+
+    # --- Schiller ---
+    elif page == "Des Mädchens Klage (Schiller)":
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 28, f"Expected 28 lines in Des Mädchens Klage, got {len(lines)}"
+        if not lines[-1].endswith("“"):
+            lines[-1] = lines[-1] + "“"
+        lines = [ln.replace("wills", "will’s").replace("Du Heilige rufe", "Du Heilige, rufe") for ln in lines]
+        text = "\n\n".join("\n".join(lines[i : i + 7]) for i in range(0, 28, 7))
+
+    elif page == "Der Handschuh":
+        text = text.replace("Und schüttelt die Mähnen,\n\nUnd streckt die Glieder,", "Und schüttelt die Mähnen,\nUnd streckt die Glieder,")
+        text = text.replace(
+            "„Herr Ritter ist eure Lieb so heiß\n\nWie ihr mirs schwört zu jeder Stund,\nEi so hebt mir den Handschuh auf“.",
+            "„Herr Ritter, ist eure Lieb’ so heiß,\nWie ihr mir’s schwört zu jeder Stund’,\nEi, so hebt mir den Handschuh auf!“",
+        )
+        text = text.replace("wirds", "wird’s").replace("Sehens", "Sehn’s")
+        text = text.replace(
+            "Und der Ritter sich tief verbeugend, spricht:\nDen Dank, Dame, begehr ich nicht,",
+            "Und er wirft ihr den Handschuh ins Gesicht:\n„Den Dank, Dame, begehr’ ich nicht!“",
+        )
+
+    elif page == "Die Worte des Glaubens":
+        text = text.replace(
+            "Er kann nach der göttlichen streben,\n\nUnd was kein Verstand der Verständigen sieht,",
+            "Er kann nach der göttlichen streben,\nUnd was kein Verstand der Verständigen sieht,",
+        )
+        text = text.replace("kreißt", "kreist")
+
+    elif page in ("Breite und Tiefe", "Licht und Wärme"):
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 18, f"Expected 18 lines in {page}, got {len(lines)}"
+        text = "\n\n".join("\n".join(lines[i : i + 6]) for i in range(0, 18, 6))
+
+    # --- Hölderlin ---
+    elif page == "An den Aether":
+        # Continuous 52-line hexameter hymn; remove mid-sentence DjVu page breaks
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        text = "\n".join(lines)
+
+    elif page in ("Abbitte", "An die Parzen (Hölderlin)", "Sokrates und Alcibiades"):
+        text = (
+            text.replace("süsses", "süßes")
+            .replace("süssen", "süßen")
+            .replace("Grössers", "Größers")
+        )
+
+    # --- Tieck ---
+    elif page == "Herbstlied (Tieck)":
+        text = text.replace("Mit süßen wunderbaren Ton:", "Mit süßem, wunderbarem Ton:")
+
+    # --- Chamisso ---
+    elif page == "Tragische Geschichte":
+        text = (
+            text.replace("S’war Einer", "’s war einer")
+            .replace("S’wird aber", "’s wird aber")
+            .replace("annoch’ steht", "annoch steht")
+            .replace("es hilft zu Nichts", "es hilft zu nichts")
+            .replace("Es hilft zu Nichts", "Es hilft zu nichts")
+        )
+
+    elif page == "Die Löwenbraut":
+        text = (
+            text.replace("\nschaut fromm und verständig", "\nSchaut fromm und verständig")
+            .replace("zerissen", "zerrissen")
+            .replace("„bringt Waffen herbei;", "„Bringt Waffen herbei;")
+            .replace("; —", ";")
+        )
+
+    elif page == "Die Kreuzschau":
+        text = text.replace("entziehen deinen Frieden.\n", "entziehen deinen Frieden,\n")
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 55, f"Expected 55 lines in Die Kreuzschau, got {len(lines)}"
+        tercets = ["\n".join(lines[i : i + 3]) for i in range(0, 54, 3)]
+        tercets.append(lines[54])
+        text = "\n\n".join(tercets)
+
+    # --- Uhland ---
+    elif page == "Der Wirthin Töchterlein (Uhland)":
+        text = text.replace(
+            "„Frau Wirtin! hat sie gut Bier und Wein?“\nWo hat sie ihr schönes Töchterlein?“",
+            "„Frau Wirtin! hat sie gut Bier und Wein?\nWo hat sie ihr schönes Töchterlein?“",
+        )
+
+    # --- Eichendorff ---
+    elif page == "Frische Fahrt":
+        text = text.replace("Fahre zu! ich mag nicht fragen.\n", "Fahre zu! ich mag nicht fragen,\n")
+
+    elif page == "Abschied (Eichendorff)":
+        text = text.replace("Bald werd’ ich dich verlassen\n", "Bald werd’ ich dich verlassen,\n")
+
+    # --- Rückert ---
+    elif page == "Der klare Herbst":
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 25, f"Expected 25 lines in Der klare Herbst, got {len(lines)}"
+        text = "\n\n".join("\n".join(lines[i : i + 5]) for i in range(0, 25, 5))
+
+    # --- Droste-Hülshoff ---
+    elif page == "Am Thurme":
+        text = text.replace("Umstrichen vom schreienden Stare.\n", "Umstrichen vom schreienden Stare,\n").replace(
+            "Umstrichen vom schreienden Staare.\n", "Umstrichen vom schreienden Stare,\n"
+        )
+
+    # --- Heine ---
+    elif page == "Ich weiß nicht, was soll es bedeuten":
+        text = text.replace("Dort oben wunderbar\n", "Dort oben wunderbar,\n")
+
+    elif page == "Ich bin’s gewohnt den Kopf recht hoch zu tragen":
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 14
+        text = "\n\n".join([
+            "\n".join(lines[0:4]),
+            "\n".join(lines[4:8]),
+            "\n".join(lines[8:11]),
+            "\n".join(lines[11:14]),
+        ])
+
+    # --- Fallersleben ---
+    elif page == "Abendlied (Fallersleben)":
+        cap_lines = []
+        for ln in text.split("\n"):
+            if ln and ln[0].islower():
+                ln = ln[0].upper() + ln[1:]
+            cap_lines.append(ln)
+        text = "\n".join(cap_lines)
+
+    # --- Kopisch ---
+    elif page == "Historie von Noah":
+        text = (
+            text.replace("fünfzig Iahr.", "fünfzig Jahr.")
+            .replace("„„", "„")
+            .replace("““", "“")
+            .replace(
+                "Der Noah war fürwahr nicht dumm!\n\nBaut’ Keller dann,",
+                "Der Noah war fürwahr nicht dumm!\nBaut’ Keller dann,",
+            )
+        )
+
+    # --- Lenau ---
+    elif page == "Blick in den Strom":
+        text = text.replace("Die Seele sieht mit ihrem Leib", "Die Seele sieht mit ihrem Leid")
+
+    elif page == "Eitel nichts!":
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 14, f"Expected 14 lines in Eitel nichts!, got {len(lines)}"
+        text = "\n\n".join([
+            "\n".join(lines[0:4]),
+            "\n".join(lines[4:8]),
+            "\n".join(lines[8:11]),
+            "\n".join(lines[11:14]),
+        ])
+
+    # --- Mörike ---
+    elif page == "Die Geister am Mummelsee":
+        text = text.replace(
+            "Es orgelt im Rohr und es klirret im Schilf;\n\nNur hurtig die Flucht nur genommen!",
+            "Es orgelt im Rohr und es klirret im Schilf;\nNur hurtig die Flucht nur genommen!",
+        )
+
+    # --- Freiligrath ---
+    elif page == "Von unten auf":
+        text = text.replace("\u201a", ",")
+        # Strip Fraktur stanza-initial continuation quotes on stanzas 7, 8, 9 (stoker's continuous monologue)
+        text = (
+            text.replace("\n\n„Du bist viel weniger", "\n\nDu bist viel weniger")
+            .replace("\n\n„Der Boden birst", "\n\nDer Boden birst")
+            .replace("\n\n„Dann schreit’ ich", "\n\nDann schreit’ ich")
+        )
+
+    # --- Herwegh ---
+    elif page == "Bundeslied für den Allgemeinen deutschen Arbeiterverein":
+        text = text.replace("Füllt des Ueberflusses Horn,", "Füllst des Überflusses Horn,").replace(
+            "Füllt des Überflusses Horn,", "Füllst des Überflusses Horn,"
+        )
+
+    # --- Weerth ---
+    elif page == "Das Hungerlied":
+        text = text.replace("freßen", "fressen")
+
+    elif page == "Der Kanonengießer":
+        text = text.replace("duchgrollte", "durchgrollte")
+
+    # --- Storm ---
+    elif page == "Knecht Ruprecht":
+        # Strip Fraktur line-initial continuation quotes („ at line start inside an already-open speech)
+        fixed_lines = []
+        in_quote = False
+        for ln in text.split("\n"):
+            if not ln.strip():
+                fixed_lines.append("")
+                continue
+            s = ln
+            if in_quote and s.startswith("„"):
+                s = s[1:]
+            # Count net quote balance across the line
+            for ch in s:
+                if ch == "„":
+                    in_quote = True
+                elif ch == "“":
+                    in_quote = False
+            fixed_lines.append(s)
+        text = "\n".join(fixed_lines)
+
+    # --- Fontane ---
+    elif page == "Herr von Ribbeck auf Ribbeck im Havelland (Fontane)":
+        text = re.sub(r"^Herr von Ribbeck auf Ribbeck im Havelland\.\s*\n+", "", text)
+        text = text.replace(
+            "Hält Park und Birnbaum strenge verwahrt,\n\nAber der alte, vorahnend schon",
+            "Hält Park und Birnbaum strenge verwahrt,\nAber der alte, vorahnend schon",
+        )
+
+    elif page == "John Maynard (Fontane)":
+        text = (
+            text.replace("„Wie weit noch, Steuermann?\n", "„Wie weit noch, Steuermann?“\n")
+            .replace("Und noch fünfzehn Minuten bis Buffalo,\n", "Und noch fünfzehn Minuten bis Buffalo.\n")
+            .replace("„„Auf den Strand. In die Brandung.““", "„Auf den Strand. In die Brandung.“")
+            .replace("„„Noch da, John Maynard?““", "„Noch da, John Maynard?“")
+            .replace("„Ja, Herr, ich halt’s“", "„Ja, Herr, ich halt’s.“")
+            .replace("verschweelt", "verschwelt")
+        )
+        text = re.sub(r"\n*\*\s*\*\s*\*\n*", "\n\n* * *\n\n", text)
+
+    elif page == "Die Brück’ am Tay (Fontane, 1905)":
+        text = re.sub(r"^When shall we three meet again\.\s*\nMacbeth\.\s*\n+", "", text)
+        text = text.replace(
+            "Und in elf Minuten ist er herein.\n",
+            "Und in elf Minuten ist er herein.“\n",
+        )
+        text = text.replace(
+            "Wir kriegen es unter: das Element.\n\n„Und unser Stolz ist unsre Brück’;",
+            "Wir kriegen es unter: das Element.“\n\n„Und unser Stolz ist unsre Brück’;",
+        )
+        text = text.replace(
+            "Mit dem elend alten Schifferboot;\n\nWie manche liebe Christfestnacht",
+            "Mit dem elend alten Schifferboot;\nWie manche liebe Christfestnacht",
+        )
+        text = re.sub(r"\n*\*\s*\*\s*\*\n*", "\n\n* * *\n\n", text)
+
+    # --- C. F. Meyer ---
+    elif page == "Der römische Brunnen":
+        text = text.replace("Schaale", "Schale")
+
+    elif page == "Im Spätboot":
+        text = text.replace("Schmerz und Lust erleiden sanften Tod\n", "Schmerz und Lust erleiden sanften Tod.\n")
+
+    elif page == "Fülle":
+        text = (
+            text.replace("Genußes", "Genusses")
+            .replace("Ueberflußes", "Überflusses")
+            .replace("Überflußes", "Überflusses")
+        )
+
+    elif page == "Die Füße im Feuer":
+        text = text.replace(
+            "Dem gestern braun sich noch gekraust das Haar.",
+            "Dem gestern dunkelbraun sich noch gekraust das Haar.",
+        )
+        # Replace nested „…“ inside monologue with single quotes ‚…‘
+        text = (
+            text.replace("„Wo steckt der Junker? Sprich!“", "‚Wo steckt der Junker? Sprich!‘")
+            .replace("„Bekenn!“", "‚Bekenn!‘")
+            .replace("„Gieb ihn heraus!“", "‚Gib ihn heraus!‘")
+            .replace("„Gib ihn heraus!“", "‚Gib ihn heraus!‘")
+        )
+
+    elif page == "Nachtgeräusche":
+        text = text.replace("Fischer—Zwiegespräch", "Fischer-Zwiegespräch")
+
+    # --- Friedrich Nietzsche ---
+    elif page == "Sils-Maria":
+        text = (
+            text.replace("sass", "saß")
+            .replace("Geniessend", "Genießend")
+            .replace("bald des Lichts\n\nGenießend,", "bald des Lichts\nGenießend,")
+        )
+
+    elif page == "Mein Glück!":
+        text = (
+            text.replace("müssig", "müßig")
+            .replace("wüsste", "wüßte")
+            .replace("Lass", "Laß")
+        )
+
+    elif page == "Die Sonne sinkt":
+        text = (
+            text.replace("Verheissung", "Verheißung")
+            .replace("grosse", "große")
+            .replace("heiss", "heiß")
+            .replace("gegrüsst", "gegrüßt")
+            .replace("dass", "daß")
+            .replace("weisse", "weiße")
+            .replace("süssester", "süßester")
+            .replace("Vorgenuss", "Vorgenuß")
+            .replace("süsse", "süße")
+            .replace("Fuss", "Fuß")
+            .replace("müssig", "müßig")
+        )
+
+    # --- Stefan George ---
+    elif page == "Litanei":
+        # Rejoin George's 32 caesura-broken half-lines into 16 full verses in 4 quatrains
+        raw_stanzas = [s for s in text.split("\n\n") if s.strip()]
+        half_lines = [ln.strip() for st in raw_stanzas for ln in st.split("\n") if ln.strip()]
+        assert len(half_lines) == 32, f"Expected 32 half-lines in Litanei, got {len(half_lines)}"
+        full_lines = [f"{half_lines[k]} {half_lines[k + 1]}" for k in range(0, 32, 2)]
+        text = "\n\n".join("\n".join(full_lines[i : i + 4]) for i in range(0, 16, 4))
+
+    # --- Christian Morgenstern ---
+    elif page == "Die unmögliche Tatsache":
+        text = (
+            text.replace("‚Wie war‘", "„Wie war“")
+            .replace("‚möglich,", "„möglich,")
+            .replace("\n\n‚Ist die Staatskunst", "\n\nIst die Staatskunst")
+            .replace("\n\n‚Oder war vielmehr", "\n\nOder war vielmehr")
+            .replace("Kutscher nicht —?‘", "Kutscher nicht —?“")
+        )
+
+    elif page == "Der Werwolf":
+        text = (
+            text.replace(",Der Werwolf, — sprach der gute Mann,", "‚Der Werwolf‘, — sprach der gute Mann,")
+            .replace(",des Weswolfs, Genitiv sodann,", "‚des Weswolfs‘, Genitiv sodann,")
+            .replace(",dem Wemwolf, Dativ, wie man’s nennt,", "‚dem Wemwolf‘, Dativ, wie man’s nennt,")
+            .replace(",den Wenwolf, — damit hat’s ein End’.‘", "‚den Wenwolf‘ — damit hat’s ein End’.")
+        )
+
+    # --- Hugo von Hofmannsthal ---
+    elif page == "Erlebnis":
+        text = text.replace("Verwandt der tiefsten Schwermut.\nAber Seltsam!", "Verwandt der tiefsten Schwermut. Aber seltsam!")
+
+    elif page == "Lebenslied":
+        text = text.replace(
+            "Laß lächelnd ihn verschwenden\nAn Adler, Lamm und Pfau:\n\nEr lächelt der Gefährten.",
+            "Laß lächelnd ihn verschwenden\nAn Adler, Lamm und Pfau:\nEr lächelt der Gefährten.",
+        )
+
+    elif page == "Terzinen über Vergänglichkeit (I–IV)":
+        # Strip standalone Roman section numerals I..IV per CORPUS_RULES.md §2 while keeping stanza breaks
+        text = re.sub(r"(?m)^(?:I|II|III|IV)\.?\n", "", text)
+
+    # --- Rainer Maria Rilke ---
+    elif page == "Herbsttag":
+        text = text.replace("zwei südlichere Tage\n", "zwei südlichere Tage,\n")
+
+    elif page == "Eingang (Rainer Maria Rilke)":
+        text = text.replace("zärtllich", "zärtlich")
+        lines = [ln for ln in text.split("\n") if ln.strip()]
+        assert len(lines) == 12, f"Expected 12 lines in Eingang, got {len(lines)}"
+        text = "\n\n".join("\n".join(lines[i : i + 4]) for i in range(0, 12, 4))
+
+    elif page == "Spätherbst in Venedig":
+        text = text.replace("der General, des Meeres die Galeeren", "der General des Meeres die Galeeren")
+
+    # --- Georg Trakl ---
+    elif page == "Grodek":
+        text = text.replace("tötlichen", "tödlichen")
+
+    elif page == "De profundis":
+        text = text.replace("leere Hütten umkreist\n", "leere Hütten umkreist.\n").replace(
+            "tritt kaltes Metall\n", "tritt kaltes Metall.\n"
+        )
+
+    elif page == "In den Nachmittag geflüstert":
+        text = text.replace("fällt von den Bäumen\n", "fällt von den Bäumen,\n")
+
+    # --- Georg Heym ---
+    elif page == "Ophelia":
+        # Strip standalone Roman numeral II. per CORPUS_RULES.md §2 while keeping clean quatrain break
+        text = re.sub(r"(?m)^(?:I|II)\.?\n", "", text)
+
+    # --- Franz Werfel ---
+    elif page == "Eine alte Frau geht":
+        text = text.replace(
+            "Da wir brachen in die Zeiten ein.\n\nWie wir in dem Unbekannten hängen,",
+            "Da wir brachen in die Zeiten ein.\nWie wir in dem Unbekannten hängen,",
+        )
+
+    # --- Klabund ---
+    elif page == "Davoser Elegie":
+        text = (
+            text.replace("auf dem Nachtisch", "auf dem Nachttisch")
+            .replace("sollte es eine Geier sein", "sollte es ein Geier sein")
+            .replace("auf Wunsch.)!", "auf Wunsch)!")
+        )
+
+    # --- Erich Mühsam ---
+    elif page == "Der Revoluzzer":
+        text = text.replace("\nrupfte man", "\nRupfte man")
+
+    # --- Joachim Ringelnatz ---
+    elif page == "Es schneit":
+        text = text.replace("Beschluss", "Beschluß")
+
+    # --- Kurt Tucholsky ---
+    elif page == "Der Graben":
+        text = text.replace("Werft die Fahnen fort!\nDie Militärkapellen", "Werft die Fahnen fort! Die Militärkapellen")
+
+    return text.strip()
+
+
+NON_DEC = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+NO_DEC_JAN = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+# 251 verified de.wikisource.org poems (author, ws_page, clean_title, year, collection, era, style, extra_opts)
+WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
+    # =========================================================================
+    # AUFKLÄRUNG & STURM UND DRANG
+    # =========================================================================
+    ("Christian Fürchtegott Gellert", "Der Tanzbär", "Der Tanzbär", 1746, "Fabeln und Erzählungen", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {}),
+    ("Christian Fürchtegott Gellert", "Der Blinde und der Lahme", "Der Blinde und der Lahme", 1746, "Fabeln und Erzählungen", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {}),
+    ("Christian Fürchtegott Gellert", "Die Himmel rühmen des Ewigen Ehre", "Die Ehre Gottes aus der Natur", 1757, "Geistliche Oden und Lieder", "aufklaerung_sturm_und_drang", "ode_hymne", {}),
+    ("Gotthold Ephraim Lessing", "Die lügenhafte Phyllis", "Die lügenhafte Phyllis", 1751, "Kleinigkeiten", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Gottlieb Konrad Pfeffel", "Diogen und der Bettler", "Diogen und der Bettler", 1796, "Musen-Almanach für das Jahr 1797", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {}),
+    ("Matthias Claudius", "Abendlied (Matthias Claudius)", "Abendlied (Der Mond ist aufgegangen)", 1779, "Asmus omnia sua secum portans", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Matthias Claudius", "Kriegslied (Matthias Claudius)", "Kriegslied", 1779, "Asmus omnia sua secum portans", "aufklaerung_sturm_und_drang", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Matthias Claudius", "Der Mensch (Claudius)", "Der Mensch", 1783, "Asmus omnia sua secum portans", "aufklaerung_sturm_und_drang", "elegie_reflexion", {}),
+    ("Matthias Claudius", "Ein Lied hinterm Ofen zu singen", "Ein Lied hinterm Ofen zu singen", 1783, "Asmus omnia sua secum portans", "aufklaerung_sturm_und_drang", "lied_strophe", {"allowedMonths": [12, 1, 2]}),
+    ("Matthias Claudius", "Phidile", "Phidile", 1775, "Asmus omnia sua secum portans", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Matthias Claudius", "Rheinweinlied", "Rheinweinlied", 1776, "Musen-Almanach für das Jahr 1776", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Johann Gottfried Herder", "Bilder und Träume", "Bilder und Träume", 1787, "Zerstreute Blätter", "aufklaerung_sturm_und_drang", "elegie_reflexion", {}),
+    ("Gottfried August Bürger", "Der Bauer", "Der Bauer an seinen durchlauchtigen Tyrannen", 1774, "Musen-Almanach", "aufklaerung_sturm_und_drang", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Ludwig Christoph Heinrich Hölty", "Aufmunterung zur Freude", "Aufmunterung zur Freude", 1777, "Vossischer Musenalmanach", "aufklaerung_sturm_und_drang", "lied_strophe", {"posthumousPre1931": True, "allowedMonths": [3, 4, 5]}),
+
+    # Goethe Sturm und Drang / early Weimar lyrics (1771–1789)
+    ("Johann Wolfgang von Goethe", "Erlkönig", "Erlkönig", 1782, "Die Fischerin", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Johann Wolfgang von Goethe", "Heidenröslein", "Heidenröslein", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Wandrers Nachtlied", "Wandrers Nachtlied I (Der du von dem Himmel bist)", 1780, "Christliches Magazin", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Ein Gleiches", "Wandrers Nachtlied II (Über allen Gipfeln)", 1815, "Werke", "klassik", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "An den Mond", "An den Mond", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Prometheus (Gedicht, späte Fassung)", "Prometheus", 1785, "Über die Lehre des Spinoza", "aufklaerung_sturm_und_drang", "freier_vers_moderne", {}),
+    ("Johann Wolfgang von Goethe", "Ganymed", "Ganymed", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "freier_vers_moderne", {"allowedMonths": [3, 4, 5]}),
+    ("Johann Wolfgang von Goethe", "Gränzen der Menschheit (1789)", "Grenzen der Menschheit", 1789, "Goethes Schriften", "klassik", "freier_vers_moderne", {}),
+    ("Johann Wolfgang von Goethe", "Der König von Thule", "Der König in Thule", 1782, "Volks- und andere Lieder", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {}),
+    ("Johann Wolfgang von Goethe", "Kennst du das Land, wo die Citronen blühn", "Mignon (Kennst du das Land)", 1795, "Wilhelm Meisters Lehrjahre", "klassik", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Der Zauberlehrling (1827)", "Der Zauberlehrling", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "ballade_erzaehlung", {}),
+    ("Johann Wolfgang von Goethe", "Gefunden", "Gefunden", 1815, "Werke", "klassik", "lied_strophe", {}),
+
+    # =========================================================================
+    # KLASSIK (Schiller, Hölderlin, Mereau)
+    # =========================================================================
+    ("Friedrich Schiller", "Der Handschuh", "Der Handschuh", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "ballade_erzaehlung", {}),
+    ("Friedrich Schiller", "Die Teilung der Erde", "Die Teilung der Erde", 1795, "Die Horen", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Schiller", "Das Mädchen aus der Fremde", "Das Mädchen aus der Fremde", 1796, "Musen-Almanach für das Jahr 1797", "klassik", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Friedrich Schiller", "Die Worte des Glaubens", "Die Worte des Glaubens", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Schiller", "Breite und Tiefe", "Breite und Tiefe", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Schiller", "Licht und Wärme", "Licht und Wärme", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Schiller", "Des Mädchens Klage (Schiller)", "Des Mädchens Klage", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "lied_strophe", {}),
+    ("Friedrich Schiller", "Columbus", "Kolumbus", 1795, "Musen-Almanach für das Jahr 1796", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Hölderlin", "Hälfte des Lebens", "Hälfte des Lebens", 1804, "Taschenbuch für das Jahr 1805", "klassik", "freier_vers_moderne", {}),
+    ("Friedrich Hölderlin", "An die Parzen (Hölderlin)", "An die Parzen", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "Abendphantasie (Friedrich Hölderlin)", "Abendphantasie", 1799, "Britischer Damenkalender auf das Jahr 1800", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "Die Heimath", "Die Heimat", 1799, "Taschenbuch für Frauenzimmer von Bildung 1800", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "Sokrates und Alcibiades", "Sokrates und Alkibiades", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "An den Aether", "An den Äther", 1797, "Die Horen", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "Die Nacht (Hölderlin)", "Die Nacht", 1806, "Musenalmanach für das Jahr 1807", "klassik", "elegie_reflexion", {}),
+    ("Friedrich Hölderlin", "Abbitte", "Abbitte", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "Die Kürze", "Die Kürze", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
+    ("Sophie Mereau", "Frühling (Mereau)", "Frühling", 1796, "Musen-Almanach für das Jahr 1797", "klassik", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Sophie Mereau", "Licht und Schatten", "Licht und Schatten", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "elegie_reflexion", {}),
+
+    # =========================================================================
+    # ROMANTIK
+    # =========================================================================
+    ("Ludwig Tieck", "Wunder der Liebe", "Mondbeglänzte Zaubernacht", 1804, "Kaiser Octavianus", "romantik", "lied_strophe", {}),
+    ("Ludwig Tieck", "Herbstlied (Tieck)", "Herbstlied", 1799, "Romantische Dichtungen", "romantik", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Adelbert von Chamisso", "„Du Ring an meinem Finger –“", "Du Ring an meinem Finger", 1831, "Frauen-Liebe und Leben", "romantik", "lied_strophe", {}),
+    ("Adelbert von Chamisso", "Die Kreuzschau", "Die Kreuzschau", 1834, "Gedichte", "romantik", "ballade_erzaehlung", {}),
+    ("Adelbert von Chamisso", "Das Riesen-Spielzeug (Chamisso)", "Das Riesenspielzeug", 1831, "Gedichte", "romantik", "ballade_erzaehlung", {}),
+    ("Adelbert von Chamisso", "Tragische Geschichte", "Tragische Geschichte", 1822, "Gedichte", "romantik", "ballade_erzaehlung", {}),
+    ("Adelbert von Chamisso", "Die Löwenbraut", "Die Löwenbraut", 1827, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NO_DEC_JAN}),
+    ("Ludwig Uhland", "Frühlingsglaube", "Frühlingsglaube", 1813, "Deutscher Dichterwald", "romantik", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Ludwig Uhland", "Der gute Kamerad (Uhland 1815)", "Der gute Kamerad", 1809, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Ludwig Uhland", "Der Wirthin Töchterlein (Uhland)", "Der Wirtin Töchterlein", 1809, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Ludwig Uhland", "Die Kapelle", "Die Kapelle", 1806, "Musenalmanach für das Jahr 1807", "romantik", "lied_strophe", {}),
+    ("Ludwig Uhland", "Schäfers Sonntagslied", "Schäfers Sonntagslied", 1806, "Musenalmanach für das Jahr 1807", "romantik", "ode_hymne", {}),
+    ("Joseph von Eichendorff", "Mondnacht", "Mondnacht", 1837, "Gedichte", "romantik", "lied_strophe", {}),
+    ("Joseph von Eichendorff", "Lied (Eichendorff)", "Das zerbrochene Ringlein", 1813, "Deutscher Dichterwald", "romantik", "lied_strophe", {}),
+    ("Joseph von Eichendorff", "Sehnsucht (Eichendorff II)", "Sehnsucht", 1834, "Deutscher Musenalmanach", "romantik", "lied_strophe", {"allowedMonths": [6, 7, 8]}),
+    ("Joseph von Eichendorff", "Waldgespräch", "Waldgespräch", 1815, "Ahnung und Gegenwart", "romantik", "ballade_erzaehlung", {}),
+    ("Joseph von Eichendorff", "Zwielicht", "Zwielicht", 1815, "Ahnung und Gegenwart", "romantik", "lied_strophe", {}),
+    ("Joseph von Eichendorff", "Abschied (Eichendorff)", "Abschied (O Täler weit, o Höhen)", 1815, "Ahnung und Gegenwart", "romantik", "lied_strophe", {}),
+    ("Joseph von Eichendorff", "Frische Fahrt", "Frische Fahrt", 1815, "Ahnung und Gegenwart", "romantik", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Joseph von Eichendorff", "Frühlingsfahrt", "Die zwei Gesellen", 1818, "Wünschelruthe", "romantik", "ballade_erzaehlung", {"allowedMonths": [3, 4, 5]}),
+    ("Joseph von Eichendorff", "Die Heimat (Eichendorff)", "Die Heimat", 1864, "Sämmtliche Werke (Nachlaß)", "romantik", "lied_strophe", {"posthumousPre1931": True}),
+    ("Joseph von Eichendorff", "Morgengebet (Eichendorff)", "Morgengebet", 1834, "Deutscher Musenalmanach", "romantik", "ode_hymne", {}),
+    ("Joseph von Eichendorff", "Winternacht (Joseph von Eichendorff)", "Winternacht", 1837, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": [12, 1, 2]}),
+    ("Joseph von Eichendorff", "Weihnachten (Eichendorff)", "Weihnachten", 1837, "Gedichte", "romantik", "lied_strophe", {"fixedDate": [12, 24]}),
+    ("Joseph von Eichendorff", "In Danzig", "In Danzig", 1843, "Danziger Dampfboot", "romantik", "elegie_reflexion", {}),
+    ("Friedrich Rückert", "Barbarossa (Friedrich Rückert)", "Barbarossa", 1817, "Kranz der Zeit", "romantik", "ballade_erzaehlung", {}),
+    ("Friedrich Rückert", "Ich hatte dich lieb!", "Ich hatte dich lieb, mein Töchterlein", 1872, "Kindertodtenlieder", "romantik", "elegie_reflexion", {"posthumousPre1931": True, "allowedMonths": NON_DEC}),
+    ("Friedrich Rückert", "Der klare Herbst", "Der klare Herbst", 1836, "Gesammelte Gedichte", "romantik", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Gustav Schwab", "Das Gewitter (Schwab)", "Das Gewitter", 1829, "Musenalmanach", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Wilhelm Müller", "Wanderschaft", "Das Wandern", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
+    ("Wilhelm Müller", "Wohin", "Wohin?", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
+    ("Wilhelm Müller", "Ungeduld", "Ungeduld", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
+    ("Wilhelm Müller", "Des Baches Wiegenlied", "Des Baches Wiegenlied", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
+    ("Wilhelm Müller", "Der Neugierige", "Der Neugierige", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
+    ("August von Platen", "Das Grab im Busento", "Das Grab im Busento", 1821, "Lyrische Blätter", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Wilhelm Hauff", "Reuters Morgengesang", "Reiters Morgenlied", 1824, "Kriegs- und Volkslieder", "romantik", "lied_strophe", {}),
+    ("Wilhelm Hauff", "Soldatenliebe", "Soldatenliebe", 1824, "Kriegs- und Volkslieder", "romantik", "lied_strophe", {}),
+
+    # Heine Buch der Lieder (1820–1827 -> romantik)
+    ("Heinrich Heine", "Ich weiß nicht, was soll es bedeuten", "Die Lorelei", 1824, "Buch der Lieder", "romantik", "lied_strophe", {}),
+    ("Heinrich Heine", "Belsatzar (1827)", "Belsatzar", 1822, "Buch der Lieder", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Heinrich Heine", "Die Grenadiere", "Die Grenadiere", 1822, "Buch der Lieder", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Heinrich Heine", "Im wunderschönen Monat Mai", "Im wunderschönen Monat Mai", 1823, "Buch der Lieder", "romantik", "lied_strophe", {"allowedMonths": [5]}),
+    ("Heinrich Heine", "Ein Fichtenbaum steht einsam", "Ein Fichtenbaum steht einsam", 1823, "Buch der Lieder", "romantik", "lied_strophe", {}),
+    ("Heinrich Heine", "Auf Flügeln des Gesanges", "Auf Flügeln des Gesanges", 1823, "Buch der Lieder", "romantik", "lied_strophe", {}),
+    ("Heinrich Heine", "Du bist wie eine Blume", "Du bist wie eine Blume", 1825, "Buch der Lieder", "romantik", "lied_strophe", {}),
+    ("Heinrich Heine", "Ich hab’ im Traum’ geweinet", "Ich hab’ im Traum geweinet", 1823, "Buch der Lieder", "romantik", "lied_strophe", {}),
+    ("Heinrich Heine", "Ich bin’s gewohnt den Kopf recht hoch zu tragen", "An meine Mutter B. Heine I", 1822, "Buch der Lieder", "romantik", "sonett", {}),
+
+    # Early Mörike (1825–1838 -> romantik)
+    ("Eduard Mörike", "Er ist’s", "Er ist’s", 1832, "Maler Nolten", "romantik", "lied_strophe", {"allowedMonths": [3, 4]}),
+    ("Eduard Mörike", "Septembermorgen", "Septembermorgen", 1828, "Morgenblatt für gebildete Stände", "romantik", "elegie_reflexion", {"allowedMonths": [9]}),
+    ("Eduard Mörike", "Im Frühling", "Im Frühling", 1829, "Morgenblatt für gebildete Stände", "romantik", "elegie_reflexion", {"allowedMonths": [3, 4, 5]}),
+    ("Eduard Mörike", "An einem Wintermorgen, vor Sonnenaufgang", "An einem Wintermorgen, vor Sonnenaufgang", 1838, "Gedichte", "romantik", "ode_hymne", {"allowedMonths": [12, 1, 2]}),
+    ("Eduard Mörike", "Der Feuerreiter", "Der Feuerreiter", 1832, "Maler Nolten", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Eduard Mörike", "Gebet (Mörike)", "Gebet", 1832, "Maler Nolten", "romantik", "elegie_reflexion", {}),
+    ("Eduard Mörike", "Elfenlied", "Elfenlied", 1832, "Maler Nolten", "romantik", "lied_strophe", {}),
+    ("Eduard Mörike", "Citronenfalter im April", "Zitronenfalter im April", 1838, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": [4]}),
+    ("Eduard Mörike", "Die Geister am Mummelsee", "Die Geister am Mummelsee", 1829, "Damen-Zeitung", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+
+    # =========================================================================
+    # REALISMUS & NEUNZEHNTES JAHRHUNDERT
+    # =========================================================================
+    ("Franz Grillparzer", "Abschied von Gastein", "Abschied von Gastein", 1819, "Aglaja", "realismus_neunzehntes", "ode_hymne", {}),
+    ("Franz Grillparzer", "Entsagung", "Entsagung", 1840, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Annette von Droste-Hülshoff", "Der Knabe im Moor", "Der Knabe im Moor", 1842, "Morgenblatt für gebildete Leser", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Annette von Droste-Hülshoff", "Am Thurme", "Am Turme", 1842, "Morgenblatt für gebildete Leser", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Heinrich Heine", "Nachtgedanken (Heine)", "Nachtgedanken", 1843, "Neue Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Heinrich Heine", "Die schlesischen Weber", "Die schlesischen Weber", 1844, "Vorwärts!", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Heinrich Heine", "Leise zieht durch mein Gemüth", "Leise zieht durch mein Gemüt", 1831, "Neue Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Heinrich Heine", "Der Asra", "Der Asra", 1851, "Romanzero", "realismus_neunzehntes", "ballade_erzaehlung", {}),
+    ("Heinrich Heine", "Enfant Perdu", "Enfant perdu", 1851, "Romanzero", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Heinrich Heine", "Gedächtnißfeier", "Gedächtnisfeier", 1851, "Romanzero", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("August Heinrich Hoffmann von Fallersleben", "Abendlied (Fallersleben)", "Abendlied (Abend wird es wieder)", 1837, "Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("August Heinrich Hoffmann von Fallersleben", "Frühlings Ankunft", "Frühlings Ankunft", 1843, "Fünfzig Kinderlieder", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("August Kopisch", "Historie von Noah", "Historie von Noah", 1836, "Gedichte", "realismus_neunzehntes", "ballade_erzaehlung", {}),
+    ("Nikolaus Lenau", "Winternacht (Nikolaus Lenau)", "Winternacht", 1832, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [12, 1, 2]}),
+    ("Nikolaus Lenau", "Blick in den Strom", "Blick in den Strom", 1844, "Neuere Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Nikolaus Lenau", "Herbstentschluss", "Herbstentschluß", 1834, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
+    ("Nikolaus Lenau", "Herbst (Lenau)", "Herbst", 1836, "Neuere Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Nikolaus Lenau", "Eitel nichts!", "Eitel nichts!", 1844, "Gedichte", "realismus_neunzehntes", "sonett", {}),
+    ("Nikolaus Lenau", "An meine Rose", "An meine Rose", 1838, "Neuere Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Ferdinand Freiligrath", "Von unten auf", "Von unten auf!", 1846, "Ça ira!", "realismus_neunzehntes", "ode_hymne", {"allowedMonths": NON_DEC}),
+    ("Georg Herwegh", "Bundeslied für den Allgemeinen deutschen Arbeiterverein", "Bundeslied", 1863, "Bundeslied", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Georg Herwegh", "Achtzehnter März", "Achtzehnter März", 1873, "Der Volksstaat", "realismus_neunzehntes", "ode_hymne", {"allowedMonths": [3]}),
+    ("Georg Weerth", "Das Hungerlied", "Das Hungerlied", 1848, "Neue Rheinische Zeitung", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Georg Weerth", "Der Kanonengießer", "Der Kanonengießer", 1846, "Gesellschaftsspiegel", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Georg Weerth", "Die rheinischen Weinbauern", "Die rheinischen Weinbauern", 1847, "Deutsche-Brüsseler-Zeitung", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [9, 10]}),
+    ("Theodor Storm", "Die Stadt (Storm)", "Die Stadt", 1852, "Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Theodor Storm", "Abseits (Storm II)", "Abseits", 1848, "Volksbuch für Schleswig, Holstein und Lauenburg", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [6, 7, 8]}),
+    ("Theodor Storm", "Schließe mir die Augen beide", "Schließe mir die Augen beide", 1851, "Sommergeschichten und Lieder", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Theodor Storm", "Oktoberlied", "Oktoberlied", 1851, "Sommergeschichten und Lieder", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [10]}),
+    ("Theodor Storm", "Ueber die Haide", "Über die Heide", 1875, "Neue Monatshefte für Dichtkunst und Kritik", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
+    ("Theodor Storm", "Juli (Theodor Storm)", "Juli", 1864, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [7]}),
+    ("Theodor Storm", "Knecht Ruprecht", "Knecht Ruprecht", 1862, "Unter dem Tannenbaum", "realismus_neunzehntes", "ballade_erzaehlung", {"fixedDate": [12, 6]}),
+    ("Theodor Storm", "Abschied (Storm)", "Abschied", 1853, "Argo", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Theodor Fontane", "Herr von Ribbeck auf Ribbeck im Havelland (Fontane)", "Herr von Ribbeck auf Ribbeck im Havelland", 1889, "Gedichte", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": [9, 10]}),
+    ("Theodor Fontane", "John Maynard (Fontane)", "John Maynard", 1886, "Lieder und Balladen", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Theodor Fontane", "Die Brück’ am Tay (Fontane, 1905)", "Die Brück’ am Tay", 1880, "Die Gegenwart", "realismus_neunzehntes", "ballade_erzaehlung", {"fixedDate": [12, 28]}),
+    ("Theodor Fontane", "Ausgang (Fontane)", "Ausgang", 1898, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Theodor Fontane", "Mittag (Fontane)", "Mittag", 1851, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [6, 7, 8]}),
+    ("Theodor Fontane", "Spätherbst", "Spätherbst", 1905, "Gedichte (Nachlaß)", "realismus_neunzehntes", "lied_strophe", {"posthumousPre1931": True, "allowedMonths": [10, 11]}),
+    ("Conrad Ferdinand Meyer", "Der römische Brunnen", "Der römische Brunnen", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Conrad Ferdinand Meyer", "Zwei Segel", "Zwei Segel", 1882, "Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Conrad Ferdinand Meyer", "Die Füße im Feuer", "Die Füße im Feuer", 1882, "Gedichte", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NO_DEC_JAN}),
+    ("Conrad Ferdinand Meyer", "Eingelegte Ruder", "Eingelegte Ruder", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Conrad Ferdinand Meyer", "Im Spätboot", "Im Spätboot", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Conrad Ferdinand Meyer", "Schwarzschattende Kastanie", "Schwarzschattende Kastanie", 1882, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [6, 7, 8]}),
+    ("Conrad Ferdinand Meyer", "Fülle", "Fülle", 1882, "Gedichte", "realismus_neunzehntes", "ode_hymne", {"allowedMonths": [9, 10]}),
+    ("Conrad Ferdinand Meyer", "Firnelicht", "Firnelicht", 1882, "Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Conrad Ferdinand Meyer", "Säerspruch", "Säerspruch", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Conrad Ferdinand Meyer", "Möwenflug", "Möwenflug", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Conrad Ferdinand Meyer", "Requiem (Meyer)", "Requiem", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Conrad Ferdinand Meyer", "In Harmesnächten", "In Harmesnächten", 1882, "Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Conrad Ferdinand Meyer", "Nachtgeräusche", "Nachtgeräusche", 1882, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Ada Christen", "Abendbild", "Abendbild", 1870, "Aus der Asche", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Wilhelm Busch", "Es sitzt ein Vogel auf dem Leim", "Es sitzt ein Vogel auf dem Leim", 1874, "Kritik des Herzens", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Wilhelm Busch", "Summa summarum", "Summa summarum (Zweimal zwei gleich vier ist Wahrheit)", 1874, "Kritik des Herzens", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Detlev von Liliencron", "Trutz, Blanke Hans", "Trutz, Blanke Hans", 1890, "Der Haidegänger", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Detlev von Liliencron", "April (Liliencron)", "April", 1889, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [4]}),
+    ("Friedrich Nietzsche", "Sils-Maria", "Sils-Maria", 1887, "Lieder des Prinzen Vogelfrei", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Friedrich Nietzsche", "Nach neuen Meeren", "Nach neuen Meeren", 1887, "Lieder des Prinzen Vogelfrei", "realismus_neunzehntes", "lied_strophe", {}),
+    ("Friedrich Nietzsche", "Die Sonne sinkt", "Die Sonne sinkt", 1891, "Dionysos-Dithyramben", "realismus_neunzehntes", "freier_vers_moderne", {}),
+    ("Friedrich Nietzsche", "Mein Glück!", "Mein Glück!", 1887, "Lieder des Prinzen Vogelfrei", "realismus_neunzehntes", "lied_strophe", {}),
+
+    # =========================================================================
+    # MODERNE & EXPRESSIONISMUS (ALL <= 1930)
+    # =========================================================================
+    ("Richard Dehmel", "Verklärte Nacht", "Verklärte Nacht", 1896, "Weib und Welt", "moderne", "elegie_reflexion", {"allowedMonths": [1, 2, 3, 10, 11]}),
+    ("Stefan George", "Entrückung", "Entrückung", 1907, "Der siebente Ring", "moderne", "ode_hymne", {}),
+    ("Stefan George", "Das Wort", "Das Wort", 1919, "Blätter für die Kunst", "moderne", "elegie_reflexion", {}),
+    ("Stefan George", "Fenster wo ich einst mit dir", "Fenster wo ich einst mit dir", 1907, "Der siebente Ring", "moderne", "lied_strophe", {}),
+    ("Stefan George", "Litanei", "Litanei", 1907, "Der siebente Ring", "moderne", "ode_hymne", {}),
+    ("Stefan George", "Nietzsche (Stefan George)", "Nietzsche", 1907, "Der siebente Ring", "moderne", "ode_hymne", {}),
+    ("Stefan George", "Die tote Stadt", "Die tote Stadt", 1907, "Der siebente Ring", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Christian Morgenstern", "Der Lattenzaun", "Der Lattenzaun", 1905, "Galgenlieder", "moderne", "ballade_erzaehlung", {}),
+    ("Christian Morgenstern", "Das aesthetische Wiesel", "Das ästhetische Wiesel", 1905, "Galgenlieder", "moderne", "lied_strophe", {}),
+    ("Christian Morgenstern", "Die unmögliche Tatsache", "Die unmögliche Tatsache", 1910, "Palmström", "moderne", "ballade_erzaehlung", {}),
+    ("Christian Morgenstern", "Der Werwolf", "Der Werwolf", 1905, "Galgenlieder", "moderne", "ballade_erzaehlung", {}),
+    ("Christian Morgenstern", "Das Nasobēm", "Das Nasobēm", 1905, "Galgenlieder", "moderne", "lied_strophe", {}),
+    ("Christian Morgenstern", "Der Seufzer", "Der Seufzer", 1905, "Galgenlieder", "moderne", "ballade_erzaehlung", {}),
+    ("Christian Morgenstern", "Das Knie", "Das Knie", 1905, "Galgenlieder", "moderne", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Christian Morgenstern", "Möwenlied", "Möwenlied", 1905, "Galgenlieder", "moderne", "lied_strophe", {}),
+    ("Christian Morgenstern", "Die drei Spatzen", "Die drei Spatzen", 1921, "Klein Irmchen", "moderne", "lied_strophe", {"posthumousPre1931": True, "allowedMonths": [12, 1, 2]}),
+    ("Hugo von Hofmannsthal", "Ballade des äußeren Lebens", "Ballade des äußeren Lebens", 1896, "Blätter für die Kunst", "moderne", "elegie_reflexion", {}),
+    ("Hugo von Hofmannsthal", "Terzinen über Vergänglichkeit (I–IV)", "Terzinen über Vergänglichkeit", 1896, "Pan", "moderne", "elegie_reflexion", {}),
+    ("Hugo von Hofmannsthal", "Manche freilich", "Manche freilich …", 1896, "Blätter für die Kunst", "moderne", "elegie_reflexion", {}),
+    ("Hugo von Hofmannsthal", "Die beiden", "Die Beiden", 1896, "Die Zeit", "moderne", "sonett", {}),
+    ("Hugo von Hofmannsthal", "Vorfrühling (Hofmannsthal)", "Vorfrühling", 1892, "Blätter für die Kunst", "moderne", "lied_strophe", {"allowedMonths": [3]}),
+    ("Hugo von Hofmannsthal", "Weltgeheimnis", "Weltgeheimnis", 1896, "Blätter für die Kunst", "moderne", "elegie_reflexion", {}),
+    ("Hugo von Hofmannsthal", "Reiselied", "Reiselied", 1898, "Ver Sacrum", "moderne", "lied_strophe", {}),
+    ("Hugo von Hofmannsthal", "Erlebnis", "Erlebnis", 1892, "Blätter für die Kunst", "moderne", "elegie_reflexion", {"allowedMonths": [5, 6]}),
+    ("Hugo von Hofmannsthal", "Ein Traum von großer Magie", "Ein Traum von großer Magie", 1896, "Blätter für die Kunst", "moderne", "ode_hymne", {}),
+    ("Hugo von Hofmannsthal", "Lebenslied", "Lebenslied", 1896, "Wiener Rundschau", "moderne", "ode_hymne", {}),
+    ("Rainer Maria Rilke", "Der Panther", "Der Panther", 1903, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Herbsttag", "Herbsttag", 1902, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10]}),
+    ("Rainer Maria Rilke", "Archaïscher Torso Apollos", "Archaischer Torso Apollos", 1908, "Der neuen Gedichte anderer Teil", "moderne", "sonett", {"allowMidSentenceBreak": True}),
+    ("Rainer Maria Rilke", "Das Karussell", "Das Karussell", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Römische Fontäne", "Römische Fontäne", 1907, "Neue Gedichte", "moderne", "sonett", {"allowMidSentenceBreak": True}),
+    ("Rainer Maria Rilke", "Blaue Hortensie", "Blaue Hortensie", 1907, "Neue Gedichte", "moderne", "sonett", {"allowMidSentenceBreak": True}),
+    ("Rainer Maria Rilke", "Die Flamingos", "Die Flamingos", 1908, "Der neuen Gedichte anderer Teil", "moderne", "sonett", {"allowMidSentenceBreak": True}),
+    ("Rainer Maria Rilke", "Früher Apollo", "Früher Apollo", 1907, "Neue Gedichte", "moderne", "sonett", {"allowMidSentenceBreak": True}),
+    ("Rainer Maria Rilke", "Spätherbst in Venedig", "Spätherbst in Venedig", 1908, "Der neuen Gedichte anderer Teil", "moderne", "sonett", {"allowMidSentenceBreak": True, "allowedMonths": [10, 11]}),
+    ("Rainer Maria Rilke", "Spanische Tänzerin (Neue Gedichte)", "Spanische Tänzerin", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Liebes-Lied", "Liebes-Lied", 1907, "Neue Gedichte", "moderne", "lied_strophe", {}),
+    ("Rainer Maria Rilke", "Herbst (Rilke)", "Herbst", 1906, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
+    ("Rainer Maria Rilke", "Ernste Stunde", "Ernste Stunde", 1906, "Das Buch der Bilder", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Der Schwan (Rilke)", "Der Schwan", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Eingang (Rainer Maria Rilke)", "Eingang", 1902, "Das Buch der Bilder", "moderne", "lied_strophe", {}),
+    ("Georg Trakl", "Grodek", "Grodek", 1915, "Der Brenner", "moderne", "freier_vers_moderne", {"posthumousPre1931": True, "allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "Verklärter Herbst", "Verklärter Herbst", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "De profundis", "De profundis", 1913, "Gedichte", "moderne", "freier_vers_moderne", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "Verfall", "Verfall", 1913, "Gedichte", "moderne", "sonett", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "An den Knaben Elis", "An den Knaben Elis", 1913, "Gedichte", "moderne", "freier_vers_moderne", {"allowedMonths": NON_DEC}),
+    ("Georg Trakl", "Musik im Mirabell", "Musik im Mirabell", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "Im Winter", "Im Winter", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": [12, 1, 2]}),
+    ("Georg Trakl", "In ein altes Stammbuch", "In ein altes Stammbuch", 1913, "Gedichte", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Trakl", "Romanze zur Nacht", "Romanze zur Nacht", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Georg Trakl", "Menschheit", "Menschheit", 1913, "Gedichte", "moderne", "ode_hymne", {"allowedMonths": NON_DEC}),
+    ("Georg Trakl", "In den Nachmittag geflüstert", "In den Nachmittag geflüstert", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Heym", "Der Gott der Stadt", "Der Gott der Stadt", 1911, "Der ewige Tag", "moderne", "ode_hymne", {"allowedMonths": NO_DEC_JAN}),
+    ("Georg Heym", "Ophelia", "Ophelia", 1911, "Der ewige Tag", "moderne", "elegie_reflexion", {"allowedMonths": NO_DEC_JAN}),
+    ("Georg Heym", "Die Stadt (Heym)", "Die Stadt", 1912, "Umbra vitae", "moderne", "sonett", {"posthumousPre1931": True, "allowedMonths": NON_DEC}),
+    ("Georg Heym", "Berlin I", "Berlin I", 1911, "Der ewige Tag", "moderne", "sonett", {"allowedMonths": NON_DEC}),
+    ("Georg Heym", "Der Abend (Heym)", "Der Abend", 1911, "Der ewige Tag", "moderne", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
+    ("Georg Heym", "Der Winter (Heym)", "Der Winter", 1911, "Der ewige Tag", "moderne", "lied_strophe", {"allowedMonths": [1, 2]}),
+    ("Else Lasker-Schüler", "Weltende", "Weltende", 1905, "Der siebente Tag", "moderne", "elegie_reflexion", {}),
+    ("Else Lasker-Schüler", "Mein Volk", "Mein Volk", 1905, "Der siebente Tag", "moderne", "freier_vers_moderne", {}),
+    ("Else Lasker-Schüler", "Heimweh (Lasker-Schüler)", "Heimweh", 1911, "Meine Wunder", "moderne", "freier_vers_moderne", {"allowMidSentenceBreak": True}),
+    ("Else Lasker-Schüler", "Ein Liebeslied (Lasker-Schüler)", "Ein Liebeslied", 1911, "Meine Wunder", "moderne", "freier_vers_moderne", {"allowMidSentenceBreak": True}),
+    ("Else Lasker-Schüler", "Gebet (Lasker-Schüler)", "Gebet (Ich suche allerlanden eine Stadt)", 1917, "Die gesammelten Gedichte", "moderne", "ode_hymne", {}),
+    ("Else Lasker-Schüler", "Versöhnung (Lasker-Schüler)", "Versöhnung", 1911, "Meine Wunder", "moderne", "freier_vers_moderne", {}),
+    ("Else Lasker-Schüler", "Weltflucht", "Weltflucht", 1902, "Styx", "moderne", "freier_vers_moderne", {}),
+    ("Else Lasker-Schüler", "Mein stilles Lied", "Mein stilles Lied", 1905, "Der siebente Tag", "moderne", "freier_vers_moderne", {"allowMidSentenceBreak": True}),
+    ("Alfred Lichtenstein", "Die Dämmerung", "Die Dämmerung", 1911, "Der Sturm", "moderne", "elegie_reflexion", {}),
+    ("Alfred Lichtenstein", "Punkt", "Punkt", 1913, "Die Dämmerung", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Alfred Lichtenstein", "Die Stadt (Alfred Lichtenstein)", "Die Stadt", 1913, "Die Aktion", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("August Stramm", "Patrouille", "Patrouille", 1915, "Der Sturm", "moderne", "freier_vers_moderne", {"allowedMonths": NO_DEC_JAN}),
+    ("August Stramm", "Sturmangriff", "Sturmangriff", 1915, "Der Sturm", "moderne", "freier_vers_moderne", {"allowedMonths": NO_DEC_JAN}),
+    ("August Stramm", "Schlachtfeld", "Schlachtfeld", 1915, "Der Sturm", "moderne", "freier_vers_moderne", {"allowedMonths": NO_DEC_JAN}),
+    ("August Stramm", "Sehnen", "Sehnen", 1915, "Du / Liebesgedichte", "moderne", "freier_vers_moderne", {}),
+    ("Paul Boldt", "Junge Pferde", "Junge Pferde", 1914, "Junge Pferde! Junge Pferde!", "moderne", "lied_strophe", {}),
+    ("Paul Boldt", "Der Schnellzug", "Der Schnellzug", 1914, "Junge Pferde! Junge Pferde!", "moderne", "sonett", {"allowedMonths": [9, 10, 11]}),
+    ("Franz Werfel", "Als mich dein Wandeln an den Tod verzückte", "Als mich dein Wandeln an den Tod verzückte", 1913, "Wir sind", "moderne", "sonett", {"allowedMonths": NON_DEC}),
+    ("Franz Werfel", "Vater und Sohn (Werfel)", "Vater und Sohn", 1913, "Wir sind", "moderne", "ode_hymne", {}),
+    ("Franz Werfel", "Eine alte Frau geht", "Eine alte Frau geht", 1913, "Wir sind", "moderne", "elegie_reflexion", {"allowedMonths": [10, 11]}),
+    ("Karl Kraus", "Bekenntnis (Kraus)", "Bekenntnis", 1917, "Worte in Versen", "moderne", "elegie_reflexion", {}),
+    ("Karl Kraus", "Flieder (Kraus)", "Flieder", 1916, "Worte in Versen", "moderne", "lied_strophe", {"allowedMonths": [5]}),
+    ("Klabund", "Der Deserteur (Klabund)", "Der Deserteur", 1917, "Die weißen Blätter", "moderne", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Klabund", "Davoser Elegie", "Davoser Elegie", 1927, "Die Harfenjule", "moderne", "freier_vers_moderne", {"allowedMonths": [1, 2]}),
+    ("Erich Mühsam", "Der Revoluzzer", "Der Revoluzzer", 1907, "Der Krater", "moderne", "ballade_erzaehlung", {}),
+    ("Joachim Ringelnatz", "Ich habe dich so lieb", "Ich habe dich so lieb", 1928, "Allerdings", "moderne", "lied_strophe", {}),
+    ("Joachim Ringelnatz", "Bumerang", "Bumerang", 1923, "Kuttel Daddeldu", "moderne", "ballade_erzaehlung", {}),
+    ("Joachim Ringelnatz", "Der Briefmark", "Der Briefmark", 1912, "Die Schnupftabaksdose", "moderne", "ballade_erzaehlung", {}),
+    ("Joachim Ringelnatz", "Es schneit", "Es schneit", 1928, "Allerdings", "moderne", "lied_strophe", {"allowedMonths": [12]}),
+    ("Kurt Tucholsky", "Der Graben", "Der Graben", 1926, "Die Weltbühne", "moderne", "ode_hymne", {"allowedMonths": NO_DEC_JAN}),
+    ("Kurt Tucholsky", "Park Monceau", "Park Monceau", 1924, "Die Weltbühne", "moderne", "lied_strophe", {"allowedMonths": [4, 5, 6, 7, 8, 9]}),
+    ("Kurt Tucholsky", "Ideal und Wirklichkeit", "Ideal und Wirklichkeit", 1929, "Das Lächeln der Mona Lisa", "moderne", "elegie_reflexion", {}),
+]
+
+
+def main() -> None:
+    # 1. Start with the 114 proofread poems from CURATED_POEMS (trimming Gryphius 7 -> 6)
+    curated_selected = [
+        dict(p)
+        for p in CURATED_POEMS
+        if not (p["author"] == "Andreas Gryphius" and p["title"] == "An die Sternen")
+    ]
+    print(f"Loaded {len(curated_selected)} curated poems from curated_texts_de.py")
+    print(f"Configured {len(WIKISOURCE_ITEMS)} de.wikisource.org items (total target = {len(curated_selected) + len(WIKISOURCE_ITEMS)})")
+
+    out_poems: list[dict] = []
+    seen_ta: set[tuple[str, str]] = set()
+    seen_txt: set[str] = set()
+
+    # Keep dark/memento-mori curated poems out of December
+    CURATED_NON_DEC_TITLES = {
+        "Ach wie flüchtig, ach wie nichtig",
+        "Menschliches Elend",
+        "Der Tod und das Mädchen",
+        "Tod in Ähren",
+        "Weltende",
+    }
+
+    for p in curated_selected:
+        author = p["author"]
+        if author not in POETS:
+            raise KeyError(f"Missing poet in POETS: {author}")
+        birth, death = POETS[author]
+        entry = dict(p)
+        entry["authorBirth"] = birth
+        entry["authorDeath"] = death
+        if entry["year"] > death:
+            entry["posthumousPre1931"] = True
+        if entry["title"] == "Die frühen Gräber":
+            entry["allowedMonths"] = [5, 6, 7, 8]
+        elif entry["title"] == "Wachet auf, ruft uns die Stimme":
+            entry["allowedMonths"] = [11]
+        elif entry["title"] == "Der Krieg":
+            entry["allowedMonths"] = list(NO_DEC_JAN)
+        elif entry["title"] in CURATED_NON_DEC_TITLES and "allowedMonths" not in entry and "fixedDate" not in entry:
+            entry["allowedMonths"] = list(NON_DEC)
+
+        ta = (norm_key(author), norm_key(entry["title"]))
+        tk = norm_key(entry["text"])
+        if ta in seen_ta or tk in seen_txt:
+            raise RuntimeError(f"Duplicate in curated_selected: {author} — {entry['title']}")
         seen_ta.add(ta)
         seen_txt.add(tk)
-        seen_open.add(ok_open)
-        author_counts[author] += 1
-        ok.append({
-            "title": title,
+        out_poems.append(entry)
+
+    # 2. Extract and philologically repair all 251 de.wikisource.org poems
+    for author, page, clean_title, year, collection, era, style, opts in WIKISOURCE_ITEMS:
+        if author not in POETS:
+            raise KeyError(f"Missing poet in POETS: {author}")
+        birth, death = POETS[author]
+        raw_text = extract_de_poem(page, clean_title, author)
+        if not raw_text:
+            raise RuntimeError(f"Failed to extract de.wikisource.org page: {page}")
+        text = normalize_typography_and_spelling(raw_text, author, page)
+        text = apply_philological_repairs(text, author, page, clean_title)
+
+        url = f"https://de.wikisource.org/wiki/{urllib.parse.quote(page.replace(' ', '_'), safe='/:()')}"
+        entry = {
+            "title": clean_title,
             "author": author,
             "authorBirth": birth,
             "authorDeath": death,
             "year": year,
-            "collection": coll,
+            "collection": collection,
             "era": era,
             "style": style,
-            "text": txt,
-            "source": f"https://de.wikisource.org/wiki/{page.replace(' ', '_')}",
-        })
+            "text": text,
+            "source": url,
+        }
+        if year > death:
+            entry["posthumousPre1931"] = True
+        for k, v in opts.items():
+            entry[k] = v
 
-    print(f"Valid canonical poems: {len(ok)} | Skipped: {len(failed)}")
-    for f in failed:
-        print("  SKIP:", f)
-    print("Distinct poets:", len(author_counts))
-    print("Top 15 poets:", author_counts.most_common(15))
-    print("Eras:", dict(Counter(x["era"] for x in ok)))
-    print("Styles:", dict(Counter(x["style"] for x in ok)))
+        ta = (norm_key(author), norm_key(clean_title))
+        tk = norm_key(text)
+        if ta in seen_ta:
+            raise RuntimeError(f"Duplicate (author, title): {author} — {clean_title}")
+        if tk in seen_txt:
+            raise RuntimeError(f"Duplicate poem text: {author} — {clean_title}")
+        seen_ta.add(ta)
+        seen_txt.add(tk)
+        out_poems.append(entry)
 
-    RAW_OUT.write_text(json.dumps(ok, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    assert len(out_poems) == 365, f"Expected 365 poems, got {len(out_poems)}"
+
+    eras = Counter(p["era"] for p in out_poems)
+    styles = Counter(p["style"] for p in out_poems)
+    authors = Counter(p["author"] for p in out_poems)
+    print(f"\nBuilt {len(out_poems)} poems across {len(authors)} poets!")
+    print("Eras:", dict(eras))
+    print("Styles:", dict(styles))
+    print("Top 12 poets:", authors.most_common(12))
+
+    RAW_OUT.write_text(json.dumps(out_poems, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {RAW_OUT}")
 
 

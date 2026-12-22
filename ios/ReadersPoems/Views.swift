@@ -28,13 +28,94 @@ private func poemFont(choice: FontChoice, size: CGFloat) -> Font {
     }
 }
 
+struct PaperLeafBackground: View {
+    let palette: Palette
+
+    var body: some View {
+        Canvas { ctx, size in
+            let w = size.width
+            let h = size.height
+            let corner = CGSize(width: 2.5, height: 2.5)
+            // Stacked leaves along right fore-edge and bottom edge
+            for (off, fillAlpha, strokeAlpha) in [(4.2, 0.72, 0.10), (2.2, 0.88, 0.12)] {
+                let r = CGRect(x: off, y: off, width: w - off, height: h - off)
+                let path = Path(roundedRect: r, cornerSize: corner)
+                ctx.fill(path, with: .color(palette.bg.opacity(fillAlpha)))
+                ctx.stroke(path, with: .color(palette.fg.opacity(strokeAlpha)), lineWidth: 0.6)
+            }
+            let mainRect = CGRect(x: 0, y: 0, width: w - 4.5, height: h - 4.5)
+            let mainPath = Path(roundedRect: mainRect, cornerSize: corner)
+            ctx.fill(mainPath, with: .color(palette.bg))
+
+            // Laid-paper vergures & vertical chain lines
+            var y: CGFloat = 3.5
+            while y < mainRect.height {
+                var ln = Path()
+                ln.move(to: CGPoint(x: 0, y: y))
+                ln.addLine(to: CGPoint(x: mainRect.width, y: y))
+                ctx.stroke(ln, with: .color(palette.fg.opacity(0.017)), lineWidth: 0.6)
+                y += 3.5
+            }
+            var x: CGFloat = 44
+            while x < mainRect.width {
+                var ln = Path()
+                ln.move(to: CGPoint(x: x, y: 0))
+                ln.addLine(to: CGPoint(x: x, y: mainRect.height))
+                ctx.stroke(ln, with: .color(palette.fg.opacity(0.013)), lineWidth: 0.7)
+                x += 44
+            }
+            // Left spine/gutter shadow
+            let spineRect = CGRect(x: 0, y: 0, width: 16, height: mainRect.height)
+            ctx.fill(
+                Path(spineRect),
+                with: .linearGradient(
+                    Gradient(colors: [palette.fg.opacity(0.055), .clear]),
+                    startPoint: .zero,
+                    endPoint: CGPoint(x: 16, y: 0)
+                )
+            )
+            ctx.stroke(mainPath, with: .color(palette.fg.opacity(0.15)), lineWidth: 0.75)
+        }
+    }
+}
+
+struct DiscreetThemeButtonView: View {
+    @EnvironmentObject var app: AppState
+
+    var body: some View {
+        let ink = app.palette.dim.opacity(0.72)
+        Button(action: { app.showThemeMenu = true }) {
+            Canvas { ctx, size in
+                let d = min(size.width, size.height)
+                let r = d / 2.0 - 0.6
+                let c = CGPoint(x: size.width / 2.0, y: size.height / 2.0)
+                let circleRect = CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2)
+                ctx.stroke(Path(ellipseIn: circleRect), with: .color(ink), lineWidth: 1.05)
+                var half = Path()
+                half.move(to: c)
+                half.addArc(center: c, radius: r, startAngle: .degrees(90), endAngle: .degrees(270), clockwise: false)
+                half.closeSubpath()
+                ctx.fill(half, with: .color(ink))
+            }
+            .frame(width: 13.5, height: 13.5)
+            .padding(.leading, 8)
+            .padding(.trailing, 2)
+            .padding(.vertical, 6)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(L("change_theme"))
+    }
+}
+
 struct RootView: View {
     @EnvironmentObject var app: AppState
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         ZStack {
-            app.palette.bg.ignoresSafeArea()
+            (app.palette.paper ? app.palette.surround : app.palette.bg)
+                .ignoresSafeArea()
 
             Group {
                 switch app.route {
@@ -49,6 +130,15 @@ struct RootView: View {
                 }
             }
             .frame(maxWidth: 680)
+            .background(
+                Group {
+                    if app.palette.paper {
+                        PaperLeafBackground(palette: app.palette)
+                    }
+                }
+            )
+            .padding(.horizontal, app.palette.paper ? 7 : 0)
+            .padding(.vertical, app.palette.paper ? 4 : 0)
 
             if app.showMenu {
                 MainMenuOverlay()
@@ -70,8 +160,9 @@ struct InlineLanguageSwitchView: View {
 
     var body: some View {
         if app.selectedLangs.count > 1 {
-            let pt = app.textSize.tilePt * 0.68
-            HStack(spacing: 4) {
+            let dense = app.selectedLangs.count >= 5
+            let pt = app.textSize.tilePt * (dense ? 0.59 : 0.68)
+            HStack(spacing: dense ? 1.5 : 4) {
                 ForEach(Array(app.selectedLangs.enumerated()), id: \.element.id) { idx, lg in
                     if idx > 0 {
                         Text("·")
@@ -82,7 +173,7 @@ struct InlineLanguageSwitchView: View {
                         Text(lg.rawValue)
                             .font(uiFont(size: pt))
                             .foregroundColor(lg == app.activeLang ? app.palette.fg : app.palette.dim)
-                            .padding(.horizontal, 3)
+                            .padding(.horizontal, dense ? 2 : 3)
                             .padding(.vertical, 2)
                     }
                     .buttonStyle(.plain)
@@ -98,9 +189,11 @@ struct ScreenHeader: View {
     var onBack: (() -> Void)? = nil
     var onTitleTap: (() -> Void)? = nil
     var showLangSwitch: Bool = false
+    var showThemeButton: Bool = false
     var trailing: String? = nil
     var onTrailing: (() -> Void)? = nil
     var drawRule: Bool = true
+    var insetRule: Bool = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -116,7 +209,9 @@ struct ScreenHeader: View {
                                 .foregroundColor(app.palette.dim)
                         }
                         Text(title)
-                            .font(uiFont(size: app.textSize.tilePt * 0.78))
+                            .font(app.palette.paper
+                                  ? poemFont(choice: app.fontChoice, size: app.textSize.tilePt * 0.70)
+                                  : uiFont(size: app.textSize.tilePt * 0.78))
                             .foregroundColor(app.palette.dim)
                             .lineLimit(1)
                     }
@@ -128,6 +223,10 @@ struct ScreenHeader: View {
 
                 if showLangSwitch {
                     InlineLanguageSwitchView()
+                }
+
+                if showThemeButton {
+                    DiscreetThemeButtonView()
                 }
 
                 if let trailing {
@@ -142,10 +241,11 @@ struct ScreenHeader: View {
                 }
             }
             .padding(.horizontal, rowPadH)
-            .padding(.vertical, 14)
+            .padding(.vertical, app.palette.paper ? 13 : 14)
 
             if drawRule {
                 ReaderRule()
+                    .padding(.horizontal, insetRule ? rowPadH : 0)
             }
         }
     }
@@ -206,6 +306,7 @@ struct ReaderRow: View {
 
 struct HangingVerseText: View {
     let verse: String
+    var prose: Bool = false
     let fontChoice: FontChoice
     let sizePt: CGFloat
     let colorHex: UInt32
@@ -213,21 +314,37 @@ struct HangingVerseText: View {
     private var attributed: AttributedString {
         let uiF = poemUiFont(choice: fontChoice, size: sizePt)
         let style = NSMutableParagraphStyle()
-        style.firstLineHeadIndent = 0
-        style.headIndent = sizePt * 1.45
-        style.lineSpacing = sizePt * 0.28
+        let displayStr: String
+        if prose {
+            style.firstLineHeadIndent = 0
+            style.headIndent = 0
+            style.lineSpacing = sizePt * 0.34
+            displayStr = verse.trimmingCharacters(in: .whitespacesAndNewlines)
+        } else {
+            var emCount = 0
+            var rest = verse[...]
+            while rest.first == "\u{2003}" {
+                emCount += 1
+                rest.removeFirst()
+            }
+            let clamped = CGFloat(min(emCount, 5))
+            style.firstLineHeadIndent = sizePt * 0.95 * clamped
+            style.headIndent = sizePt * (0.95 * clamped + 1.45)
+            style.lineSpacing = sizePt * 0.28
+            displayStr = String(rest)
+        }
         let r = CGFloat((colorHex >> 16) & 0xFF) / 255.0
         let g = CGFloat((colorHex >> 8) & 0xFF) / 255.0
         let b = CGFloat(colorHex & 0xFF) / 255.0
         let ns = NSAttributedString(
-            string: verse.isEmpty ? " " : verse,
+            string: displayStr.isEmpty ? " " : displayStr,
             attributes: [
                 .font: uiF,
                 .foregroundColor: UIColor(red: r, green: g, blue: b, alpha: 1.0),
                 .paragraphStyle: style,
             ]
         )
-        return (try? AttributedString(ns, including: \.uiKit)) ?? AttributedString(verse)
+        return (try? AttributedString(ns, including: \.uiKit)) ?? AttributedString(displayStr)
     }
 
     var body: some View {
@@ -252,9 +369,11 @@ struct PoemScreenView: View {
                 onBack: isPast ? { app.selectedDate = app.today } : nil,
                 onTitleTap: (!isPast && dates.count > 1) ? { app.route = .previousDays } : nil,
                 showLangSwitch: true,
+                showThemeButton: true,
                 trailing: "⋯",
                 onTrailing: { app.showMenu = true },
-                drawRule: false
+                drawRule: app.palette.paper,
+                insetRule: app.palette.paper
             )
 
             ScrollViewReader { proxy in
@@ -267,36 +386,59 @@ struct PoemScreenView: View {
                                 .font(poemFont(choice: app.fontChoice, size: app.textSize.versePt * 1.24))
                                 .foregroundColor(app.palette.fg)
                                 .lineSpacing(4)
-                                .padding(.top, 16)
+                                .padding(.top, app.palette.paper ? 20 : 16)
 
                             Text(poem.author)
-                                .font(uiFont(size: app.textSize.tilePt * 0.68))
+                                .font(app.palette.paper
+                                      ? poemFont(choice: app.fontChoice, size: app.textSize.tilePt * 0.68)
+                                      : uiFont(size: app.textSize.tilePt * 0.68))
                                 .foregroundColor(app.palette.dim)
                                 .padding(.top, 6)
 
-                            Spacer().frame(height: 28)
+                            if app.palette.paper {
+                                Spacer().frame(height: 14)
+                                Rectangle()
+                                    .fill(app.palette.accent.opacity(0.58))
+                                    .frame(width: 34, height: 1)
+                                Spacer().frame(height: 22)
+                            } else {
+                                Spacer().frame(height: 28)
+                            }
 
                             let stanzas = poem.text.components(separatedBy: "\n\n")
                             ForEach(Array(stanzas.enumerated()), id: \.offset) { sIdx, stanza in
                                 if sIdx > 0 {
-                                    Spacer().frame(height: 20)
+                                    Spacer().frame(height: poem.isProse ? 16 : 20)
                                 }
-                                let lines = stanza.components(separatedBy: "\n")
-                                VStack(alignment: .leading, spacing: 2) {
-                                    ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
-                                        HangingVerseText(
-                                            verse: line,
-                                            fontChoice: app.fontChoice,
-                                            sizePt: app.textSize.versePt,
-                                            colorHex: app.palette.fgHex
-                                        )
+                                if poem.isProse {
+                                    HangingVerseText(
+                                        verse: stanza.replacingOccurrences(of: "\n", with: " "),
+                                        prose: true,
+                                        fontChoice: app.fontChoice,
+                                        sizePt: app.textSize.versePt,
+                                        colorHex: app.palette.fgHex
+                                    )
+                                } else {
+                                    let lines = stanza.components(separatedBy: "\n")
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
+                                            HangingVerseText(
+                                                verse: line,
+                                                prose: false,
+                                                fontChoice: app.fontChoice,
+                                                sizePt: app.textSize.versePt,
+                                                colorHex: app.palette.fgHex
+                                            )
+                                        }
                                     }
                                 }
                             }
 
                             if !poem.colophon.isEmpty {
-                                Text(poem.colophon)
-                                    .font(uiFont(size: app.textSize.tilePt * 0.58))
+                                Text(app.palette.paper ? "— \(poem.colophon)" : poem.colophon)
+                                    .font(app.palette.paper
+                                          ? poemFont(choice: app.fontChoice, size: app.textSize.tilePt * 0.58)
+                                          : uiFont(size: app.textSize.tilePt * 0.58))
                                     .foregroundColor(app.palette.dim)
                                     .padding(.top, 28)
                             }
@@ -471,6 +613,10 @@ struct ReaderMenuSheet: View {
             VStack(alignment: .leading, spacing: 0) {
                 if p.tiles {
                     Spacer().frame(height: 10)
+                } else if p.paper {
+                    Rectangle().fill(p.accent.opacity(0.62)).frame(height: 1)
+                    Spacer().frame(height: 2.5)
+                    Rectangle().fill(p.fg.opacity(0.18)).frame(height: 0.6)
                 } else {
                     Rectangle().fill(p.fg).frame(height: 1)
                 }
@@ -581,7 +727,8 @@ struct ThemeMenuOverlay: View {
 
     var body: some View {
         let items = Palettes.all.map { pal in
-            SheetItem(label: L("theme_\(pal.mode.rawValue)")) { app.setTheme(pal.mode) }
+            let prefix = pal.mode == app.theme ? "✓  " : "    "
+            return SheetItem(label: prefix + L("theme_\(pal.mode.rawValue)")) { app.setTheme(pal.mode) }
         }
         return ReaderMenuSheet(title: L("colours"), items: items) {
             app.showThemeMenu = false

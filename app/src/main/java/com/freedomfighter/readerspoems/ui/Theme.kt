@@ -31,9 +31,10 @@ data class ReaderColors(
     val tile2: Color = bg,
     val press: Color = bg,
     val tiles: Boolean = false,
+    val paper: Boolean = false,
 ) {
-    val dim: Color get() = fg.copy(alpha = 0.55f)
-    val rule: Color get() = fg.copy(alpha = 0.22f)
+    val dim: Color get() = fg.copy(alpha = if (paper) 0.58f else 0.55f)
+    val rule: Color get() = fg.copy(alpha = if (paper) 0.16f else 0.22f)
     val isDark: Boolean get() = bg.luminance() < 0.5f
 }
 
@@ -83,6 +84,7 @@ fun ReaderTheme(settings: Settings, content: @Composable () -> Unit) {
         tile2 = Color(p.tile2),
         press = Color(p.press),
         tiles = p.tiles,
+        paper = p.paper,
     )
     val (poemFamily, poemWeight) = when (settings.font) {
         FontChoice.SERIF -> LiterataFamily to FontWeight.Normal
@@ -123,6 +125,7 @@ fun ReaderTheme(settings: Settings, content: @Composable () -> Unit) {
 @Composable
 fun themeName(m: ThemeMode): String = stringResource(
     when (m) {
+        ThemeMode.PAPER -> R.string.theme_paper
         ThemeMode.DARK -> R.string.theme_dark
         ThemeMode.LIGHT -> R.string.theme_light
         ThemeMode.SYSTEM -> R.string.theme_system

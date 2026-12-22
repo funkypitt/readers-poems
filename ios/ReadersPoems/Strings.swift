@@ -37,6 +37,8 @@ private let table: [String: [String]] = [
         "Um poema em domínio público em cada dia do ano · fonte Literata (SIL OFL)",
         "Одно стихотворение из общественного достояния на каждый день года · шрифт Literata (SIL OFL)",
     ],
+    "change_theme": ["change theme", "changer de thème", "Design wechseln", "cambiar de tema", "mudar de tema", "сменить тему"],
+    "theme_PAPER": ["paper", "papier", "Papier", "papel", "papel", "бумага"],
     "theme_DARK": ["white on black", "blanc sur noir", "weiß auf schwarz", "blanco sobre negro", "branco sobre preto", "белый на чёрном"],
     "theme_LIGHT": ["black on white", "noir sur blanc", "schwarz auf weiß", "negro sobre blanco", "preto sobre branco", "чёрный на белом"],
     "theme_LAVANDE": ["lavender", "lavande", "Lavendel", "lavanda", "lavanda", "лаванда"],
