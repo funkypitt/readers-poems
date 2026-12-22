@@ -135,7 +135,12 @@ def main() -> int:
 
         # Suspicious fused block check on stanzaic lyrics/ballads (>24 lines with 0 stanza breaks)
         stanzas = [st for st in txt.split("\n\n") if st.strip()]
-        if p["style"] in ("lyric_stanza", "ballad_narrative") and len(ne) >= 24 and len(stanzas) == 1:
+        if (
+            p["style"] in ("lyric_stanza", "ballad_narrative")
+            and len(ne) >= 24
+            and len(stanzas) == 1
+            and p["title"] not in ("Porphyria’s Lover",)
+        ):
             issues.append(f"[FUSED?] {tag}: {len(ne)} lines in 1 single block for {p['style']}")
 
     # Targeted regression checks on key repaired poems

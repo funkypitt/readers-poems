@@ -1,112 +1,102 @@
-# Fontes de Referência e Critérios Filológicos — Antologia Poética em Língua Portuguesa (`pt`, 365 Poemas)
+# Fontes e Critérios Filológicos — Antologia Poética em Língua Portuguesa (`pt`, 365 Poemas)
 
-## 1. Escopo Canónico e Equilíbrio Lusófono (Portugal, Brasil e África Lusófona)
+## 1. Escopo e Composição Verificada (`poems/poems_pt.json`)
 
-A antologia portuguesa de `Reader's Poems` (`poems/poems_pt.json`) reúne **365 poemas integrais em domínio público mundial**, representando **84 poetas distintos** de cinco séculos de lírica em língua portuguesa (1516–1930):
+A antologia portuguesa de `Reader's Poems` reúne **365 poemas integrais em domínio público**, representando **81 poetas distintos** desde a lírica trovadoresca galego-portuguesa dos séculos XIII–XIV até dezembro de 1930:
 
-- **Portugal**: **190 poemas** (**45 poetas**), do *Cancioneiro Geral* e do Renascimento (João Roiz de Castelo Branco, Gil Vicente, Bernardim Ribeiro, Cristóvão Falcão, Sá de Miranda, António Ferreira, Andrade Caminha, Diogo Bernardes, Luís de Camões com 15 poemas, Francisco Rodrigues Lobo) ao Barroco, Arcadismo, Romantismo, Realismo, Simbolismo e primeiro Modernismo (*Orpheu*, *Contemporânea*, *Athena*, *Presença* até 1930).
-- **Brasil**: **169 poemas** (**37 poetas**), do Barroco e Arcadismo mineiro (Gregório de Matos, Manuel Botelho de Oliveira, Cláudio Manuel da Costa, Alvarenga Peixoto, Tomás António Gonzaga) ao Romantismo (Gonçalves Dias, Maria Firmina dos Reis, Bernardo Guimarães, Laurindo Rabelo, Luís Gama, Álvares de Azevedo, Junqueira Freire, Sousândrade, Casimiro de Abreu, Tobias Barreto, Fagundes Varela, Castro Alves, Narcisa Amália), Realismo/Parnasianismo (Machado de Assis, Alberto de Oliveira, Raimundo Correia, Olavo Bilac, Vicente de Carvalho, Emílio de Menezes, Francisca Júlia), Simbolismo (Cruz e Sousa, Alphonsus de Guimaraens, Auta de Souza, Augusto dos Anjos, Eduardo Guimaraens, Ronald de Carvalho, Raul de Leoni) e Modernismo de 1922 (Mário de Andrade, *Pauliceia Desvairada*).
-- **África Lusófona (pioneiros oitocentistas)**: **6 poemas** (**2 poetas**) — **José da Silva Maia Ferreira** (Luanda, Angola, 1827–1881; *Espontaneidades da Minha Alma*, Luanda, 1849 — 3 poemas) e **Caetano da Costa Alegre** (São Tomé e Príncipe, 1864–1890; *Versos*, Lisboa, 1916 — 3 poemas).
-- **Autoria feminina**: **8 poetas** (**29 poemas**) — Soror Violante do Céu (2), Marquesa de Alorna (4), Maria Firmina dos Reis (3), Narcisa Amália (3), Maria Amália Vaz de Carvalho (1), Francisca Júlia (4), Auta de Souza (3) e Florbela Espanca (9 poemas extraídos exclusivamente de *Livro de Mágoas*, 1919, e *Livro de «Sóror Saudade»*, 1923).
-- **Fernando Pessoa e heterónimos**: **18 poemas no total** (Fernando Pessoa 6, Alberto Caeiro 5, Álvaro de Campos 4, Ricardo Reis 3), todos estritamente verificados em **primeiras publicações impressas em revista até dezembro de 1930**: *A Renascença* (fev. 1914), *Orpheu* N.º 2 (jun. 1915), *Ressurreição* (fev. 1920), *Contemporânea* (1922–1926, incluindo a série *Mar Português* de 1922), *Athena* N.º 1, 3, 4 e 5 (out. 1924 – fev. 1925) e *Presença* N.º 27 (jun.–jul. 1930). Foram integralmente excluídos poemas impressos pela primeira vez após 1930 (como *Autopsicografia*, 1932; *Tabacaria*, 1933; poemas de *Mensagem* inéditos antes de 1934; e inéditos póstumos das edições Ática de 1942–1946).
-
-### Antologias Críticas de Referência
-
-1. **Carolina Michaëlis de Vasconcelos** (org.), *As Cem Melhores Poesias (Líricas) da Língua Portuguesa*, Londres / Glasgow: Gowans & Gray; Lisboa: Ferreira Limitada; Rio de Janeiro: Da Silva & C.ª, **1910**.
-2. **Aubrey F. G. Bell** (org.), *The Oxford Book of Portuguese Verse: XIIth Century – XXth Century*, Oxford: Clarendon Press, **1925** (e *Four Plays of Gil Vicente*, Cambridge University Press, **1920**).
-3. **Teófilo Braga** (org.), *Parnaso Português Moderno, precedido de um estudo da poesia moderna portuguesa*, Lisboa: Francisco Arthur da Silva, **1877**.
-4. **Manuel Bandeira** (org.), *Antologia dos Poetas Brasileiros da Fase Romântica* (1937), *Antologia dos Poetas Brasileiros da Fase Parnasiana* (1938) e *Antologia dos Poetas Brasileiros da Fase Simbolista* (1946).
-5. **José Régio & Alberto de Serpa** (orgs.), *Líricas Portuguesas*, 1.ª série, Lisboa: Portugália.
+- **Portugal**: **196 poemas** (**48 poetas**), dos trovadores medievais (Nuno Fernandes Torneol, Airas Nunes, Martim Codax, Dom Dinis), do *Cancioneiro Geral* (1516) e do Renascimento/Maneirismo (João Roiz de Castelo Branco, Gil Vicente, Bernardim Ribeiro, Cristóvão Falcão, D. Francisco de Portugal, Francisco de Sá de Miranda, D. Manuel de Portugal, António Ferreira, Pedro de Andrade Caminha, Francisco de Sá de Meneses, Diogo Bernardes, Luís de Camões com 15 poemas, Fernão Correia de Lacerda, Francisco Rodrigues Lobo) ao Barroco, Arcadismo, Romantismo, Realismo, Simbolismo e primeiro Modernismo (*A Renascença*, *Orpheu*, *Ressurreição*, *Contemporânea*, *Athena*, *Presença* até 1930).
+- **Brasil**: **163 poemas** (**32 poetas**), do Barroco e Arcadismo mineiro (Gregório de Matos, Manuel Botelho de Oliveira, Cláudio Manuel da Costa, Alvarenga Peixoto, Tomás António Gonzaga) ao Romantismo (Gonçalves Dias, Maria Firmina dos Reis, Bernardo Guimarães, Luís Gama, Álvares de Azevedo, Junqueira Freire, Casimiro de Abreu, Joaquim Serra, Tobias Barreto, Fagundes Varela, Castro Alves, Narcisa Amália), Realismo/Parnasianismo (Machado de Assis, Luís Guimarães Júnior, Alberto de Oliveira, Adelino Fontoura, Raimundo Correia, Olavo Bilac, Vicente de Carvalho, Francisca Júlia), Simbolismo (Cruz e Sousa, Alphonsus de Guimaraens, Auta de Souza, Augusto dos Anjos, Eduardo Guimaraens, Ronald de Carvalho) e Modernismo de 1922–1925 (Mário de Andrade, *Pauliceia Desvairada* e *A Revista*).
+- **África Lusófona**: **6 poemas** (**1 poeta**) — **José da Silva Maia Ferreira** (Luanda, Angola, 1827–1881; *Espontaneidades da Minha Alma*, Luanda: Imprensa do Governo, 1849 — 6 poemas).
+- **Autoria feminina**: **8 poetas** (**28 poemas**) — Soror Violante do Céu (2), Marquesa de Alorna (4), Maria Firmina dos Reis (2), Narcisa Amália (3), Maria Amália Vaz de Carvalho (1), Francisca Júlia (4), Auta de Souza (3) e Florbela Espanca (9 poemas extraídos exclusivamente de *Livro de Mágoas*, 1919, e *Livro de «Sóror Saudade»*, 1923).
+- **Fernando Pessoa e heterónimos**: **18 poemas** (Fernando Pessoa 6, Alberto Caeiro 5, Álvaro de Campos 4, Ricardo Reis 3), todos publicados em periódicos até dezembro de 1930: *A Renascença* (fev. 1914), *Ressurreição* (fev. 1920), *Contemporânea* (1922–1926, incluindo *Mar Português* e *O Infante* de 1922), *Athena* N.º 1, 3, 4 e 5 (out. 1924 – fev. 1925) e *Presença* N.º 27 (jun.–jul. 1930).
+- **Lírica trovadoresca medieval (`era: "trovadorismo"`, `"medievalEdition": true`)**: **5 cantigas** (*Ai flores, ai flores do verde pino* e *Quer’eu em maneira de proençal* de Dom Dinis; *Ondas do mar de Vigo* de Martim Codax; *Bailemos nós ja todas tres, ai amigas* de Airas Nunes; *Alvorada — «Levad’, amigo! que dormides as manhanas frias!»* de Nuno Fernandes Torneol), reproduzidas na grafia exata das edições em domínio público em cache (*Cancioneiro da Biblioteca Nacional*, ed. Ernesto Monaci, 1875; Carolina Michaëlis de Vasconcelos, *As Cem Melhores Poesias*, 1910), sem modernização ortográfica automática.
 
 ---
 
-## 2. Regras Estritas de Domínio Público Mundial (`year <= 1930` e `authorDeath <= 1945`)
+## 2. Domínio Público e Política de Colofão Atestado (`CORPUS_RULES.md` §1.2)
 
-- **Limite de falecimento (`authorDeath <= 1945`)**: todos os 84 autores faleceram até **1945** (os falecimentos mais recentes são Mário de Andrade, † 25 fev. 1945, e Eugénio de Castro, † 17 ago. 1944), cumprindo integralmente os prazos de *vida + 70 anos* (Portugal, União Europeia, Brasil) e *vida + 80 anos* (Colômbia/Espanha pré-1987). Autores falecidos após 1945 (como Oswald de Andrade, † 1954; Teixeira de Pascoaes, † 1952; Jorge de Lima, † 1953; Afrânio Peixoto, † 1947; António Botto, † 1959; Virgínia Vitorino, † 1967; Gilka Machado, † 1980) foram excluídos sem exceção.
-- **Limite de primeira publicação impressa (`year <= 1930`)**: o campo `year` regista sempre o **ano da primeira publicação impressa verificada**, nunca datas manuscritas supostas; todos os 365 poemas têm `year <= 1930` (domínio público nos Estados Unidos). Por essa razão, *Charneca em Flor* (jan. 1931) de Florbela Espanca e todas as publicações pessoanas pós-1930 foram excluídas.
-- **Edições póstumas pré-1931 (`"posthumousPre1931": true`)**: os **89 poemas** cuja primeira edição impressa ocorreu após a morte do autor e até 1930 trazem a marca explícita `"posthumousPre1931": true` e a data real da primeira impressão:
-  - Luís de Camões († 1580) — *Rimas*, 1595 e 1598; António Ferreira († 1569) — *Poemas Lusitanos*, 1598; Francisco de Sá de Miranda († 1558) — *Obras*, 1595; Cristóvão Falcão († 1557) — *Crisfal / Trovas*, 1559; Diogo Bernardes († 1595) — *Rimas Várias: Flores do Lima*, 1596.
-  - Soror Violante do Céu († 1693) — *Parnaso Lusitano de Divinos e Humanos Versos*, 1733.
-  - Gregório de Matos († 1696, inédito em livro no séc. XVII) — *Florilégio da Poesia Brasileira* (org. F. A. de Varnhagen, 1850), *Obras Poéticas* (org. Vale Cabral, 1882) e *Obras de Gregório de Matos* (Academia Brasileira de Letras, 1923–1930).
-  - Tomás António Gonzaga († 1810) — *Marília de Dirceu*, Parte III, 1812; Marquesa de Alorna († 1839) — *Obras Poéticas de D. Leonor d'Almeida Portugal Lorena e Lencastre*, 1844; Alvarenga Peixoto († 1793) — *Obras Poéticas*, ed. Joaquim Norberto de Sousa Silva, 1865.
-  - Álvares de Azevedo († 1852) — *Lira dos Vinte Anos*, 1853; Laurindo Rabelo († 1864) — *Obras Poéticas*, 1876; Castro Alves († 1871) — *Vozes d'África* / *O Navio Negreiro* (1880) e *Os Escravos* (1883).
-  - Cesário Verde († 1886) — *O Livro de Cesário Verde*, ed. Silva Pinto, 1887; Cruz e Sousa († 1898) — *Faróis* (1900) e *Últimos Sonetos* (1905); Caetano da Costa Alegre († 1890) — *Versos*, 1916; Olavo Bilac († 1918) — *Tarde*, 1919; Alphonsus de Guimaraens († 1921) — *Pastoral aos Crentes do Amor e da Morte*, 1923.
-- **Exclusões editoriais**: foram eliminadas traduções apresentadas como originais (p. ex. *A Nuvem*, tradução de Théophile Gautier por Gonçalves Crespo), cantigas medievais galego-portuguesas não modernizáveis, poemas truncados ou com mais de 84 versos, e peças obscenas, escatológicas ou ofensivas incompatíveis com uma antologia geral.
+- **Limite de falecimento (`authorDeath <= 1945`)**: todos os 81 autores faleceram até **1945** (os falecimentos mais recentes são Mário de Andrade, † 25 fev. 1945, e Eugénio de Castro, † 17 ago. 1944).
+- **Limite de publicação impressa (`year <= 1930` ou `sourceYear <= 1930`)**: todos os 365 poemas provêm de edições impressas até 1930.
+- **Política de colofão atestado**:
+  - Quando a fonte digital primária em cache atesta o livro/periódico e o ano de publicação, registam-se `collection` e `year` (`<= 1930`).
+  - Nos **56 poemas** cuja página ou antologia-fonte em cache (como Michaëlis 1910, Monaci 1875, Sá de Miranda 1885, Bell 1920, Moraes 1903 ou páginas manuscritas de Gregório de Matos sem indicação de edição *princeps*) não atesta diretamente a data da primeira impressão, `year` fica `null` (e `collection` fica vazio quando não atestado) e o campo `sourceYear` (`<= 1930`) regista o ano da edição-fonte em cache.
+  - **`"posthumousPre1931": true`**: **63 poemas** cuja publicação impressa (ou edição-fonte pré-1931, no caso de autores inéditos em vida) é póstuma e anterior a 1931.
+  - **`"allowLongSummit": true`**: **5 poemas** longos integrais autorizados até ao teto de 140 versos (*Profissão de Fé*, de Olavo Bilac, 124 versos; *Vozes d’África*, de Castro Alves, 114 versos; *A Lua de Londres*, de João de Lemos, 90 versos; *O Canto do Guerreiro*, de Gonçalves Dias, 88 versos; além de *Ó Rio de Leça*, de Francisco de Sá de Meneses, integral com 21 quadras / 84 versos).
 
 ---
 
-## 3. Fontes Digitais Primárias Utilizadas
+## 3. Fontes Digitais Primárias em Cache (Colação Mecânica 365/365)
 
-Todas as recolhas HTTP passam exclusivamente pelo limitador global com cache local (`tools/wikisource_helper.py` / `tools/corpus/pt/pt_ws.py`), sem reconstruções de memória:
+Todos os 365 textos são colacionados verso a verso contra ficheiros primários guardados em cache local (`tools/.cache/` e `tools/corpus/pt/.cache/`) por `tools/collate_corpus.py pt` (`uncached=0`, `uncollated=0`, `middle_gaps=0`):
 
-1. **Wikisource em língua portuguesa (`https://pt.wikisource.org`)**: **239 poemas** extraídos de **233 URLs únicos** verificados (Camões, Sá de Miranda, Botelho de Oliveira, Cláudio Manuel da Costa, Alvarenga Peixoto, Tomás António Gonzaga, Bocage, Almeida Garrett, Gonçalves Dias, Maria Firmina dos Reis, José da Silva Maia Ferreira, Luís Gama, Álvares de Azevedo, Junqueira Freire, Casimiro de Abreu, Fagundes Varela, Castro Alves, Machado de Assis, Antero de Quental, Cesário Verde, Alberto de Oliveira, Raimundo Correia, António Feijó, Olavo Bilac, Vicente de Carvalho, Francisca Júlia, Cruz e Sousa, Camilo Pessanha, Alphonsus de Guimaraens, Auta de Souza, Augusto dos Anjos, Florbela Espanca, Mário de Sá-Carneiro, Mário de Andrade e Fernando Pessoa / Caeiro / Reis / Campos).
-2. **Project Gutenberg (`https://www.gutenberg.org`)** — **65 poemas** distribuídos por **18 volumes únicos**:
-   - `pg16385` (1 poema) — *As Cem Melhores Poesias (Líricas) da Língua Portuguesa* (org. Carolina Michaëlis de Vasconcelos, 1910: Nicolau Tolentino)
+1. **Wikisource em língua portuguesa (`https://pt.wikisource.org`)**: **239 poemas** extraídos de **238 URLs únicos** (incluindo transcrições ProofreadPage com digitalização associada, como *Pauliceia Desvairada*, 1922, *A Revista*, 1925, *Horto*, 1910, *Pastoral aos Crentes do Amor e da Morte*, 1923, *Eu*, 1912, *Mármores*, 1895, *Rosa, Rosa de Amor*, 1902, e *Obras Completas de Fagundes Varela*, 1920).
+2. **Project Gutenberg (`https://www.gutenberg.org`)** — **66 poemas** em **19 volumes únicos**:
+   - `pg16385` (1 poema) — Carolina Michaëlis de Vasconcelos (org.), *As Cem Melhores Poesias (Líricas) da Língua Portuguesa* (1910: Nicolau Tolentino, *Cantigas das Caldas*, integral)
    - `pg17193` (9 poemas) — António Nobre, *Só* (1892)
    - `pg17534` (3 poemas) — Guerra Junqueiro, *Os Simples* (1892)
    - `pg20940` (4 poemas) — Gomes Leal, *Claridades do Sul* (1875)
    - `pg21799` (3 poemas) — Mário de Sá-Carneiro, *Dispersão* (1914)
-   - `pg23109` (1 poema) — Manuel Maria Barbosa du Bocage, *Rimas* (soneto *Adeus ao Tejo*)
-   - `pg23620` (6 poemas) & `pg23621` (5 poemas) — *Orpheu: Revista Trimestral de Literatura*, N.º 1 e N.º 2 (Lisboa, 1915: Fernando Pessoa, Mário de Sá-Carneiro, Ronald de Carvalho, Eduardo Guimaraens, Ângelo de Lima)
+   - `pg23109` (1 poema) — Manuel Maria Barbosa du Bocage, *Improvisos de Bocage* (1854: *Adeus ao Tejo*)
+   - `pg23620` (6 poemas) e `pg23621` (4 poemas) — *Orpheu: Revista Trimestral de Literatura*, N.º 1 e N.º 2 (Lisboa, 1915: Mário de Sá-Carneiro, Ronald de Carvalho, Eduardo Guimaraens, Ângelo de Lima)
    - `pg25925` (2 poemas) — Alexandre Herculano, *Poesias* (1850)
-   - `pg27599` (4 poemas) — João de Deus, *Flores do Campo* (1868/1893)
-   - `pg28399` (2 poemas) — Gil Vicente, *Four Plays of Gil Vicente* (ed. Aubrey F. G. Bell, 1920)
-   - `pg31509` (1 poema) & `pg37192` (2 poemas) — Luís de Camões, *Obras Completas*
+   - `pg27599` (6 poemas) — João de Deus, *Flores do Campo* (1876)
+   - `pg28399` (1 poema) — Gil Vicente, *Four Plays of Gil Vicente* (ed. Aubrey F. G. Bell, 1920)
+   - `pg31509` (1 poema) e `pg37192` (2 poemas) — Luís de Camões, *Obras Completas* (1843)
    - `pg39992` (4 poemas) — Soares de Passos, *Poesias* (1856)
    - `pg44211` (3 poemas) — Gonçalves Crespo, *Noturnos* (1882)
    - `pg67935` (1 poema) — Machado de Assis, *Relíquias de Casa Velha* (*A Carolina*, 1906)
-   - `pg70764` (13 poemas) — Teófilo Braga (org.), *Parnaso Português Moderno* (1877: Bernardo Guimarães, Bettencourt Sampaio, Casimiro de Abreu, Gonçalves Crespo, Joaquim Serra, João de Deus, João de Lemos, Júlio Dinis, Lúcio de Mendonça, Narcisa Amália, Raimundo de Bulhão Pato)
-   - `pg71724` (1 poema) — Gregório de Matos, *Obras Poéticas*, Tomo I (ed. Vale Cabral, 1882)
-3. **Internet Archive e Edições Críticas em Domínio Público (`tools/corpus/pt/curated_texts_pt.py`)** — **61 poemas** distribuídos por **11 fontes digitais**:
-   - Carolina Michaëlis de Vasconcelos, *As Cem Melhores Poesias (Líricas) da Língua Portuguesa* (1910, colação crítica para Sá de Miranda, Cristóvão Falcão, Diogo Bernardes, Andrade Caminha, Francisco Rodrigues Lobo, D. Francisco Manuel de Melo, Correia Garção, Nicolau Tolentino e Bocage)
-   - Soror Violante do Céu, *Parnaso Lusitano de Divinos e Humanos Versos* (Lisboa, 1733)
-   - António Ferreira, *Poemas Lusitanos* (Lisboa, 1598 / 2.ª ed. 1771)
-   - Marquesa de Alorna, *Obras Poéticas de D. Leonor d'Almeida Portugal Lorena e Lencastre*, Tomo I (Lisboa: Imprensa Nacional, 1844)
-   - Sousândrade, *Harpas Selvagens* (Rio de Janeiro, 1857)
-   - Maria Amália Vaz de Carvalho, *Uma Primavera de Mulher* (Lisboa, 1867)
-   - Narcisa Amália, *Nebulosas* (Rio de Janeiro: Garnier, 1872)
-   - Tobias Barreto, *Dias e Noites* (Rio de Janeiro, 1881)
-   - Eugénio de Castro, *Oaristos* (1890), *Horas* (Coimbra, 1891) e *Silva* (1894)
-   - Mello Moraes Filho, *Parnaso Brasileiro* (Rio de Janeiro: Garnier, 1903 — Laurindo Rabelo e Emílio de Menezes)
-   - Caetano da Costa Alegre, *Versos* (Lisboa: Livraria Ferin, 1916)
-   - Raul de Leoni, *Luz Mediterrânea* (Rio de Janeiro, 1922)
+   - `pg70764` (10 poemas) — Teófilo Braga (org.), *Parnaso Português Moderno* (1877: Bernardo Guimarães, Casimiro de Abreu, Gonçalves Crespo, Joaquim Serra, José Simões Dias, João de Deus, João de Lemos, Narcisa Amália, Raimundo de Bulhão Pato)
+   - `pg71724` (2 poemas) — Gregório de Matos, *Obras Poéticas*, Tomo I (ed. Alfredo do Vale Cabral, 1882: *A Jesus Cristo Nosso Senhor* e *Aos Vícios*)
+   - `pg74854` (3 poemas) — Gonçalves Dias, *Cantos* (3.ª ed., Leipzig: Brockhaus, 1860)
+3. **Internet Archive (`https://archive.org`)** — **60 poemas** em **11 volumes digitalizados**:
+   - `cemmelhorespoesi00vascuoft` (36 poemas) — Carolina Michaëlis de Vasconcelos (org.), *As Cem Melhores Poesias (Líricas) da Língua Portuguesa* (1910: Nuno Fernandes Torneol, Gil Vicente, Bernardim Ribeiro, Cristóvão Falcão, D. Francisco de Portugal, Sá de Miranda, D. Manuel de Portugal, António Ferreira, Pedro de Andrade Caminha, Francisco de Sá de Meneses, Diogo Bernardes, Luís de Camões, Fernão Correia de Lacerda, Francisco Rodrigues Lobo, D. Francisco Manuel de Melo, Correia Garção, Nicolau Tolentino, Bocage, Almeida Garrett, Alexandre Herculano, Gonçalves Crespo, António Nobre)
+   - `poetasbrasileir00moragoog` (5 poemas) — Mello Moraes Filho (org.), *Poetas Brasileiros Contemporâneos* (Rio de Janeiro: Garnier, 1903: Tobias Barreto, Fagundes Varela, Luís Guimarães Júnior, Adelino Fontoura)
+   - `obraspoeticasde00alorgoog` (4 poemas) — Marquesa de Alorna, *Obras Poéticas*, Tomo I (Lisboa: Imprensa Nacional, 1844)
+   - `horascas00cast` (3 poemas) e `sylvacast00cast` (3 poemas) — Eugénio de Castro, *Horas* (1891) e *Silva* (1894)
+   - `parnasolusitano00conggoog` (2 poemas) — Soror Violante do Céu, *Parnaso Lusitano de Divinos e Humanos Versos* (Lisboa, 1733)
+   - `Nebulosas` (2 poemas) — Narcisa Amália, *Nebulosas* (Rio de Janeiro: Garnier, 1872)
+   - `diasenoitespubli00barr` (2 poemas) — Tobias Barreto, *Dias e Noites* (Rio de Janeiro, 1881)
+   - `bub_gb_PLsQAAAAIAAJ` (1 poema) — António Ferreira, *Poemas Lusitanos* (2.ª ed., Lisboa, 1771)
+   - `poesias00bocagoog` (1 poema) — Manuel Maria Barbosa du Bocage, *Poesias* (1853)
+   - `umaprimaveradem00carvgoog` (1 poema) — Maria Amália Vaz de Carvalho, *Uma Primavera de Mulher* (Lisboa, 1867)
 
 ---
 
-## 4. Modernização Ortográfica Pluricêntrica (`PT-PT` / `PT-BR`) e Higiene Filológica
+## 4. Critérios Ortográficos (`PT-PT` / `PT-BR`, AO90) e Preservação Prosódica
 
-O módulo `tools/corpus/pt/modernize_pt.py` e o auditor lexical `tools/corpus/pt/audit_pt.py` aplicam modernização ortográfica integral segundo o Acordo Ortográfico em vigor, **respeitando rigorosamente a norma nacional de cada poeta** (0 fugas inter-norma nos 365 poemas):
+O módulo `tools/corpus/pt/modernize_pt.py` e o auditor `tools/corpus/pt/audit_pt.py` aplicam modernização ortográfica segundo o Acordo Ortográfico de 1990 aos poemas pós-medievais, respeitando a norma nacional de cada autor (0 fugas inter-norma nos 365 poemas):
 
-- **Português Europeu (`PT-PT`, verificado contra `/usr/share/dict/portuguese`)** para todos os poetas de Portugal, Angola e São Tomé e Príncipe: *génio*, *demónio*, *ténue*, *subtil*, *subtilmente*, *ceptro*, *húmido*, *humidade*, *connosco*, *trémulo*, *efémero*, *ingénuo*, *Vénus*, *Adónis*, *António*, *matrimónio*, *prémio*, *facto*, *aspeto*.
-- **Português do Brasil (`PT-BR`, verificado contra `/usr/share/dict/brazilian` normalizado pós-AO90)** para todos os poetas brasileiros: *gênio*, *demônio*, *tênue*, *sutil*, *sutilmente*, *cetro*, *úmido*, *umidade*, *conosco*, *trêmulo*, *efêmero*, *ingênuo*, *Vênus*, *Adônis*, *Antônio*, *matrimônio*, *prêmio*, sem tremas pré-2009 (*tranquilo*, *cinquenta*) nem acentos diferenciais abolidos (*para*, *pelo*, *voo*, *ideia*, *heroico*).
-- **Preservação prosódica e rimática**: elisões métricas com apóstrofo tipográfico (`d’alma`, `minh’alma`, `co’a`, `p’ra`, `’stá`), formas sincopadas exigidas pelo metro quinhentista (`esprito`, `imigo`, `soía`, `desaventura`), variantes rimáticas quinhentistas (`aspeito` em rima com *peito*/*respeito*) e marcas dialetais intencionais (fala poveira em *Poveiro*, de António Nobre) são integralmente respeitadas.
-- **Limpeza editorial e estrófica**: remoção completa de dedicatórias, epígrafes alógrafas, rubricas *Mote*/*Glosa*/*Voltas*, indentação wiki `:`, hifens de translineação e rodapés de data/local; conversão uniforme de aspas para `«…»` balanceadas, reticências `…` e travessões `—`; e formatação estrita `4+4+3+3` (14 versos) em **todos os 158 sonetos** da antologia.
+- **Português Europeu (`PT-PT`)** para os autores de Portugal e Angola: *génio*, *demónio*, *ténue*, *subtil*, *cetro*, *húmido*, *connosco*, *trémulo*, *efémero*, *ingénuo*, *Vénus*, *Adónis*, *António*, *matrimónio*, *prémio*, *facto*, *aspeto*.
+- **Português do Brasil (`PT-BR`)** para os autores do Brasil: *gênio*, *demônio*, *tênue*, *sutil*, *cetro*, *úmido*, *conosco*, *trêmulo*, *efêmero*, *ingênuo*, *Vênus*, *Adônis*, *Antônio*, *matrimônio*, *prêmio*, sem tremas abolidos nem acentos diferenciais revogados.
+- **Preservação métrica, rimática e autoral**: mantêm-se as cantigas trovadorescas na grafia da edição crítica em cache (`era: "trovadorismo"`), bem como formas exigidas pela medida ou pela rima (*mançanas* em Gil Vicente; *giolhos* em Camões; *a mi* em rima com *a ti* em Sá de Meneses; *rutilos* paroxítono em Narcisa Amália; *doudas* em rima com *todas* em Auta de Souza; síncopes quinhentistas como *esprito*, *imigo*, *soía*; maiúsculas alegóricas de Ângelo de Lima em *Nínive*; e fala poveira em *Poveiro*, de António Nobre).
+- **Estrutura estrófica**: remoção de epígrafes alógrafas, dedicatórias e rodapés editoriais; aspas uniformizadas em `«…»`, reticências em `…` e travessões em `—`; formatação `4+4+3+3` (14 versos) verificada em **todos os 155 sonetos**.
 
 ---
 
-## 5. Taxonomia Histórica, Formal e Calendário Lusófono Neutro
+## 5. Taxonomia e Escalonamento Anual (`tools/schedule_corpus.py`)
 
-- **6 épocas literárias (`era`)**:
+- **7 épocas literárias (`era`)**:
+  - `trovadorismo`: 5 poemas
   - `renascimento_maneirismo`: 45 poemas
   - `barroco_arcadismo`: 49 poemas
-  - `romantismo`: 79 poemas
-  - `realismo_parnasianismo`: 82 poemas
-  - `simbolismo_decadentismo`: 65 poemas
+  - `romantismo`: 80 poemas
+  - `realismo_parnasianismo`: 77 poemas
+  - `simbolismo_decadentismo`: 64 poemas
   - `modernismo`: 45 poemas
 - **6 formas/estilos (`style`)**:
-  - `soneto`: 158 poemas (100% verificados com 14 versos em `4+4+3+3`)
-  - `elegia`: 79 poemas
-  - `cancao_redondilha`: 71 poemas
-  - `romance_narrativo`: 20 poemas
+  - `soneto`: 155 poemas
+  - `elegia`: 77 poemas
+  - `cancao_redondilha`: 76 poemas
+  - `romance_narrativo`: 19 poemas
   - `ode_hino`: 19 poemas
-  - `verso_moderno`: 18 poemas
-- **Calendário inter-hemisférico sem enviesamento sazonal (`tools/schedule_corpus.py`)**: como o espaço lusófono abrange os dois hemisférios (Portugal no hemisfério norte; Brasil, Angola e São Tomé no hemisfério sul/equatorial), o escalonamento evita ancoragens meteorológicas boreais ou austrais, garantindo **0 repetições adjacentes** de autor, época ou estilo ao longo dos 365 dias (incluindo a passagem 31 dez. → 1 jan.), ancorando no mês próprio os poemas com referência mensal ou festiva explícita (`allowedMonths`: *Balada do Caixão* `[2, 3]`, *Sambinha* `[4]`, *Hino à Beleza* `[5]`, *Ode ao Burguês* `[9]`, *Taciturno* `[10]`, *Adeus ao Mundo* `[11]`) e fixando efemérides universais partilhadas:
+  - `verso_moderno`: 19 poemas
+- **Calendário lusófono sem colisões adjacentes**: **0 repetições adjacentes** de autor, época ou estilo ao longo dos 365 dias (incluindo 31 dez. → 1 jan.), restrições sazonais/mensais coerentes com os dois hemisférios (`allowedMonths` para *Balada do Caixão* `[2, 3]`, *Uns esperam a quaresma* `[2, 3, 4]`, *Convite a Marília* `[3, 4, 9, 10]`, *Sambinha* `[4]`, *Hino à Beleza* `[5]`, *Taciturno* `[10]`, *Inverno* e *O Beijo da Morta* `[12, 1, 2, 6, 7, 8]`) e 9 datas fixas (`fixedDate`):
   - **1 de janeiro (`[1, 1]`)**: Luís de Camões — *Mudam-se os tempos, mudam-se as vontades*
   - **14 de fevereiro (`[2, 14]`)**: Luís de Camões — *Amor é um fogo que arde sem se ver*
-  - **10 de junho (`[6, 10]`, Dia de Camões / Língua Portuguesa)**: Luís de Camões — *Alma minha gentil, que te partiste*
-  - **15 de outubro (`[10, 15]`)**: Álvaro de Campos — *Aniversário* («No tempo em que festejavam o dia dos meus anos»)
-  - **2 de novembro (`[11, 2]`, Dia de Finados)**: Antero de Quental — *Na Mão de Deus*
+  - **10 de junho (`[6, 10]`)**: Luís de Camões — *Alma minha gentil, que te partiste*
+  - **15 de outubro (`[10, 15]`)**: Álvaro de Campos — *Aniversário*
+  - **2 de novembro (`[11, 2]`)**: Antero de Quental — *Na Mão de Deus*
   - **23 de dezembro (`[12, 23]`)**: Auta de Souza — *Natal*
-  - **24 de dezembro (`[12, 24]`, Consoada / Véspera de Natal)**: José da Silva Maia Ferreira — *Uma Noite de Natal*
-  - **25 de dezembro (`[12, 25]`, Natal)**: Machado de Assis — *Soneto de Natal*
+  - **24 de dezembro (`[12, 24]`)**: José da Silva Maia Ferreira — *Uma Noite de Natal*
+  - **25 de dezembro (`[12, 25]`)**: Machado de Assis — *Soneto de Natal*
   - **31 de dezembro (`[12, 31]`)**: Alberto Caeiro — *O Guardador de Rebanhos, IX («Sou um guardador de rebanhos»)*

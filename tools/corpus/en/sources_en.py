@@ -26,6 +26,8 @@ _DICKINSON_LIST: list[str] | None = None
 
 
 def norm(s: str) -> str:
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
     s = unicodedata.normalize("NFKC", s).lower()
     s = s.replace("æ", "ae").replace("œ", "oe")
     return re.sub(r"[\W_]+", "", s)
@@ -39,26 +41,42 @@ def get_pg_text(gid: int) -> str:
     return _PG_CACHE[gid]
 
 
+def _is_heading_or_marker(s: str) -> bool:
+    if not s:
+        return True
+    if re.match(r"^[IVXLCDM]+\.?$", s) or re.match(r"^\[Illustration.*\]$", s, re.I):
+        return True
+    s_clean = s.strip("_* \t")
+    letters = re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ]", "", s_clean)
+    if len(letters) >= 3 and letters.isupper():
+        return True
+    return False
+
+
 def _preserve_block_indentation(lines: list[str]) -> str:
     """Normalise base left margin to 0 spaces and convert extra 2+ space indents to em-spaces (\\u2003)."""
-    # Compute base indentation from non-empty lines
+    # Compute base indentation from non-empty verse lines (excluding centered/column-0 ALL-CAPS headings)
     indents = []
     expanded = [ln.replace("\t", "    ").replace("\u00a0", " ") for ln in lines]
     for ln in expanded:
         s = ln.strip()
-        if not s or re.match(r"^[IVXLCDM]+\.?$", s):
+        if _is_heading_or_marker(s):
             continue
         lead = len(ln) - len(ln.lstrip(" "))
         indents.append(lead)
     if not indents:
-        return "\n".join(ln.strip() for ln in expanded).strip()
-    # Base margin is the minimum common indent (or mode of leftmost lines)
+        return "\n".join(ln.strip() for ln in expanded).strip("\n\r ")
+    # Base margin is the minimum common indent across verse lines
     min_ind = min(indents)
     out = []
     for ln in expanded:
         r = ln.rstrip()
-        if not r.strip():
+        s = r.strip()
+        if not s:
             out.append("")
+            continue
+        if _is_heading_or_marker(s):
+            out.append(s)
             continue
         # If line already starts with \u2003 (from HTML extractor), keep it
         if r.lstrip(" ").startswith("\u2003"):
@@ -68,7 +86,7 @@ def _preserve_block_indentation(lines: list[str]) -> str:
             continue
         lead = max(0, (len(r) - len(r.lstrip(" "))) - min_ind)
         extra = min(4, lead // 2) if lead >= 2 else 0
-        out.append(("\u2003" * extra) + r.strip())
+        out.append(("\u2003" * extra) + s)
     return "\n".join(out)
 
 
@@ -293,17 +311,34 @@ def extract_pg_slice(gid: int, start_sub: str, end_sub: str, occurrence: int = 0
     return raw
 
 
-def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -> str | None:
-    """Extract verse from an `en.wikisource.org` page via cached parse API."""
+def _trim_pre_incipit_epigraph(text: str, incipit: str) -> str:
+    """If an anthology page places an editorial quote/epigraph paragraph before the poem's opening line,
+    drop leading paragraph(s) that precede the paragraph matching `incipit`."""
+    inc_n = norm(incipit)[:16]
+    if not inc_n:
+        return text
+    blocks = [b for b in text.split("\n\n") if b.strip()]
+    if len(blocks) >= 2 and inc_n not in norm(blocks[0][:300]):
+        for idx_b in range(1, len(blocks)):
+            if inc_n in norm(blocks[idx_b][:300]):
+                return "\n\n".join(blocks[idx_b:])
+    return text
+
+
+def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -> tuple[str | None, str]:
+    """Extract verse from an `en.wikisource.org` page via cached parse API, returning `(text, canonical_title)`."""
     page, _, hint = page_spec.partition("#")
     try:
         data = wh.ws_api("en", {"action": "parse", "page": page, "prop": "text", "redirects": "1"})
     except Exception:
-        return None
+        return None, ""
     if "parse" not in data:
-        return None
+        return None, ""
+    canonical_title = data["parse"].get("title") or page
     raw_html = data["parse"]["text"]["*"]
     soup = BeautifulSoup(raw_html, "html.parser")
+    hdr_preview = " ".join(h.get_text(" ", strip=True) for h in soup.select(".wst-header, #headerContainer")).lower()
+    is_hdr_disambig = ("versions of " in hdr_preview) or ("works entitled " in hdr_preview)
     for bad in soup.select(
         ".ws-noexport, .pagenum, .PageNumber, .pr1pn, .reference, sup.reference, sup, "
         ".mw-editsection, .linenum, .ws-line-number, .ws-poem-linenum, .line-number, "
@@ -314,29 +349,34 @@ def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -
     ):
         bad.decompose()
 
-    if _depth == 0:
-        plain_preview = soup.get_text(" ", strip=True)[:350].lower()
-        if ("versions of " in plain_preview and " include:" in plain_preview) or "may refer to:" in plain_preview:
+    if _depth < 2:
+        plain_preview = soup.get_text(" ", strip=True)[:280].lower()
+        if (
+            is_hdr_disambig
+            or ("versions of " in plain_preview and " include:" in plain_preview)
+            or "may refer to:" in plain_preview
+        ):
             for li_a in soup.select("ul li a[href^='/wiki/']"):
                 sub_title = li_a.get("title") or ""
                 if sub_title and ":" not in sub_title and sub_title != page and "draft" not in sub_title.lower() and "maud" not in sub_title.lower():
-                    res = extract_ws_page(sub_title, title, incipit, _depth=1)
-                    if res:
-                        return res
+                    res_txt, res_title = extract_ws_page(sub_title, title, incipit, _depth=_depth + 1)
+                    if res_txt:
+                        return res_txt, res_title
 
     poem_divs = [d for d in soup.select(".poem") if not d.find_parent(class_="poem")]
     if hint.startswith("divs:") and poem_divs:
         s_i, e_i = [int(x) for x in hint.split(":", 1)[1].split("-")]
         parts = [wh._extract_poem_div(d) for d in poem_divs[s_i : e_i + 1]]
-        return "\n\n".join(p for p in parts if p)
+        joined_h = _trim_pre_incipit_epigraph("\n\n".join(p for p in parts if p), incipit)
+        return (joined_h, canonical_title) if joined_h else (None, "")
 
     if hint == "block":
         for d in soup.select(".wst-block-center, .ws-poem"):
             if d.find_parent(class_=["wst-block-center", "ws-poem"]):
                 continue
-            cand = _extract_ws_block(d)
+            cand = _trim_pre_incipit_epigraph(_extract_ws_block(d), incipit)
             if norm(incipit)[:18] in norm(cand[:400]):
-                return cand
+                return cand, canonical_title
 
     stanzas_els = soup.select(".ws-poem-stanza")
     if stanzas_els:
@@ -356,9 +396,9 @@ def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -
                 if lines:
                     stanzas.append("\n".join(lines))
         if stanzas:
-            cand = "\n\n".join(stanzas)
+            cand = _trim_pre_incipit_epigraph("\n\n".join(stanzas), incipit)
             if norm(incipit)[:16] in norm(cand[:500]):
-                return cand
+                return cand, canonical_title
 
     if poem_divs:
         parts = [wh._extract_poem_div(d) for d in poem_divs]
@@ -368,21 +408,22 @@ def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -
                 if norm(incipit)[:18] in norm(pt[:400]) and len([x for x in pt.splitlines() if x.strip()]) >= 6:
                     # Only return single part if joined has unrelated extra blocks before incipit
                     if norm(incipit)[:18] not in norm(parts[0][:400]):
-                        return pt
+                        return pt, canonical_title
         if parts:
-            joined = "\n\n".join(parts)
+            joined = _trim_pre_incipit_epigraph("\n\n".join(parts), incipit)
             if norm(incipit)[:16] in norm(joined[:600]):
-                return joined
+                return joined, canonical_title
 
     bc_divs = [d for d in soup.select(".wst-block-center") if not d.find_parent(class_="wst-block-center")]
     if bc_divs:
         chunks = [_extract_ws_block(d) for d in bc_divs]
-        joined = "\n\n".join(c for c in chunks if c)
+        joined = _trim_pre_incipit_epigraph("\n\n".join(c for c in chunks if c), incipit)
         if norm(incipit)[:16] in norm(joined[:600]):
-            return joined
+            return joined, canonical_title
         for ch in chunks:
-            if norm(incipit)[:16] in norm(ch[:400]):
-                return ch
+            ch_t = _trim_pre_incipit_epigraph(ch, incipit)
+            if norm(incipit)[:16] in norm(ch_t[:400]):
+                return ch_t, canonical_title
 
     dls = [dl for dl in soup.select("dl") if not dl.find_parent("dl")]
     if dls:
@@ -393,9 +434,9 @@ def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -
             if dds:
                 dl_stanzas.append("\n".join(dds))
         if dl_stanzas:
-            joined = "\n\n".join(dl_stanzas)
+            joined = _trim_pre_incipit_epigraph("\n\n".join(dl_stanzas), incipit)
             if norm(incipit)[:16] in norm(joined[:500]):
-                return joined
+                return joined, canonical_title
 
     p_stanzas = []
     for p in soup.select(".prp-pages-output > p, .mw-parser-output > p"):
@@ -410,11 +451,11 @@ def extract_ws_page(page_spec: str, title: str, incipit: str, _depth: int = 0) -
             if st_lines:
                 p_stanzas.append("\n".join(st_lines))
     if p_stanzas:
-        joined = "\n\n".join(p_stanzas)
+        joined = _trim_pre_incipit_epigraph("\n\n".join(p_stanzas), incipit)
         if norm(incipit)[:16] in norm(joined[:600]):
-            return joined
+            return joined, canonical_title
 
-    return None
+    return None, ""
 
 
 def _extract_ws_block(div: Tag) -> str:
@@ -487,9 +528,11 @@ def fetch_from_spec(spec: str, title: str, incipit: str) -> tuple[str | None, st
 
     if spec.startswith("ws:"):
         page_spec = spec.split(":", 1)[1]
-        txt = extract_ws_page(page_spec, title, incipit)
-        page_only = page_spec.split("#")[0].replace(" ", "_")
+        txt, canonical_title = extract_ws_page(page_spec, title, incipit)
+        if not txt or not canonical_title:
+            return None, ""
+        page_only = canonical_title.replace(" ", "_")
         url = "https://en.wikisource.org/wiki/" + urllib.parse.quote(page_only, safe="/:_(),'-")
-        return (txt, url) if txt else (None, "")
+        return txt, url
 
     raise ValueError(f"Unknown source spec: {spec}")

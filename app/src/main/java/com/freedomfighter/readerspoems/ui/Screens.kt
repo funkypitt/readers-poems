@@ -513,7 +513,7 @@ private fun SettingsScreen(
                 Small(
                     text = stringResource(R.string.about_line),
                     modifier = Modifier.padding(horizontal = rowPadH, vertical = 20.dp),
-                    maxLines = 4,
+                    maxLines = 6,
                 )
             }
         }

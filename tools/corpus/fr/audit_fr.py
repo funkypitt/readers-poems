@@ -128,14 +128,15 @@ def main():
             if 1 in st_sizes and p["style"] != "vers_libre_moderne":
                 warnings.append(f"[1-LINE STANZA] {tag}: st={st_sizes}")
 
-        # 3. Archaic / diplomatic tokens
-        m_arch = ARCHAIC_TOKEN_RE.findall(text)
-        if m_arch:
-            warnings.append(f"[ARCHAIC TOKEN] {tag}: {sorted(set(m_arch))}")
-        for w in re.findall(r"\b[A-Za-zÀ-ÖØ-öø-ÿœŒ]+(?:oit|oient|ois)\b", text):
-            wl = w.lower()
-            if wl not in MODERN_OIT_OIS and wl.endswith(("oit", "oient")):
-                warnings.append(f"[SUSPECT -OIT/-OIENT] {tag}: '{w}'")
+        # 3. Archaic / diplomatic tokens (skip exact pre-1500 Middle French editions)
+        if not p.get("medievalEdition"):
+            m_arch = ARCHAIC_TOKEN_RE.findall(text)
+            if m_arch:
+                warnings.append(f"[ARCHAIC TOKEN] {tag}: {sorted(set(m_arch))}")
+            for w in re.findall(r"\b[A-Za-zÀ-ÖØ-öø-ÿœŒ]+(?:oit|oient|ois)\b", text):
+                wl = w.lower()
+                if wl not in MODERN_OIT_OIS and wl.endswith(("oit", "oient")):
+                    warnings.append(f"[SUSPECT -OIT/-OIENT] {tag}: '{w}'")
 
         # 4. Suspicious OCR full-stop at end of verse before subordinate/conjunctive line
         v_lines = [l.strip() for l in text.split("\n") if l.strip()]
@@ -153,8 +154,9 @@ def main():
             warnings.append(f"[PARATEXT FIRST/LAST] {tag}: first='{first_l[:40]}' | last='{last_l[:40]}'")
 
         n_lines = len(v_lines)
+        yr_disp = str(p["year"]) if p["year"] is not None else f"({p.get('sourceYear', '—')})"
         ledger_lines.append(
-            f"{day:3d} | {md} | {author:30s} | {title:48s} | {p['year']} | {p['era']:22s} | {p['style']:19s} | "
+            f"{day:3d} | {md} | {author:30s} | {title:48s} | {yr_disp:6s} | {p['era']:22s} | {p['style']:19s} | "
             f"{'PROSE' if is_prose else f'{n_lines:3d}L'} | st={st_sizes} | « {first_l[:34]} » … « {last_l[-34:]} »"
         )
 

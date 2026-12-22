@@ -26,18 +26,19 @@ AUTHOR_CAPS: dict[str, int] = {
     "Castro Alves": 10,
     "António Nobre": 10,
     "Augusto dos Anjos": 10,
-    "Almeida Garrett": 9,
-    "Gonçalves Dias": 9,
+    "Almeida Garrett": 10,
+    "Gonçalves Dias": 10,
+    "Alphonsus de Guimaraens": 10,
     "Camilo Pessanha": 9,
     "Florbela Espanca": 9,
     "Mário de Sá-Carneiro": 9,
     "Francisco de Sá de Miranda": 8,
     "Álvares de Azevedo": 8,
-    "Alphonsus de Guimaraens": 8,
     "Gregório de Matos": 8,
     "Mário de Andrade": 8,
+    "João de Deus": 8,
     "Cesário Verde": 7,
-    "João de Deus": 7,
+    "José da Silva Maia Ferreira": 6,
     "Casimiro de Abreu": 6,
     "Raimundo Correia": 6,
     "Fernando Pessoa": 6,
@@ -45,11 +46,11 @@ AUTHOR_CAPS: dict[str, int] = {
     "Gonçalves Crespo": 6,
     "Alberto Caeiro": 5,
     "Cláudio Manuel da Costa": 5,
+    "Fagundes Varela": 5,
     "Álvaro de Campos": 4,
     "Marquesa de Alorna": 4,
     "Francisca Júlia": 4,
     "Soares de Passos": 4,
-    "Fagundes Varela": 4,
     "Guerra Junqueiro": 4,
     "Alberto de Oliveira": 4,
     "Gomes Leal": 4,
@@ -64,16 +65,17 @@ AUTHOR_CAPS: dict[str, int] = {
     "Vicente de Carvalho": 3,
     "Ronald de Carvalho": 3,
     "Eduardo Guimaraens": 3,
-    "Raul de Leoni": 3,
-    "Caetano da Costa Alegre": 3,
-    "José da Silva Maia Ferreira": 3,
-    "Maria Firmina dos Reis": 3,
+    "Alexandre Herculano": 3,
+    "Maria Firmina dos Reis": 2,
     "Narcisa Amália": 3,
-    "Emílio de Menezes": 3,
     "Tobias Barreto": 3,
+    "Dom Dinis": 2,
+    "Martim Codax": 1,
+    "Nuno Fernandes Torneol": 1,
+    "Airas Nunes": 1,
+    "Luís Guimarães Júnior": 2,
+    "Adelino Fontoura": 1,
     "Soror Violante do Céu": 2,
-    "Sousândrade": 2,
-    "Júlio Dinis": 2,
     "Cristóvão Falcão": 2,
     "Francisco Rodrigues Lobo": 2,
     "Diogo Bernardes": 2,
@@ -81,7 +83,6 @@ AUTHOR_CAPS: dict[str, int] = {
     "Francisco de Sá de Meneses": 2,
     "D. Francisco Manuel de Melo": 2,
     "Manuel Botelho de Oliveira": 2,
-    "Alexandre Herculano": 2,
 }
 
 PESSOA_FAMILY = {"Fernando Pessoa", "Alberto Caeiro", "Ricardo Reis", "Álvaro de Campos"}
@@ -134,6 +135,8 @@ def main():
             if seen_for_aut[a] != aut_counts[a]:
                 continue
             if a == "Luís de Camões" and aut_counts[a] <= 15:
+                continue
+            if p["era"] == "trovadorismo":
                 continue
             if aut_counts[a] <= 2:
                 continue

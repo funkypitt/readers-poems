@@ -1,56 +1,44 @@
-# Reader's Poems — Charte éditoriale et technique du corpus (v1.1)
+# Reader's Poems — Charte éditoriale et technique du corpus (v1.1.1)
 
-Ce document fixe les règles appliquées aux six anthologies de 365 poèmes (`fr`, `en`, `de`, `es`, `pt`, `ru`) à la suite de l'audit du 22 décembre 2026 (`problemes_critiques.md` et `docs/audit-2026-12-22/review_*.md`).
+Ce document fixe les règles appliquées aux six anthologies de 365 poèmes (`fr`, `en`, `de`, `es`, `pt`, `ru`) à la suite de l'audit et du contre-audit du 22 décembre 2026 (`problemes_critiques.md` et `problemes_critiques_v1.1.md`).
 
-## 1. Droit d'auteur et périmètre légal
+## 1. Droit d'auteur, provenance en cache et colophon
 
-1. **Première publication au plus tard en 1930 (`year <= 1930`)** :
-   - Le champ `year` désigne exclusivement **l'année de première publication imprimée** du poème (en revue ou en recueil), jamais une simple année de composition d'un texte resté inédit ou publié à titre posthume après 1930 (sont ainsi exclus les textes posthumes de Pessoa publiés en 1932–1946, *Jubilate Agno* de Smart publié en 1939, *Лебединый стан* et les inédits de Tsvetaïeva publiés après 1930, les brouillons posthumes de Nadson, etc.).
-   - Pour les œuvres anonymes anciennes dont l'année d'impression première n'est pas pertinente, `year` peut être `null`.
-2. **Auteur mort au plus tard en 1945 (`authorDeath <= 1945`) dans les six langues** :
-   - Plafond uniforme couvrant les pays à 70 ans *post mortem auctoris*, les pays à 80 ans *p.m.a.* (Espagne, Colombie), et la prorogation russe de 4 ans (1941–1945).
-   - **Exclusions légales particulières maintenues** :
-     - *France* : auteurs déclarés **« Morts pour la France »** lors de la Seconde Guerre mondiale (+30 ans : Max Jacob, Robert Desnos, Saint-Pol-Roux, Benjamin Fondane). Les poètes morts pour la France en 1914–1918 (Péguy, Apollinaire) sont entrés dans le domaine public français en 2009–2013 et sont admis.
-     - *Russie* : auteurs victimes des répressions soviétiques réhabilités à titre posthume (art. 1281 du Code civil russe : Goumilev, Mandelstam, Kliouïev, Harms, Vvedenski, Narbout, Kornilov, Vassiliev).
-3. **Œuvres écrites originellement dans la langue du corpus** :
-   - Aucune traduction ni adaptation directe d'un poème étranger (exclusion des traductions de Pétrarque par Wyatt/Surrey, d'Ambroise par Luther, d'Archiloque par Herder, de Tiedge par Joukovski, de Gautier par Gonçalves Crespo, de Catulle par Castillejo, ou des traductions en haut-allemand de poèmes alémaniques de Hebel). Les fables classiques librement recréées (La Fontaine, Krylov) et les imitations libres pleinement naturalisées (Horace *Exegi monumentum* chez Derjavine/Pouchkine) restent admises.
+1. **Source primaire obligatoirement en cache local (`tools/.cache/`) et publiée au plus tard en 1930** :
+   - Chaque poème doit pointer vers une URL `source` primaire **réellement présente dans le cache local** (aucun lien rouge Wikisource, aucune page `Autor:` sans le texte du poème, aucun article secondaire Wikipedia, aucun texte saisi de mémoire sans témoin numérique en cache).
+   - L'appartenance au domaine public avant 1931 doit être établie par la source primaire en cache (`sourceYear <= 1930` ou première publication `year <= 1930` attestée sur la page source). Tout texte publié pour la première fois après 1930 (ex. F. Glinka *Две дороги* [1949], Pessoa posthumes [1932–1946], Smart *Jubilate Agno* [1939], inédits post-1930 de Tsvetaïeva ou Owen) est exclu.
+2. **Colophon (`collection`, `year`) attesté sur pièce uniquement** :
+   - Les champs `collection` et `year` affichés sous le poème ne sont renseignés **que lorsqu'ils sont attestés par la source primaire en cache** (en-tête `#textdaten` / notice bibliographique de la page Wikisource, page de titre ou table du volume Gutenberg / Archive.org en cache).
+   - Lorsque la source primaire en cache est une anthologie ou une page ancienne antérieure à 1931 qui n'indique pas l'année ou le recueil de première parution, `year` reste `null` (et/ou `collection` reste `""`) plutôt que d'afficher une date devinée de mémoire ; le champ technique `sourceYear` (`<= 1930`) atteste alors l'édition source en cache pour le validateur.
+3. **Auteur mort au plus tard en 1945 (`authorDeath <= 1945`) dans les six langues** :
+   - Plafond uniforme couvrant les régimes à 70 ans *p.m.a.*, 80 ans *p.m.a.* (Espagne, Colombie) et la prorogation russe (+4 ans).
+   - Exclusions maintenues : auteurs français *Morts pour la France* en 1939–1945 (+30 ans : Max Jacob, Desnos, Saint-Pol-Roux, Fondane) et auteurs soviétiques réprimés réhabilités à titre posthume (art. 1281 du Code civil russe : Goumilev, Mandelstam, Kliouïev, Harms, Vvedenski, Narbout, Kornilov, Vassiliev).
+4. **Œuvres écrites originellement dans la langue du corpus** :
+   - Aucune traduction ni imitation directe d'un poème étranger (exclusion du sonnet de Sainte-Beuve *Imité de Wordsworth*, de *A Cigarra e a Formiga* de João de Deus d'après La Fontaine, etc.). Les recréations canoniques autonomes (fables de La Fontaine et de Krylov, *La Loreley* d'Apollinaire dans *Alcools*, *Exegi monumentum* chez Derjavine/Pouchkine) sont admises.
 
-## 2. Sources autorisées et sources bannies
+## 2. Collation mécanique obligatoire (zéro reconstruction de mémoire)
 
-- **Sources bannies** :
-  - `poetrydb.org` (agrégateur non relu comportant de nombreuses coquilles et coupures).
-  - *Die zehnte Muse* de Maximilian Bern (anthologie de cabaret de 1904 réécrivant, abrégeant et retitrant les poètes anciens).
-  - Les recueils scolaires d'extraits abrégés présentés sans mention de coupure.
-  - Les transcriptions diplomatiques brutes de fac-similés des XVIe–XVIIe siècles non relues (`ſ` lu `f`, `u/v` et `i/j` confondus, virgules obliques `/`, colophons et mélodies mêlés aux vers).
-- **Principe** : privilégier par auteur une édition de référence propre, complète et à graphie modernisée, avec nettoyage intégral du paratexte (dédicaces, épigraphes, dates/lieux de bas de page, numéros de vers, notes d'éditeur, titres répétés, balisage wiki ou Gutenberg) et reconstitution fidèle des strophes par-delà les sauts de page des numérisations.
+- **Interdiction absolue** de reconstruire, compléter après un saut de page, abréger, expurger ou réécrire un poème de mémoire, ou d'appliquer une conjecture non vérifiée sur une édition imprimée.
+- `tools/collate_corpus.py` (appelé par `tools/validate_corpus.py`) vérifie mécaniquement chaque poème contre son fichier source en cache :
+  1. Présence effective de la source en cache et existence du texte intégral dans cette source.
+  2. Alignement vers par vers (seules les normalisations orthographiques régulières documentées sont admises ; aucun synonyme, aucun vers inventé, aucune strophe retranchée).
+  3. Contrôle des bornes (avant le premier vers et après le dernier vers, par-delà les en-têtes courants de saut de page DjVu) pour détecter toute coupure avant la fin du poème ou toute section manquante (ex. sonnet II imprimé sans le sonnet I).
 
-## 3. Graphie et lisibilité
+## 3. Graphie, Moyen Âge et lisibilité
 
-1. **Graphie modernisée partout** :
-   - **Français** : orthographe moderne standard (dissociation `i/j` et `u/v`, accents modernes, apostrophes typographiques `’`, guillemets `« … »`, tirets cadratins `—`, points de suspension `…`), tout en respectant strictement les graphies commandées par la métrique ou la rime (`encor`, `avecque`, `jusques`, *Aliscams* chez Toulet).
-   - **Anglais** : orthographe modernisée pour les textes antérieurs à 1700 (élisions métriques et langue écossaise de Burns conservées), norme britannique pour les poètes britanniques/irlandais et américaine pour les poètes américains, tirets `—`, apostrophes `’`. (Pour Emily Dickinson et Wilfred Owen, seules les éditions publiées avant 1931 sont dans le domaine public mondial : ce fait est indiqué explicitement dans `SOURCES.md`.)
-   - **Allemand** : orthographe allemande normalisée lisible (`ß` cohérent hors auteurs suisses écrivant en `ss`, suppression de `vnd`/`jhr`/`Grawen`).
-   - **Espagnol** : orthographe moderne de la RAE (retrait des accents d'avant 1959 sur `a`, `o`, `e`, `u`, `fue`, `fui`, `vio`, `dio`, `ti` ; ponctuation ouvrante `¿` et `¡` appariée ; tirets de dialogue `—`).
-   - **Portugais** : orthographe modernisée selon la norme du pays du poète (norme européenne pour les poètes portugais et africains lusophones, norme brésilienne pour les poètes brésiliens).
-   - **Russe** : orthographe moderne d'après 1918, lettre **`ё` rétablie partout après vérification lexicale** (`все` vs `всё` contrôlé en contexte), retrait des accents toniques pédagogiques parasites, guillemets `«…»`, tirets `—` et points de suspension `…`.
-2. **Textes médiévaux ou dialectaux opaques** :
-   - Sont écartés les textes illisibles sans appareil philologique ou traduction interlinéaire (ancien français du XIIIe siècle de Rutebeuf, moyen-haut-allemand de Walther/Neidhart/Kürenberg, dialectes alémanique et bas-allemand, castillan médiéval non modernisé de Berceo/Hita, cantigas galaïco-portugaises opaques). Les rondeaux/ballades limpides de Charles d'Orléans et François Villon ou du *Romancero viejo* sont retenus dans une graphie lisible et cohérente.
+1. **Moyen Âge (zéro modernisation écrite par le modèle)** :
+   - Aucun texte médiéval (Charles d'Orléans, François Villon, Christine de Pizan, cantigas galaïco-portugaises, *Romancero viejo*) ne doit être « modernisé » à la main par un modèle.
+   - Utiliser exclusivement **le texte exact d'une édition du domaine public en cache** (édition classique lisible respectant le mètre et les rimes d'origine — `estoye`, `auroye`, `faisoit/doit`, `Lez un brasier`, `n'a point de moquerie` — ou édition modernisée publiée dans le domaine public et mise en cache).
+   - En portugais, 4 à 5 *cantigas* médiévales limpides (D. Dinis, Martim Codax, Airas Nunes / Nuno Fernandes Torneol) sont retenues d'après une édition primaire en cache.
+2. **Époque moderne (XVIe–XXe s.)** :
+   - **Français** : orthographe moderne standard tout en conservant strictement les graphies exigées par le mètre ou la rime (`encor`, `suppli'`/`supply`, `je le tien`, `meurs/fraîcheurs`).
+   - **Anglais** : orthographe britannique des éditions sources conservée pour les poètes britanniques/irlandais (**ne jamais appliquer de table `gray → grey`** à des poètes britanniques qui écrivaient `gray` : Tennyson, Shelley, Browning, Hardy, Henley) ; écossais de Burns conservé (`beld`, `snaw`) ; retrait commun d'impression supprimé uniformément sur tout le poème pour éviter que seul le 1er vers soit collé à la marge. (Pour Wilfred Owen et Emily Dickinson, le texte suit fidèlement les éditions pré-1931 du domaine public : 1920 pour Owen, 1890–1896 pour Dickinson.)
+   - **Allemand** : orthographe normalisée cohérente (y compris Claudius *Rheinweinlied* et contractions modernes `ins`/`aufs`/`ans`/`durchs`), en préservant strictement le compte syllabique baroque (`Traurt jetzt`, `Ei mein Perle`, `Mußt’ es`) et la grammaire (`aller Schweiß`).
+   - **Espagnol** : orthographe moderne RAE, ponctuation `¿… ?` / `¡… !` appariée, apostrophes typographiques `’`.
+   - **Portugais** : norme du pays de l'auteur (PT-PT vs PT-BR) tout en préservant les formes exigées par la rime ou voulues par l'auteur (Camões `giolhos` à la rime avec `olhos/molhos`, Mário de Andrade `giolhos`, Sá de Meneses `mi/ti`).
+   - **Russe** : orthographe post-1918, restauration du **`ё` soumise à un contrôle mécanique de rime et d'accent métrique** (conservation obligatoire de `е` chaque fois que la rime classique ou le mètre l'exige : `раскаленной/вселенной`, `нейдет/секрет`, `звезда́м`, `звезда́ми`, `лего́к`, `издалека́`), ponctuation russe `«!..»` / `«?..»` et ponctuation moderne uniforme des dialogues chez Krylov.
 
-## 4. Intégralité, longueur et contenu
+## 4. Intégralité et longueur
 
-1. **Poèmes complets uniquement** : aucun extrait ni poème tronqué. Quelques courts poèmes en prose canoniques (Baudelaire, Rimbaud, Aloysius Bertrand) sont admis (`"prose": true`).
-2. **Longueur adaptée à la lecture quotidienne** :
-   - Cible courante : **6 à 84 vers**.
-   - Exceptions explicites (**jusqu'à 140 vers**, liste blanche contrôlée par `tools/validate_corpus.py`) réservées aux chefs-d'œuvre absolus du canon (ex. *Elegy Written in a Country Churchyard* de Gray, *Le Bateau ivre*, *Booz endormi*, *La Mort du Loup*, *Le Cor*, *Romance sonámbulo*, *Бородино*).
-3. **Ligne éditoriale sur les contenus sensibles** :
-   - Retrait de toutes les pièces obscènes, scatologiques, antisémites, xénophobes ou racistes signalées à retirer dans l'audit (Bocage/Gregório scatologiques, Fontane *Cohn*, Malherbe *Sur la mort de son fils*, Banville *Ballade des célébrités*, Berceo *Eya velar*, Soloviov *Панмонголизм*, *Boda negra*, *Preciosa y el aire*, Cullen *Incident*, Mühsam *Mensch sein*, etc.).
-   - Maintien assumé des classiques centraux du canon comportant un mot dur d'époque (ex. Verlaine, *Art poétique* ou *Langueur*).
-
-## 5. Calendrier et alternance
-
-1. **Calendrier en deux temps** :
-   - **Ancrages fixes et saisonniers** : dates universelles ou culturelles posées à la main (1er janvier, 14 février, printemps/Pâques, Toussaint / 2 novembre, 11 novembre, 24–25 décembre, 31 décembre, anniversaires littéraires majeurs).
-   - **Saisons** : accord saisonnier boréal obligatoire pour tout poème nommant un mois ou une saison en `fr`, `en`, `de` et `ru` ; neutralité saisonnière sur les fêtes fixes et absence de contre-emploi calendaire en `es` et `pt` (lus dans les deux hémisphères).
-2. **Alternance stricte vérifiée sur la forme réelle** :
-   - Étiquettes `era` (période historique du poème, et non étiquette figée par auteur) et `style` (forme réelle : un sonnet a 14 vers en strophes de sonnet, `vers_libre` n'est jamais posé sur des vers réguliers rimés).
-   - **Zéro répétition adjacente** d'auteur, d'époque (`era`) ou de forme (`style`) d'un jour au lendemain, y compris entre le 31 décembre et le 1er janvier.
+- **Poèmes complets uniquement** : aucun extrait d'anthologie (coupes de Fiedler en allemand, partie I seule de *Chuva Oblíqua*, sonnet II seul d'Unamuno, section finale seule de Laurindo Rabelo, autograph de 8 vers cité dans un essai). Lorsqu'un choix d'épigrammes autonomes est réuni (Logau, Angelus Silesius), le titre l'annonce explicitement (*Neun Sinngedichte*, *Sieben Sprüche aus dem Cherubinischen Wandersmann*).
+- **Plafond courant** : `6` à `84` vers ; liste blanche explicite jusqu'à `140` vers pour les sommets du canon, **plus une unique exception monumentale déclarée en espagnol** : les ***Coplas a la muerte de su padre* intégrales de Jorge Manrique (40 coplas, 480 vers)**.

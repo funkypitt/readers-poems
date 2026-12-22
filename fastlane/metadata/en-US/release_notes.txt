@@ -1,1 +1,1 @@
-New default “paper” book-page theme with a discreet theme button in the top bar, and a complete editorial and typographic revision of all six 365-poem anthologies (English, French, German, Spanish, Portuguese, Russian).
+Default “paper” book-page theme with discreet theme switcher button, and full 6-language anthology mechanically collated against primary public-domain editions (including Jorge Manrique’s complete Coplas in Spanish).

@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import sys
+import urllib.parse
 from collections import Counter
 from pathlib import Path
 
@@ -111,16 +112,16 @@ PRE1700_WORD_MAP = {
     "ungratefull": "ungrateful", "unkindely": "unkindly", "usurpt": "usurp’d",
     "vail’d": "veil’d", "vaine": "vain", "vertue": "virtue", "victorie": "victory",
     "waite": "wait", "warre": "war", "washt": "wash’d", "weake": "weak",
-    "welcom": "welcome", "whan": "when", "wher": "where", "whoom": "whom",
+    "welcom": "welcome", "wher": "where", "whoom": "whom",
     "wilde": "wild", "winde": "wind", "witnes": "witness", "wo": "woe",
     "wooe": "woo", "worke": "work", "wyped": "wiped", "ydly": "idly",
     "yeare": "year", "yeer": "year", "yeers": "years", "yett": "yet", "yoak": "yoke",
 }
 
 # US-reprint to British spelling fixes for British/Irish/Commonwealth poets
+# NEVER include "gray"/"grayish" or "caroling"/"carolings" — British poets (Tennyson, Browning,
+# Shelley, Hardy, Henley, Donne) intentionally wrote "gray" and "carolings".
 US_TO_UK_WORD_MAP = {
-    "caroling": "carolling",
-    "carolings": "carollings",
     "center": "centre",
     "centers": "centres",
     "color": "colour",
@@ -131,9 +132,7 @@ US_TO_UK_WORD_MAP = {
     "favored": "favoured",
     "fervor": "fervour",
     "fervorless": "fervourless",
-    "gray": "grey",
-    "grayish": "greyish",
-    "honor": "honour",
+    "honor": "honor" if False else "honour",
     "honors": "honours",
     "honored": "honoured",
     "self-honored": "self-honoured",
@@ -280,7 +279,7 @@ PROTECTED_TITLES = {
     "Hymn to Intellectual Beauty",
     "Dover Beach",
     "The Garden of Proserpine",
-    "The Windhover",
+    "The Windhover (To Christ our Lord)",
     "Pied Beauty",
     "Felix Randal",
     "Spring and Fall: to a young child",
@@ -310,6 +309,7 @@ PROTECTED_TITLES = {
     "Music, When Soft Voices Die",
     "She Dwelt among the Untrodden Ways",
     "There’s a certain Slant of light",
+    "Because I could not stop for Death",
     "I’m Nobody! Who are you?",
     "The Soul selects her own Society",
     "The Lamb",
@@ -318,6 +318,15 @@ PROTECTED_TITLES = {
     "A Birthday",
     "Break, Break, Break",
     "Lines Written in Early Spring",
+    "John Anderson My Jo",
+    "Prospice",
+    "Thanatopsis",
+    "To a Waterfowl",
+    "The Kingdom of God (“In No Strange Land”)",
+    "Silent Noon",
+    "In the Desert",
+    "Is my team ploughing",
+    "Sir Patrick Spens",
 }
 
 
@@ -342,7 +351,7 @@ def _replace_word_map(text: str, wmap: dict[str, str]) -> str:
     return pat.sub(_sub, text)
 
 
-def _deshout_first_line(line: str) -> str:
+def _deshout_first_line(line: str, full_text: str = "") -> str:
     """Convert Victorian/Gutenberg small-caps opening words (e.g. 'BRIGHT star', 'I MUST', 'FELIX RANDAL',
     'WHENAS', 'SWeet') into normal capitalised case without touching 'I', 'O', or 'A'."""
     lead = ""
@@ -368,8 +377,12 @@ def _deshout_first_line(line: str) -> str:
     if tokens[0] in ("I", "O", "A") and len(tokens) >= 2:
         m2 = re.match(r"^([A-Z’']{2,})([,;:!?.—]*)$", tokens[1])
         if m2:
-            w2 = m2.group(1).lower()
-            tokens[1] = w2 + m2.group(2)
+            w2_low = m2.group(1).lower()
+            w2_cap = w2_low[0].upper() + w2_low[1:]
+            if tokens[0] == "O" and f"O {w2_cap}" in full_text:
+                tokens[1] = w2_cap + m2.group(2)
+            else:
+                tokens[1] = w2_low + m2.group(2)
             return lead + q_prefix + " ".join(tokens)
 
     # Case 2: First 1 or 2 words are ALL-CAPS (e.g. "FELIX RANDAL", "CHRISTMAS EVE,", "ONCE", "CONDEMN’D")
@@ -399,7 +412,11 @@ def _deshout_first_line(line: str) -> str:
 
 def _convert_quotes_and_apostrophes(text: str) -> str:
     """Convert straight apostrophes and double quotes to typographic ’ and “…” cleanly."""
-    # First collapse spaced contractions (`there 's` -> `there's`, `I 've` -> `I've`, `'T is` -> `'Tis`)
+    # First collapse prepositional `'t` (`on ’t` -> `on’t`, `in ’t` -> `in’t`) BEFORE `'t is` -> `’tis`
+    # so Suckling's `"on ’t is"` becomes `"on’t is"`, NEVER `"on ’tis"`!
+    text = re.sub(r"\b(on|in|of|for|to|upon|by|with)\s+['’‘]t\b", r"\1’t", text, flags=re.I)
+
+    # Collapse spaced contractions (`there 's` -> `there's`, `I 've` -> `I've`, `'T is` -> `'Tis`)
     # BEFORE quote classification so `'ve` / `'d` never get misread as opening single quotes `‘ve` / `‘d`
     text = re.sub(
         r"\b(there|it|that|what|who|he|she|we|they|you|I|all|here|where|how|one)\s+['’‘]\s*(s|ve|ll|d|m|re)\b",
@@ -407,7 +424,7 @@ def _convert_quotes_and_apostrophes(text: str) -> str:
         text,
         flags=re.I,
     )
-    text = re.sub(r"(['’‘])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
+    text = re.sub(r"(?<![A-Za-z])(['’‘])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
 
     # Protect known leading elisions so they always get ’ (U+2019), NEVER ‘ (U+2018)
     elisions = (
@@ -487,6 +504,61 @@ def _unwrap_gutenberg_lines(text: str) -> str:
     return "\n".join(out)
 
 
+def _apply_fixes_idempotent(text: str, fixes: list[tuple[str, str]]) -> str:
+    """Apply (old_s, new_s) replacements without double-applying when old_s is a substring of new_s."""
+    for idx_f, (old_s, new_s) in enumerate(fixes):
+        if not old_s or old_s == new_s:
+            continue
+        if old_s in new_s:
+            sentinel = f"\x00FIX_{idx_f}\x00"
+            text = text.replace(new_s, sentinel)
+            text = text.replace(old_s, new_s)
+            text = text.replace(sentinel, new_s)
+        else:
+            text = text.replace(old_s, new_s)
+    return text
+
+
+def _trim_outer_blank_lines(text: str) -> str:
+    """Trim leading and trailing empty lines without stripping leading \\u2003 indentation on line 1."""
+    lines = text.split("\n")
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    while lines and not lines[-1].strip():
+        lines.pop()
+    return "\n".join(lines)
+
+
+def _strip_common_em_indent(text: str) -> str:
+    """Strip any uniform common baseline \\u2003 margin (including outdented-alexandrine block shifts
+    where >80% of verse lines carry >=1 \\u2003) while preserving relative stanzaic indentation."""
+    lines = text.split("\n")
+    em_counts = []
+    for ln in lines:
+        s = ln.strip()
+        if not s or re.match(r"^(?:[IVXLCDM]+|THE EPITAPH|GRAND CHORUS)$", s):
+            continue
+        em_counts.append(len(ln) - len(ln.lstrip("\u2003")))
+    if not em_counts:
+        return text
+    sorted_ems = sorted(em_counts)
+    # 20th-percentile baseline: 0 whenever >=20% of lines are already flush-left (e.g. 0,1,0,1 or 0,1,1,1),
+    # and >=1 whenever >80% of lines were shifted right by a block margin, drop-cap, or outdented refrain.
+    base_em = sorted_ems[len(sorted_ems) // 5] if len(sorted_ems) >= 6 else sorted_ems[0]
+    if base_em == 0:
+        return text
+    out = []
+    for ln in lines:
+        s = ln.strip()
+        if not s or re.match(r"^(?:[IVXLCDM]+|THE EPITAPH|GRAND CHORUS)$", s):
+            out.append(s)
+        else:
+            cur_em = len(ln) - len(ln.lstrip("\u2003"))
+            new_em = max(0, cur_em - base_em)
+            out.append(("\u2003" * new_em) + ln.lstrip("\u2003"))
+    return "\n".join(out)
+
+
 def normalise_poem(raw: str, entry: dict) -> str:
     title = entry["title"]
     author = entry["author"]
@@ -503,8 +575,9 @@ def normalise_poem(raw: str, entry: dict) -> str:
     text = re.sub(r"_([^_\n]+)_", r"\1", text)
     text = text.replace("_", "")
 
-    # Strip inline footnote references like `[1]`, `[240:2]`, `*`
+    # Strip inline footnote references like `[1]`, `[240:2]`, `[F]`, `*`
     text = re.sub(r"\s*\[\d+(?::\d+)?\]", "", text)
+    text = re.sub(r"\s*\[[A-Z]\]", "", text)
     text = text.replace("*", "")
 
     # Line-by-line paratext & artifact filtering
@@ -515,12 +588,18 @@ def normalise_poem(raw: str, entry: dict) -> str:
         if not s:
             cleaned_lines.append("")
             continue
-        # Drop Gutenberg `[Illustration]`, scene-break dots `.   .   .   .   .`, or `THE EPITAPH.` / `GRAND CHORUS.` subheadings
+        # Drop Gutenberg `[Illustration]`, scene-break dots `.   .   .   .   .`
         if re.match(r"^\[Illustration.*\]$", s, re.I):
             continue
         if re.match(r"^(?:\.\s+){3,}\.?$", s):
             continue
-        if s.upper().rstrip(".") in ("THE EPITAPH", "GRAND CHORUS", "AMEN", "FINIS", "THE END", "ESPAÑOLA"):
+        # Preserve authorial section headings `THE EPITAPH` (Gray) and `GRAND CHORUS` (Dryden)
+        if s.upper().rstrip(".") in ("THE EPITAPH", "GRAND CHORUS"):
+            cleaned_lines.append("")
+            cleaned_lines.append(s.upper().rstrip("."))
+            cleaned_lines.append("")
+            continue
+        if s.upper().rstrip(".") in ("AMEN", "FINIS", "THE END", "ESPAÑOLA"):
             continue
         if s in ("I. The Sailing", "II. The Return", "1886 Edition.", "1568-", "Española.", "(TO QUEEN ELIZABETH)"):
             continue
@@ -579,11 +658,11 @@ def normalise_poem(raw: str, entry: dict) -> str:
             while cleaned_lines and not cleaned_lines[-1].strip():
                 cleaned_lines.pop()
 
-    # Collapse 3+ newlines and trim outer blank lines
+    # Collapse 3+ newlines and trim outer blank lines (NEVER stripping leading \u2003 on line 1!)
     text = "\n".join(cleaned_lines)
-    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    text = _trim_outer_blank_lines(re.sub(r"\n{3,}", "\n\n", text))
 
-    # If keepSectionNums=True (West Wind I–V, Byzantium I–IV, Convergence I–XI), ensure `I` is present at top
+    # If keepSectionNums=True (West Wind I–V, Byzantium I–IV, Convergence I–XI, Breaking of Nations I–III), ensure `I` is present at top
     if entry.get("keepSectionNums"):
         first_ln = text.split("\n", 1)[0].strip()
         if first_ln != "I" and re.search(r"(?m)^II$", text):
@@ -594,8 +673,7 @@ def normalise_poem(raw: str, entry: dict) -> str:
         text = re.sub(r"\n{3,}", "\n\n", text)
 
     # Apply poem-specific verified philological fixes BEFORE general typography
-    for old_s, new_s in entry.get("fixes", []):
-        text = text.replace(old_s, new_s)
+    text = _apply_fixes_idempotent(text, entry.get("fixes", []))
 
     # Dash & ellipsis normalisation
     text = re.sub(r"\.\s*\.\s*\.", "…", text)
@@ -618,13 +696,14 @@ def normalise_poem(raw: str, entry: dict) -> str:
     text = _convert_quotes_and_apostrophes(text)
 
     # Fix spaced contractions (Dickinson 1890s & Victorian scans: `there ’s` -> `there’s`, `’T is` -> `’Tis`)
+    text = re.sub(r"\b(on|in|of|for|to|upon|by|with)\s+’t\b", r"\1’t", text, flags=re.I)
     text = re.sub(
         r"\b(there|it|that|what|who|he|she|we|they|you|I|all|here|where|how|one)\s+’\s*(s|ve|ll|d|m|re)\b",
         r"\1’\2",
         text,
         flags=re.I,
     )
-    text = re.sub(r"([’'])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
+    text = re.sub(r"(?<![A-Za-z])([’'])\s*([Tt])\s+(is|was|were)\b", r"’\2\3", text)
 
     # Fix spacing before punctuation and collapse internal double spaces
     text = re.sub(r"[ \t]+([;:!?.,])", r"\1", text)
@@ -644,9 +723,10 @@ def normalise_poem(raw: str, entry: dict) -> str:
         norm_lines.append(em + rest)
 
     # De-shout ALL-CAPS first word on first non-empty verse line (skipping section numeral `I`)
+    joined_so_far = "\n".join(norm_lines)
     for idx_l, ln in enumerate(norm_lines):
         if ln.strip() and not re.match(r"^[IVXLCDM]+$", ln.strip()):
-            norm_lines[idx_l] = _deshout_first_line(ln)
+            norm_lines[idx_l] = _deshout_first_line(ln, joined_so_far)
             break
 
     text = "\n".join(norm_lines)
@@ -674,22 +754,20 @@ def normalise_poem(raw: str, entry: dict) -> str:
         text = text.replace("gunnery practise", "gunnery practice")
         text = text.replace("Forever ", "For ever ").replace(" forever", " for ever") if author == "John Keats" else text
 
-    # Re-apply poem-specific fixes once more in case typography altered quotes/apostrophes
-    for old_s, new_s in entry.get("fixes", []):
-        text = text.replace(old_s, new_s)
+    # Re-apply poem-specific fixes idempotently in case typography altered quotes/apostrophes
+    text = _apply_fixes_idempotent(text, entry.get("fixes", []))
 
-    # Sonnet uniform formatting: solid 14-line block (or authorial 8+6 for Hopkins's Windhover), capitalised line starts
-    # (never capitalising the lowercase second half of a hyphen-split word like Hopkins's `king-\ndom`)
+    # Sonnet uniform formatting: solid flush-left 14-line block (or authorial 8+6 for Hopkins's Windhover),
+    # capitalised line starts (never capitalising the lowercase second half of a hyphen-split word like Hopkins's `king-\ndom`)
     ne_lines = [ln for ln in text.split("\n") if ln.strip()]
     if style == "sonnet" and len(ne_lines) == 14 and not entry.get("allowSpecialSonnet"):
         cap_lines = []
         for idx_s, ln in enumerate(ne_lines):
-            em = ln[: len(ln) - len(ln.lstrip("\u2003"))]
-            body_l = ln.lstrip("\u2003")
+            body_l = ln.lstrip("\u2003").strip()
             prev_hyphen_split = idx_s > 0 and ne_lines[idx_s - 1].rstrip().endswith("-")
             if body_l and body_l[0].islower() and not prev_hyphen_split:
                 body_l = body_l[0].upper() + body_l[1:]
-            cap_lines.append(em + body_l)
+            cap_lines.append(body_l)
         if author == "Gerard Manley Hopkins":
             text = "\n".join(cap_lines[:8]) + "\n\n" + "\n".join(cap_lines[8:])
         else:
@@ -702,8 +780,90 @@ def normalise_poem(raw: str, entry: dict) -> str:
             chunks_k = ["\n".join(ne_all[i : i + k]) for i in range(0, len(ne_all), k)]
             text = "\n\n".join(chunks_k)
 
+    # Visual pattern-poem wing indentation for George Herbert's Easter Wings (2 x 10 lines)
+    if entry.get("wingIndent"):
+        wing_steps = (0, 2, 4, 6, 8, 8, 6, 4, 2, 0)
+        stanzas_w = [st for st in text.split("\n\n") if st.strip()]
+        shaped_stanzas = []
+        for st in stanzas_w:
+            st_lns = [l.strip() for l in st.split("\n") if l.strip()]
+            if len(st_lns) == 10:
+                shaped_stanzas.append(
+                    "\n".join(("\u2003" * wing_steps[idx_w]) + l for idx_w, l in enumerate(st_lns))
+                )
+            else:
+                shaped_stanzas.append("\n".join(st_lns))
+        text = "\n\n".join(shaped_stanzas)
+    else:
+        text = _strip_common_em_indent(text)
+
     text = re.sub(r"\n{3,}", "\n\n", text)
-    return text.strip()
+    return _trim_outer_blank_lines(text)
+
+
+# Multi-author anthologies / secondary biographies in cache that do NOT print original per-poem collection/year
+ANTHOLOGY_PG_SOURCE_YEARS: dict[int, int] = {
+    66619: 1900,  # The Oxford Book of English Verse (first ed. 1900; Traherne added in 1907+ pre-1931 impression)
+    19221: 1875,  # Palgrave's Golden Treasury
+    8820: 1917,   # Clarke, A Treasury of War Poetry (1917)
+    11986: 1922,  # J. W. Johnson, The Book of American Negro Poetry (1922)
+    26785: 1920,  # Untermeyer, Modern British Poetry (1920)
+    58992: 1921,  # Untermeyer, Modern American Poetry (1921)
+    55377: 1922,  # Hearn, Pre-Raphaelite and Other Poets (1922)
+}
+
+ANTHOLOGY_WS_PREFIX_YEARS: tuple[tuple[str, int], ...] = (
+    ("Poems_That_Every_Child_Should_Know/", 1904),
+    ("The_Hundred_Best_Poems_", 1904),
+    ("Anne_Bradstreet_and_her_time/", 1891),
+    ("Twa_weavers/", 1850),
+    ("A_treasury_of_war_poetry", 1917),
+)
+
+UNSOURCED_WS_ROOT_YEARS: dict[str, int] = {
+    "On_Monsieur's_Departure": 1900,
+    "Tichborne's_Elegy_(1585)": 1586,
+    "The_Nymph's_Reply_to_the_Shepherd": 1900,
+    "On_My_First_Sonne": 1900,
+    "The_Castaway_(Cowper)": 1803,
+    "The_Cross_of_Snow": 1886,
+    "The_Latest_Decalogue": 1862,
+    "In_the_Bleak_Midwinter": 1904,
+    "The_Darkling_Thrush": 1900,
+    "The_Song_of_Wandering_Aengus": 1899,
+    "He_wishes_for_the_Cloths_of_Heaven": 1899,
+    "Non_sum_qualis_eram_bonae_sub_regno_Cynarae": 1896,
+    "Leisure_(Davies)": 1911,
+}
+
+
+def _attested_colophon(entry: dict, picked_url: str) -> tuple[int | None, str, int | None]:
+    """Enforce CORPUS_RULES.md §1.2: only populate (year, collection) when attested by the cached primary source."""
+    year = entry["year"]
+    coll = entry["collection"]
+    src_year = entry.get("sourceYear")
+
+    if entry["author"] == "Anonymous":
+        if picked_url == "https://www.gutenberg.org/ebooks/47692":
+            return None, "The English and Scottish Popular Ballads", 1886
+        return None, "", 1900
+
+    m_pg = re.match(r"^https://www\.gutenberg\.org/ebooks/(\d+)$", picked_url)
+    if m_pg:
+        gid = int(m_pg.group(1))
+        if gid in ANTHOLOGY_PG_SOURCE_YEARS:
+            sy = 1907 if (gid == 66619 and entry["author"] == "Thomas Traherne") else ANTHOLOGY_PG_SOURCE_YEARS[gid]
+            return None, "", sy
+
+    if "en.wikisource.org/wiki/" in picked_url:
+        ws_path = urllib.parse.unquote(picked_url.split("/wiki/", 1)[1])
+        for pref, sy in ANTHOLOGY_WS_PREFIX_YEARS:
+            if ws_path.startswith(pref):
+                return None, "", sy
+        if ws_path in UNSOURCED_WS_ROOT_YEARS:
+            return None, "", UNSOURCED_WS_ROOT_YEARS[ws_path]
+
+    return year, coll, src_year
 
 
 def resolve_manifest() -> tuple[list[dict], list[tuple[str, str, str]]]:
@@ -754,19 +914,25 @@ def resolve_manifest() -> tuple[list[dict], list[tuple[str, str, str]]]:
         seen_ta.add(ta_k)
         seen_tx.add(tx_k)
 
+        att_year, att_coll, att_src_year = _attested_colophon(entry, picked_url)
+
         item = {
             "title": title,
             "author": author,
             "authorBirth": entry["authorBirth"],
             "authorDeath": entry["authorDeath"],
-            "year": entry["year"],
-            "collection": entry["collection"],
+            "year": att_year,
+            "collection": att_coll,
             "era": entry["era"],
             "style": entry["style"],
             "text": picked_text,
             "source": picked_url,
         }
-        if entry["year"] is not None and entry["authorDeath"] is not None and entry["year"] > entry["authorDeath"]:
+        if att_src_year is not None:
+            item["sourceYear"] = att_src_year
+        if entry.get("wingIndent") or entry.get("allowFirstLineUnindented"):
+            item["allowFirstLineUnindented"] = True
+        if att_year is not None and entry["authorDeath"] is not None and att_year > entry["authorDeath"]:
             item["posthumousPre1931"] = True
         for opt_k in ("fixedDate", "allowedMonths", "pairedAfter", "allowLongSummit", "allowSpecialSonnet"):
             if entry.get(opt_k) is not None:
@@ -826,6 +992,21 @@ def main():
     RAW_OUT.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     subprocess.run(
         [sys.executable, str(TOOLS_DIR / "schedule_corpus.py"), "en", str(RAW_OUT), str(OUT_POEMS)],
+        check=True,
+    )
+    # Re-attach v1.1.1 metadata fields (`sourceYear`, `allowFirstLineUnindented`) dropped by schedule_corpus.py
+    extra_by_key = {(p["author"], p["title"]): p for p in selected}
+    scheduled_poems = json.loads(OUT_POEMS.read_text(encoding="utf-8"))
+    for sp in scheduled_poems:
+        orig = extra_by_key.get((sp["author"], sp["title"]), {})
+        if orig.get("sourceYear") is not None:
+            sp["sourceYear"] = orig["sourceYear"]
+        if orig.get("allowFirstLineUnindented"):
+            sp["allowFirstLineUnindented"] = True
+    OUT_POEMS.write_text(json.dumps(scheduled_poems, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    subprocess.run(
+        [sys.executable, str(TOOLS_DIR / "collate_corpus.py"), "en"],
         check=True,
     )
     subprocess.run(

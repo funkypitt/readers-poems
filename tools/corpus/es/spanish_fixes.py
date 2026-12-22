@@ -10,24 +10,15 @@ import re
 # from digitized pre-1931 editions (Internet Archive, Cervantes Virtual, Gutenberg #41810/#65880)
 # and completely reconstructed texts where Wikisource had heavy OCR / layout corruption.
 VERBATIM_CURATED_TEXTS: dict[str, str] = {
-    # --- Romancero viejo ---
+    # --- Romancero viejo (Oxford Book of Spanish Verse, 1913, #48, 7 long ballad lines) ---
     "anon_romance_del_prisionero": """\
-Que por mayo era, por mayo,
-cuando hace la calor,
-cuando los trigos encañan
-y están los campos en flor,
-cuando canta la calandria
-y responde el ruiseñor,
-cuando los enamorados
-van a servir al amor;
-sino yo, triste, cuitado,
-que vivo en esta prisión;
-que ni sé cuándo es de día
-ni cuándo las noches son,
-sino por una avecilla
-que me cantaba al albor.
-Matómela un ballestero;
-¡dele Dios mal galardón!""",
+Por el mes era de mayo, cuando hace la calor,
+cuando canta la calandria y responde el ruiseñor,
+cuando los enamorados van a servir al amor,
+sino yo, triste, cuitado, que vivo en esta prisión,
+que ni sé cuándo es de día, ni cuándo las noches son,
+sino por una avecilla que me cantaba al albor:
+matómela un ballestero; ¡dele Dios mal galardón!""",
 
     # --- Marqués de Santillana (modernised orthography per CORPUS_RULES.md) ---
     "santillana_finojosa": """\
@@ -382,7 +373,7 @@ de tiniebla tan cruel,
 
 De un solo clavel ceñida
 la Virgen, Aurora bella,
-al mundo le dio, y ella
+al mundo se le dio, y ella
 quedó cual antes florida;
 a la púrpura caída
 siempre fue el heno fiel:
@@ -464,9 +455,47 @@ huir el rostro al claro desengaño,
 beber veneno por licor süave,
 olvidar el provecho, amar el daño;
 
-creer que un cielo en un infierno cabe,
+creer que el cielo en un infierno cabe,
 dar la vida y el alma a un desengaño;
-esto es amor, quien lo probó lo sabe.""",
+¡esto es amor!, quien lo probó lo sabe.""",
+
+    "quevedo_a_una_nariz": """\
+Érase un hombre a una nariz pegado,
+érase una nariz superlativa,
+érase una nariz sayón y escriba,
+érase un peje espada muy barbado.
+
+Era un reloj de sol mal encarado,
+érase una alquitara pensativa,
+érase un elefante boca arriba,
+era Ovidio Nasón más narizado.
+
+Érase un espolón de una galera,
+érase una pirámide de Egito,
+las doce tribus de narices era.
+
+Érase un naricísimo infinito,
+muchísimo nariz, nariz tan fiera
+que en la cara de Anás fuera delito.""",
+
+    "rivas_el_alamo_derribado": """\
+Gallardo alzaba la pomposa frente
+hiedras y antiguas parras tremolando,
+el álamo de Alcides, despreciando
+la parda nube, y trueno y rayo ardiente;
+
+cuando de la alta sierra de repente
+desprendido huracán bajó silbando,
+que el ancho tronco por el pie tronchando,
+lo arrebató en su rápida corriente.
+
+Ejemplo sea del mortal, que vano
+se alza orgulloso hasta tocar la luna,
+y se juzga seguro en su altiveza:
+
+cuando esté más soberbio y más ufano
+vendrá un contrario soplo de fortuna
+y adiós oro, poder, favor, grandeza.""",
 
     # --- Pedro Calderón de la Barca (El príncipe constante, 1636) ---
     "calderon_a_las_estrellas": """\
@@ -825,63 +854,25 @@ en duro lecho miro al pasar,
 con flores y hojas de la llanura
 deja que adorne tu libre hogar.""",
 
-    # --- Dolores Veintimilla (Ecuador, 1857 / Lira ecuatoriana 1885) ---
-    "veintimilla_quejas": """\
-¡Y amarle pude!… Al sol de la existencia
-se abría apenas soñadora el alma…
-Perdió mi pobre corazón su calma
-desde el fatal instante en que le hallé.
-Sus palabras sonaron en mi oído
-como música blanda y deliciosa;
-subió a mi rostro el tinte de la rosa;
-como la hoja en el árbol vacilé.
+    # --- Mercedes Matamoros & Juana Borrero (Cuba, Las cien mejores poesías cubanas, 1922, pp. 255 & 305) ---
+    "matamoros_anhelos": """\
+¡Quiero aromar tus rizos abundosos
+con perfume embriagante de verbenas,
+y tu cuello enlazar con las cadenas
+ardientes de mis brazos amorosos!
 
-Su imagen en el sueño me acosaba
-siempre halagüeña, siempre enamorada;
-mil veces sorprendiste, madre amada,
-en mi boca un suspiro abrasador;
-y era él quien lo arrancaba de mi pecho,
-él, la fascinación de mis sentidos;
-él, ideal de mis sueños más queridos;
-él, mi primero, mi ferviente amor.
+¡Quiero encender con besos fervorosos
+la sangre que circula por tus venas,
+y trocar en fogosas las serenas
+miradas de tus ojos luminosos!
 
-Sin él, para mí el campo placentero
-en vez de flores me obsequiaba abrojos;
-sin él eran sombríos a mis ojos
-del sol los rayos en el mes de abril.
-Vivía de su vida apasionada;
-era el centro de mi alma el amor suyo;
-era mi aspiración, era mi orgullo…
-¿Por qué tan presto me olvidaba el vil?
+Porque siempre han de ser, en mis amores,
+venenosas las más fragantes flores,
+borrascosas las noches y los días,
 
-No es mío ya su amor, que a otra prefiere;
-sus caricias son frías como el hielo;
-es mentira su fe, finge desvelo…
-Mas no me engañará con su ficción…
-¡Y amarle pude, delirante, loca!
-¡No!, mi altivez no sufre su maltrato;
-y si a olvidar no alcanzas al ingrato,
-¡te arrancaré del pecho, corazón!""",
-
-    # --- Juana Borrero (Cuba, Rimas 1895 & posthumous Última rima 1896 / La poesía lírica en Cuba 1928) ---
-    "borrero_las_hijas_de_ran": """\
-Envueltas entre espumas diamantinas
-que salpican sus cuerpos sonrosados,
-por los rayos del sol iluminados,
-surgen del mar en grupo las ondinas.
-
-Cubriendo sus espaldas peregrinas
-descienden los cabellos destrenzados,
-y al rumor de las olas van mezclados
-los ecos de sus risas argentinas.
-
-Así viven contentas y dichosas
-entre el cielo y el mar, regocijadas,
-ignorando tal vez que son hermosas,
-
-y que las olas, entre sí rivales,
-se entrechocan, de espuma coronadas,
-por estrechar sus formas virginales.""",
+y así no olvidarás tus horas bellas;
+¡que siempre dejan en el mundo huellas
+las tempestades locas y sombrías!""",
 
     "borrero_ultima_rima": """\
 Yo he soñado en mis lúgubres noches,
@@ -894,10 +885,10 @@ el deleite jadeante que abrasa,
 y me causan hastío infinito
 los labios sensuales que besan y manchan.
 
-¡Oh, mi amado!, ¡mi amado imposible!
-Mi novio soñado de dulce mirada,
+¡Oh mi amado, mi amado imposible,
+mi novio soñado de dulce mirada,
 cuando tú con tus labios me beses,
-bésame sin fuego, sin fiebre y sin ansias.
+bésame sin fuego, sin fiebre y sin ansias!
 
 ¡Dame el beso soñado en mis noches,
 en mis noches tristes de penas y lágrimas,
@@ -924,71 +915,105 @@ indiferente a lo que en torno pasa,
 mira Elena hacia el lívido horizonte,
 irguiendo un lirio en la rosada mano.""",
 
-    "casal_nihilismo": """\
-Voz inefable que a mi estancia llega
-en medio de las sombras de la noche,
-por arrastrarme hacia la vida brega
-con las dulces cadencias del reproche.
+    "casal_nostalgias": """\
+Suspiro por las regiones
+donde vuelan los alciones
+sobre el mar,
+y el soplo helado del viento
+parece en su movimiento
+sollozar;
+donde la nieve que baja
+del firmamento, amortaja
+el verdor
+de los campos olorosos
+y de los ríos caudalosos
+el rumor;
+donde ostenta siempre el cielo,
+a través de aéreo velo,
+color gris;
+es más hermosa la luna
+y cada estrella más que una
+flor de lis.
 
-Yo la escucho vibrar en mis oídos,
-como al pie de olorosa enredadera
-los gorjeos que salen de los nidos
-indiferente escucha herida fiera.
+Otras veces solo ansío
+bogar en firme navío
+y existir
+en algún país remoto,
+sin pensar en el ignoto
+porvenir.
+Ver otro cielo, otro monte,
+otra playa, otro horizonte,
+otro mar,
+otros pueblos, otras gentes
+de maneras diferentes
+de pensar.
+¡Ah!, si yo un día pudiera,
+con qué júbilo partiera
+para Argel,
+donde tiene la hermosura
+el color y la frescura
+de un clavel.
+Después fuera en caravana
+por la llanura africana
+bajo el sol
+que, con sus vivos destellos,
+pone un tinte a los camellos
+tornasol.
+Y cuando el día expirara,
+mi árabe tienda plantara
+en mitad
+de la llanura ardorosa,
+inundada de radiosa
+claridad.
+Cambiando de rumbo luego,
+dejara el país del fuego
+para ir
+hasta el imperio florido
+en que el opio da el olvido
+del vivir.
+Vegetara allí contento
+de alto bambú corpulento
+junto al pie,
+o aspirando en rica estancia
+la embriagadora fragancia
+que da el té.
+De la luna al claro brillo
+iría al Río Amarillo
+a esperar
+la hora en que, el botón roto,
+comienza la flor del loto
+a brillar.
+O mi vista deslumbrara
+tanta maravilla rara
+que el buril
+de artista, ignorado y pobre,
+graba en sándalo o en cobre
+o en marfil.
+Cuando tornara el hastío
+en el espíritu mío
+a reinar,
+cruzando el inmenso piélago
+fuera a taitiano archipiélago
+a encallar,
+a aquel en que vieja historia
+asegura a mi memoria
+que se ve
+el lago en que un hada peina
+los cabellos de la reina
+Pomaré.
+Así errabundo viviera
+sintiendo toda quimera
+rauda huir,
+y hasta olvidando la hora
+incierta y aterradora
+de morir.
 
-¿A qué llamarme al campo del combate
-con la promesa de terrenos bienes,
-si ya mi corazón por nada late
-ni oigo la idea martillar mis sienes?
-
-Reservad los laureles de la fama
-para aquellos que fueron mis hermanos:
-yo, cual fruto caído de la rama,
-aguardo los famélicos gusanos.
-
-Nadie extrañe mis ásperas querellas:
-mi vida, atormentada de rigores,
-es un cielo que nunca tuvo estrellas,
-es un árbol que nunca tuvo flores.
-
-De todo lo que he amado en este mundo
-guardo, como perenne recompensa,
-dentro del corazón, tedio profundo,
-dentro del pensamiento, sombra densa.
-
-Amor, patria, familia, gloria, rango,
-sueño de calurosa fantasía,
-cual nelumbios abiertos entre el fango,
-solo vivisteis en mi alma un día.
-
-Hacia país desconocido abordo
-por el embozo del desdén cubierto:
-para todo gemido estoy ya sordo,
-para toda sonrisa estoy ya muerto.
-
-Siempre el destino mi labor humilla
-o en males deja mi ambición trocada:
-donde arroja mi mano una semilla
-brota luego una flor emponzoñada.
-
-Ni en retornar la vista hacia el pasado
-goce encuentra mi espíritu abatido:
-yo no quiero gozar como he gozado,
-yo no quiero sufrir como he sufrido.
-
-Nada del porvenir a mi alma asombra
-y nada del presente juzgo bueno;
-si miro al horizonte, todo es sombra;
-si me inclino a la tierra, todo es cieno.
-
-Y nunca alcanzaré en mi desventura
-lo que un día mi alma ansiosa quiso:
-después de atravesar la selva oscura,
-Beatriz no ha de mostrarme el Paraíso.
-
-Ansias de aniquilarme solo siento,
-o de vivir en mi eternal pobreza
-con mi fiel compañero, el descontento,
-y mi pálida novia, la tristeza.""",
+Mas no parto. Si partiera,
+al instante yo quisiera
+regresar.
+¡Ay! ¿Cuándo querrá el destino
+que yo pueda en mi camino
+reposar?""",
 
     # --- José Santos Chocano (Peru, Alma América, 1906, archive.org/details/almaamricapoem00choc) ---
     "chocano_blason": """\
@@ -1215,7 +1240,7 @@ a la vez que renacían.
 
 ¡Cuánto nacer y morir
 dentro la muerte inmortal!
-Jugando a cunas y a tumbas
+Jugando a cunas y tumbas
 estaba la Soledad…
 
 De pronto un pájaro errante
@@ -1243,11 +1268,277 @@ se ha de volver a pisar.
 Caminante, no hay camino,
 sino estelas en la mar.""",
 
-    # --- Reconstructed / heavily repaired existing poems ---
+    # --- Manuel Acuña (Poesías, ed. 1894, pp. 231–236) ---
+    "acuna_nocturno_a_rosario": """\
+¡Pues bien!, yo necesito
+decirte que te adoro,
+decirte que te quiero
+con todo el corazón;
+que es mucho lo que sufro,
+que es mucho lo que lloro,
+que ya no puedo tanto,
+y al grito en que te imploro,
+te imploro y te hablo en nombre
+de mi última ilusión.
+
+Yo quiero que tú sepas
+que ya hace muchos días
+estoy enfermo y pálido
+de tanto no dormir;
+que ya se han muerto todas
+las esperanzas mías,
+que están mis noches negras,
+tan negras y sombrías,
+que ya no sé ni dónde
+se alzaba el porvenir.
+
+De noche, cuando pongo
+mis sienes en la almohada
+y hacia otro mundo quiero
+mi espíritu volver,
+camino mucho, mucho,
+y al fin de la jornada
+las formas de mi madre
+se pierden en la nada
+y tú de nuevo vuelves
+en mi alma a aparecer.
+
+Comprendo que tus besos
+jamás han de ser míos,
+comprendo que en tus ojos
+no me he de ver jamás;
+y te amo, y en mis locos
+y ardientes desvaríos
+bendigo tus desdenes,
+adoro tus desvíos,
+y en vez de amarte menos
+te quiero mucho más.
+
+A veces pienso en darte
+mi eterna despedida,
+borrarte en mis recuerdos
+y hundirte en mi pasión;
+mas si es en vano todo
+y el alma no te olvida,
+¡qué quieres tú que yo haga,
+pedazo de mi vida,
+qué quieres tú que yo haga
+con este corazón!
+
+Y luego que ya estaba
+concluido tu santuario,
+tu lámpara encendida,
+tu velo en el altar;
+el sol de la mañana
+detrás del campanario,
+chispeando las antorchas,
+humeando el incensario,
+y abierta allá a lo lejos
+la puerta del hogar…
+
+¡Qué hermoso hubiera sido
+vivir bajo aquel techo,
+los dos unidos siempre
+y amándonos los dos;
+tú siempre enamorada,
+yo siempre satisfecho,
+los dos una sola alma,
+los dos un solo pecho,
+y en medio de nosotros
+mi madre como un Dios!
+
+¡Figúrate qué hermosas
+las horas de esa vida!
+¡Qué dulce y bello el viaje
+por una tierra así!
+Y yo soñaba en eso,
+mi santa prometida,
+y al delirar en eso
+con la alma estremecida,
+pensaba yo en ser bueno
+por ti, no más por ti.
+
+¡Bien sabe Dios que ese era
+mi más hermoso sueño,
+mi afán y mi esperanza,
+mi dicha y mi placer;
+bien sabe Dios que en nada
+cifraba yo mi empeño,
+sino en amarte mucho
+bajo el hogar risueño
+que me envolvió en sus besos
+cuando me vio nacer!
+
+Esa era mi esperanza…
+mas ya que a sus fulgores
+se opone el hondo abismo
+que existe entre los dos,
+¡adiós por la vez última,
+amor de mis amores;
+la luz de mis tinieblas,
+la esencia de mis flores;
+mi lira de poeta,
+mi juventud, adiós!""",
+
+    # --- Adela Zamudio (Parnaso boliviano, 1918, pp. 13–15) ---
+    "zamudio_poeta": """\
+En la ruidosa fiesta del trabajo,
+de nuestro siglo en la anchurosa escena,
+en medio de ese caos que se llama
+«Lucha por la existencia»,
+un personaje exótico aparece,
+extraño a los negocios de la tierra.
+Es su porte modesto al par que altivo
+y hay en su frente un sello de grandeza;
+ni la risa del necio lo confunde,
+ni del rico la vana suficiencia.
+Al pisar el umbral de los salones,
+quizá por vez primera,
+ostenta en sus modales
+la distinción de incógnita nobleza.
+
+—¿Quién es?
+—El mismo que haraposo un día
+cruzó las playas de las islas griegas,
+cuyos divinos cantos,
+fragmentos de un espléndido poema,
+arrojados al viento de los siglos
+son de su genio la inmortal herencia.
+El mismo que en los campos de la Galia,
+peregrino, en las noches de tormenta,
+cansado y aterido,
+del patriarcal hogar llamó a la puerta;
+y acogido con franca simpatía
+tras de sabrosa cena,
+encantó a sus oyentes con tiernísimas
+baladas y leyendas,
+y ante los muros del feudal castillo,
+desafiando la furia de los déspotas,
+pulsó el laúd, vibrante y melancólico,
+de la oculta beldad junto a la reja;
+es el desheredado del destino,
+que en su errabunda y singular carrera
+va recogiendo lauros —siempre el mismo—
+a través de los siglos y las épocas.
+
+En cambio del laúd y de la lira,
+por doquier que va, consigo lleva
+un álbum —su tesoro— más valioso
+que todos los tesoros de la tierra.
+Hay en su pecho un fuego misterioso:
+—el fuego de la Idea—.
+¡La Idea! Sentimiento sublimado
+que en el cerebro la razón condensa
+y en el claro raudal de la palabra
+brota llenando páginas excelsas.
+Mas, para que esa llama sacrosanta
+en su potente corazón se encienda,
+es preciso que apure de la vida
+las heces más acerbas;
+que conozca del hórrido infortunio
+las escabrosas sendas;
+que sus riscos y abrojos le lastimen,
+que sus choques y obstáculos le hieran:
+eso es la Inspiración. Flor misteriosa
+que solo exhala su divina esencia
+después de las terribles sacudidas
+de tempestad violenta…
+Eso es la obra del Arte: sacro fuego
+que devorando crea;
+crepitación de un alma hecha pedazos,
+sangre del corazón, —¡eso es la Idea!—
+
+¡Oh bardo del dolor!, llegas a tiempo;
+pulsa el laúd. Alza la voz profética:
+de las grandezas de la edad presente
+muestra la falsedad y la miseria.
+Lamenta los secretos angustiosos
+de esta infeliz generación decrépita,
+que, ahogando el malestar que la devora,
+se muestra satisfecha
+de los triunfos risibles
+de la industria y la ciencia…
+También tú, tributario de este siglo,
+tienes el alma y la conciencia enfermas:
+¡Poeta del dolor!, llegas a tiempo,
+cantor de la verdad, ¡pulsa esa cuerda!…""",
+
+    # --- Manuel Gutiérrez Nájera (Poesías, Tomo II, París/México, 1897, pp. 106–108 & 121–123) ---
+    "najera_de_blanco": """\
+¿Qué cosa más blanca que cándido lirio?
+¿Qué cosa más pura que místico cirio?
+¿Qué cosa más casta que tierno azahar?
+¿Qué cosa más virgen que leve neblina?
+¿Qué cosa más santa que el ara divina
+de gótico altar?
+
+De blancas palomas el aire se puebla;
+con túnica blanca, tejida de niebla,
+se envuelve a lo lejos feudal torreón;
+erguida en el huerto la trémula acacia
+al soplo del viento sacude con gracia
+¡su níveo pompón!
+
+¿No ves en el monte la nieve que albea?
+La torre muy blanca domina la aldea,
+las tiernas ovejas triscando se van;
+de cisnes intactos el lago se llena;
+columpia su copa la enhiesta azucena
+y su ánfora inmensa levanta el volcán.
+
+Entremos al templo: la hostia fulgura;
+de nieve parecen las canas del cura,
+vestido con alba de lino sutil;
+cien niñas hermosas ocupan las bancas,
+y todas vestidas con túnicas blancas
+en ramos ofrecen las flores de abril.
+
+Subamos al coro: la Virgen propicia
+escucha los rezos de casta novicia
+y el Cristo de mármol expira en la cruz;
+sin mancha se yerguen las velas de cera;
+de encaje es la tenue cortina ligera
+que ya transparenta del alba la luz.
+
+Bajemos al campo: tumulto de plumas
+parece el arroyo de blancas espumas
+que quieren, cantando, correr y saltar;
+su airosa mantilla de fresca neblina
+terció la montaña; la vela latina
+de barca ligera se pierde en el mar.
+
+Ya salta del lecho la joven hermosa
+y el agua refresca sus hombros de diosa,
+sus brazos ebúrneos, su cuello gentil.
+Cantando y risueña se ciñe la enagua,
+y trémulas brillan las gotas del agua
+en su árabe peine de blanco marfil.
+
+¡Oh mármol! ¡Oh nieves! ¡Oh inmensa blancura,
+que esparces doquiera tu casta hermosura!
+¡Oh tímida virgen! ¡Oh casta vestal!
+Tú estás en la estatua de eterna belleza;
+de tu hábito blando nació la pureza,
+¡al ángel das alas, sudario al mortal!
+
+Tú cubres al niño que llega a la vida,
+coronas las sienes de fiel prometida,
+al paje revistes de rico tisú.
+¡Qué blancos son, reinas, los mantos de armiño!
+¡Qué blanca es, ¡oh madres!, la cuna del niño!
+¡Qué blanca, mi amada, qué blanca eres tú!
+
+En sueños ufanos de amores contemplo
+alzarse muy blancas las torres de un templo,
+y oculto entre lirios abrirse un hogar;
+y el velo de novia prenderse a tu frente,
+cual nube de gasa que cae lentamente
+y viene en tus hombros su encaje a posar.""",
+
     "najera_mariposas": """\
 Ora blancas cual copos de nieve,
 ora negras, azules o rojas,
-en miríadas esmaltan el aire
+en miríadas esmaltan al aire
 y en los pétalos frescos retozan.
 Leves saltan del cáliz abierto,
 como prófugas almas de rosas,
@@ -1263,18 +1554,18 @@ y ya muertas las halla la sombra.
 ¡Las coquetas no tienen morada!…
 ¡Las volubles no tienen alcoba!…
 Nacen, aman, y brillan y mueren;
-en el aire, al morir, se transforman,
-y se van sin dejarnos su huella,
+en el aire, al morir se transforman,
+y se van, sin dejarnos su huella,
 cual de tenue llovizna las gotas.
 Tal vez unas en flores se truecan,
 y llamadas al cielo las otras,
 con millones de alitas compactas
 el arco iris espléndido forman.
-
 Vagabundas, ¿en dónde está el nido?
-Sulamita, ¿qué harén te aprisiona?
+Sultanita, ¿qué harén te aprisiona?
 ¿A qué amante prefieres, coqueta?
-¿En qué tumbas dormís, mariposas?
+¿En qué tumba dormís, mariposas?
+
 ¡Así vuelan y pasan y expiran
 las quimeras de amor y de gloria,
 esas alas brillantes del alma,
@@ -1283,13 +1574,12 @@ ora blancas, azules o rojas!
 ilusiones que sois mariposas?
 ¡Cuán ligero voló vuestro enjambre
 al caer en el alma la sombra!
-
 Tú, la blanca, ¿por qué ya no vienes?
-¿No eres fresco azahar de mi novia?
+¿No eras fresco azahar de mi novia?
 Te formé con un grumo del cirio
 que de niño llevé a la parroquia;
-eres casta, creyente, sencilla,
-y al posarte temblando en mi boca
+eras casta, creyente, sencilla,
+y al posarte temblando en mi boca,
 murmurabas, heraldo de goces:
 «¡Ya está cerca tu noche de bodas!»
 
@@ -1297,7 +1587,7 @@ murmurabas, heraldo de goces:
 ¡Ya no viene tampoco la roja,
 la que en sangre teñí, beso vivo,
 al morder unos labios de rosa!
-¡Ni la azul que me dijo: «Poeta»!
+¡Ni la azul que me dijo: «¡poeta!»!
 ¡Ni la de oro, promesa de gloria!
 ¡Ha caído la tarde en el alma!
 ¡Es de noche… ya no hay mariposas!
@@ -1306,7 +1596,8 @@ Encended ese cirio amarillo…
 Ya vendrán en tumulto las otras,
 ¡las que tienen las alas muy negras
 y se acercan en fúnebre ronda!
-¡Compañeras, la pieza está sola!
+¡Compañeras, la cera está ardiendo;
+compañeras, la pieza está sola!
 Si por mi alma os habéis enlutado,
 ¡venid pronto, venid, mariposas!""",
 
@@ -1406,7 +1697,7 @@ y el caballo en la montaña.
 Con la sombra en la cintura
 ella sueña en su baranda,
 verde carne, pelo verde,
-con ojos de fría plata.
+con los ojos de fría plata.
 Verde que te quiero verde.
 Bajo la luna gitana,
 las cosas la están mirando
@@ -1534,22 +1825,18 @@ La luna vino a la fragua
 con su polisón de nardos.
 El niño la mira, mira.
 El niño la está mirando.
-
 En el aire conmovido
 mueve la luna sus brazos
 y enseña, lúbrica y pura,
 sus senos de duro estaño.
-
 —Huye, luna, luna, luna.
 Si vinieran los gitanos,
 harían con tu corazón
 collares y anillos blancos.
-
 —Niño, déjame que baile.
 Cuando vengan los gitanos,
 te encontrarán sobre el yunque
 con los ojillos cerrados.
-
 —Huye, luna, luna, luna,
 que ya siento sus caballos.
 —Niño, déjame, no pises
@@ -1679,14 +1966,14 @@ si mi todo me lo quitas?
 
 Días sin cuento
 de contento
-el Señor a ti te envía;
-mas mi vida es solo un día:
+el Señor a ti me envía;
+mas mi vida es un solo día:
 no me lo hagas de tormento.
 
 ¿Te divierte
 dar la muerte
 a una pobre mariposa?
-¡Ay!, quizá sobre una rosa
+¡Ay!, quizás sobre una rosa
 me hallarás muy pronto inerte.
 
 Oyó el niño
@@ -1721,7 +2008,25 @@ Pero hacia el ensueño navegando un día,
 escuché lejano canto de sirenas
 y enfermó mi alma de melancolía.""",
 
-    "unamuno_a_la_esperanza_ii": """\
+    "unamuno_a_la_esperanza": """\
+Esperanza inmortal, genio que aguardas
+al eterno Mesías, del que sabes
+que nunca llegará, tú la que guardas
+a tu hija la fe con siete llaves
+
+y que ante la razón no te acobardas
+si no haces a los corazones aves
+para volar sobre las nubes pardas
+de la fosca verdad, ya en mí no cabes,
+
+¡Esperanza inmortal, ave divina!,
+que es mi alma para ti harto mezquina
+y te ahogas en ella, y por tal arte
+
+huérfano me he quedado de tu abrigo,
+y ahora lucho sin ti por si consigo
+luchando así, a las ciegas, olvidarte.
+
 Pero no, tú, inmortal, por siempre duras,
 pues vives fuera de nosotros, Santo
 Espíritu, de Dios en las honduras,
@@ -1832,9 +2137,18 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Enseña cómo todas las cosas avisan de la muerte", [
         ("Senor don Juan", "Señor don Juan"),
     ]),
-    ("A una nariz", [
-        ("Era un reloj de sol", "érase un reloj de sol"),
-        (";\n\nÉrase el espolón", ";\n\nérase el espolón"),
+    # Gutierre de Cetina
+    ("Madrigal", [
+        ("Si cuando más piadosos,", "Si cuanto más piadosos,"),
+    ]),
+    # Dolores Veintimilla
+    ("¡Quejas!", [
+        ("¡Y amarle pude…Al sol", "¡Y amarle pude!… Al sol"),
+        ("¡Y amarle pude… Al sol", "¡Y amarle pude!… Al sol"),
+        ("El, la fascinación", "Él, la fascinación"),
+        ("El, ideal", "Él, ideal"),
+        ("El, mi primero", "Él, mi primero"),
+        ("delirante, loca!!!", "delirante, loca!"),
     ]),
     # Carolina Coronado
     ("A una gota de rocío", [
@@ -1854,14 +2168,11 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
          "Cuando llevado sobre el manso viento\n\nA tu argentino cáliz oloroso"),
     ]),
     # Unamuno
-    ("Horas serenas", [
-        ("que al fundirse la lumbre, lumbre bebe.", "que al fundirse la lumbre, la lumbre bebe."),
-    ]),
     ("Al Dios de España", [
         ("nnestro destino", "nuestro destino"),
     ]),
     ("El mar de encinas", [
-        ("Cuando desuella estío la llanura", "Cuando desuella el estío la llanura,"),
+        ("Cuando desuella estío la llanura\n", "Cuando desuella estío la llanura,\n"),
         ("manantial de esperanza eterna eterno.", "manantial de esperanza eterna, eterno."),
         ("En este mar de encinas castellano\nvestido de su pardo verde viejo\nque no deja, del pueblo a que cobija\nmístico espejo.",
          "Es este mar de encinas castellano\nvestido de su pardo verde viejo\nque no deja, del pueblo a que cobija,\nmístico espejo."),
@@ -1986,6 +2297,10 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Muerte de Antoñito el Camborio", [
         ("su corbata carmesí,\n\npero eran cuatro puñales", "su corbata carmesí,\npero eran cuatro puñales"),
         ("rejones al agua gris.\ncuando los erales", "rejones al agua gris,\ncuando los erales"),
+        ("cerca del Guadalquivir?\n\n—Mis cuatro primos Heredias", "cerca del Guadalquivir?\n—Mis cuatro primos Heredias"),
+        ("Lo que en otros envidiaban,", "Lo que en otros no envidiaban,"),
+        ("y ese cutis amasado", "y este cutis amasado"),
+        ("—¡Ay, Antoñito Camborio", "—¡Ay, Antoñito el Camborio,"),
         ("\n\n*\n\n", "\n\n"),
     ]),
     ("Agua, ¿dónde vas?", [
@@ -2037,7 +2352,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
          "—¡Calla, calla, princesa! —dice el hada madrina—:\nEn caballo con alas, hacia acá se encamina,\nEn el cinto la espada y en la mano el azor,\nEl feliz caballero que te adora sin verte,\nY que llega de lejos, vencedor de la Muerte,\n¡A encenderte los labios con su beso de amor!"),
     ]),
     ("A Margarita Debayle", [
-        ("La princesa está bella,", "La princesita está bella,"),
         ("tu aliento\nYa que lejos", "tu aliento.\nYa que lejos"),
     ]),
     ("Canción de otoño en primavera", [
@@ -2172,6 +2486,7 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     ("El limonero lánguido suspende", [
         ("Es una tarde clara.\n\ncasi de primavera;", "Es una tarde clara,\ncasi de primavera;"),
+        ("que al hálito de abril cercano lleva;", "que el hálito de abril cercano lleva;"),
         ("ilusión candida", "ilusión cándida"),
         ("tle las fragancias", "de las fragancias"),
     ]),
@@ -2200,6 +2515,9 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     ("Feliciano me adora y le aborrezco", [
         ("Si con mi ofensa al uno reconvengo;", "Si con mi ofensa al uno reconvengo,"),
+    ]),
+    ("Al que ingrato me deja", [
+        ("Pero yo, por mejor partido, escojo;", "Pero yo, por mejor partido, escojo"),
     ]),
     ("En perseguirme, Mundo", [
         ("Mundo,  ¿Qué interesas?", "Mundo, ¿qué interesas?"),
@@ -2240,7 +2558,7 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Llama de amor viva", [
         ("Canciones del alma en la íntima comunicación, de unión de amor de Dios.\n\n", ""),
         ("y toda deuda paga!\nMatando. Muerte en vida la has trocado.",
-         "y toda deuda paga!;\nmatando, muerte en vida la has trocado."),
+         "y toda deuda paga!\nMatando, muerte en vida la has trocado."),
     ]),
     # Santa Teresa
     ("Vuestra soy, para Vos nací", [
@@ -2666,7 +2984,13 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Palabras a mi madre", [
         ("yo te pregunto, que,\n", "yo te pregunto, que\n"),
     ]),
+    ("Se va con algo mío", [
+        ("ser suave;—", "ser suave —"),
+        ("ser suave;-", "ser suave —"),
+    ]),
     ("Arbolé, arbolé", [
+        ('con largas capas oscuras.\n\n"Vente a Granada, muchacha."', 'con largas capas oscuras.\n\n"Vente a Córdoba, muchacha."'),
+        ('con largas capas oscuras.\n"Vente a Granada, muchacha."', 'con largas capas oscuras.\n"Vente a Córdoba, muchacha."'),
         ("\nArbolé arbolé\n", "\nArbolé, arbolé\n"),
     ]),
     ("Nacer hombre", [
@@ -2722,7 +3046,8 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Tarde en el hospital", []),
     ("Nada (", []),
     ("Entierro de campo", [
-        ("cuatro acompañantes viejos… Una voz cansada implora", "cuatro acompañantes viejos…\nUna voz cansada implora"),
+        ("cuatro acompañantes viejos…Una voz cansada implora", "cuatro acompañantes viejos…\n\nUna voz cansada implora"),
+        ("cuatro acompañantes viejos… Una voz cansada implora", "cuatro acompañantes viejos…\n\nUna voz cansada implora"),
         ("murmura:—Hermanos,", "murmura: —Hermanos,"),
         ("alguno:—Hermano,", "alguno: —Hermano,"),
         ("alguno que amó los campos\n", "alguno que amó los campos,\n"),
@@ -2730,21 +3055,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("Nada resta de ti", [
         ("¡¡Darnos", "¡Darnos"),
         ("de la suerte!!", "de la suerte!"),
-    ]),
-    ("Quo vadis?", [
-        ("Es El!", "¡Es Él!"),
-        ("ante El ", "ante Él "),
-        ('- "¿A dónde vas, Señor?"', "—«¿Adónde vas, Señor?»"),
-        ("Los césares", "los césares"),
-        ("Alli está", "Allí está"),
-        ("Los paganos", "los paganos"),
-        ("Oué hay en el fondo?", "¿Qué hay en el fondo?"),
-        ("Cuán pocos son los que con fe sincera\nTe adoran en espíritu y verdad!",
-         "¡Cuán pocos son los que con fe sincera\nTe adoran en espíritu y verdad!"),
-        ("Es hay más infeliz", "Es hoy más infeliz"),
-        ("se conjure", "se conjura"),
-        ("Siempre en la lucha oprimidos y opresores!", "¡Siempre en la lucha oprimidos y opresores!"),
-        ("Los pueblos de la tierra", "los pueblos de la tierra"),
     ]),
     ("La noche y mi dolor", [
         ("Soy invencible y grandes mis proesas.", "«Soy invencible y grandes mis proezas.»"),
@@ -2770,6 +3080,9 @@ STANZA_REGROUP_BY_TITLE: dict[str, list[int] | int] = {
     "A un olmo seco": [4, 10, 13, 3],
     "Yo voy soñando caminos": [8, 4, 8, 4],
     "Mi caballero": 4,                  # 5 quatrains = 20L
+    "Lo fatal": [4, 4, 5],              # 4+4+5 = 13L
+    "La saeta": 4,                      # 4x4 quatrains = 16L
+    "Arbolé, arbolé": [2, 26, 2],       # refrain + continuous central block + refrain
 }
 
 
@@ -2875,8 +3188,9 @@ def polish_spanish_poem(title: str, style: str, raw_text: str) -> str:
             for old, new in patch_list:
                 text = text.replace(old, new)
 
-    # Convert remaining straight ASCII quotes into «…» and remove 19th-c. stanza-continuation '»'
+    # Convert remaining straight ASCII quotes into «…», straight apostrophes into ’, and remove 19th-c. stanza-continuation '»'
     text = _replace_straight_quotes(text)
+    text = text.replace("'", "’")
     text = re.sub(r"(\n\n)»(?=[A-ZÁÉÍÓÚÑ¡¿])", r"\1", text)
 
     # Strip all pre-1959 accents & 18th-c. tokens

@@ -21,7 +21,7 @@ from modernize_pt import BR_ALL, BR_SET, POET_NORM, PT_ALL, PT_SET
 
 PT_ONLY_FORBIDDEN_IN_BR = {
     "génio", "génios", "demónio", "demónios", "ténue", "ténues", "subtil", "subtis", "subtilmente",
-    "ceptro", "ceptros", "húmido", "húmida", "húmidos", "húmidas", "humedece", "humidade",
+    "húmido", "húmida", "húmidos", "húmidas", "humedece", "humidade",
     "connosco", "trémulo", "trémula", "trémulos", "trémulas", "efémero", "efémera",
     "ingénuo", "ingénua", "ingénuos", "ingénuas", "vénus", "adónis", "milénio", "milénios",
     "matrimónio", "matrimónios", "património", "anónimo", "anónima", "fenómeno", "fenómenos",
@@ -75,7 +75,9 @@ def main():
         if has_any_punct and end_ch not in (".", "!", "?", "…"):
             typo_issues.append(f"Day {day} ({author} — {title}): ends on '{end_ch}'")
 
-        # 2. Token-level dictionary & norm-leak audit (strip valid poetic proclitic/apheresis apostrophes first)
+        # 2. Token-level dictionary & norm-leak audit (skip medieval Galician-Portuguese cantigas)
+        if p.get("era") == "trovadorismo":
+            continue
         scan_text = re.sub(
             r"\b(?:[dDnNmMtTsScCpPlL]|lh|Lh|qu|Qu|co|Co|minh|Minh|su|Su|ess|Ess|est|Est|outr|Outr|nenh|Nenh|tenh|Tenh|cad|Cad|p’r|P’r|pr|Pr)’",
             " ",

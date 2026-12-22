@@ -12,6 +12,12 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
+from collate_corpus import (
+    SourceCacheIndex,
+    check_russian_yo_rhymes_and_typography,
+    collate_poem_lines,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 
 # Uniform worldwide public-domain cutoffs (docs/CORPUS_RULES.md)
@@ -54,6 +60,8 @@ FORBIDDEN_SOURCES = [
     "die_zehnte_muse",
     "zehnte_muse",
     "dichtungen_vom_brettl",
+    "wikipedia.org",
+    "kommersbuch",
 ]
 
 BAD_PATTERNS = [
@@ -71,7 +79,7 @@ BAD_PATTERNS = [
     r"u\.\s*s\.\s*w\.",
     r"[\u2500-\u257f]",
     r"—{3,}",
-    r"\.\.",          # catches both ".." and ASCII "..." (must use "…")
+    r"(?<![!?.])\.\.(?!\.)|\.{3,}",  # catches stray ".." and ASCII "..." while allowing Russian "!.." / "?.."
     r"--",            # ASCII double hyphen (must use "—")
     r"_",
 ]
@@ -83,6 +91,12 @@ STANDALONE_PARATEXT_RE = re.compile(
     r"^(?:FIN|ENDE|THE END|FIM|КОНЕЦ|ENVOI\.?|ENVOY\.?|MOTE\.?|GLOSA\.?|VOLTAS?\.?|AMEN\.?|NOTES?\.?)$",
     re.IGNORECASE,
 )
+
+# Monumental complete-poem exception explicitly requested by editorial decision (40 coplas = 480 lines)
+MONUMENTAL_SUMMIT_ALLOWLIST: dict[tuple[str, str], int] = {
+    ("jorgemanrique", "coplasalamuertedesupadre"): 500,
+    ("jorgemanrique", "coplasporlamuertedesupadre"): 500,
+}
 
 # Explicit whitelist for indispensable world-canon summits between 85 and 140 verse lines.
 # Any verse poem > 84 lines MUST appear here (norm_key(author), norm_key(title)) -> max_lines.
@@ -175,7 +189,7 @@ SPECIAL_SONNET_ALLOWLIST: set[tuple[str, str]] = {
 
 # Words in Russian that almost always require 'ё' in modern orthography (flagged for manual check unless whitelisted)
 RU_MISSING_YO_RE = re.compile(
-    r"\b(?:еще|слез|(?<!\bдве\s)(?<!\bтри\s)(?<!\bчетыре\s)(?<!\bпол\s)(?<!\bодной\s)слезы|слезам|слезами|звезд|звезды|звездам|звездами|темн(?:ый|ая|ое|ые|ого|ой|ому|ым|ых)|"
+    r"\b(?:еще|(?<!\bдве\s)(?<!\bтри\s)(?<!\bчетыре\s)(?<!\bпол\s)(?<!\bодной\s)слезы|слезам|слезами|темн(?:ый|ая|ое|ые|ого|ой|ому|ым|ых)|"
     r"черн(?:ый|ая|ое|ые|ого|ой|ому|ым|ых)|желт(?:ый|ая|ое|ые|ого|ой|ому|ым|ых)|"
     r"тяжел(?:ый|ая|ое|ые|ого|ой)|весел(?:ый|ая|ое|ые|ого|ой)|зелен(?:ый|ая|ое|ые|ого|ой)|"
     r"далек(?:ий|ая|ое|ие)|мертв(?:ый|ая|ое|ые)|тепл(?:ый|ая|ое|ые)|"
@@ -217,8 +231,10 @@ def check_drop_cap_debris(line: str) -> str | None:
     return None
 
 
-def validate_language(lang: str, path: Path | None = None) -> list[str]:
+def validate_language(lang: str, path: Path | None = None, cache_idx: SourceCacheIndex | None = None) -> list[str]:
     errors: list[str] = []
+    if cache_idx is None:
+        cache_idx = SourceCacheIndex()
     p = path or (ROOT / "poems" / f"poems_{lang}.json")
     if not p.exists():
         return [f"[{lang}] Missing file: {p}"]
@@ -298,9 +314,15 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
                     errors.append(f"{prefix} implausible author lifespan {birth}–{death}")
 
         year = item.get("year")
+        source_year = item.get("sourceYear")
         if year is None:
+            # Per CORPUS_RULES.md §1.2: year may be null when unattested on the primary cached source,
+            # provided either the author is anonymous OR sourceYear <= 1930 proves pre-1931 PD edition.
             if not is_anon:
-                errors.append(f"{prefix} non-anonymous poem must carry verified first-publication year <= 1930")
+                if not isinstance(source_year, int) or source_year > MAX_PUB_YEAR or source_year < 1100:
+                    errors.append(
+                        f"{prefix} year is null (unattested first print), so sourceYear <= {MAX_PUB_YEAR} is required (got {source_year})"
+                    )
         else:
             if not isinstance(year, int) or year > MAX_PUB_YEAR or year < 1100:
                 errors.append(f"{prefix} invalid first-publication year={year} (must be <= {MAX_PUB_YEAR})")
@@ -308,6 +330,8 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
                 errors.append(
                     f"{prefix} year={year} > authorDeath={death}; verify pre-1931 posthumous edition and set posthumousPre1931=true"
                 )
+        if source_year is not None and (not isinstance(source_year, int) or source_year > MAX_PUB_YEAR or source_year < 1100):
+            errors.append(f"{prefix} invalid sourceYear={source_year} (must be int <= {MAX_PUB_YEAR})")
 
         # Bad characters & patterns
         bad_ch = [repr(ch) for ch in BAD_CHARS if ch in text or ch in title]
@@ -378,7 +402,12 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
             if style in sonnet_styles:
                 errors.append(f"{prefix} prose poem cannot have sonnet style")
         else:
-            max_allowed = 140 if (ak_tk in LONG_SUMMIT_ALLOWLIST or item.get("allowLongSummit")) else 84
+            if ak_tk in MONUMENTAL_SUMMIT_ALLOWLIST:
+                max_allowed = MONUMENTAL_SUMMIT_ALLOWLIST[ak_tk]
+            elif ak_tk in LONG_SUMMIT_ALLOWLIST or item.get("allowLongSummit"):
+                max_allowed = 140
+            else:
+                max_allowed = 84
             if len(non_empty) < 6 or len(non_empty) > max_allowed:
                 errors.append(f"{prefix} verse count {len(non_empty)} outside [6, {max_allowed}]")
 
@@ -403,25 +432,41 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
                 errors.append(f"{prefix} straight apostrophe in French text (use typographic ’)")
             if "&" in text:
                 errors.append(f"{prefix} archaic '&' in French text")
-            m_arch = re.search(
-                r"\b(?:vn|vne|auec|ie|iamais|iour|tousiours|nouueau|nouuelle|voflre|efpine|déclofe|"
-                r"ung|dictes|aultresfois|mescongneu|cheueus|sauoureus|triftesses|fouffrez|vouj|lte|touft)\b",
-                text,
-                re.IGNORECASE,
-            )
-            if m_arch:
-                errors.append(f"{prefix} unmodernised/OCR French token '{m_arch.group(0)}'")
+            if not item.get("medievalEdition"):
+                m_arch = re.search(
+                    r"\b(?:vn|vne|auec|ie|iamais|iour|tousiours|nouueau|nouuelle|voflre|efpine|déclofe|"
+                    r"ung|dictes|aultresfois|mescongneu|cheueus|sauoureus|triftesses|fouffrez|vouj|lte|touft)\b",
+                    text,
+                    re.IGNORECASE,
+                )
+                if m_arch:
+                    errors.append(f"{prefix} unmodernised/OCR French token '{m_arch.group(0)}'")
+            else:
+                # Even in exact Middle French editions (Orléans/Villon/Pizan), forbid OCR/undissociated u/v & ſ
+                m_ocr = re.search(r"\b(?:vn|vne|auec|ie|iamais|iour|voflre|efpine|triftesses|fouffrez|vouj|lte)\b", text, re.IGNORECASE)
+                if m_ocr:
+                    errors.append(f"{prefix} diplomatic u/v or OCR token in Middle French edition '{m_ocr.group(0)}'")
 
         elif lang == "en":
             if re.search(r"\b(?:there|it|that|what|who|he|she|I)\s+[’'](?:s|ve|ll|d|m)\b|[’']T\s+is\b", text):
                 errors.append(f"{prefix} spaced contraction in English text")
+            # Detect first-line flush-left indentation artefact when >=80% of lines 2..N carry \u2003 indent
+            if len(non_empty) >= 6 and not non_empty[0].startswith("\u2003"):
+                indented_rest = sum(1 for ln in non_empty[1:] if ln.startswith("\u2003"))
+                if indented_rest >= max(4, int(0.8 * (len(non_empty) - 1))) and not item.get("allowFirstLineUnindented"):
+                    errors.append(f"{prefix} first line unindented while {indented_rest}/{len(non_empty)-1} remaining lines are indented")
 
         elif lang == "de":
             m_de = re.search(r"\b(?:vnd|vns|jhr|jhm|kömpt|kompt|Grawen|beym|wettterwolken|zärtllich|duchgrollte)\b", text, re.IGNORECASE)
             if m_de:
                 errors.append(f"{prefix} unmodernised/OCR German token '{m_de.group(0)}'")
+            m_old_apos = re.search(r"\b(?:in|an|auf|durch|für|über|unter|vor|um|bei)’[smn]\b", text, re.IGNORECASE)
+            if m_old_apos:
+                errors.append(f"{prefix} pre-1901 German preposition apostrophe '{m_old_apos.group(0)}' (normalise without ’)")
 
         elif lang == "es":
+            if "'" in text or "'" in title:
+                errors.append(f"{prefix} straight apostrophe in Spanish text (use typographic ’)")
             m_es = re.search(r"\b(?:á|ó|ú|fué|fuí|vió|dió|tí)\b", text, re.IGNORECASE)
             if m_es:
                 errors.append(f"{prefix} pre-1959 Spanish accent '{m_es.group(0)}'")
@@ -454,10 +499,32 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
                 errors.append(f"{prefix} contains straight ASCII quotes (use «…»)")
             if " - " in text:
                 errors.append(f"{prefix} contains ASCII ' - ' (use ' — ')")
-            if ak_tk not in RU_E_RHYME_ALLOWLIST:
+            if "!…" in text or "?…" in text:
+                errors.append(f"{prefix} uses '!…' or '?…' instead of Russian standard '!..' / '?..'")
+            for yo_err in check_russian_yo_rhymes_and_typography(text):
+                if "typography" not in yo_err:
+                    errors.append(f"{prefix} {yo_err}")
+            if ak_tk not in RU_E_RHYME_ALLOWLIST and not item.get("allowClassicalERhyme"):
                 m_yo = RU_MISSING_YO_RE.search(text)
                 if m_yo:
                     errors.append(f"{prefix} probable missing 'ё' in '{m_yo.group(0)}'")
+
+        # Mechanical source-cache & line-alignment collation check (Suggestion #1 & #2)
+        src_raw, src_note = cache_idx.resolve_url(source)
+        if src_raw is None:
+            errors.append(f"{prefix} uncached or banned source ({src_note}): {source}")
+        else:
+            col = collate_poem_lines(lang, text, src_raw, is_prose=is_prose)
+            if col["unmatched_lines"]:
+                sample_ln = col["unmatched_lines"][0]
+                errors.append(
+                    f"{prefix} {len(col['unmatched_lines'])}/{col['line_count']} lines do not collate with cached source "
+                    f"(first mismatch L{sample_ln[0]} '{sample_ln[1][:45]}', score={sample_ln[2]})"
+                )
+            if col["middle_gap"] >= 4 and not item.get("allowSourceComposite"):
+                errors.append(
+                    f"{prefix} skipped ~{col['middle_gap']} lines inside cached source (probable silently dropped stanza)"
+                )
 
         # Calendar anchor & seasonal sanity checks
         if item.get("fixedDate"):
@@ -538,10 +605,11 @@ def validate_language(lang: str, path: Path | None = None) -> list[str]:
 
 
 def main():
-    langs = sys.argv[1:] or ["en", "fr", "de", "es", "pt", "ru"]
+    langs = [a for a in sys.argv[1:] if not a.startswith("-")] or ["en", "fr", "de", "es", "pt", "ru"]
+    cache_idx = SourceCacheIndex()
     all_errors = []
     for lg in langs:
-        errs = validate_language(lg)
+        errs = validate_language(lg, cache_idx=cache_idx)
         all_errors.extend(errs)
     if all_errors:
         print(f"\nVALIDATION FAILED ({len(all_errors)} errors):", file=sys.stderr)

@@ -3,9 +3,8 @@
 Collated critical-edition texts from cached public-domain volumes (Carolina Michaëlis 1910,
 Eugénio de Castro 1891/1894, Marquesa de Alorna 1844, Soror Violante do Céu 1733,
 António Ferreira 1598/1771, Bocage 1791/1853, Nicolau Tolentino 1801, Maria Amália Vaz de Carvalho 1867,
-Narcisa Amália 1872, Tobias Barreto 1881, Laurindo Rabelo 1876, Emílio de Menezes 1901,
-Mário de Andrade 1922, Caetano da Costa Alegre 1916, Raul de Leoni 1922, Sousândrade 1857)
-plus poem-by-poem philological repairs for every kept poem flagged in docs/audit-2026-12-22/review_pt.md.
+Narcisa Amália 1872, Tobias Barreto 1881, Mello Moraes Filho 1903, Orpheu N.º 2 1915, Bell 1920)
+plus poem-by-poem philological repairs for every kept poem flagged in review_pt.md & review2_pt.md.
 """
 
 import re
@@ -26,8 +25,63 @@ MORAES_URL = "https://archive.org/download/poetasbrasileir00moragoog/poetasbrasi
 # Dict mapping key -> (verbatim collated text, canonical source URL)
 CURATED_TEXTS: dict[str, tuple[str, str]] = {
     # -------------------------------------------------------------------------
+    # TROVADORISMO (exact verbatim cached PD edition text — zero modernization)
+    # -------------------------------------------------------------------------
+    "torneol_levad_amigo": (
+        """Levad’, amigo! que dormides as manhanas frias!
+Toda’-las aves do mundo d’amor diziam.
+Leda m’and’eu!
+
+Levad’, amigo! que dormides as frias manhanas!
+Toda’-las aves do mundo d’amor cantavam.
+Leda m’and’eu!
+
+Toda’-las aves do mundo d’amor diziam;
+Do meu amor e do vosso enmentariam.
+Leda m’and’eu!
+
+Toda’-las aves do mundo d’amor cantavam;
+Do meu amor e do vosso hi enmentavam.
+Leda m’and’eu!
+
+Do meu amor e do vosso enmentariam…
+Vós lhes tolhestes os ramos em que seíam!
+Leda m’and’eu!
+
+Do meu amor e do vosso hi enmentavam…
+Vós lhes tolhestes os ramos em que pousavam!
+Leda m’and’eu!
+
+Vós lhes tolhestes os ramos em que seíam
+E lhes secastes as fontes em que bebiam!
+Leda m’and’eu!
+
+Vós lhes tolhestes os ramos em que pousavam
+E lhes secastes as fontes u se banhavam!
+Leda m’and’eu!""",
+        MICHAELIS_URL,
+    ),
+    # -------------------------------------------------------------------------
     # RENAISSANCE & MANNERISM (collated from Carolina Michaëlis 1910 & 1771 ed.)
     # -------------------------------------------------------------------------
+    "gv_barca_senhor": (
+        """Remando vão remadores
+Barca de grande alegria;
+O patrão que a guiava
+Filho de Deus se dizia;
+Anjos eram os remeiros,
+Que remavam à porfia.
+
+Estandarte, d’esperança:
+Ó quão bem que parecia!
+O masto da fortaleza
+Como cristal reluzia;
+A vela, com fé cosida,
+Todo o mundo esclarecia.
+A ribeira mui serena,
+Que nenhum vento bolia!""",
+        MICHAELIS_URL,
+    ),
     "gv_abel_pastor": (
         """Adorai, montanhas,
 O Deus das alturas!
@@ -52,44 +106,20 @@ O Deus das alturas!""",
     ),
     "gv_um_amigo": (
         """Um amigo que eu havia
-Maçãs d’ouro m’envia,
+Mançanas d’ouro m’envia,
 Garrido amor!
 
 Um amigo que eu amava
-Maçãs d’ouro me manda,
+Mançanas d’ouro me manda,
 Garrido amor!
 
-Maçãs d’ouro m’envia:
+Mançanas d’ouro m’envia:
 A melhor era partida,
 Garrido amor!
 
-Maçãs d’ouro me manda:
+Mançanas d’ouro me manda:
 A melhor era quebrada,
 Garrido amor!""",
-        "https://www.gutenberg.org/ebooks/28399",
-    ),
-    "gv_ja_nao_quer": (
-        """Já não quer minha senhora
-Que lhe fale em apartado.
-Ó que mal tão alongado!
-
-Minha senhora me disse
-Que me quer falar um dia;
-Agora, por meu pecado,
-Disse-me que não podia.
-Ó que mal tão alongado!
-
-Minha senhora me disse
-Que me queria falar;
-Agora, por meu pecado,
-Não me quer ver nem olhar.
-Ó que mal tão alongado!
-
-Agora, por meu pecado,
-Disse-me que não podia;
-Ir-me-ei triste pelo mundo
-Onde me levar a dita.
-Ó que mal tão alongado!""",
         "https://www.gutenberg.org/ebooks/28399",
     ),
     "br_pela_ribeira": (
@@ -129,17 +159,47 @@ Quanto o dia dá lugar.
 Não durou muito, que o bem
 Não pode muito durar.
 
-Vendo o sol posto contr’ele,
+Vendo o sol posto, contr’ele
 Soltou os olhos ao chorar;
 Soltou rédeas ao cavalo
-Da beira do rio andar.
+D’à beira do rio andar.
 
 A noite era calada
 Para mais o magoar,
 Que ao compasso dos remos
 Era o seu suspirar.
 Querer contar suas mágoas
-Seria areias contar!""",
+Seria areias contar!
+
+Quanto mais se ia alongando,
+Se ia alongando o soar:
+Dos ouvidos e dos olhos
+A tristeza foi igual.
+
+Assim como ia a cavalo
+Foi pela água dentro entrar;
+E dando um longo suspiro
+Ouvia longe falar:
+«Onde mágoas levam alma,
+Vão também corpo levar.»
+
+E indo assim, por acerto
+Foi c’um barco n’água dar,
+Que estava amarrado à terra
+E seu dono era a folgar.
+
+Saltou assim como ia dentro
+E foi a amarra cortar:
+A corrente e a maré
+Acertaram-no a ajudar.
+
+Não sabem mais que foi dele,
+Nem novas se podem achar.
+Suspeitou-se que era morto,
+Mas não é para afirmar!
+
+Mais são as mágoas d’amor
+Do que se pode cuidar.""",
         MICHAELIS_URL,
     ),
     "cf_olhos_quis": (
@@ -212,7 +272,7 @@ Pois que vela o coração.""",
     ),
     "dfp_se_alguem_deseja": (
         """Se alguém deseja prazer,
-Viva só em no esperar,
+Viva em-no esperar,
 Que todo o mais há de achar
 Maneira de o perder!
 
@@ -231,6 +291,8 @@ Não ouse de o tomar!""",
         """Naquela serra quero ir a morar;
 Quem me bem quiser, lá me irá buscar.
 
+I
+
 Nestes povoados
 Tudo são requestas.
 Deixai-me os cuidados,
@@ -238,6 +300,8 @@ Que eu vos deixo as festas!
 Daquelas florestas
 Verei longe o mar:
 Pôr-me-ei a cuidar.
+
+II
 
 Sombras e águas frias,
 Cantar de aves, bem!
@@ -247,6 +311,8 @@ Vês que pressa os dias
 Levam sem cansar!
 Nunca hão de voltar!
 
+I
+
 Não julgue ninguém
 Nunca outrem por si!
 Mais dum bem que vi,
@@ -255,6 +321,8 @@ Não deixa este bem
 (Onde se ele achar)
 Mais que desejar!
 
+II
+
 Deixa as vaidades!
 Que da mão à boca
 O sabor se troca;
@@ -262,6 +330,8 @@ Trocam-se as vontades.
 São essas saudades
 Armadas no ar;
 Não podem durar.
+
+I
 
 Naquela espessura
 Me hei de ir esconder.
@@ -290,22 +360,6 @@ As aves vi cantar todas d’amores.
 Mudo e seco é já tudo e de mistura!
 Também fazendo-m’eu fui d’outras cores:
 E tudo o mais renova, isto é sem cura!""",
-        MICHAELIS_URL,
-    ),
-    "sm_comigo_me_desavim": (
-        """Comigo me desavim,
-Sou posto em todo perigo;
-Não posso viver comigo,
-Nem posso fugir de mim.
-
-Com dor, da gente fugia,
-Antes que esta assim crescesse;
-Agora já fugiria
-De mim, se de mim pudesse.
-Que meio espero ou que fim
-Do vão trabalho que sigo,
-Pois que trago a mim comigo,
-Tamanho imigo de mim?""",
         MICHAELIS_URL,
     ),
     "sm_entre_temor": (
@@ -375,7 +429,7 @@ Que, vendo-vos, sintais o que ele sente.""",
         MICHAELIS_URL,
     ),
     "fsm_rio_leca": (
-        """Ó rio de Leça,
+        """Ó rio Leça,
 Como corres manso!
 Se eu tiver descanso,
 Em ti se começa!
@@ -391,9 +445,19 @@ Não te turvam rios
 Nem fontes alheias.
 
 Nasces de um penedo
-Tosco e descomposto;
+Tosco e descomposto.
 A ti mostra o rosto
 A manhã mui ledo.
+
+A aurora em nascendo,
+Quando estás mais liso,
+Com alegre riso
+Em ti se está vendo.
+
+Quando o mar não soa
+E passam mil velas,
+Em ti faz capelas
+Com que se coroa.
 
 Olmos abraçados
 Tenhas sempre de hera;
@@ -410,6 +474,51 @@ Sem temerem quedas,
 Mil cantigas ledas
 E versos suaves.
 
+De laços e redes
+Criam sem receio,
+Seguras no seio
+De teus bosques verdes.
+
+Deem-te as noites sono,
+E com larga mão
+Flores o verão,
+Frutos o outono!
+
+Sombra no estio
+Sem nenhuns resguardos;
+Neves e dias pardos
+O inverno frio!
+
+Por ti canta abril
+Quanto cuida e sonha,
+Ora com sanfonha,
+Ora com rabil.
+
+Quando se levanta,
+Quando o sol mais arde,
+Assim canta à tarde,
+À noite assim canta.
+
+Para que são, maio,
+Tantas alegrias,
+Pois teus longos dias
+Passam como raio?
+
+Por muito que tardes,
+São tardanças vãs!
+Foram-se as manhãs,
+Ir-se-ão as tardes.
+
+Para que te gabas
+De teus vãos amores?
+Para que são flores,
+Pois tão cedo acabas?
+
+Em espaço breve
+Chega ao mar o Douro:
+Os cabelos de ouro
+Se fazem de neve!
+
 Ó rio de Leça,
 Frutos em janeiro
 Nascerão primeiro
@@ -421,7 +530,7 @@ Que o tempo desta alma
 Aparte teu rosto!
 
 Algum tempo manso
-Deus o ordene a mim,
+Deus o ordene a mi,
 Em que torne a ti
 Com algum descanso!""",
         MICHAELIS_URL,
@@ -781,18 +890,17 @@ Pelos paços reais vaga ululando,
 Co’os turvos olhos inda em vão procura
 O fugitivo Eneias.
 Só ermas ruas, só desertas praças
-A recente Cartago lhe apresenta;
+A recente Cartago lhe apresenta:
 Com medonho fragor na praia nua
-Fremem de noite as solitárias ondas,
+Fremem de noite as solitárias ondas;
 E nas douradas grimpas
 Das cúpulas soberbas
 Piam noturnas agoureiras aves.
 Do marmóreo sepulcro
 Atónita imagina
 Que mil vezes ouvia as frias cinzas
-Do defunto Siqueu com débeis vozes
-Suspirando chamar: «Elisa! Elisa!»
-
+Do defunto Siqueu com débeis vozes,
+Suspirando chamar: «Elisa, Elisa!»
 D’Orco aos tremendos Numes
 Sacrifícios prepara;
 Mas viu esmorecida
@@ -800,11 +908,12 @@ Em torno dos turícremos altares
 Negra escuma ferver nas ricas taças,
 E o derramado vinho
 Em pélagos de sangue converter-se.
-Frenética delira;
+
+Frenética delira:
 Pálido o rosto lindo,
 A madeixa subtil desentrançada,
 Já com trémulo pé entra sem tino
-No ditoso aposento
+No ditoso aposento,
 Onde do infido amante
 Ouviu enternecida
 Magoados suspiros, brandas queixas.
@@ -815,7 +924,7 @@ O lustroso pavês, a teucra espada.
 Com a convulsa mão súbito arranca
 A lâmina fulgente da bainha,
 E sobre o duro ferro penetrante
-Arroja o tenro, cristalino peito;
+Arroja o tenro cristalino peito;
 E em borbotões de espuma murmurando
 O quente sangue da ferida salta;
 De roxas espadanas rociadas
@@ -826,27 +935,33 @@ Três vezes desmaiada sobre o leito
 O corpo revolvendo, ao céu levanta
 Os macerados olhos.
 Depois, atenta na lustrosa malha
-Do profano pavês, estas palavras,
-Em solução desfeita, diz chorando:
-«Doces despojos,
+Do prófugo Dardânio,
+Estas últimas vozes repetia,
+E os lastimosos lúgubres acentos
+Pelas áureas abóbadas voando
+Longo tempo depois gemer se ouviram:
+
+«Doces despojos
 Tão bem logrados
 Dos olhos meus,
-Enquanto os Fados,
+Enquanto os fados,
 Enquanto Deus
 O consentiam,
 Da triste Dido
-A alma aceitai,
+A alma aceitai!
 Destes cuidados
 Me libertai!
 Dido infelice
-Assaz viveu;
-Erguida os muros
-Da sua Cartago
-Agora deixa;
-Agora a sombra
-Já desce ao lago
-De onde se queixa
-O meu Siqueu.»""",
+Assaz viveu:
+D’alta Cartago
+O muro ergueu.
+Agora nua,
+Já de Caronte,
+A sombra sua
+Na barca feia,
+De Flegetonte
+A negra veia
+Surcando vai.»""",
         MICHAELIS_URL,
     ),
     "nt_toucados_altos": (
@@ -895,31 +1010,43 @@ O vosso ofício é chorar.
 
 Nas Caldas, nas tristes Caldas
 Alegria vim buscar;
-Quis de noite ver o sol,
+Quis de noite ver o Sol,
 Quis achar fogo no mar.
-Olhos meus, cansados olhos,
-O vosso ofício é chorar.
 
-Que importa mudar de terra
+Que importa mudar de terra,
 E baldados passos dar,
 Se a toda a parte a que os volto
 Vai comigo o meu pesar?
-Olhos meus, cansados olhos,
-O vosso ofício é chorar.
 
 Vejo pálidos doentes
 Pela Copa passear,
 Oiço de antigas moléstias
 Tristes efeitos contar.
-Olhos meus, cansados olhos,
-O vosso ofício é chorar.
 
 Vejo nas férvidas águas
 Mirrados corpos banhar,
-E debalde aos surdos céus
+E debalde aos surdos Céus
 Convulsos braços alçar.
-Olhos meus, cansados olhos,
-O vosso ofício é chorar.
+
+Vejo de perdido pranto
+Tristes ais acompanhar;
+Com as lágrimas alheias
+Vou as minhas misturar.
+
+Que importa ver Ninfas belas,
+Se acrescentam meu pesar?
+Gostam de atrair os olhos,
+E as almas tiranizar.
+
+Ao som de feridas cordas
+Dão doces vozes ao ar,
+Quais enganosas Sereias,
+Que cantam para matar.
+
+Se o meu pobre coração
+Se deixa uma vez tocar,
+Com escárnios, com risadas,
+Meu pranto vejo pagar.
 
 Fartai-vos, pois, olhos meus,
 De lágrimas derramar;
@@ -957,7 +1084,7 @@ Nem quanto pelo mundo se deseja.
 
 Vive o homem feliz, não tenho inveja;
 Se desgraçado, não me desespero,
-E, em quanto neste mundo considero,
+E, em quanto no mundo considero,
 Sempre indiferente estou, seja ou não seja.
 
 De glórias e paixões o peito isento,
@@ -1129,151 +1256,162 @@ Saíram dele mesmo estas verdades
 Num dia em que se achou mais pachorrento.""",
         MICHAELIS_URL,
     ),
-    "bocage_ode_anacreontica": (
-        """Em torno d’áurea colmeia
-Amor adejava um dia;
-E, a mãozinha introduzindo,
-Húmidos favos colhia.
+    # -------------------------------------------------------------------------
+    # ROMANTICISM (Garrett, Herculano, Tobias Barreto, Fagundes Varela, Narcisa Amália)
+    # -------------------------------------------------------------------------
+    "garrett_nao_es_tu": (
+        """Era assim; tinha esse olhar,
+A mesma graça, o mesmo ar;
+Corava da mesma cor
+Aquela visão que eu vi
+Quando eu sonhava de amor,
+Quando em sonhos me perdi.
 
-Abelha, mais forte que eu,
-Porque de Amor não tem medo,
-Eis do guloso menino
-Castiga o furto num dedo.
+Toda assim: o porte altivo,
+O semblante pensativo,
+E uma suave tristeza
+Que por toda ela descia
+Como um véu que lhe envolvia,
+Que lhe adoçava a beleza.
 
-Chupando o tenro dedinho,
-Entra Cupido a chorar;
-E, ao colo da mãe voando,
-Do inseto se vai queixar.
+Era assim: o seu falar
+(Ingénuo e quase vulgar)
+Tinha o poder da razão
+Que penetra, não seduz;
+Não era fogo, era luz
+Que mandava ao coração.
 
-Vénus carinhosa e bela
-Diz, amimando-o no peito:
-«Desculpa o que te fizeram,
-Recordando o que tens feito.
+Nos olhos tinha esse lume,
+No seio o mesmo perfume,
+Um cheiro a rosas celestes,
+Rosas brancas, puras, finas,
+Viçosas como boninas,
+Singelas sem ser agrestes.
 
-O ténue ferrão da abelha
-Dói menos que teus farpões;
-O que ela te fez no dedo
-Fazes tu nos corações.»""",
+Mas não és tu… ai! não és!
+Toda a ilusão se desfez.
+Não és aquela que eu vi,
+Não és a mesma visão…
+Que essa… tinha coração!
+Tinha, que eu bem lho senti!""",
         MICHAELIS_URL,
     ),
-    # -------------------------------------------------------------------------
-    # ROMANTICISM (Laurindo Rabelo, Sousândrade, Tobias Barreto, Narcisa Amália)
-    # -------------------------------------------------------------------------
-    "laurindo_adeus_ao_mundo": (
-        """Já sinto da geada dos sepulcros
-O pavoroso frio enregelar-me…
-A campa vejo aberta, e lá do fundo
-Um esqueleto em pé vejo a acenar-me…
+    "herculano_a_tempestade": (
+        """Sibila o vento. Os torreões de nuvens
+Pesam nos densos ares;
+Ruge ao largo a procela, e encurva as ondas
+Pela extensão dos mares;
+A imensa vaga ao longe vem correndo,
+Em seu terror envolta;
+E dentre as sombras, rápidas centelhas
+A tempestade solta.
 
-Entremos. Deve haver nestes lugares
-Mudança grave na mundana sorte;
-Quem sempre a morte achou no lar da vida,
-Deve a vida encontrar no lar da morte.
+Do sol no ocaso um raio derradeiro,
+Que, apenas fulge, morre,
+Escapa à nuvem, que, apressada e espessa,
+Para apagá-lo corre.
+Tal nos afaga em sonhos a esperança,
+Ao despontar do dia;
+Mas, no acordar, lá vem a consciência
+Dizer que ela mentia!
 
-Vamos. Adeus, ó mãe, irmãos e amigos!
-Adeus, terra, adeus, mares, adeus, céus!…
-Adeus, que vou viagem de finados…
-Adeus… adeus… adeus!
+As ondas negro-azuis se conglobaram;
+Serras tornadas são,
+Contra as quais outras serras, que se arqueiam,
+Bater, partir-se vão.
+Ó tempestade! Eu te saúdo, ó nume,
+Da natureza açoite!
+Tu guias os vulcões, do mar princesa,
+E é teu vestido a noite!
 
-Adeus, ó sol, que amigo iluminaste
-Meu pobre berço com os raios teus…
-Ilumina-me agora a sepultura: —
-Adeus, meu sol, adeus!
+Quando pelos pinhais, entre o granizo,
+Ao sussurrar das ramas,
+Vibrando sustos, pavorosa ruges
+E assolação derramas,
+Quem porfiar contigo então ousara
+De glória e poderio,
+Tu que fazes gemer pendido o cedro,
+Turbar-se o claro rio?
 
-Florezinhas, que quando era menino
-Tanto servistes aos brinquedos meus,
-Vegetai, vegetai-me sobre a campa: —
-Adeus, flores, adeus!
+Quem me dera ser tu, por balouçar-me
+Das nuvens nos castelos,
+E ver dos ferros meus, enfim, quebrados
+Os rebatidos elos!
+Eu rodeara, então, o globo inteiro;
+Eu sublevara as águas;
+Eu dos vulcões com raios acendera
+Amortecidas fráguas;
 
-Vós, cujo canto tanto me encantava,
-Da madrugada alígeros Orfeus,
-Uma nênia cantai-me ao pôr da tarde: —
-Passarinhos, adeus!
+Do robusto carvalho e sobro antigo
+Acurvaria as frontes;
+Com furacões, os areais da Líbia
+Converteria em montes.
+Pelo fulgor da lua, lá do norte
+No polo me assentara,
+E vira prolongar-se o gelo eterno,
+Que o tempo amontoara.
 
-Vamos. Adeus, ó mãe, irmãos e amigos!
-Adeus, terra, adeus, mares, adeus, céus!…
-Adeus, que vou viagem de finados!…
-Adeus!… adeus!… adeus!""",
+Ali, eu solitário, eu rei da morte,
+Erguera meu clamor,
+E dissera: — «Sou livre e tenho império;
+Aqui sou eu senhor!»""",
+        MICHAELIS_URL,
+    ),
+    "varela_canto_sabias": (
+        """Serão de mortos anjinhos
+O cantar de errantes almas,
+Dos coqueirais florescentes
+A brincar nas verdes palmas,
+Estas notas maviosas
+Que me fazem suspirar?
+São os sabiás que cantam
+Nas mangueiras do pomar.
+
+Serão os gênios da tarde
+Que passam sobre as campinas,
+Cingindo o colo de opalas
+E a cabeça de neblinas,
+E fogem, nas harpas de ouro
+Mansamente a dedilhar?
+São os sabiás que cantam…
+Não vês o sol declinar?
+
+Ou serão talvez as preces
+De algum sonhador proscrito,
+Que vagueia nos desertos,
+Alma cheia do infinito,
+Pedindo a Deus um consolo
+Que o mundo não pôde dar?
+São os sabiás que cantam…
+Como está sereno o mar!
+
+Ou, quem sabe? as tristes sombras
+De quanto amei neste mundo,
+Que se elevam lacrimosas
+De seu túmulo profundo,
+E vêm os salmos da morte
+No meu desterro entoar?
+São os sabiás que cantam…
+Não gostas de os escutar?
+
+Serás tu, minha saudade?
+Tu, meu tesouro de amor?
+Tu que às tormentas murchaste
+Da mocidade na flor?
+Serás tu? Vem, sê bem-vinda,
+Quero-te ainda escutar!
+São os sabiás que cantam
+Antes da noite baixar.
+
+Mas ah! delírio insensato!
+Não és tu, sombra adorada!
+Não são cânticos de anjinhos,
+Nem de falange encantada,
+Passando sobre as campinas
+Nas harpas a dedilhar!
+São os sabiás que cantam
+Nas mangueiras do pomar!""",
         MORAES_URL,
-    ),
-    "sousandrade_desesperanca": (
-        """Ó tarde dos meus dias!
-Ó noite da minha alma!…
-A vida era tão calma
-Aqui na solidão!
-Ó rio, que corrias,
-Tuas águas vão secar…
-À flor no seu murchar,
-Que importa a viração?
-
-Ó sol da minha infância,
-Que valem-me os teus raios?
-A lua em seus desmaios
-Um túmulo embranquece.
-E tu, que na distância
-Me deste a vida e a dor…
-Eu sinto a esp’rança, o amor,
-Meu peito não aquece.
-
-E eu que sonhei tanto!
-E eu que tanto via,
-No longe d’algum dia,
-A vida aparecer…
-No rio do meu pranto,
-Meus anos vão passando:
-Assento-me, esperando
-O meu triste morrer.
-
-Assim, rápidas flores,
-Donzelas da manhã,
-Sem terdes amanhã,
-Nas límpidas capelas,
-Passais; vão-se os amores,
-E o hino da beleza:
-Nem deu-me a natureza
-Um dia assim como elas.
-
-Divago os olhos lentos
-Do plano ao monte, aos céus:
-Eu lá vejo um só Deus,
-Em Deus somente o amor;
-Aqui… levam-me os ventos…
-Eu nada tenho… sorte!
-No cume eu vejo a morte,
-Nos vales morta a flor.""",
-        "https://pt.wikisource.org/wiki/Harpas_Selvagens",
-    ),
-    "sousandrade_um_dia": (
-        """Nasce a menina, e suspensa
-Como um fruto matinal
-Dorme nos seios da mãe,
-Bela serpente do mal.
-
-Já desperta no outro dia,
-Branca rosa abrindo amor,
-Se cobre de pejo e graças,
-Como os mistérios da flor.
-
-E foi virgem só num dia,
-E no outro dia é donzela,
-Esposa e mãe já mais tarde,
-Também cria a prole bela.
-
-Quando não foi prostituta
-E n’alva a estrela apagou,
-Nem foi a fria velhice
-Que sob os pés a calcou…
-
-Quando no crime e nos vícios
-Não afoga o coração,
-Quando maldita não some
-Debaixo da perdição.
-
-E é sempre a mesma cena
-Que repete, ilude o mundo,
-Como a página dos anos,
-Como o sol no céu profundo.""",
-        "https://pt.wikisource.org/wiki/Harpas_Selvagens",
     ),
     "tobias_pressentimento": (
         """Meu Deus!… não mais este laurel de espinho,
@@ -1410,6 +1548,13 @@ Voa em cima o passarinho…
 Vai já tocando o biquinho
 Nos beiços de rubra cor.
 
+A moça, que se envergonha
+De correr, meio risonha
+Procura se desviar;
+Neste empenho os seios ambos
+Deixa ver; risonhos jambos
+De algum celeste pomar!…
+
 Forte luta, luta incrível
 Por um beijo! É impossível
 Dizer tudo o que se deu.
@@ -1424,135 +1569,6 @@ Seu rosto fica mais lindo
 Quando ela conta sorrindo
 A história do beija-flor.""",
         TOBIAS_URL,
-    ),
-    "julio_dinis_trigueira": (
-        """Trigueira! que tem? Mais feia
-Com essa cor te imaginas?
-Feia! tu, que assim fascinas
-Com um só olhar dos teus!
-Que ciúmes tens da alvura
-Desses semblantes de neve?
-Ai, pobre cabeça leve!
-Que te não castigue Deus!
-
-Trigueira! Se tu soubesses
-O que é ser assim trigueira!
-Dessa ardilosa maneira
-Por que tu o sabes ser!
-Não virias lamentar-te,
-Toda sentida e chorosa,
-Tendo inveja à cor da rosa,
-Sem motivos para a ter.
-
-Trigueira! Porque és trigueira,
-É que eu assim te quis tanto;
-Daí provém todo o encanto
-Em que me traz este amor.
-E suspiras e murmuras?
-Que mais desejavas inda?
-Pois serias tu mais linda,
-Se tivesses outra cor?
-
-Trigueira! Onde mais realça
-O brilhar duns olhos pretos,
-Sempre húmidos, sempre inquietos,
-Do que numa cor assim?
-E o correr duma lágrima
-Que encantos não apresenta!
-E um sorriso, um só, nos lábios,
-Como me tentou a mim!
-
-Trigueira! Vamos, esconde-me
-Esse choro de criança.
-Ai, que falta de confiança!
-Que graciosa timidez!
-Enxuga os bonitos olhos!
-Então, não chores, trigueira,
-E nunca dessa maneira
-Te lamentes outra vez!""",
-        MICHAELIS_URL,
-    ),
-    "simoes_dias_roca": (
-        """Quando te vejo, à noitinha,
-Nessa cadeira sentada,
-O xaile posto nos ombros,
-Na cinta a roca enfeitada,
-
-Os olhos postos na estriga,
-Volvendo o fuso nos dedos,
-Os lábios contando ao fio
-Da tua boca os segredos,
-
-Eu digo sempre baixinho,
-Pondo os olhos na tua roca:
-«Se eu pudesse ser estriga,
-Beijaria aquela boca!»
-
-Eu nunca te vi fiando
-Sem invejar os desvelos
-Com que desfias do linho
-Os brancos, finos cabelos.
-
-E aquela fita de seda
-Que se enleia no fiado?
-Eu nunca vejo essa fita
-Que me não sinta enleado.
-
-Parece aquilo um abraço
-Dum amor que é todo nosso,
-A trança do teu cabelo
-Em volta do meu pescoço.
-
-Penso que fias nos dedos
-Os dias da minha vida:
-Ao pé de ti, sempre curta,
-Ao longe, sempre comprida.
-
-Pareces-me um ramilhete
-Sentada nessa cadeira,
-E a fita da tua roca
-A silva de uma roseira.
-
-Meu amor, quando acabares
-De espiar a tua estriga,
-E ouvires por alta noite
-Em voz baixa uma cantiga,
-
-Sou eu que estou a lembrar-me
-Dos beijos de tua boca,
-E penso que em mim são dados
-Os beijos que dás na roca.""",
-        MICHAELIS_URL,
-    ),
-    "franklin_doria_ilhoa": (
-        """Que cabelos tão lustrosos!
-Que tornozelos mimosos!
-Que negligência de andar!
-Que singelinha! que ilhoa!
-Como ela passeia à toa
-Pelas areias do mar!
-
-Pelas areias de prata,
-Que seu vestido arrebata
-Ao sopro da viração;
-Pelas areias tão finas,
-Que conchinhas purpurinas
-Esmaltam como um festão.
-
-Diante da sombra sua
-A onda, que vem, recua,
-Mais carregada de anil;
-E ela, de agradecida,
-Da flor no campo colhida
-Folhas lhe atira gentil.
-
-O sol da tarde fagueiro
-Doira-lhe o rosto trigueiro,
-Que nunca o pranto ofendeu;
-Agora vai apressada…
-Ai dela! caiu! coitada!
-Mirando as nuvens no céu.""",
-        MORAES_URL,
     ),
     "narcisa_no_ermo": (
         """Um dia, da quimera no regaço,
@@ -1612,7 +1628,7 @@ Sobre as asas dos místicos amores.""",
     "narcisa_resignacao": (
         """No silêncio das noites perfumosas,
 Quando a vaga chorando beija a praia,
-Aos trêmulos rútilos das estrelas,
+Aos trêmulos rutilos das estrelas,
 Inclino a triste fronte que desmaia.
 
 E vejo perpassar as sombras castas
@@ -1738,144 +1754,68 @@ Por mim além dos mares! Esse alguém
 És tu, doce velhinha, ó minha Mãe!""",
         MICHAELIS_URL,
     ),
-    "costa_alegre_a_negra": (
-        """Negra gentil, carvão mimoso e lindo,
-Donde o diamante sai,
-Filha do sol, estrela requeimada
-Pelo calor do Pai,
-Encosta o rosto, cândido e formoso,
-Aqui no peito meu;
-Dorme, donzela, rola abandonada,
-Porque te velo eu.
+    "lgj_beijo_morta": (
+        """Cresce a invernosa noite, um frio intenso
+Morde-me as carnes: — lívido, gelado,
+No leito me ergo… e escuto o desolado
+Uivo do inverno, atroz, convulso, imenso…
 
-Não chores mais, criança, enxuga o pranto,
-Sorri-te para mim;
-Deixa-me ver as pérolas brilhantes,
-Os dentes de marfim.
+Tento dormir. Em vão! Escuto e penso.
+Penso na eterna Ausente… Ah! se a meu lado
+Ela estivesse! Um beijo perfumado!
+Um só! me fora ardente e ideal incenso…
 
-No teu divino seio existe oculta
-Mal sabes quanta luz,
-Que absorve a tua escurecida pele,
-Que tanto me seduz.
+Abre-se então de leve a minha porta:
+É Ela! Entrou. Na palidez da morta
+Uma aurora de beijos irradia:
 
-Eu gosto de te ver a negra e meiga
-E acetinada cor,
-Porque me lembro, ó Pomba, que és queimada
-Pelas chamas do amor;
-
-Que outrora foste neve e amaste o lírio,
-Pálida flor do val;
-Fugiu-te o lírio: um triste amor queimou-te
-O seio virginal.
-
-Não chores mais, criança, a quem eu amo,
-Ó lindo querubim;
-O amor é como a rosa, porque vive
-No campo ou no jardim.
-
-Tu tens o meu amor ardente, e basta
-Para seres feliz;
-Ama a violeta, que a violeta adora-te,
-Esquece a flor-de-lis.""",
-        "https://pt.wikisource.org/wiki/Autor:Caetano_da_Costa_Alegre",
-    ),
-    "costa_alegre_visao": (
-        """Vi-te passar, longe de mim, distante,
-Como uma estátua de ébano ambulante;
-Ias de luto, doce toutinegra,
-E o teu aspeto pesaroso e triste
-Prendeu minha alma, sedutora negra.
-
-Depois, cativa de invisível laço
-(O teu encanto, a que ninguém resiste),
-Foi-te seguindo o pequenino passo,
-Até que o vulto gracioso e lindo
-Desapareceu, longe de mim, distante,
-Como uma estátua de ébano ambulante.""",
-        "https://pt.wikisource.org/wiki/Autor:Caetano_da_Costa_Alegre",
-    ),
-    "costa_alegre_aurora": (
-        """Tu tens horror de mim, bem sei, Aurora:
-Tu és o dia, eu sou a noite espessa,
-Onde eu acabo é que o teu ser começa;
-Não amas!… flor, que esta minha alma adora.
-
-És a luz, eu a sombra pavorosa,
-Eu sou a tua antítese frisante;
-Mas não estranhes que te aspire, formosa:
-Do carvão sai o brilho do diamante.
-
-Olha que esta paixão cruel, ardente,
-Na resistência cresce, qual torrente;
-É a paixão fatal que vem da sorte,
-
-É a paixão selvática de fera,
-É a paixão do peito da pantera,
-Que me obriga a dizer-te: «Amor ou morte!»""",
-        "https://pt.wikisource.org/wiki/Autor:Caetano_da_Costa_Alegre",
-    ),
-    "emilio_anunciacao": (
-        """Entre gente modesta e existência prosaica,
-Longe do grande luxo e vivendo distante
-Do fausto babilônio e da pompa caldaica,
-Sem nada a lhe turvar o angélico semblante,
-
-Diz uma tradição de santa lenda arcaica
-— Cuja veracidade a Escritura garante —
-Floresce a melhor flor da família judaica,
-Como um lótus ideal de aroma penetrante.
-
-Vive calma e feliz. Todo o seu bem resume
-Em ter pelo seu Deus e seu supremo guia
-Tudo o que a dor lhe acalme e os sonhos lhe perfume.
-
-«Mãe do Senhor serás» — o arcanjo lhe anuncia,
-E Ela acende no olhar do espanto o estranho lume!
-— Era o primeiro olhar dos olhos de Maria!…""",
+Caminha… chega e diz-me num segredo:
+«Une teu rosto ao meu; não tenhas medo:
+Venho aquecer-te: — a noite está tão fria!»""",
         MORAES_URL,
     ),
-    "emilio_ascensao": (
-        """Sinto-te, enfim, Senhor! Sei quem és Tu, meu Filho,
-Que de Teu Pai trouxeste aos algozes da terra
-O roteiro que mostra o verdadeiro trilho
-Que vai de bosque em bosque e vai de serra em serra.
+    "lgj_voz_arvores": (
+        """Enquanto os meus olhares flutuavam,
+Seguindo os voos da erradia mente,
+Sob a odorosa cúpula fremente
+Dos bosques — onde os ventos sussurravam,
 
-Agora sinto, enfim, que todo o estranho brilho
-Que nos meus olhos vês e nos Teus olhos erra,
-No humano coração não encontra empecilho,
-Todo o rancor acalma e acalma toda a guerra!
+Ouvi falar. As árvores falavam:
+A secular mangueira fielmente
+Repetia-me a rir o idílio ardente
+Que dois noivos, à tarde, lhe contavam;
 
-É assim que a Virgem-Mãe entre preces murmura,
-Vendo, entre nuvens de ouro e rara pedraria,
-A ascensão de Jesus para a infinita altura!…
+A palmeira narrava-me a inocência
+De um brando e mútuo amor, — sonho que veste
+Dos loiros anos a feliz demência;
 
-Que era o Filho de Deus, tudo ali lhe dizia…
-E em seus olhos brilhava a suprema ventura!…
-— Era o terceiro olhar dos olhos de Maria!…""",
+Ouvi o cedro, — o coqueiral agreste;
+Mas excedia a todos a eloquência
+D’uma que não falava: — era o cipreste…""",
         MORAES_URL,
     ),
-    "emilio_paixao": (
-        """Messias anunciado, e do Céu predileto!
-Tu que és Filho de Deus, e Rei do mundo todo,
-— Filho da minha crença e meu primeiro afeto —,
-Sofres dos maus, assim, o repelente apodo?
+    "afontoura_rastro_amor": (
+        """Vasos d’oiro, tapetes, luzes, flores,
+Porcelanas, espelhos de Veneza,
+Essências, pedrarias, de mil cores,
+— Tudo resplende aos brilhos da riqueza.
 
-Tens o Teu coração de bondade repleto,
-De perdões e de fé, de audácias e denodo;
-E eu vejo assim na terra o Teu divino aspecto
-Maculado de sangue e coberto de lodo!…
+Mas de repente, arcanjo de pureza,
+Ao tom da festa, em meio dos fulgores,
+Tu surges no salão, e a singeleza
+Do teu vulto é o maior dos esplendores!
 
-Será possível, Deus! Pai da suprema graça!
-Que assim deixes passar pela dura agonia
-Por que meu Filho, o Teu, por entre os homens passa?!
+Passas sorrindo, tímida inocente,
+E eu te acompanho o passo enamorado
+Com longo olhar, apaixonadamente.
 
-E nisto a Virgem-Mãe, cujo olhar irradia,
-Tem nos olhos a dor e a dúvida a traspassa!…
-— Era o segundo olhar dos olhos de Maria!…""",
+Depois desapareces; mas, calado,
+Meu espírito segue inconsciente
+O teu sonoro rastro perfumado…""",
         MORAES_URL,
     ),
     # -------------------------------------------------------------------------
-    # SYMBOLISM & DECADENTISM (Nobre, Eugénio de Castro, Raul de Leoni)
+    # SYMBOLISM & DECADENTISM (Nobre, Eugénio de Castro)
     # -------------------------------------------------------------------------
     "nobre_ao_cair_das_folhas": (
         """Pudessem suas mãos cobrir meu rosto,
@@ -2120,265 +2060,42 @@ Cessaram no ar silente as angústias das harpas…
 E nunca mais houve estrelas…""",
         SILVA_URL,
     ),
-    "leoni_legenda_dos_dias": (
-        """O Homem desperta e sai cada alvorada
-Para o acaso das cousas… e, à saída,
-Leva uma crença vaga, indefinida,
-De achar o Ideal nalguma encruzilhada…
-
-As horas morrem sobre as horas… Nada!
-E ao Poente, o Homem, com a sombra recolhida,
-Volta, pensando: «Se o Ideal da Vida
-Não veio hoje, virá na outra jornada…»
-
-Ontem, hoje, amanhã, depois, e, assim,
-Mais ele avança, mais distante é o fim,
-Mais se afasta o horizonte pela esfera;
-
-E a Vida passa… efêmera e vazia:
-Um adiamento eterno que se espera,
-Numa eterna esperança que se adia…""",
-        "https://pt.wikisource.org/wiki/Autor:Raul_de_Leoni",
-    ),
-    "leoni_ingratidao": (
-        """Nunca mais me esqueci!… Eu era criança
-E em meu velho quintal, ao sol-nascente,
-Plantei, com a minha mão ingênua e mansa,
-Uma linda amendoeira adolescente.
-
-Era a mais rútila e íntima esperança…
-Cresceu… cresceu… e aos poucos, suavemente,
-Pendeu os ramos sobre um muro em frente
-E foi frutificar na vizinhança…
-
-Daí por diante, pela vida inteira,
-Todas as grandes árvores que em minhas
-Terras, num sonho esplêndido, semeio,
-
-Como aquela magnífica amendoeira,
-Florescem nas chácaras vizinhas
-E vão dar frutos no pomar alheio…""",
-        "https://pt.wikisource.org/wiki/Autor:Raul_de_Leoni",
-    ),
-    "leoni_historia_antiga": (
-        """No meu grande otimismo de inocente,
-Eu nunca soube por que foi… um dia,
-Ela me olhou indiferentemente;
-Perguntei-lhe por que era… Não sabia…
-
-Desde então, transformou-se, de repente,
-A nossa intimidade correntia
-Em saudações de simples cortesia,
-E a vida foi andando para frente…
-
-Nunca mais nos falamos… vai distante…
-Mas, quando a vejo, há sempre um vago instante
-Em que seu mudo olhar no meu repousa,
-
-E eu sinto, sem no entanto compreendê-la,
-Que ela tenta dizer-me qualquer cousa,
-Mas que é tarde demais para dizê-la…""",
-        "https://pt.wikisource.org/wiki/Autor:Raul_de_Leoni",
-    ),
     # -------------------------------------------------------------------------
-    # MODERNISM (Mário de Andrade — Paulicéia Desvairada, 1922 ProofreadPage scans)
+    # MODERNISM (Ângelo de Lima — Orpheu N.º 2, 1915, complete text)
     # -------------------------------------------------------------------------
-    "mario_inspiracao": (
-        """São Paulo! comoção de minha vida…
-Os meus amores são flores feitas de original…
-Arlequinal!… Traje de losangos… Cinza e ouro…
-Luz e bruma… Forno e inverno morno…
-Elegâncias sutis sem escândalos, sem ciúmes…
-Perfumes de Paris… Arys!
-Bofetadas líricas no Trianon… Algodoal!…
-
-São Paulo! comoção de minha vida…
-Galicismo a berrar nos desertos da América!""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Inspira%C3%A7%C3%A3o",
-    ),
-    "mario_o_trovador": (
-        """Sentimentos em mim do asperamente
-dos homens das primeiras eras…
-As primaveras de sarcasmo
-intermitentemente no meu coração arlequinal…
-Intermitentemente…
-Outras vezes é um doente, um frio
-na minha alma doente como um longo som redondo…
-Cantabona! Cantabona!
-Dlorom…
-
-Sou um tupi tangendo um alaúde!""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/O_Trovador",
-    ),
-    "mario_os_cortejos": (
-        """Monotonias das minhas retinas…
-Serpentinas de entes frementes a se desenrolar…
-Todos os sempres das minhas visões! «Bon giorno, caro.»
-
-Horríveis as cidades!
-Vaidades e mais vaidades…
-Nada de asas! Nada de poesia! Nada de alegria!
-Oh! os tumultuários das ausências!
-Pauliceia — a grande boca de mil dentes;
-e os jorros dentre a língua trissulca
-de pus e de mais pus de distinção…
-
-Giram homens fracos, baixos, magros…
-Serpentinas de entes frementes a se desenrolar…
-
-Estes homens de São Paulo,
-todos iguais e desiguais,
-quando vivem dentro dos meus olhos tão ricos,
-parecem-me uns macacos, uns macacos.""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Os_Cortejos",
-    ),
-    "mario_rua_sao_bento": (
-        """Triângulo.
-
-Há navios de vela para os meus naufrágios!
-E os cantares da uiara rua de São Bento…
-
-Entre estas duas ondas plúmbeas de casas plúmbeas,
-as minhas delícias das asfixias da alma!
-Há leilão. Há feira de carnes brancas. Pobres arrozais!
-Pobres brisas sem pelúcias lisas a alisar!
-A cainçalha… A Bolsa… As jogatinas…
-
-Não tenho navios de vela para mais naufrágios!
-Faltam-me as forças! Falta-me o ar!
-Mas qual! Não há sequer um porto morto!
-«Can you dance the tarantella?» — «Ach! ja.»
-São as califórnias duma vida milionária
-numa cidade arlequinal…
-
-O Clube Comercial… A Padaria Espiritual…
-Mas a desilusão dos sombrais amorosos
-põe majoration temporaire, 100%!…
-
-Minha Loucura, acalma-te!
-Veste o water-proof dos tambéns!
-Nem chegarás tão cedo
-à fábrica de tecidos dos teus êxtases;
-telefone: Além, 3991…
-Entre estas duas ondas plúmbeas de casas plúmbeas,
-vê, lá nos muito-ao-longes do horizonte,
-a sua chaminé de céu azul!""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Rua_de_S%C3%A3o_Bento",
-    ),
-    "mario_paisagem_1": (
-        """Minha Londres das neblinas finas!
-Pleno verão. Os dez mil milhões de rosas paulistanas.
-Há neve de perfumes no ar.
-Faz frio, muito frio…
-E a ironia das pernas das costureirinhas
-parecidas com bailarinas…
-O vento é como uma navalha
-nas mãos dum espanhol. Arlequinal!…
-Há duas horas queimou Sol.
-Daqui a duas horas queima Sol.
-
-Passa um São Bobo, cantando, sob os plátanos,
-um tralalálá… A guarda-cívica! Prisão!
-Necessidade a prisão
-para que haja civilização?
-Meu coração sente-se muito triste…
-Enquanto o cinzento das ruas arrepiadas
-dialoga um lamento com o vento…
-
-Meu coração sente-se muito alegre!
-Este friozinho arrebitado
-dá uma vontade de sorrir!
-
-E sigo. E vou sentindo,
-à inquieta alacridade da invernia,
-como um gosto de lágrimas na boca…""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Paisagem_n._1",
-    ),
-    "mario_ode_ao_burgues": (
-        """Eu insulto o burguês! O burguês-níquel,
-o burguês-burguês!
-A digestão bem-feita de São Paulo!
-O homem-curva! o homem-nádegas!
-O homem que sendo francês, brasileiro, italiano,
-é sempre um cauteloso pouco-a-pouco!
-
-Eu insulto as aristocracias cautelosas!
-Os barões lampiões! os condes Joões! os duques zurros!
-que vivem dentro de muros sem pulos;
-e gemem sangues de alguns mil-réis fracos
-para dizerem que as filhas da senhora falam o francês
-e tocam o «Printemps» com as unhas!
-
-Eu insulto o burguês-funesto!
-O indigesto feijão com toucinho, dono das tradições!
-Fora os que algarismam os amanhãs!
-Olha a vida dos nossos setembros!
-Fará Sol? Choverá? Arlequinal!
-Mas à chuva dos rosais
-o êxtase fará sempre Sol!
-
-Morte à gordura!
-Morte às adiposidades cerebrais!
-Morte ao burguês-mensal!
-ao burguês-cinema! ao burguês-tílburi!
-Padaria Suíça! Morte viva ao Adriano!
-«— Ai, filha, que te darei pelos teus anos?
-— Um colar… — Conto e quinhentos!!!
-Mas nós morremos de fome!»
-
-Come! Come-te a ti mesmo, oh! gelatina pasma!
-Oh! purée de batatas morais!
-Oh! cabelos nas ventas! oh! carecas!
-Ódio aos temperamentos regulares!
-Ódio aos relógios musculares! Morte e infâmia!
-Ódio à soma! Ódio aos secos e molhados!
-Ódio aos sem desfalecimentos nem arrependimentos,
-sempiternamente as mesmices convencionais!
-De mãos nas costas! Marco eu o compasso! Eia!
-Dois a dois! Primeira posição! Marcha!
-Todos para a Central do meu rancor inebriante!
-
-Ódio e insulto! Ódio e raiva! Ódio e mais ódio!
-Morte ao burguês de joelhos,
-cheirando religião e que não crê em Deus!
-Ódio vermelho! Ódio fecundo! Ódio cíclico!
-Ódio fundamento, sem perdão!
-
-Fora! Fu! Fora o bom burguês!""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Ode_ao_Burgu%C3%AAs",
-    ),
-    "mario_tristura": (
-        """Profundo. Imundo meu coração…
-Olha o edifício: Matadouros da Continental.
-Os vícios viciaram-me na bajulação sem sacrifícios…
-Minha alma corcunda como a avenida São João…
-
-E dizem que os polichinelos são alegres!
-Eu nunca em guisos nos meus interiores arlequinais!…
-
-Pauliceia, minha noiva… Há matrimônios assim…
-Ninguém os assistirá nos jamais!
-As permanências de ser um na febre!
-
-Nunca nos encontramos…
-Mas há rendez-vous na meia-noite do Armenonville…
-
-E tivemos uma filha, uma só…
-Batismos do snr. cura Bruma;
-água-benta das garoas monótonas…
-Registei-a no cartório da Consolação…
-Chamei-a Solitude das Plebes…
-
-Pobres cabelos cortados da nossa monja!""",
-        "https://pt.wikisource.org/wiki/Paulicea_Desvairada/Tristura",
-    ),
     "angelo_ninive": (
-        """— Além foi — a Nínive da Piedade,
+        """— Além Foi — a Nínive da Piedade,
 A Cidade do Luto Singular
 E a Sepultura da Semi-Rami…
-— E hoje… ’stá por ali, vaga, a Saudade…
+— E Hoje… ’stá por Ali, Vaga, a Saudade…
 — E anda no Céu Supremo a Eterna Istar…
-— E… passa, às vezes, a Serpente… — ali!…""",
+— E… Passa, às Vezes, a Serpente… — Ali!…
+
+Na Câmara Longínqua e Silenciosa
+Da Sepultura da Semi-Rami…
+— Relegada da Vida Gloriosa
+— Na Paz Final da Morte Misteriosa
+— Fria e Saudosa
+— Dorme a Semi!…
+
+— Morreu na Guerra em um País Distante…
+— Na Expedição Fatal em que Morreram
+Três Milhões de Soldados… — e ainda Mais…
+— E os Guardas d’A Que Fora a Triunfante
+— Fiéis…, os Seus Cem Guardas Imortais…
+Na Piedade Final do Último Preito
+Denotando os Seus Corpos Vigorosos
+— Mantendo sobre os Ombros Pressurosos
+O Féretro Sagrado da Semi…
+— Por Caminhos Infindos Escabrosos
+Em Terras de Inimigos… e Chacais…
+— Por Sóis de Fogo… — Vastos Areais…
+— E Pavores Sacros de País Levante…
+— Trouxeram Seu Cadáver do Distante
+— E Inumaram-A Ali…
+— Fria e Saudosa!…
+— Na Câmara Longínqua e Silenciosa
+Da Sepultura da Semi-Rami!…""",
         "https://www.gutenberg.org/ebooks/23621",
     ),
 }
@@ -2450,6 +2167,11 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("em fogo a fragoa", "em fogo e frágoa").replace("enteira", "inteira").replace("ó longe e ó perto", "ao longe e ao perto")
         elif "Quando eu, Senhora" in title:
             text = text.replace("recolhe se", "recolhe-se").replace("em vos ", "em vós ").replace("ante vos,", "ante vós,")
+        elif "Comigo me desavim" in title:
+            text = re.sub(r"\bvejo-m[’']\s*em\b", "vejo-m’em", text)
+            text = re.sub(r"\bqu[’']\s*este\b", "qu’este", text)
+            lines = [ln[0].upper() + ln[1:] if ln and ln[0].islower() else ln for ln in text.split("\n")]
+            text = "\n".join(lines)
 
     # 4. Francisco de Sá de Meneses — Já não posso ser contente
     elif author == "Francisco de Sá de Meneses":
@@ -2463,6 +2185,8 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = re.sub(r"(?m)^\s*Voltas\.?\s*$", "", text)
             if text.lstrip().startswith("Assi"):
                 text = "Descalça vai pela neve:\n" + text.lstrip()
+        elif "Amor é um fogo" in title:
+            text = re.sub(r"\b(?:He hum|É um) ter com quem nos mata\b", "É ter com quem nos mata", text)
         elif "Menina dos olhos verdes" in title:
             text = re.sub(r"(?m)^\s*Voltas\.?\s*$", "", text)
         elif "Doces e claras águas" in title:
@@ -2488,38 +2212,24 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
     # 6. Gregório de Matos
     elif author == "Gregório de Matos":
         if "Pequei, Senhor" in title:
-            text = text.replace("Pequei senhor; mas não, porque", "Pequei, Senhor; mas não porque")
+            text = re.sub(r"Pequei,?\s*senhor[;:]\s*mas não,?\s*porque", "Pequei, Senhor; mas não porque", text)
             text = text.replace("alia piedade", "alta piedade").replace("senhor, ovelha", "Senhor, ovelha")
         elif "Buscando a Cristo" in title:
-            text = text.replace("e lágrimas abertos,", "e lágrimas cobertos,")
             text = text.replace("p'ra chamar-me\n", "p’ra chamar-me,\n")
+        elif "Discreta e formosíssima Maria" in title:
+            text = text.replace("Te converta em flor, essa beleza", "Te converta essa flor, essa beleza")
         elif "Neste mundo é mais rico" in title:
             text = text.replace("vazio a tripa", "vazo a tripa")
         elif "À Margem de uma Fonte" in title:
             text = re.sub(r"(?m)^A uma dama dormindo[^\n]*\n+", "", text)
             text = text.replace("e rio não se ouvia,", "e o rio não se ouvia.")
             text = text.replace("tudo adora\n", "tudo adora:\n")
-        elif "Anjo no nome" in title:
-            text = (
-                "Anjo no nome, Angélica na cara,\n"
-                "Isso é ser flor, e Anjo juntamente:\n"
-                "Ser Angélica flor, e Anjo florente,\n"
-                "Em quem, senão em vós, se uniformara?\n\n"
-                "Quem veria uma flor que a não cortara\n"
-                "De verde pé, de rama florescente?\n"
-                "E quem um Anjo vira tão luzente,\n"
-                "Que por seu Deus o não idolatrara?\n\n"
-                "Se como Anjo sois dos meus altares,\n"
-                "Fôreis o meu custódio e minha guarda,\n"
-                "Livrara eu de diabólicos azares.\n\n"
-                "Mas vejo que, tão bela e tão galharda,\n"
-                "Posto que os Anjos nunca dão pesares,\n"
-                "Sois Anjo, que me tenta, e não me guarda."
-            )
+        elif "Aos Vícios" in title:
+            text = re.sub(r"\bsi\b", "se", text)
 
     # 7. Manuel Botelho de Oliveira
-    elif author == "Manuel Botelho de Oliveira" and "Anarda Chorando" in title:
-        text = text.replace("Em um mar leite navego", "Em um mar de leite navego")
+    elif author == "Manuel Botelho de Oliveira" and "Desdém" in title:
+        text = text.replace("O Cândido", "O cândido")
 
     # 8. Cláudio Manuel da Costa & Alvarenga Peixoto & Gonzaga & Bocage
     elif author == "Cláudio Manuel da Costa":
@@ -2527,8 +2237,6 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         text = text.replace("Achar te ", "Achar-te ").replace("encontrar te ", "encontrar-te ").replace("mostrai me ", "mostrai-me ")
         text = text.replace("entre vos,", "entre vós,").replace("destino.\n", "destino,\n")
         text = text.replace("vence os tigre por empresa", "vence os tigres, por empresa")
-    elif author == "Alvarenga Peixoto":
-        text = text.replace("Não lh’o mostres o rosto", "Não lho mostre o rosto").replace("Não lho mostres o rosto", "Não lho mostre o rosto")
     elif author == "Tomás António Gonzaga":
         text = text.replace("couta mão da Providência", "oculta mão da Providência")
         text = text.replace("aos que vêm pergunta", "aos que veem pergunta")
@@ -2556,6 +2264,10 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         text = text.replace("veceja", "viceja").replace("Temes a mesma saudade", "Temos a mesma saudade")
         text = text.replace("Foi na terra tua amada.", "Foi na terra tua amada,")
         text = text.replace("Tu vens ó lua,", "Tu vens, ó lua,")
+    elif author == "Raimundo de Bulhão Pato" and "Se Coras Não Conto" in title:
+        text = text.replace("a arfar docemente.\n", "a arfar docemente,\n")
+    elif author == "José Simões Dias" and "Sic Transit" in title:
+        text = text.replace("(lhe pergunto)", "(lhe pergunto)")
     elif author == "Soares de Passos":
         if "Saudade" in title:
             text = re.sub(r"Mais pallida que a tua\.\.\.\s*\n+\s*Astro saudoso;", "Mais pálida que a tua… Astro saudoso;", text)
@@ -2579,6 +2291,15 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
                 text,
             )
             text = regroup_uniform_stanzas(text, [11, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4])
+        elif "Tenho Fé!" in title:
+            text = text.replace("Tem mais brilho", "Têm mais brilho")
+        elif "Os Teus Olhos!" in title:
+            text = text.replace("Tem teus olhos", "Têm teus olhos").replace("olhos que tem surrir", "olhos que têm sorrir")
+            text = text.replace("odôr da roza", "odor da rosa")
+        elif "Sinto!" in title:
+            text = text.replace("riquesas", "riquezas").replace("Emmudece-lo?", "Emudecê-lo?").replace("Vae pois dize-lo", "Vai pois dizê-lo")
+            text = text.replace("«desamôr!\n«Ingratidão!»", "«desamor!\nIngratidão!»")
+            text = regroup_uniform_stanzas(text, 8)
 
     elif author == "Maria Firmina dos Reis" and "Uma Tarde no Cumã" in title:
         text = text.replace("destas praias nuas\n", "destas praias nuas;\n")
@@ -2601,6 +2322,9 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("\ncomo a rosa,", "\nComo a rosa,")
         elif "Recordação" in title:
             text = text.replace("\npor que de os ver", "\nPorque de os ver")
+        elif "Seus Olhos" in title:
+            text = text.replace("A vezes luzindo", "Às vezes luzindo").replace("As vezes", "Às vezes")
+            text = text.replace("Tem meiga expressão", "Têm meiga expressão")
         elif "Leito de Folhas Verdes" in title:
             text = re.sub(r"(?m)^Porque tardas,\s*Jat[yi]r", "Por que tardas, Jatir", text)
             text = text.replace("cobri zeloza.", "cobri zelosa").replace("respira-sc", "respira-se")
@@ -2623,12 +2347,13 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
     # 11. Luís Gama, Álvares de Azevedo, Casimiro de Abreu, Fagundes Varela, Castro Alves
     elif author == "Luís Gama":
         if "A Cativa" in title:
-            text = text.replace("Não te afastes lhe supplico", "Não te afastes, lhe suplico").replace("treine a flor", "treme a flor").replace("Dulios", "Dúlios").replace("assetinado", "acetinado")
+            text = text.replace("Não te afastes lhe supplico", "Não te afastes, lhe suplico").replace("treine a flor", "treme a flor").replace("assetinado", "acetinado")
         elif "O Coleirinho" in title:
             text = re.sub(r"^Assim o escravo[^\n]*\n+\s*Tibulo\.?\s*\n+", "", text.strip())
-            text = text.replace("Colleirinho", "Coleirinho").replace("ferròs", "ferros").replace("dulia", "dúlia")
+            text = text.replace("Colleirinho", "Coleirinho").replace("ferròs", "ferros")
             text = regroup_uniform_stanzas(text, 8)
         elif "Lá Vai Verso!" in title:
+            text = text.replace("Alta noute", "Alta noite")
             text = text.replace("a vidos", "ávidos").replace("A’ s", "Às").replace("d’altas cayumbas", "d’altas caiumbas")
             text = re.sub(r"(?m)^[’']?Obscuro poder", "O obscuro poder", text)
             text = text.replace("que presa a ", "que preza a ")
@@ -2691,6 +2416,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = regroup_uniform_stanzas(text, 6)
         elif "O Gondoleiro do Amor" in title:
             text = re.sub(r"^BARCAROLA\s*\n+—\s*DAMA NEGRA\s*—\s*\n+", "", text.strip())
+            text = re.sub(r"clarão da lua\.", "clarão da lua,", text)
             text = text.replace("no langor.", "no langor,").replace("na tréva é um astro.", "na treva é um astro,")
         elif "Teresa" in title:
             text = text.replace("Era a a pallida", "Era a pálida").replace("murmurou-me: Adeus!", "murmurou-me: — Adeus!")
@@ -2726,13 +2452,11 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("Pudeste eu eternamente", "Pudesse eu eternamente")
             text = text.replace("semi-morta.", "semimorta,").replace("semimorta.", "semimorta,")
             text = regroup_uniform_stanzas(text, 4)
+        elif "Uma Criatura" in title:
+            text = regroup_uniform_stanzas(text, [3, 3, 3, 3, 3, 3, 3, 3, 1])
 
     elif author == "Antero de Quental":
-        if "Redenção" in title:
-            lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
-            if len(lines) == 28:
-                text = format_sonnet_4433("\n".join(lines[:14]))
-        elif "Hino à Razão" in title:
+        if "Hino à Razão" in title:
             lines = [ln[0].upper() + ln[1:] if ln and ln[0].islower() else ln for ln in text.split("\n")]
             text = "\n".join(lines)
         elif "Noturno" in title:
@@ -2756,6 +2480,8 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("arômas", "aromas").replace("Seguir-nos-hão", "Seguir-nos-ão")
         elif "Olhos de Judia" in title:
             text = re.sub(r"Nos teus olhos,?\s*por[eé]m,?\s*venusta semi-?deia,?", "Nos teus olhos, porém, venusta semideia,", text)
+        elif "A Sesta" in title:
+            text = regroup_uniform_stanzas(text, 5)
 
     elif author == "Guerra Junqueiro" and "Eiras ao Luar" in title:
         text = text.replace("Vem lá de campos maninhos", "Vêm lá de campos maninhos")
@@ -2877,6 +2603,10 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("Porque não vieram juntos?", "Por que não vieram juntos?")
         elif "Cisnes Brancos" in title:
             text = text.replace("Porque viestes,", "Por que viestes,")
+        elif title == "Olhos":
+            text = text.replace("impassoveis", "impassíveis").replace("chinez", "chinês").replace("chinezas", "chinesas")
+            text = text.replace("crysanthemos", "crisântemos").replace("inaccessiveis", "inacessíveis")
+            text = text.replace("viuvos", "viúvos").replace("blasphemos", "blasfemos").replace("Fechae", "Fechai")
 
     elif author == "Auta de Souza":
         if title == "Natal":
@@ -2887,6 +2617,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("na seio", "no seio").replace("contricta", "contrita").replace("A duvida ", "A dúvida ")
         elif "À Alma de Minha Mãe" in title:
             text = text.replace("Aí! se eu", "Ai! se eu")
+            text = text.replace("alegrias doidas", "alegrias doudas")
 
     elif author == "Augusto dos Anjos":
         if "Budismo Moderno" in title:
@@ -2904,9 +2635,15 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
     elif author == "Ronald de Carvalho":
         if "Lâmpada Noturna" in title:
             text = text.replace("mím", "mim")
-        elif "Sentido" in title:
-            text = text.replace("naufrágo", "naufrago")
-        lines = [ln[0].upper() + ln[1:] if ln and ln[0].islower() else ln for ln in text.split("\n")]
+        lines = []
+        for ln in text.split("\n"):
+            if ln and ln[0].islower():
+                ln = ln[0].upper() + ln[1:]
+            elif ln.startswith("(") and len(ln) > 1 and ln[1].islower():
+                ln = "(" + ln[1].upper() + ln[2:]
+            elif ln.startswith("— ") and len(ln) > 2 and ln[2].islower():
+                ln = "— " + ln[2].upper() + ln[3:]
+            lines.append(ln)
         text = "\n".join(lines)
 
     # 14. Modernists (Pessoa, Caeiro, Reis, Campos, Sá-Carneiro, Florbela, Mário de Andrade)
@@ -2917,7 +2654,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         elif "Ela canta, pobre ceifeira" in title:
             text = text.replace("incerteza voz", "incerta voz")
             text = text.replace("Derrama o meu coração", "Derrama no meu coração")
-            text = regroup_uniform_stanzas(text, 8)
+            text = regroup_uniform_stanzas(text, 4)
         elif "O Menino da Sua Mãe" in title:
             text = text.replace("Raia-lhe a farda o sangue\n", "Raia-lhe a farda o sangue.\n")
             text = re.sub(
@@ -2941,6 +2678,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("estava chovendo (E nunca a outra cousa),", "estava chovendo\n(E nunca a outra cousa),")
         elif "Guardador de Rebanhos, I " in title or title.endswith("I («Eu nunca guardei rebanhos»)"):
             text = text.replace("desejos\n", "desejos.\n").replace("ambição minha\n", "ambição minha.\n")
+            text = re.sub(r"ao mesmo tempo\),\s*\n\s*\n\s*É só porque sinto", "ao mesmo tempo),\nÉ só porque sinto", text)
         elif "Guardador de Rebanhos, IX" in title:
             text = text.replace("gozá-lo tanto.\n", "gozá-lo tanto,\n")
 
@@ -2975,5 +2713,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
     elif author == "Mário de Andrade":
         if title == "Sambinha":
             text = text.replace("escuta-las", "escutá-las").replace("italo-brasileira", "ítalo-brasileira").replace("africo-brasileira", "áfrico-brasileira")
+        elif title == "Tristura":
+            text = text.replace("Chameia-a", "Chamei-a")
 
     return text

@@ -1,92 +1,91 @@
-# Russian Poetry Anthology (`ru`) — Editorial Sources, Legal Scope & Textual Methodology (v1.1)
+# Russian Poetry Anthology (`ru`) — Sources, Legal Scope & Textual Methodology (v1.1.1)
 
 ## 1. Scope & Legal Boundaries (`docs/CORPUS_RULES.md`)
 
-All 365 poems in `poems/poems_ru.json` comply simultaneously with Russian copyright law (Part IV of the Civil Code of the Russian Federation, Art. 1281) and the uniform worldwide public-domain cutoffs enforced across all six languages of *Reader's Poems* v1.1:
+All 365 poems in `poems/poems_ru.json` follow the project-wide public-domain rules in `docs/CORPUS_RULES.md` and Part IV of the Civil Code of the Russian Federation (Art. 1281):
 
-1. **Author death year `<= 1945` (`authorDeath`: 1765–1945)**:
-   - Uniform cutoff covering countries with 70 years *post mortem auctoris*, countries with 80 years *p.m.a.*, and Russia's 4-year wartime extension (1941–1945).
-   - Poets who died after 1945 — including Ivan Bunin († 1953), Vyacheslav Ivanov († 1949), Anna Akhmatova († 1966), Boris Pasternak († 1960), Nikolay Zabolotsky († 1958), and Georgy Ivanov († 1958) — are excluded until their works are unequivocally out of copyright across all target jurisdictions.
+1. **Author death year `<= 1945` (`authorDeath`: `1765–1945`, `authorBirth`: `1711–1895`)**:
+   - Covers jurisdictions with 70 years *post mortem auctoris*, 80 years *p.m.a.*, and Russia's 4-year wartime extension (1941–1945).
+   - Poets who died after 1945 (including Ivan Bunin † 1953, Vyacheslav Ivanov † 1949, Anna Akhmatova † 1966, Boris Pasternak † 1960, Nikolay Zabolotsky † 1958, and Georgy Ivanov † 1958) are excluded.
 2. **Exclusion of posthumously rehabilitated victims of Soviet repression (Art. 1281 GK RF)**:
-   - Under Russian law, the 70-year copyright term for repressed and posthumously rehabilitated authors runs from January 1 of the year following rehabilitation rather than death. Consequently, Nikolay Gumilyov (rehabilitated 1992), Osip Mandelstam, Nikolay Klyuev, Daniil Kharms, Alexander Vvedensky, Vladimir Narbut, Boris Kornilov, and Pavel Vasilyev are excluded.
-   - Because these two legal rules exclude Acmeism's and OBERIU's central figures as well as Akhmatova and Pasternak, the Silver Age and the 1920s are represented through poets whose works are legally free worldwide in 2026: Blok, Annensky, Bryusov, Balmont, Sologub, Gippius, Voloshin, Kuzmin, Bely, Khlebnikov, Sasha Chorny, Severyanin, Guro, Gertsyk, P. Solovyova, Kuzmina-Karavaeva, Parnok, Khodasevich, Tsvetaeva, Mayakovsky, Yesenin, and Bagritsky.
-3. **Verified first printed publication year `<= 1930` (`year`: 1748–1928)**:
-   - Every poem's `year` records its **first printed publication** in a periodical, almanac, or book (`<= 1930`), never a manuscript composition date of a work first published after 1930.
-   - Posthumous publications that appeared after 1930 are excluded — specifically Marina Tsvetaeva's *Лебединый стан* (first published 1957) and uncollected 1913–1915 lyrics first printed in 1956–1965, Vladimir Mayakovsky's *Лиличка!* (1934) and *Письмо Татьяне Яковлевой* (1956), Semyon Nadson's unfinished 1962 draft fragment, and Wilhelm Kyukhelbeker's *Участь русских поэтов* (first published 1939).
-   - For **Marina Tsvetaeva** († 1941), all 12 included poems come exclusively from her verified lifetime publications `<= 1928`: *Вечерний альбом* (1910), *Волшебный фонарь* (1912), *Северные записки* (1915, № 5–6; 1917), *Вёрсты* (1921), *Вёрсты. Выпуск I* (1922), and *После России* (Paris, 1928).
-   - Whenever a 19th- or early-20th-century poem was first printed posthumously but on or before 1930 (**29 entries** in total — e.g. Pushkin's *Я памятник себе воздвиг нерукотворный…* [1841] and *Во глубине сибирских руд…* [1856], Lermontov's *Выхожу один я на дорогу…* and *Утёс* [1843] and *Смерть Поэта* [1856], Ryleev's *А. А. Бестужеву* [1870, *Русская старина*], Odoevsky's *Струн вещих пламенные звуки…* [1858], Annensky's *Кипарисовый ларец* [April 1910], Guro's *Небесные верблюжата* [1914]), the entry carries `"posthumousPre1931": true`.
-4. **Original Russian compositions only**:
-   - Translations and direct adaptations of foreign poems (such as Zhukovsky's adaptations from Tiedge, Millevoye, and German romances, or Maikov's *Новогреческие песни*) are excluded. Classical fables freely recreated in Russian (Krylov, Dmitriev) and fully naturalized Horatian/Biblical imitations central to the Russian canon (Derzhavin's and Pushkin's *Памятник*, Derzhavin's *Властителям и судиям* and *Лебедь*) are retained per `docs/CORPUS_RULES.md` §1.3.
+   - Because Russian copyright terms for repressed and posthumously rehabilitated authors run from the year following rehabilitation rather than death, Nikolay Gumilyov, Osip Mandelstam, Nikolay Klyuev, Daniil Kharms, Alexander Vvedensky, Vladimir Narbut, Boris Kornilov, and Pavel Vasilyev are excluded.
+   - Silver Age and 1920s poetry is represented by poets whose works are free of both constraints: Blok, Annensky, Bryusov, Balmont, Sologub, Gippius, Voloshin, Kuzmin, Bely, Khlebnikov, Sasha Chorny, Severyanin, Guro, Gertsyk, P. Solovyova, Kuzmina-Karavaeva, Parnok, Khodasevich, Tsvetaeva, Mayakovsky, Yesenin, and Bagritsky.
+3. **Source-attested pre-1931 publication (`<= 1930`) and elimination of memory-guessed dates**:
+   - Bibliographic fields (`year`, `sourceYear`, `collection`, `posthumousPre1931`) are derived programmatically in `build_ru.py` (`extract_attested_biblio`) from the cached `ru.wikisource.org` page templates (`{{Отексте}}`, `ДАТАПУБЛИКАЦИИ`, `ПЕРВАЯПУБЛИКАЦИЯ`, `ИЗСБОРНИКА`, editorial `<ref>` notes, `Примечания`, and cached lifetime book tables of contents), without hand-maintained memory tables.
+   - **264 poems** carry an explicit first-print `year` (`1747–1927`) attested on their cached Wikisource page; **255 poems** carry an attested `collection` (periodical, almanac, or book).
+   - **101 poems** whose cached Wikisource page does not state an exact first-print year set `"year": null` and carry `"sourceYear"` (`1765–1928`, all `<= 1930`). For any poet who died `>= 1915`, a poem is retained only when its cached Wikisource page or cached lifetime collection table of contents attests a pre-1931 print or edition `<= 1930` (e.g. Blok's *Стихотворения*, Kn. I–III [1911–1916]; Gippius's *Собрание стихотворений* [1904]; Voloshin's *Стихотворения. 1900–1910* [1910]; Bryusov's *Полное собрание сочинений и переводов* [1913]; Kuzmin's *Сети* [1923]; Khlebnikov's *Творения* [1928]; K. R.'s *Стихотворения* [1889/1901]).
+   - Any poem whose Wikisource apparatus records a first publication after 1930 (including F. Glinka's *Две дороги* [1949], A. Bely's *А. А. Блоку* [1940], M. Tsvetaeva's *Лебединый стан* [1957], V. Mayakovsky's *Лиличка!* [1934], and W. Kyukhelbeker's *Участь русских поэтов* [1939]) is excluded.
+   - All **12 Marina Tsvetaeva poems** come from her four cached lifetime collections `<= 1922`: *Вечерний альбом* (1910, 2 poems), *Волшебный фонарь* (1912, 2 poems), *Вёрсты* (1921, 2 poems), and *Вёрсты. Выпуск I* (1922, 6 poems).
+   - **23 poems** attested as first printed after the author's death but on or before 1930 carry `"posthumousPre1931": true` (`year`: `1781–1925`).
+4. **Original Russian compositions**:
+   - Foreign translations and direct adaptations are excluded. Classical fables freely recreated in Russian (Krylov, Dmitriev) and canonical Russian imitations of Horatian or Biblical themes (Derzhavin's and Pushkin's *Памятник*, Derzhavin's *Властителям и судиям* and *Лебедь*) are included per `docs/CORPUS_RULES.md` §1.3.
 
 ---
 
-## 2. Digital Source, Extraction & Textual Normalisation (`tools/corpus/ru/build_ru.py`)
+## 2. Primary Source Cache, Collation & Textual Normalisation
 
-- **Digital text repository**: All 365 poems are extracted from **Russian Wikisource** (`https://ru.wikisource.org`), preferring modern post-1918 critical subpages (`(СО)` / `(ВТ:Ё)`, drawing on academic *Полные собрания сочинений* and *Библиотека поэта. Большая серия* editions). When a page hosts two parallel editions in separate `<poem>` blocks (e.g. Pushkin's *Я памятник себе воздвиг нерукотворный…*), only the single clean post-1918 edition (*СС 1959–1962*) is extracted.
-- **Editorial orientation**: Selection was guided by the consensus of classical Russian anthologies (Nikolay Bannikov, *Три века русской поэзии*; *Библиотека всемирной литературы*, vols. 57, 105–106, 150; Yevgeny Yevtushenko, *Десять веков русской поэзии*), without copying protected modern editorial apparatus or compilations.
-- **Structural extraction & paratext removal**:
-  - `build_ru.py` strips `{{Отексте}}` metadata blocks (including poems quoted inside editorial footnotes), epigraphs (`{{эпиграф}}`, `{{right}}`, epigraph `<poem>` blocks, and inline epigraphs), dedications, subtitles, Krylov book/numeral headers, repeated non-incipit titles (while preserving verse line 1 on incipit-titled lyrics), horizontal/box-drawing rules, margin/inline verse numbers, bare stanza numerals (including Cyrillic lookalikes such as `Х`), and trailing composition dates/places.
-  - Two-argument `{{indent|N|…}}` templates, `{{f0}}`/`{{f1}}`/`{{f2}}` formatted verse blocks, wiki colon-indent blocks, and HTML `<dd>` / `margin-left` / `&nbsp;` runs are preserved as `\u2003` em-spaces on heterometric verse (**53 poems** carry preserved verse indentation).
-  - Stanza divisions lost or displaced in transcriptions (Polonsky *Колокольчик* `[4, 4, 4, 5, 5, 4, 5, 5]` and lyrics, Nekrasov *Памяти Добролюбова* astrophic 28-line block, Blok *Пушкинскому Дому* 10 quatrains, Koltsov *Лес* 20 quatrains, A. K. Tolstoy *Не ветер, вея с высоты…* `[5, 4, 4]`, Gertsyk *Осень* `[4, 4, 4]`, Nadson *Поэт* `[12, 12]`, Nikitin, Tsvetaeva *Книги в красном переплёте*, Sasha Chorny *Пробуждение весны*, Sologub *Я — бог таинственного мира…*, Ryleev *Гражданин*, Baratynsky *Разуверение*, Batyushkov, Pavlova, Merezhkovsky, Fofanov, Zhadovskaya, Khlebnikov) are restored to their canonical strophic structure.
-- **Orthography, typography & lexical `ё` restoration**:
-  - Texts are presented in **modern post-1918 Russian orthography** (including modernised Lomonosov, Sumarokov, Derzhavin, Krylov, Khomyakov, and Benediktov), while preserving classical forms required by metre or rhyme (`оне`, `от нея`, `жало мудрыя змеи`, `гордыя природы`, `на нас склоненный`, `излучистой струей`, `мятет / планет`, `плеса / леса`, `придет` in metrical positions, and Blok's intentional `жолты` / `в жолтых окнах` in *Фабрика*).
-  - Combining pedagogical stress/tone marks (`U+0300`–`U+0301`, `U+0340`–`U+0341`), figure/thin/non-breaking spaces (`U+2007`, `U+2009`, `U+202F`, `U+00A0`), ASCII Moshkov stress marks, soft hyphens (`U+00AD`), and OCR Latin lookalike characters inside Cyrillic words are stripped or corrected.
-  - Punctuation is normalised to Russian book typography: `«…»` guillemets (with `„…“` reserved strictly for nested inner quotations, e.g. in *Бородино* and *Слон и Моська*), `—` em-dashes (strictly horizontal-whitespace matched so line-end hyphens never fuse verse lines), and `…` ellipses.
-  - The letter **`ё` is restored consistently across all 365 titles and bodies**, with all **243 occurrences of `все` (`74`) vs. `всё` (`169`)** and grammatical homographs (`две слезы` vs. `слёзы`, `чуть осел туман` vs. `Осёл`, `стук колеса` / `огневого колеса` vs. `под колёса`, `Черта начальна Божества` vs. `От чёрта`, `путём зерна` vs. `Тучные зёрна`, `щеки`/`щёки`, `звезды`/`звёзды`, `далеко`/`далёко`, `узнает`, `познает`, `шлем`) verified in verse context.
+- **Cached primary texts**: All 365 poems come from cached pages on **Russian Wikisource** (`https://ru.wikisource.org`): **360 standalone poem pages** and **5 poems** extracted from 4 cached pre-1931 Wikisource collection pages (`Вариации (Тургенев)`, `Избранные стихотворения (Григорьев)`, `Избранные стихотворения (Жадовская)`, and `Полное собрание стихотворений (Плещеев)`). All 365 entries are mechanically collated line-by-line against `tools/.cache/` by `tools/collate_corpus.py ru` (`uncached=0`, `uncollated=0`, `middle_gaps=0`, `ru_yo=0`).
+- **Paratext & stanza handling**:
+  - `build_ru.py` removes `{{Отексте}}` headers, editorial footnotes, inline line-number templates (`{{№|…}}`, `{{nr|…}}`), epigraphs, Krylov book/roman headers, repeated non-incipit titles, horizontal rule dividers, and trailing composition dates/places, while keeping essential authorial subtitles in titles where appropriate (e.g. Козьма Прутков *Осень (С персидского, из Ибн-Фета)*, Алексей Кольцов *Лес (Посвящено памяти А. С. Пушкина)*).
+  - Heterometric and fable indentation from `{{indent|…}}`, wiki colons, and `<poem>` leading-space offsets is preserved as `\u2003` em-spaces across **65 poems** (including all 9 Krylov fables).
+  - Strophic poems whose Wikisource transcriptions omitted blank lines are restored to their stanza divisions, whereas astrophic poems (e.g. Батюшков *Мой гений*, Дельвиг *Русская песня («Соловей мой, соловей…»)*, Лермонтов *Кинжал*, Некрасов *Памяти Добролюбова*, Веневитинов *Завещание*, Маяковский *Хорошее отношение к лошадям* and *Послушайте!*) are kept as single continuous blocks.
+- **Orthography, punctuation & rhyme/metre-guarded `ё`**:
+  - Pre-1918 orthography (`і`, `ѣ`, `ѳ`, word-final `ъ`, `-аго`/`-яго`, `-ыя`/`-ія`) is modernised to post-1918 spelling, while preserving authorial or metrical forms attested in the source (such as Blok's `в жолтых окнах` in *Фабрика* or classical archaisms required by metre).
+  - Punctuation follows Russian literary conventions: `«…»` outer guillemets (`„…“` for nested inner quotes), `—` em-dashes, modernised Russian dialogue dashes across Krylov's fables, and combined **`!..`** / **`?..`** two-dot suspension marks after exclamation and question marks.
+  - Lexical `ё` restoration in `build_ru.py` includes a stanza-window rhyme guard (`revert_rhyme_clashing_yo`, including adjacent `3+3` sonnet tercets) and metrical-stress guards (`звезда́ми`, `звезда́м`, `лего́к`, `при́дет`, `издалека́`). Whenever a classical `е` form is retained for rhyme parity with `е` (e.g. `утомленный / постепенно`, `раскаленной / вселенной`, `оснеженном / неезженным`, `дале звезд / ближних мест`, `короной звездной / ярем железный`, `зарей / твоей`, `черны / подземны`, `под землей / честей`, `дает / нет`, `не пойдет / нет`, `нейдет / секрет`, `сечет / свет`, `слезным / бесполезным`) or for classical metrical stress, the entry carries `"allowClassicalERhyme": true` (**25 poems**).
 
 ---
 
-## 3. Canon Balance, Six Historical Eras & Seven Poetic Styles
+## 3. Programmatic Corpus Summary (`poems/poems_ru.json`)
 
-### Leading Poets & Women Poets
-- **75 canonical poets** (`authorDeath <= 1945`).
-- **Alexander Pushkin leads the anthology with 24 poems**, followed by Mikhail Lermontov (16), Fyodor Tyutchev (15), Alexander Blok (14), Sergey Yesenin (14), Afanasy Fet (13), Nikolay Nekrasov (13), Marina Tsvetaeva (12), Yevgeny Baratynsky (10), Ivan Krylov (9), Vladimir Mayakovsky (9), Gavriil Derzhavin (8), Alexey Konstantinovich Tolstoy (8), Innokenty Annensky (7), and Valery Bryusov (7).
-- **12 women poets contribute 47 poems (12.9% of the anthology)**: Marina Tsvetaeva (12), Zinaida Gippius (6), Karolina Pavlova (5), Sofia Parnok (4), Mirra Lokhvitskaya (4), Elena Guro (3), Poliksena Solovyova (3), Adelaida Gertsyk (3), Yulia Zhadovskaya (2), Yevdokiya Rostopchina (2), Olga Chyumina (2), and Elizaveta Kuzmina-Karavaeva (1, from *Руфь*, 1916).
-- **Length**: 360 of 365 poems lie within `6–84` lines (overall range `6–110` lines, median `20` lines); only 5 indispensable summits exceed 84 lines (Derzhavin *Бог* [110] and *На смерть князя Мещерского* [88]; Pushkin *Песнь о вещем Олеге* [102] and *Осень* [89]; Lermontov *Бородино* [98]).
+### Poets, Women Poets & Poem Lengths
+- **Total poems**: `365` across **75 poets**.
+- **Top poets by poem count**: Александр Пушкин (25), Михаил Лермонтов (16), Фёдор Тютчев (15), Александр Блок (14), Сергей Есенин (14), Афанасий Фет (13), Николай Некрасов (13), Марина Цветаева (12), Евгений Баратынский (10), Иван Крылов (9), Алексей Константинович Толстой (8), Гавриил Державин (8), Владимир Маяковский (8), Валерий Брюсов (7), Иннокентий Анненский (7), Аполлон Майков (6).
+- **Women poets**: **12 poets contributing 47 poems (12.9%)** — Марина Цветаева (12), Зинаида Гиппиус (6), Каролина Павлова (5), София Парнок (4), Поликсена Соловьёва (4), Мирра Лохвицкая (4), Елена Гуро (3), Евдокия Ростопчина (2), Ольга Чюмина (2), Юлия Жадовская (2), Аделаида Герцык (2), Елизавета Кузьмина-Караваева (1).
+- **Verse length**: `6–110` non-empty lines (median `20` lines). `360` poems are `6–84` lines; **5 whitelisted canonical summits** exceed 84 lines: Гавриил Державин *Бог* (110) and *На смерть князя Мещерского* (88), Александр Пушкин *Песнь о вещем Олеге* (102) and *Осень* (89), and Михаил Лермонтов *Бородино* (98).
 
-### Distribution by Per-Poem Historical Era (`era`)
-Each poem is tagged by its own historical period rather than a fixed per-author bucket:
-
+### Distribution by Historical Era (`era`)
 | Era | Period | Count | Share |
 |---|---|---:|---:|
-| `eighteenth_early_1810` | 1740–1812 (Lomonosov, Sumarokov, Derzhavin, Karamzin, Dmitriev, early Krylov/Batyushkov/Davydov) | 23 | 6.3% |
-| `golden_age_pushkin` | 1813–1841 (Pushkin, Zhukovsky, Batyushkov, Krylov, Griboyedov, Delvig, Yazykov, Ryleev, Odoevsky, Venevitinov, Baratynsky, Lermontov, Koltsov, early Tyutchev) | 114 | 31.2% |
-| `mid_nineteenth` | 1842–1880 (Nekrasov, mature Tyutchev, early/mid Fet, A. K. Tolstoy, Turgenev, Maikov, Polonsky, Grigoryev, Pavlova, Zhadovskaya, Nikitin, Pleshcheev, Prutkov) | 81 | 22.2% |
-| `late_nineteenth` | 1881–1902 (late Fet *Вечерние огни*, Vl. Solovyov, Sluchevsky, Apukhtin, Nadson, Fofanov, Lokhvitskaya, K. R., Chyumina, Merezhkovsky, early Gippius/Balmont/Bryusov/Sologub/Blok) | 47 | 12.9% |
-| `silver_age` | 1903–1916 (Blok, Annensky, Bryusov, Balmont, Sologub, Gippius, Voloshin, Kuzmin, Bely, Sasha Chorny, Severyanin, Guro, Gertsyk, P. Solovyova, Kuzmina-Karavaeva, Khlebnikov, early Tsvetaeva/Mayakovsky/Yesenin/Parnok) | 67 | 18.4% |
-| `revolutionary_1920s` | 1917–1930 (mature Yesenin, Tsvetaeva 1917–1928 books, Mayakovsky 1918–1926, Khodasevich, Parnok 1922–1926, Bagritsky, Kuzmin 1920s, Voloshin 1918–1923, Blok 1921) | 33 | 9.0% |
+| `eighteenth_early_1810` | 1740–1812 | 23 | 6.3% |
+| `golden_age_pushkin` | 1813–1841 | 116 | 31.8% |
+| `mid_nineteenth` | 1842–1880 | 79 | 21.6% |
+| `late_nineteenth` | 1881–1902 | 41 | 11.2% |
+| `silver_age` | 1903–1916 | 74 | 20.3% |
+| `revolutionary_1920s` | 1917–1930 | 32 | 8.8% |
 
 ### Distribution by Poetic Style (`style`)
 | Style | Description | Count | Share |
 |---|---|---:|---:|
-| `nature_landscape` | Landscape, seasonal, sea, and steppe lyrics | 99 | 27.1% |
-| `elegy_philosophical` | Philosophical meditation, elegy, memory, and mortality | 96 | 26.3% |
-| `love_intimate` | Love, romance, tenderness, and intimate address | 59 | 16.2% |
-| `ode_civic` | Odes, poetic vocation, civic, and historical verse | 46 | 12.6% |
-| `modern_experimental` | 20th-century Futurist, Symbolist urban, and experimental verse | 31 | 8.5% |
-| `ballad_fable` | Krylov/Dmitriev fables and narrative ballads | 27 | 7.4% |
-| `sonnet` | Strictly verified 14-line sonnets (Pushkin, Delvig, Khomyakov, Grigoryev, Bryusov) | 7 | 1.9% |
+| `elegy_philosophical` | Philosophical meditation, elegy, memory, mortality | 101 | 27.7% |
+| `nature_landscape` | Landscape, seasons, sea, steppe, sky | 99 | 27.1% |
+| `love_intimate` | Love, romance, tenderness, intimate address | 57 | 15.6% |
+| `ode_civic` | Odes, poetic vocation, civic & historical verse | 46 | 12.6% |
+| `modern_experimental` | 20th-century Futurist, Symbolist urban & accentual verse | 30 | 8.2% |
+| `ballad_fable` | Krylov/Dmitriev fables & narrative ballads | 25 | 6.8% |
+| `sonnet` | 14-line sonnets | 7 | 1.9% |
 
 ---
 
-## 4. Two-Phase Calendar & Alternation (`tools/schedule_corpus.py`)
+## 4. Calendar Anchors & Ring Alternation (`tools/schedule_corpus.py`)
 
-- **Cultural & literary fixed-date anchors**:
-  - **Jan 1 (`01-01`)**: А. С. Пушкин — *Зимнее утро* («Мороз и солнце; день чудесный!…»)
-  - **Jan 2 (`01-02`)**: В. Ф. Ходасевич — *Новый год* («„С Новым годом!“ Как ясна улыбка!…»)
-  - **Jan 7 (`01-07`, Orthodox Christmas)**: А. А. Фет — *Чудная картина…*
-  - **Feb 10 (`02-10`, Pushkin's death anniversary)**: М. Ю. Лермонтов — *Смерть Поэта*
-  - **Feb 14 (`02-14`)**: А. С. Пушкин — *Я вас любил: любовь ещё, быть может…*
-  - **Mar 19 (`03-19`)**: В. А. Жуковский — *19 марта 1823*
-  - **May 2 (`05-02`)**: Ф. И. Тютчев — *Весенняя гроза* («Люблю грозу в начале мая…»)
-  - **Jun 6 (`06-06`, Pushkin's birthday)**: А. С. Пушкин — *Я памятник себе воздвиг нерукотворный…*
-  - **Sep 1 (`09-01`, Knowledge Day)**: Н. А. Некрасов — *Школьник*
-  - **Sep 7 (`09-07`, Battle of Borodino anniversary)**: М. Ю. Лермонтов — *Бородино*
-  - **Oct 8 (`10-08`, St. John the Theologian / Tsvetaeva's birthday)**: М. И. Цветаева — *Красною кистью… (Стихи о Москве, 9)*
-  - **Oct 19 (`10-19`, Tsarskoye Selo Lyceum Day)**: А. С. Пушкин — *19 октября 1827 («Бог помочь вам, друзья мои…»)*
-  - **Dec 14 & Dec 16 (`12-14` & `12-16`, Decembrist uprising epistle & reply)**: А. С. Пушкин — *Во глубине сибирских руд…* (`12-14`, `golden_age_pushkin`) and А. И. Одоевский's reply *Струн вещих пламенные звуки…* (`12-16`, `golden_age_pushkin`), separated on `12-15` by a different historical era to preserve zero adjacent era repeats
-  - **Dec 25 (`12-25`, Christmas)**: В. С. Соловьёв — *Ночь на Рождество*
-  - **Dec 28 (`12-28`, Yesenin's farewell, 27–28 Dec 1925)**: С. А. Есенин — *До свиданья, друг мой, до свиданья…*
-  - **Dec 31 (`12-31`, New Year's Eve)**: М. И. Цветаева — *Под Новый год*
-- **Full-text northern-hemisphere seasonal harmony**: Both poem titles and body imagery constrain seasonal poems to their true months (`allowedMonths`), eliminating all winter-in-summer, snowmelt-in-December, and autumn-in-winter misplacements.
-- **Strict ring alternation (including Dec 31 → Jan 1)**: `same_author_adj = 0`, `same_era_adj = 0`, `same_style_adj = 0`.
+- **18 fixed calendar anchors (`fixedDate`)**:
+  - `01-01` (Day 1): Александр Пушкин — *Зимнее утро*
+  - `01-02` (Day 2): Владислав Ходасевич — *Новый год*
+  - `01-07` (Day 7, Orthodox Christmas): Афанасий Фет — *Чудная картина…*
+  - `02-10` (Day 41, Pushkin's death anniversary): Михаил Лермонтов — *Смерть Поэта*
+  - `02-14` (Day 45): Александр Пушкин — *Я вас любил: любовь ещё, быть может…*
+  - `03-19` (Day 78): Василий Жуковский — *19 марта 1823*
+  - `05-02` (Day 122): Фёдор Тютчев — *Весенняя гроза*
+  - `06-06` (Day 157, Pushkin's birthday): Александр Пушкин — *Я памятник себе воздвиг нерукотворный…*
+  - `09-01` (Day 244, Knowledge Day): Николай Некрасов — *Школьник*
+  - `09-07` (Day 250, Battle of Borodino anniversary): Михаил Лермонтов — *Бородино*
+  - `10-08` (Day 281, St. John the Theologian / Tsvetaeva's birthday): Марина Цветаева — *Красною кистью… (Стихи о Москве, 9)*
+  - `10-19` (Day 292, Tsarskoye Selo Lyceum Day): Александр Пушкин — *19 октября 1827 («Бог помочь вам, друзья мои…»)*
+  - `12-14` (Day 348, Decembrist uprising epistle): Александр Пушкин — *Во глубине сибирских руд…*
+  - `12-16` (Day 350, Decembrist reply): Александр Одоевский — *Струн вещих пламенные звуки…*
+  - `12-24` (Day 358, Christmas Eve): Аделаида Герцык — *Отчего эта ночь так тиха, так бела?..*
+  - `12-25` (Day 359, Christmas): Владимир Соловьёв — *Ночь на Рождество*
+  - `12-28` (Day 362, Yesenin's farewell): Сергей Есенин — *До свиданья, друг мой, до свиданья…*
+  - `12-31` (Day 365, New Year's Eve): Марина Цветаева — *Под Новый год*
+- **Seasonal & ring constraints**: Seasonal lyrics are constrained by title and full-text imagery (`allowedMonths`), and adjacent days across the 365-day ring (including Dec 31 → Jan 1) satisfy `adj repeats: author=0, era=0, style=0`.

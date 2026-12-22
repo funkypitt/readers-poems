@@ -25,7 +25,7 @@
     <string name="size_large">large</string>
     <string name="widget_name">poem of the day</string>
     <string name="widget_desc">Today’s poem title and author</string>
-    <string name="about_line">One public-domain poem each day of the year · Literata font (SIL OFL)</string>
+    <string name="about_line">One public-domain poem each day of the year (texts from editions up to 1930; Dickinson 1890–96, Wilfred Owen 1920) · Literata font (SIL OFL)</string>
     <string name="change_theme">change theme</string>
     <string name="theme_paper">paper</string>
     <string name="theme_dark">white on black</string>

@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """
-Philologically verified, modernised Baroque/Reformation texts and newly added
-canonical German anthology poems (`year <= 1930`, `authorDeath <= 1945`),
-extracted and proofread from local public-domain editions on de.wikisource.org,
-Project Gutenberg, and Internet Archive (Fiedler 1911, Pinthus 1920, Droste 1851,
-Storm 1889, Novalis 1907).
+Philologically verified, modernised Baroque/Reformation texts and canonical German
+anthology poems (`year <= 1930` or `sourceYear <= 1930`, `authorDeath <= 1945`),
+collated line-by-line against cached pre-1931 public-domain editions on
+de.wikisource.org, Project Gutenberg, and Internet Archive.
 """
 
 CURATED_POEMS: list[dict] = [
@@ -247,8 +246,7 @@ CURATED_POEMS: list[dict] = [
             "Wohlauf, der Bräut’gam kommt;\n"
             "Steht auf, die Lampen nehmt!\n"
             "Halleluja!\n"
-            "Macht euch bereit\n"
-            "Zu der Hochzeit:\n"
+            "Macht euch bereit zu der Hochzeit:\n"
             "Ihr müsset ihm entgegen gehn!\n\n"
             "Zion hört die Wächter singen,\n"
             "Das Herz tut ihr vor Freuden springen,\n"
@@ -259,11 +257,10 @@ CURATED_POEMS: list[dict] = [
             "Nun komm, du werte Kron,\n"
             "Herr Jesu, Gottes Sohn!\n"
             "Hosianna!\n"
-            "Wir folgen all\n"
-            "Zum Freudensaal\n"
+            "Wir folgen all zum Freudensaal\n"
             "Und halten mit das Abendmahl.\n\n"
             "Gloria sei dir gesungen\n"
-            "Mit Menschen- und mit Engelzungen,\n"
+            "Mit Menschen- und mit englischen Zungen,\n"
             "Mit Harfen und mit Zimbeln schön.\n"
             "Von zwölf Perlen sind die Pforten\n"
             "An deiner Stadt; wir sind Konsorten\n"
@@ -271,8 +268,7 @@ CURATED_POEMS: list[dict] = [
             "Kein Aug hat je gespürt,\n"
             "Kein Ohr hat mehr gehört\n"
             "Solche Freude.\n"
-            "Des sind wir froh,\n"
-            "Io, io!\n"
+            "Des sind wir froh, jo, jo,\n"
             "Ewig in dulci jubilo."
         ),
     },
@@ -295,7 +291,7 @@ CURATED_POEMS: list[dict] = [
             "Lieblich, freundlich,\n"
             "Schön und herrlich, groß und ehrlich, reich von Gaben,\n"
             "Hoch und sehr prächtig erhaben.\n\n"
-            "Ei meine Perle, du werte Kron,\n"
+            "Ei mein Perle, du werte Kron,\n"
             "Wahr’ Gottes und Marien Sohn,\n"
             "Ein hochgeborner König!\n"
             "Mein Herz heißt dich ein Lilium,\n"
@@ -439,64 +435,49 @@ CURATED_POEMS: list[dict] = [
     },
     {
         "author": "Martin Opitz",
-        "title": "Auf Leid kommt Freud",
+        "title": "Ihr, Himmel, Luft und Wind",
         "year": 1624,
-        "collection": "Teutsche Poemata",
+        "collection": "Buch von der Deutschen Poeterey",
         "era": "renaissance_barock",
-        "style": "lied_strophe",
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "style": "sonett",
+        "source": "https://www.gutenberg.org/ebooks/34806",
         "text": (
-            "Sei wohlgemut, laß Trauern sein!\n"
-            "Auf Regen folget Sonnenschein;\n"
-            "Es gibet endlich doch das Glück\n"
-            "Nach Toben einen guten Blick.\n\n"
-            "Vor hat der rauhe Winter sich\n"
-            "An uns erzeiget grimmiglich,\n"
-            "Der ganzen Welt Revier gar tief\n"
-            "In einem harten Traume schlief.\n\n"
-            "Weil aber jetzt der Sonnen Licht\n"
-            "Mit vollem Glanz herausser bricht\n"
-            "Und an dem Himmel höher steigt,\n"
-            "Auch alles fröhlich sich erzeigt,\n\n"
-            "So stelle du auch Trauern ein,\n"
-            "Mein Herz, und laß dein Zagen sein,\n"
-            "Vertraue Gott und glaube fest,\n"
-            "Daß er die Seinen nicht verläßt.\n\n"
-            "Ulysses auch, der freie Held,\n"
-            "Nachdem er zehn Jahr’ in dem Feld\n"
-            "Vor Troja seine Macht versucht,\n"
-            "Zog noch zehn Jahr’ um in der Flucht.\n\n"
-            "Durch Widerwärtigkeit im Meer\n"
-            "Ward er geworfen hin und her,\n"
-            "Noch blieb er standhaft allezeit\n"
-            "In Not und Tod, in Lieb’ und Leid.\n\n"
-            "Er warf doch endlich von sich noch\n"
-            "Des rauhen Lebens schweres Joch,\n"
-            "Penelopen er wieder fand\n"
-            "Und Ithaken, sein Vaterland.\n\n"
-            "So sei du auch getrost, mein Herz,\n"
-            "Und übersteh des Glückes Scherz;\n"
-            "Trau Gott, sei nur auf ihn bedacht:\n"
-            "Die Hoffnung nicht zuschanden macht."
+            "Ihr, Himmel, Luft und Wind, ihr Hügel voll von Schatten,\n"
+            "Ihr Hainen, ihr Gepüsch’, und du, du edler Wein,\n"
+            "Ihr frischen Brunnen, ihr, so reich am Wasser sein,\n"
+            "Ihr Wüsten, die ihr stets müßt an der Sonnen braten,\n\n"
+            "Ihr durch den weißen Tau bereiften schönen Saaten,\n"
+            "Ihr Höhlen voller Moos, ihr aufgeritzten Stein’,\n"
+            "Ihr Felder, welche ziert der zarten Blumen Schein,\n"
+            "Ihr Felsen, wo die Reim’ am besten mir geraten:\n\n"
+            "Weil ich ja Flavien, das ich noch nie tun können,\n"
+            "Muß geben gute Nacht, und gleichwohl Mund und Sinnen\n"
+            "Sich fürchten allezeit und weichen hinter sich,\n\n"
+            "So bitt’ ich Himmel, Luft, Wind, Hügel, Hainen, Wälder,\n"
+            "Wein, Brunnen, Wüstenei, Saat’, Höhlen, Steine, Felder\n"
+            "Und Felsen: sagt es ihr, sagt, sagt es ihr vor mich!"
         ),
     },
     {
         "author": "Friedrich von Logau",
-        "title": "Sinngedichte",
+        "title": "Neun Sinngedichte",
         "year": 1654,
         "collection": "Deutscher Sinn-Getichte Drey Tausend",
         "era": "renaissance_barock",
         "style": "elegie_reflexion",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "sourceYear": 1911,
         "text": (
             "Hoffnung ist ein fester Stab\n"
             "Und Geduld ein Reisekleid,\n"
             "Da man mit durch Welt und Grab\n"
             "Wandert in die Ewigkeit.\n\n"
-            "Leichter träget, was er träget,\n"
-            "Wer Geduld zur Bürde leget.\n\n"
             "Die Freundschaft, die der Wein gemacht,\n"
             "Wirkt, wie der Wein, nur eine Nacht.\n\n"
+            "Wozu ist Geld doch gut?\n"
+            "Wer’s nicht hat, hat nicht Mut;\n"
+            "Wer’s hat, hat Sorglichkeit;\n"
+            "Wer’s hat gehabt, hat Leid.\n\n"
             "Freude, Mäßigkeit und Ruh\n"
             "Schließt dem Arzt die Türe zu.\n\n"
             "Menschlich ist es, Sünde treiben;\n"
@@ -516,8 +497,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Simon Dach",
         "title": "Lied der Freundschaft",
-        "year": 1640,
-        "collection": "Chur-Brandenburgische Rose, Adler, Löw und Scepter",
+        "year": None,
+        "collection": "",
+        "sourceYear": 1911,
         "era": "renaissance_barock",
         "style": "lied_strophe",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -526,7 +508,7 @@ CURATED_POEMS: list[dict] = [
             "So wohl steht ihm nichts an,\n"
             "Als daß er Treu’ erzeigen\n"
             "Und Freundschaft halten kann;\n"
-            "Wann er mit seinesgleichen\n"
+            "Wenn er mit seinesgleichen\n"
             "Soll treten in ein Band,\n"
             "Verspricht sich, nicht zu weichen\n"
             "Mit Herzen, Mund und Hand.\n\n"
@@ -550,7 +532,7 @@ CURATED_POEMS: list[dict] = [
             "Die meine Seele liebt;\n"
             "Dann soll mir auch gefallen,\n"
             "Der mir sich herzlich gibt.\n"
-            "Mit diesen Bundsgesellen\n"
+            "Mit diesem Bundsgesellen\n"
             "Verlach’ ich Pein und Not,\n"
             "Geh’ auf den Grund der Höllen\n"
             "Und breche durch den Tod.\n\n"
@@ -634,6 +616,7 @@ CURATED_POEMS: list[dict] = [
         "title": "Wach auf, mein Herz, und singe",
         "year": 1647,
         "collection": "Praxis Pietatis Melica",
+        "sourceYear": 1883,
         "era": "renaissance_barock",
         "style": "ode_hymne",
         "source": "https://archive.org/details/paulusgerhardtsg01gerh",
@@ -642,14 +625,14 @@ CURATED_POEMS: list[dict] = [
             "Dem Schöpfer aller Dinge,\n"
             "Dem Geber aller Güter,\n"
             "Dem frommen Menschenhüter.\n\n"
-            "Heut, als die dunklen Schatten\n"
+            "Heint, als die dunklen Schatten\n"
             "Mich ganz umgeben hatten,\n"
             "Hat Satan mein begehret,\n"
-            "Gott aber hat’s gewehret.\n\n"
+            "Gott aber hat’s verwehret.\n\n"
             "Ja, Vater, als er suchte,\n"
             "Daß er mich fressen mochte,\n"
             "War ich in deinem Schoße,\n"
-            "Dein Flügel mich umschlosse.\n\n"
+            "Dein Flügel mich beschlosse.\n\n"
             "Du sprachst: „Mein Kind, nun liege\n"
             "Trotz dem, der dich betrüge;\n"
             "Schlaf wohl, laß dir nicht grauen,\n"
@@ -657,14 +640,14 @@ CURATED_POEMS: list[dict] = [
             "Dein Wort, das ist geschehen,\n"
             "Ich kann das Licht noch sehen,\n"
             "Von Not bin ich befreiet,\n"
-            "Dein Schutz hat mich erneuet.\n\n"
+            "Dein Schutz hat mich verneuet.\n\n"
             "Du willst ein Opfer haben,\n"
             "Hier bring’ ich meine Gaben:\n"
-            "Mein Weihrauch und mein Widder\n"
+            "Mein Weihrauch, Farr und Widder\n"
             "Sind mein Gebet und Lieder.\n\n"
             "Die wirst du nicht verschmähen,\n"
-            "Du kannst ins Herze sehen;\n"
-            "Denn du weißt, daß zur Gabe\n"
+            "Du kannst ins Herze sehen,\n"
+            "Und weißest, daß zur Gabe\n"
             "Ich ja nichts Beßres habe.\n\n"
             "So wollst du nun vollenden\n"
             "Dein Werk an mir und senden,\n"
@@ -672,7 +655,7 @@ CURATED_POEMS: list[dict] = [
             "Auf seinen Händen trage.\n\n"
             "Sprich Ja zu meinen Taten,\n"
             "Hilf selbst das Beste raten;\n"
-            "Denn Anfang, Mitt’ und Ende,\n"
+            "Den Anfang, Mitt’ und Ende,\n"
             "Ach, Herr, zum besten wende!\n\n"
             "Mit Segen mich beschütte,\n"
             "Mein Herz sei deine Hütte,\n"
@@ -938,8 +921,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Tränen des Vaterlandes (Anno 1636)",
-        "year": 1637,
-        "collection": "Sonnette",
+        "year": 1643,
+        "collection": "Sonnete",
         "era": "renaissance_barock",
         "style": "sonett",
         "allowedMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
@@ -948,7 +931,7 @@ CURATED_POEMS: list[dict] = [
             "Wir sind doch nunmehr ganz, ja mehr denn ganz verheeret!\n"
             "Der frechen Völker Schar, die rasende Posaun’,\n"
             "Das vom Blut fette Schwert, die donnernde Kartaun’\n"
-            "Hat allen Schweiß und Fleiß und Vorrat aufgezehret.\n\n"
+            "Hat aller Schweiß und Fleiß und Vorrat aufgezehret.\n\n"
             "Die Türme stehn in Glut, die Kirch’ ist umgekehret,\n"
             "Das Rathaus liegt im Graus, die Starken sind zerhaun,\n"
             "Die Jungfraun sind geschänd’t, und wo wir hin nur schaun,\n"
@@ -973,7 +956,7 @@ CURATED_POEMS: list[dict] = [
             "Der schnelle Tag ist hin, die Nacht schwingt ihre Fahn’\n"
             "Und führt die Sternen auf. Der Menschen müde Scharen\n"
             "Verlassen Feld und Werk; wo Tier’ und Vögel waren,\n"
-            "Trauert jetzt die Einsamkeit. Wie ist die Zeit vertan!\n\n"
+            "Traurt jetzt die Einsamkeit. Wie ist die Zeit vertan!\n\n"
             "Der Port naht mehr und mehr sich zu der Glieder Kahn.\n"
             "Gleichwie dies Licht verfiel, so wird in wenig Jahren\n"
             "Ich, du, und was man hat, und was man sieht, hinfahren.\n"
@@ -1068,7 +1051,7 @@ CURATED_POEMS: list[dict] = [
         "collection": "Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
-        "fixedDate": [12, 21],
+        "fixedDate": [12, 23],
         "source": "https://de.wikisource.org/wiki/Vber_die_Geburt_Jesu",
         "text": (
             "Nacht, mehr denn lichte Nacht! Nacht, lichter als der Tag,\n"
@@ -1089,8 +1072,8 @@ CURATED_POEMS: list[dict] = [
     },
     {
         "author": "Angelus Silesius",
-        "title": "Die Rose ist ohn’ Warum (Aus dem Cherubinischen Wandersmann)",
-        "year": 1657,
+        "title": "Sieben Sprüche aus dem Cherubinischen Wandersmann",
+        "year": 1675,
         "collection": "Cherubinischer Wandersmann",
         "era": "renaissance_barock",
         "style": "elegie_reflexion",
@@ -1114,27 +1097,29 @@ CURATED_POEMS: list[dict] = [
     },
     {
         "author": "Angelus Silesius",
-        "title": "Mensch, werde wesentlich (Aus dem Cherubinischen Wandersmann)",
+        "title": "Sprüche aus dem Cherubinischen Wandersmann (II)",
         "year": 1675,
         "collection": "Cherubinischer Wandersmann",
         "era": "renaissance_barock",
         "style": "elegie_reflexion",
         "source": "https://www.gutenberg.org/ebooks/48210",
         "text": (
-            "Mensch, werde wesentlich! Denn wann die Welt vergeht,\n"
+            "Mensch, werde wesentlich: denn wann die Welt vergeht,\n"
             "So fällt der Zufall weg, das Wesen, das besteht.\n\n"
-            "Halt an, wo läufst du hin? Der Himmel ist in dir:\n"
-            "Suchst du Gott anderswo, du fehlst ihn für und für.\n\n"
-            "Wird Christus tausendmal zu Bethlehem geboren\n"
-            "Und nicht in dir: du bleibst noch ewiglich verloren.\n\n"
-            "Das Kreuz zu Golgatha kann dich nicht von dem Bösen,\n"
-            "Wo es nicht auch in dir wird aufgericht’t, erlösen.\n\n"
-            "Ich selbst muß Sonne sein, ich muß mit meinen Strahlen\n"
-            "Das farbenlose Meer der ganzen Gottheit malen.\n\n"
+            "Das Brot ernährt dich nicht: was dich im Brote speist,\n"
+            "Ist Gottes ewigs Wort, ist Leben und ist Geist.\n\n"
             "Je mehr du dich aus dir kannst austun und entgießen:\n"
             "Je mehr muß Gott in dich mit seiner Gottheit fließen.\n\n"
-            "Freund, es ist auch genug. Im Fall du mehr willst lesen,\n"
-            "So geh und werde selbst die Schrift und selbst das Wesen."
+            "Mensch, wo du noch was bist, was weißt, was liebst und haßt,\n"
+            "So bist du, glaube mir, nicht ledig deiner Last.\n\n"
+            "Mensch, in dem Ursprung ist das Wasser rein und klar;\n"
+            "Trinkst du nicht aus dem Quell, so stehst du in Gefahr.\n\n"
+            "Wer ist, als wär’ er nicht und wär’ er nie geworden:\n"
+            "Der ist — o Seligkeit! — zu lauter Gotte worden.\n\n"
+            "Das Kreuz zu Golgatha kann dich nicht von dem Bösen,\n"
+            "Wo es nicht auch in dir wird aufgericht’t, erlösen.\n\n"
+            "Wird Christus tausendmal zu Bethlehem geboren\n"
+            "Und nicht in dir: du bleibst noch ewiglich verloren."
         ),
     },
     {
@@ -1143,9 +1128,10 @@ CURATED_POEMS: list[dict] = [
         "year": 1695,
         "posthumousPre1931": True,
         "collection": "Herrn von Hoffmannswaldau und andrer Deutschen auserlesene Gedichte",
+        "sourceYear": 1734,
         "era": "renaissance_barock",
         "style": "sonett",
-        "source": "https://de.wikipedia.org/wiki/Verg%C3%A4nglichkeit_der_Sch%C3%B6nheit",
+        "source": "https://archive.org/details/11089928bsb",
         "text": (
             "Es wird der bleiche Tod mit seiner kalten Hand\n"
             "Dir endlich mit der Zeit um deine Brüste streichen,\n"
@@ -1165,28 +1151,33 @@ CURATED_POEMS: list[dict] = [
     },
     {
         "author": "Christian Hoffmann von Hofmannswaldau",
-        "title": "Wo sind die Stunden der süßen Zeit",
+        "title": "Unum discamus mori",
         "year": 1679,
-        "posthumousPre1931": True,
         "collection": "Deutsche Übersetzungen und Getichte",
+        "sourceYear": 1838,
         "era": "renaissance_barock",
-        "style": "lied_strophe",
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "style": "elegie_reflexion",
+        "allowedMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "source": "https://archive.org/details/bub_gb_3WsoAAAAMAAJ",
         "text": (
-            "Wo sind die Stunden\n"
-            "Der süßen Zeit,\n"
-            "Da ich zuerst empfunden,\n"
-            "Wie deine Lieblichkeit\n"
-            "Mich dir verbunden?\n"
-            "Sie sind verrauscht; es bleibet doch dabei,\n"
-            "Daß alle Lust vergänglich sei.\n\n"
-            "Ich schwamm in Freude,\n"
-            "Der Liebe Hand\n"
-            "Spann mir ein Kleid von Seide;\n"
-            "Das Blatt hat sich gewandt,\n"
-            "Ich geh’ im Leide,\n"
-            "Ich wein’ jetzund, daß Lieb’ und Sonnenschein\n"
-            "Stets voller Angst und Wolken sein."
+            "Wenn wir die ganze Welt in unsern Kopf gefaßt,\n"
+            "Des Himmels Lauf gesehn, der Erde Ziel gemessen,\n"
+            "Bei frühem Morgenlicht und auch bei Nacht gesessen\n"
+            "Und alles durchgesucht, so kommt ein fremder Gast,\n"
+            "Weist uns das Stundenglas und spricht: „Mensch, lerne sterben,\n"
+            "Wo du nicht ewig willst an Leib und Seel’ verderben!“\n\n"
+            "Ach, wundervolle Kunst und unergründet Werk!\n"
+            "Die Weisheit, die zuvor ein ganzes Land geehret,\n"
+            "Wird da zum Kinderspiel. Was Plato hat gelehret,\n"
+            "Was Sokrates gesagt und was der Künste Berg\n"
+            "Von Klugheit bei sich hat, das wird zum Spiel für Toren:\n"
+            "Wer nicht recht sterben lernt, ist ewiglich verloren.\n\n"
+            "Und weil ich denn gewiß, daß jede Stunde mich\n"
+            "Aus diesem Leben ruft, daß Tag und Nacht bezeuget,\n"
+            "Wie stets der arme Mensch zu seinem Grabe steiget,\n"
+            "So mach’ ich mich bereit und trachte brünstiglich,\n"
+            "In dieser höchsten Kunst nur dieses zu begreifen,\n"
+            "Wie meine Seele mög’ in Todsgedanken reifen."
         ),
     },
     {
@@ -1194,6 +1185,7 @@ CURATED_POEMS: list[dict] = [
         "title": "Komm, Trost der Nacht, o Nachtigall",
         "year": 1668,
         "collection": "Der abenteuerliche Simplicissimus",
+        "sourceYear": 1911,
         "era": "renaissance_barock",
         "style": "lied_strophe",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -1229,11 +1221,11 @@ CURATED_POEMS: list[dict] = [
             "Kannst du loben\n"
             "Gott im Himmel hoch dort oben.\n\n"
             "Die Sterne, so am Himmel stehn,\n"
-            "Lassen sich zum Lob Gottes sehn\n"
-            "Und tun ihm Ehr’ beweisen;\n"
-            "Auch die Eul’, die nicht singen kann,\n"
+            "Sich lassen Gott zum Lobe sehn\n"
+            "Und Ehre ihm beweisen;\n"
+            "Die Eul’ auch, die nicht singen kann,\n"
             "Zeigt doch mit ihrem Heulen an,\n"
-            "Daß sie Gott wolle preisen.\n"
+            "Daß sie auch Gott tu’ preisen.\n"
             "Drum dein Stimmlein\n"
             "Laß erschallen, denn vor allen\n"
             "Kannst du loben\n"
@@ -1241,9 +1233,9 @@ CURATED_POEMS: list[dict] = [
             "Nur her, mein liebstes Vögelein,\n"
             "Wir wollen nicht die Faulsten sein\n"
             "Und schlafend liegen bleiben,\n"
-            "Sondern bis daß die Morgenröt’\n"
+            "Vielmehr, bis daß die Morgenröt’\n"
             "Erfreuet diese Wälder öd’,\n"
-            "Im Lob Gottes vertreiben.\n"
+            "In Gottes Lob vertreiben.\n"
             "Laß dein Stimmlein\n"
             "Laut erschallen, denn vor allen\n"
             "Kannst du loben\n"
@@ -1267,7 +1259,7 @@ CURATED_POEMS: list[dict] = [
             "Die vermenschet’ Allheit nachmals in dem Brot in uns sich schiebt\n"
             "Bei dem Gottes-Wundertisch durch ihr starkes Liebanfeuern.\n"
             "Dieses Gott-, nicht Engelbrot laß die Sünde nicht versäuern!\n"
-            "Ewig es begabt und labet; alles andre bald zerstiebt.\n\n"
+            "Ewig es begabt und labet; alles anders bald verstübt.\n\n"
             "Zwar es ist hoch dankenswert auch das leiblich Segengeben;\n"
             "Doch, ach, was die Seel’ ergötzet, äußerst zu erwünschen ist.\n"
             "Schatten-, Pfeil- und Flügelart ist mit seinem Gut dies Leben.\n\n"
@@ -1281,9 +1273,10 @@ CURATED_POEMS: list[dict] = [
         "title": "Lobe den Herren, den mächtigen König der Ehren",
         "year": 1680,
         "collection": "Glaub- und Liebes-Übung (Bundes-Lieder)",
+        "sourceYear": 1911,
         "era": "renaissance_barock",
         "style": "ode_hymne",
-        "source": "https://de.wikisource.org/wiki/Lobe_den_Herren",
+        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
         "text": (
             "Lobe den Herren, den mächtigen König der Ehren,\n"
             "Meine geliebete Seele, das ist mein Begehren.\n"
@@ -1318,9 +1311,10 @@ CURATED_POEMS: list[dict] = [
         "year": 1724,
         "posthumousPre1931": True,
         "collection": "Sammlung von Johann Christian Günthers Gedichten",
+        "sourceYear": 1764,
         "era": "renaissance_barock",
         "style": "lied_strophe",
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "source": "https://archive.org/details/10109874bsb",
         "text": (
             "Brüder, laßt uns lustig sein,\n"
             "Weil der Frühling währet\n"
@@ -1356,27 +1350,86 @@ CURATED_POEMS: list[dict] = [
             "Nach Manier der Alten.\n"
             "Fort! Mir wässert schon das Maul,\n"
             "Und, ihr andern, seid nicht faul,\n"
-            "Die Mode zu erhalten!"
+            "Die Mode zu erhalten!\n\n"
+            "Dieses Gläschen bring’ ich dir,\n"
+            "Daß die Liebste lebe\n"
+            "Und der Nachwelt bald von dir\n"
+            "Einen Abriß gebe!\n"
+            "Setzt ihr andern gleichfalls an,\n"
+            "Und wenn dieses ist getan,\n"
+            "So lebt der edle Rebe!"
         ),
     },
     {
         "author": "Johann Christian Günther",
-        "title": "Abendlied (Abermal ein Teil vom Jahre)",
+        "title": "Abschied (Schweig du doch nur, du Hälfte meiner Brust!)",
         "year": 1724,
         "posthumousPre1931": True,
         "collection": "Sammlung von Johann Christian Günthers Gedichten",
         "era": "renaissance_barock",
         "style": "lied_strophe",
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "source": "https://www.gutenberg.org/ebooks/45404",
         "text": (
-            "Abermal ein Teil vom Jahre,\n"
-            "Abermal ein Tag vollbracht,\n"
-            "Abermal ein Brett zur Bahre\n"
-            "Und ein Schritt zur Gruft gemacht!\n"
-            "Also nähert sich die Zeit\n"
-            "Nach und nach der Ewigkeit;\n"
-            "Also müssen wir auf Erden\n"
-            "Zu dem Tode reifer werden."
+            "Schweig du doch nur, du Hälfte meiner Brust!\n"
+            "Denn was du weinst, ist Blut aus meinem Herzen;\n"
+            "Ich taumle so und hab’ an nichts mehr Lust\n"
+            "Als an der Angst und den getreuen Schmerzen,\n"
+            "Womit der Stern, der unsre Leiber trennt,\n"
+            "Die Augen brennt.\n\n"
+            "Die Zärtlichkeit der innerlichen Qual\n"
+            "Erlaubt mir kaum, ein ganzes Wort zu machen.\n"
+            "Was dem geschieht, um welchen Keil und Strahl\n"
+            "Bei heißer Luft in weitem Felde krachen,\n"
+            "Geschieht auch mir durch dieses Donnerwort:\n"
+            "Nun muß ich fort.\n\n"
+            "Ach, harter Schluß, der unsre Musen zwingt,\n"
+            "Des Fleißes Ruhm in fremder Luft zu gründen,\n"
+            "Und der auch mich mit Furcht und Angst umringt!\n"
+            "Welch Pflaster kann den tiefen Riß verbinden,\n"
+            "Den tiefen Riß, der dich und mich zuletzt\n"
+            "In Kummer setzt?\n\n"
+            "Der Abschiedskuß verschließt mein Paradies,\n"
+            "Aus welchem mich Zeit und Verhängnis treiben;\n"
+            "Soviel bisher dein Antlitz Sonnen wies,\n"
+            "So mancher Blitz wird jetzt mein Schrecken bleiben.\n"
+            "Der Zweifel wacht und spricht von deiner Treu:\n"
+            "Sie ist vorbei.\n\n"
+            "Verzeih mir doch den Argwohn gegen dich,\n"
+            "Wer brünstig liebt, dem macht die Furcht stets bange.\n"
+            "Der Menschen Herz verändert wunderlich,\n"
+            "Wer weiß, wie bald mein Geist die Post empfange,\n"
+            "Daß die, so mich in Gegenwart geküßt,\n"
+            "Entfernt vergißt!\n\n"
+            "Gedenk’ einmal, wie schön wir vor gelebt,\n"
+            "Und wie geheim wir unsre Lust genossen:\n"
+            "Da hat kein Neid der Reizung widerstrebt,\n"
+            "Womit du mich an Hals und Brust geschlossen,\n"
+            "Da sah uns auch bei selbst erwünschter Ruh\n"
+            "Kein Wächter zu.\n\n"
+            "Genug! Ich muß, die Marterglocke schlägt!\n"
+            "Hier liegt mein Herz, da nimm es aus dem Munde\n"
+            "Und heb’ es auf: die Früchte, so es trägt,\n"
+            "Sind Ruh’ und Trost bei mancher bösen Stunde,\n"
+            "Und lies, sooft dein Gram die Leute flieht,\n"
+            "Mein Abschiedslied.\n\n"
+            "Wohin ich geh, begleitet mich dein Bild,\n"
+            "Kein fremder Zug wird mir den Schatz entreißen;\n"
+            "Es macht mich treu und ist ein Hoffnungsschild,\n"
+            "Wenn Neid und Not Verfolgungssteine schmeißen,\n"
+            "Bis daß die Hand, die uns hier Dörner flicht,\n"
+            "Die Myrten bricht.\n\n"
+            "Erinnre dich zum öftern meiner Huld\n"
+            "Und nähre sie mit süßem Angedenken.\n"
+            "Du wirst betrübt: dies ist des Abschieds Schuld,\n"
+            "So muß ich dich zum ersten Male kränken,\n"
+            "Und fordert mich der erste Gang von hier,\n"
+            "So sterb’ ich dir.\n\n"
+            "Ich sterbe dir, und soll ein fremder Sand\n"
+            "Den oft durch dich ergötzten Leib bedecken,\n"
+            "So gönne mir das letzte Liebespfand\n"
+            "Und laß ein Kreuz mit dieser Grabschrift stecken:\n"
+            "Wo ist ein Mensch, der treulich lieben kann?\n"
+            "Hier liegt der Mann!"
         ),
     },
 
@@ -1508,17 +1561,18 @@ CURATED_POEMS: list[dict] = [
         "title": "Die Forelle",
         "year": 1783,
         "collection": "Schwäbischer Musenalmanach",
+        "sourceYear": 1829,
         "era": "aufklaerung_sturm_und_drang",
         "style": "lied_strophe",
-        "source": "https://de.wikipedia.org/wiki/Die_Forelle",
+        "source": "https://archive.org/details/smmtlichegedic02schuuoft",
         "text": (
             "In einem Bächlein helle,\n"
             "Da schoß in froher Eil’\n"
-            "Die launische Forelle\n"
+            "Die launige Forelle\n"
             "Vorüber wie ein Pfeil.\n"
             "Ich stand an dem Gestade\n"
             "Und sah in süßer Ruh’\n"
-            "Des muntern Fischleins Bade\n"
+            "Des muntern Fisches Bade\n"
             "Im klaren Bächlein zu.\n\n"
             "Ein Fischer mit der Rute\n"
             "Wohl an dem Ufer stand,\n"
@@ -1528,7 +1582,7 @@ CURATED_POEMS: list[dict] = [
             "So dacht’ ich, nicht gebricht,\n"
             "So fängt er die Forelle\n"
             "Mit seiner Angel nicht.\n\n"
-            "Doch endlich ward dem Diebe\n"
+            "Doch plötzlich war dem Diebe\n"
             "Die Zeit zu lang. Er macht\n"
             "Das Bächlein tückisch trübe,\n"
             "Und eh’ ich es gedacht,\n"
@@ -1536,7 +1590,7 @@ CURATED_POEMS: list[dict] = [
             "Das Fischlein zappelt dran,\n"
             "Und ich mit regem Blute\n"
             "Sah die Betrogne an.\n\n"
-            "Ihr, die ihr noch am Quelle\n"
+            "Die ihr am goldnen Quelle\n"
             "Der sichern Jugend weilt,\n"
             "Denkt doch an die Forelle;\n"
             "Seht ihr Gefahr, so eilt!\n"
@@ -1767,12 +1821,92 @@ CURATED_POEMS: list[dict] = [
     },
     {
         "author": "Friedrich Schiller",
-        "title": "Die Bürgschaft",
-        "year": 1798,
-        "collection": "Musen-Almanach für das Jahr 1799",
+        "title": "Der Handschuh",
+        "year": 1800,
+        "collection": "Gedichte",
+        "sourceYear": 1911,
         "era": "klassik",
         "style": "ballade_erzaehlung",
-        "source": "https://de.wikisource.org/wiki/Die_B%C3%BCrgschaft",
+        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "text": (
+            "Vor seinem Löwengarten,\n"
+            "Das Kampfspiel zu erwarten,\n"
+            "Saß König Franz,\n"
+            "Und um ihn die Großen der Krone,\n"
+            "Und rings auf hohem Balkone\n"
+            "Die Damen in schönem Kranz.\n\n"
+            "Und wie er winkt mit dem Finger,\n"
+            "Auftut sich der weite Zwinger,\n"
+            "Und hinein mit bedächtigem Schritt\n"
+            "Ein Löwe tritt,\n"
+            "Und sieht sich stumm\n"
+            "Rings um,\n"
+            "Mit langem Gähnen,\n"
+            "Und schüttelt die Mähnen,\n"
+            "Und streckt die Glieder,\n"
+            "Und legt sich nieder.\n\n"
+            "Und der König winkt wieder,\n"
+            "Da öffnet sich behend\n"
+            "Ein zweites Tor,\n"
+            "Daraus rennt\n"
+            "Mit wildem Sprunge\n"
+            "Ein Tiger hervor.\n"
+            "Wie der den Löwen erschaut,\n"
+            "Brüllt er laut,\n"
+            "Schlägt mit dem Schweif\n"
+            "Einen furchtbaren Reif,\n"
+            "Und recket die Zunge,\n"
+            "Und im Kreise scheu\n"
+            "Umgeht er den Leu\n"
+            "Grimmig schnurrend;\n"
+            "Drauf streckt er sich murrend\n"
+            "Zur Seite nieder.\n\n"
+            "Und der König winkt wieder,\n"
+            "Da speit das doppelt geöffnete Haus\n"
+            "Zwei Leoparden auf einmal aus,\n"
+            "Die stürzen mit mutiger Kampfbegier\n"
+            "Auf das Tigertier;\n"
+            "Das packt sie mit seinen grimmigen Tatzen,\n"
+            "Und der Leu mit Gebrüll\n"
+            "Richtet sich auf — da wird’s still;\n"
+            "Und herum im Kreis,\n"
+            "Von Mordsucht heiß,\n"
+            "Lagern sich die greulichen Katzen.\n\n"
+            "Da fällt von des Altans Rand\n"
+            "Ein Handschuh von schöner Hand\n"
+            "Zwischen den Tiger und den Leu’n\n"
+            "Mitten hinein.\n\n"
+            "Und zu Ritter Delorges spottender Weis’\n"
+            "Wendet sich Fräulein Kunigund:\n"
+            "„Herr Ritter, ist eure Lieb’ so heiß,\n"
+            "Wie ihr mir’s schwört zu jeder Stund’,\n"
+            "Ei, so hebt mir den Handschuh auf!“\n\n"
+            "Und der Ritter in schnellem Lauf\n"
+            "Steigt hinab in den furchtbarn Zwinger\n"
+            "Mit festem Schritte,\n"
+            "Und aus der Ungeheuer Mitte\n"
+            "Nimmt er den Handschuh mit keckem Finger.\n\n"
+            "Und mit Erstaunen und mit Grauen\n"
+            "Sehn’s die Ritter und Edelfrauen,\n"
+            "Und gelassen bringt er den Handschuh zurück.\n"
+            "Da schallt ihm sein Lob aus jedem Munde,\n"
+            "Aber mit zärtlichem Liebesblick —\n"
+            "Er verheißt ihm sein nahes Glück —\n"
+            "Empfängt ihn Fräulein Kunigunde.\n"
+            "Und er wirft ihr den Handschuh ins Gesicht:\n"
+            "„Den Dank, Dame, begehr’ ich nicht!“\n"
+            "Und verläßt sie zur selben Stunde."
+        ),
+    },
+    {
+        "author": "Friedrich Schiller",
+        "title": "Die Bürgschaft",
+        "year": 1804,
+        "collection": "Gedichte",
+        "sourceYear": 1911,
+        "era": "klassik",
+        "style": "ballade_erzaehlung",
+        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
         "text": (
             "Zu Dionys, dem Tyrannen, schlich\n"
             "Damon, den Dolch im Gewande;\n"
@@ -1889,7 +2023,7 @@ CURATED_POEMS: list[dict] = [
             "„Und ist es zu spät, und kann ich ihm nicht\n"
             "Ein Retter willkommen erscheinen,\n"
             "So soll mich der Tod ihm vereinen.\n"
-            "Des rühme der blutige Tyrann sich nicht,\n"
+            "Des rühme der blut’ge Tyrann sich nicht,\n"
             "Daß der Freund dem Freunde gebrochen die Pflicht,\n"
             "Er schlachte der Opfer zweie\n"
             "Und glaube an Liebe und Treue!“\n\n"
@@ -2010,7 +2144,7 @@ CURATED_POEMS: list[dict] = [
             "Den des Seraphs Hymne preist,\n"
             "Dieses Glas dem guten Geist\n"
             "Überm Sternenzelt dort oben!\n\n"
-            "Festen Mut in schweren Leiden,\n"
+            "Festen Mut in schwerem Leiden,\n"
             "Hilfe, wo die Unschuld weint,\n"
             "Ewigkeit geschwornen Eiden,\n"
             "Wahrheit gegen Freund und Feind,\n"
@@ -2151,10 +2285,10 @@ CURATED_POEMS: list[dict] = [
         "title": "Wenn nicht mehr Zahlen und Figuren",
         "year": 1802,
         "posthumousPre1931": True,
-        "collection": "Heinrich von Ofterdingen (Novalis Schriften)",
+        "collection": "Novalis Schriften (Heinrich von Ofterdingen)",
         "era": "romantik",
         "style": "elegie_reflexion",
-        "source": "https://archive.org/details/bub_gb_EE7iAAAAMAAJ",
+        "source": "https://archive.org/details/10110359bsb",
         "text": (
             "Wenn nicht mehr Zahlen und Figuren\n"
             "Sind Schlüssel aller Kreaturen,\n"
@@ -2165,7 +2299,7 @@ CURATED_POEMS: list[dict] = [
             "Wenn dann sich wieder Licht und Schatten\n"
             "Zu echter Klarheit werden gatten\n"
             "Und man in Märchen und Gedichten\n"
-            "Erkennt die wahren Weltgeschichten,\n"
+            "Erkennt die ew’gen Weltgeschichten,\n"
             "Dann fliegt vor Einem geheimen Wort\n"
             "Das ganze verkehrte Wesen fort."
         ),
@@ -2275,8 +2409,10 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Clemens Brentano",
         "title": "Wiegenlied (Singet leise, leise, leise)",
-        "year": 1809,
-        "collection": "Gedichte",
+        "year": 1852,
+        "posthumousPre1931": True,
+        "collection": "Gesammelte Schriften",
+        "sourceYear": 1911,
         "era": "romantik",
         "style": "lied_strophe",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -2329,8 +2465,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Clemens Brentano",
         "title": "Abendständchen",
-        "year": 1804,
-        "collection": "Die lustigen Musikanten / Gedichte",
+        "year": 1803,
+        "collection": "Die lustigen Musikanten",
+        "sourceYear": 1911,
         "era": "romantik",
         "style": "lied_strophe",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -2343,6 +2480,38 @@ CURATED_POEMS: list[dict] = [
             "Wie es süß zum Herzen spricht!\n"
             "Durch die Nacht, die mich umfangen,\n"
             "Blickt zu mir der Töne Licht."
+        ),
+    },
+    {
+        "author": "Adelbert von Chamisso",
+        "title": "Du Ring an meinem Finger",
+        "year": 1831,
+        "collection": "Frauen-Liebe und Leben",
+        "sourceYear": 1911,
+        "era": "romantik",
+        "style": "lied_strophe",
+        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "text": (
+            "Du Ring an meinem Finger,\n"
+            "Mein goldnes Ringelein,\n"
+            "Ich drücke dich fromm an die Lippen,\n"
+            "Dich fromm an das Herze mein.\n\n"
+            "Ich hatt’ ihn ausgeträumet,\n"
+            "Der Kindheit friedlichen Traum,\n"
+            "Ich fand allein mich, verloren\n"
+            "Im öden, unendlichen Raum.\n\n"
+            "Du Ring an meinem Finger,\n"
+            "Da hast du mich erst belehrt,\n"
+            "Hast meinem Blick erschlossen\n"
+            "Des Lebens unendlichen Wert.\n\n"
+            "Ich werd’ ihm dienen, ihm leben,\n"
+            "Ihm angehören ganz,\n"
+            "Hin selber mich geben und finden\n"
+            "Verklärt mich in seinem Glanz.\n\n"
+            "Du Ring an meinem Finger,\n"
+            "Mein goldnes Ringelein,\n"
+            "Ich drücke dich fromm an die Lippen,\n"
+            "Dich fromm an das Herze mein."
         ),
     },
     {
@@ -2446,8 +2615,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Justinus Kerner",
         "title": "Wanderlied (Wohlauf! noch getrunken)",
-        "year": 1809,
-        "collection": "Gedichte",
+        "year": 1813,
+        "collection": "Deutscher Dichterwald",
+        "sourceYear": 1911,
         "era": "romantik",
         "style": "lied_strophe",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -2497,10 +2667,12 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Joseph von Eichendorff",
         "title": "Der frohe Wandersmann",
-        "year": 1823,
-        "collection": "Aus dem Leben eines Taugenichts / Gedichte",
+        "year": 1826,
+        "collection": "Aus dem Leben eines Taugenichts",
+        "sourceYear": 1921,
         "era": "romantik",
         "style": "lied_strophe",
+        "allowedMonths": [3, 4, 5, 6, 7, 8, 9],
         "source": "https://www.gutenberg.org/ebooks/8565",
         "text": (
             "Wem Gott will rechte Gunst erweisen,\n"
@@ -2636,11 +2808,12 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "August von Platen",
         "title": "Tristan",
-        "year": 1825,
+        "year": 1828,
         "collection": "Gedichte",
+        "sourceYear": 1834,
         "era": "romantik",
         "style": "elegie_reflexion",
-        "source": "https://de.wikipedia.org/wiki/Tristan_(Platen)",
+        "source": "https://archive.org/details/11261403bsb",
         "text": (
             "Wer die Schönheit angeschaut mit Augen,\n"
             "Ist dem Tode schon anheimgegeben,\n"
@@ -2730,9 +2903,10 @@ CURATED_POEMS: list[dict] = [
         "title": "Aus der Jugendzeit",
         "year": 1830,
         "collection": "Gedichte",
+        "sourceYear": 1911,
         "era": "romantik",
         "style": "lied_strophe",
-        "source": "https://www.gutenberg.org/ebooks/8565",
+        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
         "text": (
             "Aus der Jugendzeit, aus der Jugendzeit\n"
             "Klingt ein Lied mir immerdar;\n"
@@ -3003,8 +3177,10 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Annette von Droste-Hülshoff",
         "title": "Im Grase",
-        "year": 1845,
-        "collection": "Morgenblatt für gebildete Leser / Letzte Gaben",
+        "year": 1860,
+        "posthumousPre1931": True,
+        "collection": "Letzte Gaben",
+        "sourceYear": 1911,
         "era": "realismus_neunzehntes",
         "style": "elegie_reflexion",
         "allowedMonths": [5, 6, 7, 8],
@@ -3047,8 +3223,10 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Annette von Droste-Hülshoff",
         "title": "Mondesaufgang",
-        "year": 1845,
-        "collection": "Morgenblatt für gebildete Leser / Letzte Gaben",
+        "year": 1860,
+        "posthumousPre1931": True,
+        "collection": "Letzte Gaben",
+        "sourceYear": 1911,
         "era": "realismus_neunzehntes",
         "style": "elegie_reflexion",
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -3106,11 +3284,11 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Ferdinand Freiligrath",
         "title": "O lieb, so lang du lieben kannst",
-        "year": 1838,
-        "collection": "Gedichte",
+        "year": 1849,
+        "collection": "Zwischen den Garben",
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "source": "https://archive.org/details/10108204bsb",
         "text": (
             "O lieb, so lang du lieben kannst!\n"
             "O lieb, so lang du lieben magst!\n"
@@ -3157,12 +3335,12 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Emanuel Geibel",
         "title": "Der Mai ist gekommen",
-        "year": 1842,
+        "year": 1841,
         "collection": "Gedichte",
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
         "allowedMonths": [5],
-        "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
+        "source": "https://de.wikisource.org/wiki/Der_Mai_ist_gekommen",
         "text": (
             "Der Mai ist gekommen, die Bäume schlagen aus,\n"
             "Da bleibe, wer Lust hat, mit Sorgen zu Haus!\n"
@@ -3179,8 +3357,8 @@ CURATED_POEMS: list[dict] = [
             "Und abends im Städtlein, da kehr’ ich durstig ein:\n"
             "„Herr Wirt, Herr Wirt, eine Kanne blanken Wein!\n"
             "Ergreife die Fiedel, du lust’ger Spielmann du,\n"
-            "Von meinem Schatz das Liedel sing’ ich dazu.“\n\n"
-            "Und find’ ich keine Herberg’, so lieg’ ich zu Nacht\n"
+            "Von meinem Schatz das Liedel, das sing’ ich dazu.“\n\n"
+            "Und find’ ich keine Herberg’, so lieg’ ich zur Nacht\n"
             "Wohl unter blauem Himmel, die Sterne halten Wacht;\n"
             "Im Winde die Linde, die rauscht mich ein gemach,\n"
             "Es küsset in der Früh’ das Morgenrot mich wach.\n\n"
@@ -3348,9 +3526,10 @@ CURATED_POEMS: list[dict] = [
         "title": "Hyazinthen",
         "year": 1852,
         "collection": "Gedichte",
+        "sourceYear": 1872,
         "era": "realismus_neunzehntes",
         "style": "elegie_reflexion",
-        "source": "https://archive.org/details/gedichte00storgoog",
+        "source": "https://archive.org/details/11015741bsb",
         "text": (
             "Fern hallt Musik; doch hier ist stille Nacht,\n"
             "Mit Schlummerduft anhauchen mich die Pflanzen;\n"
@@ -3427,8 +3606,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Gottfried Keller",
         "title": "Abendlied (Augen, meine lieben Fensterlein)",
-        "year": 1879,
+        "year": 1883,
         "collection": "Gesammelte Gedichte",
+        "sourceYear": 1921,
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
         "source": "https://www.gutenberg.org/ebooks/8565",
@@ -3490,7 +3670,7 @@ CURATED_POEMS: list[dict] = [
         "text": (
             "Die Zeit geht nicht, sie stehet still,\n"
             "Wir ziehen durch sie hin;\n"
-            "Sie ist ein’ Karawanserei,\n"
+            "Sie ist ein’ Karawanserai,\n"
             "Wir sind die Pilger drin.\n\n"
             "Ein Etwas, form- und farbenlos,\n"
             "Das nur Gestalt gewinnt,\n"
@@ -3519,8 +3699,10 @@ CURATED_POEMS: list[dict] = [
         "title": "Waldlied",
         "year": 1846,
         "collection": "Gedichte",
+        "sourceYear": 1927,
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
+        "allowedMonths": [5, 6, 7, 8, 9],
         "source": "https://www.gutenberg.org/ebooks/75267",
         "text": (
             "Arm in Arm und Kron’ an Krone steht der Eichenwald verschlungen,\n"
@@ -3546,8 +3728,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Gottfried Keller",
         "title": "Sommernacht",
-        "year": 1846,
-        "collection": "Gedichte",
+        "year": 1883,
+        "collection": "Gesammelte Gedichte",
+        "sourceYear": 1911,
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
         "allowedMonths": [6, 7, 8],
@@ -3642,7 +3825,7 @@ CURATED_POEMS: list[dict] = [
         "collection": "Parabeln, Märchen und Gedichte",
         "era": "realismus_neunzehntes",
         "style": "elegie_reflexion",
-        "source": "https://de.wikisource.org/wiki/Das_Schiff_(Ebner-Eschenbach)",
+        "source": "https://www.gutenberg.org/ebooks/77889",
         "text": (
             "Das eilende Schiff, es kommt durch die Wogen\n"
             "Wie Sturmwind geflogen.\n\n"
@@ -3655,8 +3838,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Detlev von Liliencron",
         "title": "Die Musik kommt",
-        "year": 1883,
-        "collection": "Adjutantenritte und andere Gedichte",
+        "year": None,
+        "collection": "",
+        "sourceYear": 1921,
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
         "source": "https://www.gutenberg.org/ebooks/8565",
@@ -3725,8 +3909,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Friedrich Nietzsche",
         "title": "Vereinsamt",
-        "year": 1892,
-        "collection": "Gedichte und Sprüche",
+        "year": None,
+        "collection": "",
+        "sourceYear": 1921,
         "era": "realismus_neunzehntes",
         "style": "elegie_reflexion",
         "allowedMonths": [11, 1, 2],
@@ -3787,7 +3972,8 @@ CURATED_POEMS: list[dict] = [
         "title": "Die Glockenjungfern",
         "year": 1906,
         "collection": "Glockenlieder",
-        "era": "realismus_neunzehntes",
+        "sourceYear": 1911,
+        "era": "moderne",
         "style": "lied_strophe",
         "allowedMonths": [3, 4, 5],
         "source": "https://archive.org/details/dasoxforderbuchd00fieduoft",
@@ -3841,6 +4027,30 @@ CURATED_POEMS: list[dict] = [
     # 5. MODERNE & EXPRESSIONISMUS (Holz, Dehmel, van Hoddis, Stadler, Trakl,
     #    Heym, Hugo Ball)
     # =========================================================================
+    {
+        "author": "Stefan George",
+        "title": "Komm in den totgesagten park und schau",
+        "year": 1897,
+        "collection": "Das Jahr der Seele",
+        "era": "moderne",
+        "style": "lied_strophe",
+        "allowedMonths": [9, 10, 11],
+        "source": "https://archive.org/details/dasjahrderseele01geor",
+        "text": (
+            "Komm in den totgesagten park und schau:\n"
+            "Der schimmer ferner lächelnder gestade ·\n"
+            "Der reinen wolken unverhofftes blau\n"
+            "Erhellt die weiher und die bunten pfade.\n\n"
+            "Dort nimm das tiefe gelb · das weiche grau\n"
+            "Von birken und von buchs · der wind ist lau ·\n"
+            "Die späten rosen welkten noch nicht ganz ·\n"
+            "Erlese küsse sie und flicht den kranz.\n\n"
+            "Vergiss auch diese lezten astern nicht ·\n"
+            "Den purpur um die ranken wilder reben\n"
+            "Und auch was übrig blieb von grünem leben\n"
+            "Verwinde leicht im herbstlichen gesicht."
+        ),
+    },
     {
         "author": "Arno Holz",
         "title": "Vor meinem Fenster",

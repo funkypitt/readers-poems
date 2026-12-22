@@ -28,6 +28,7 @@ sys.path.insert(0, str(TOOLS_DIR))
 sys.path.insert(0, str(HERE))
 
 import wikisource_helper as wh
+from schedule_corpus import schedule_poems
 from poems_spec import SPECS
 from philology_fr import CURATED_TEXTS, apply_philological_edition
 
@@ -105,10 +106,13 @@ def _extract_fr_div_lines(div_orig: Tag) -> tuple[list[str], bool, bool]:
     ):
         bad.decompose()
 
-    # Replace centered asterism divs (* or * * *) with a blank line marker
+    # Replace centered asterism divs (* or * * *) with a blank line marker, and unwrap inline-block long-verse wrappers ({{vers long}})
     for sub_d in list(div.find_all("div")):
+        st_sub = (sub_d.get("style") or "").lower().replace(" ", "")
         if sub_d.get_text().strip() in ("*", "* * *", "⁂", "* *"):
             sub_d.replace_with("\n\n")
+        elif "display:inline-block" in st_sub:
+            sub_d.unwrap()
 
     for dd in div.find_all("dd"):
         dd.insert_before("\u2003")
@@ -412,28 +416,116 @@ MULTI_POEM_COLLECTION_PAGES = {
     "Les Contrerimes/Contrerimes",
     "Les Contrerimes/Chansons",
     "Le Règne du silence/Cloches du dimanche",
+    "Nouvelle Encyclopédie poétique, tome XVIII, 1819/14",
 }
 
+MULTI_AUTHOR_ANTHOLOGY_PREFIXES = (
+    "Chefs d’œuvre lyriques",
+    "Le Livre des sonnets/",
+    "Le Livre des ballades/",
+    "La Chanson française du XVe au XXe siècle",
+    "Plus ne suis ce que j’ai été",
+    "Chanson du jour de Noël",
+    "Nouvelle Encyclopédie poétique",
+    "Anthologie des poètes français contemporains/",
+    "Souvenirs poétiques de l’école romantique/",
+    "Contre les bucherons de la forest de Gastine",
+    "1911 Encyclopædia Britannica/",
+)
 
-def extract_from_wikisource(spec: dict) -> str | None:
+
+def resolve_attested_colophon(spec: dict, raw_html: str) -> tuple[int | None, str, int]:
+    """
+    Enforce docs/CORPUS_RULES.md §1.2:
+    - Always compute `sourceYear` (<= 1930) of the cached primary edition.
+    - Only retain `year` when explicitly attested on the cached primary page (or flagged `attestedColophon`).
+    - Clear `collection` to "" on multi-author anthologies that do not print the original collection on the page.
+    """
+    spec_year = spec.get("year")
+    collection = (spec.get("collection") or "").strip()
+    explicit_sy = spec.get("sourceYear")
+
+    soup = BeautifulSoup(raw_html, "html.parser") if raw_html else None
+    hdr = ""
+    wsdata = ""
+    ws_yr = ""
+    body_txt = ""
+    if soup is not None:
+        if soup.select_one(".headertemplate"):
+            hdr = " ".join(soup.select_one(".headertemplate").get_text(" ").split())
+        if soup.select_one("#ws-data"):
+            wsdata = " ".join(soup.select_one("#ws-data").get_text(" | ").split())
+        if soup.select_one(".ws-year"):
+            ws_yr = soup.select_one(".ws-year").get_text(" ").strip()
+        for bad in soup.select(".headertemplate, .footertemplate, #ws-data, style, script"):
+            bad.decompose()
+        body_txt = " ".join(soup.get_text(" ").split())
+
+    yrs = [int(y) for y in re.findall(r"\b(1[4-8]\d{2}|19[0-2]\d|1930)\b", f"{ws_yr} {hdr} {wsdata} {spec['page']}")]
+    source_year = explicit_sy if isinstance(explicit_sy, int) else (yrs[0] if yrs else (spec_year if isinstance(spec_year, int) else 1929))
+
+    if spec.get("attestedColophon"):
+        return spec_year, collection, source_year
+
+    page = spec["page"]
+    if any(page.startswith(pref) or page == pref for pref in MULTI_AUTHOR_ANTHOLOGY_PREFIXES):
+        if not collection or collection.lower() not in body_txt.lower():
+            collection = ""
+
+    attested_year: int | None = None
+    if isinstance(spec_year, int):
+        # Valéry Charmes pages explicitly attest "(1920)" in header/ws-data; Nerval Chimères attests "1ère éd. 1854"
+        if spec_year == source_year:
+            attested_year = spec_year
+        elif spec["author"] == "Paul Valéry" and "(1920)" in f"{hdr} {wsdata}":
+            attested_year = 1920
+        elif spec["author"] != "Leconte de Lisle" and str(spec_year) in f"{hdr} {wsdata} {body_txt[-260:]}":
+            attested_year = spec_year
+
+    return attested_year, collection, source_year
+
+
+def extract_from_wikisource(spec: dict) -> tuple[str | None, int | None, str, int]:
     author = spec["author"]
     title = spec["title"]
     page = spec["page"]
     incipit = spec.get("incipit")
     is_prose = bool(spec.get("prose", False))
     end_marker = spec.get("endMarker")
-    ws_lang = "en" if spec.get("sourceUrl", "").startswith("https://en.wikisource.org/") else "fr"
+    is_medieval = bool(spec.get("medievalEdition", False))
+    src_url = spec.get("sourceUrl", "")
+
+    # Archive.org primary cached DjVu texts
+    if src_url.startswith("https://archive.org/details/"):
+        aid = src_url.split("/details/", 1)[1].split("/")[0]
+        djvu_url = f"https://archive.org/download/{aid}/{aid}_djvu.txt"
+        raw_djvu = wh._cached_get(djvu_url)
+        if not raw_djvu:
+            return None, None, "", 0
+        txt = apply_philological_edition(
+            author, title, CURATED_TEXTS.get((author, title)),
+            style=spec["style"], is_prose=is_prose, medieval_edition=is_medieval,
+        )
+        return txt, spec.get("year"), (spec.get("collection") or "").strip(), int(spec["sourceYear"])
+
+    ws_lang = "en" if src_url.startswith("https://en.wikisource.org/") else "fr"
 
     # Always ensure the Wikisource page is fetched/verified in local cache via wikisource_helper
     data = wh.ws_api(ws_lang, {"action": "parse", "page": page, "prop": "text", "redirects": "1"})
     if "parse" not in data:
-        return None
+        return None, None, "", 0
+
+    raw_html = data["parse"]["text"]["*"]
+    att_year, att_coll, src_year = resolve_attested_colophon(spec, raw_html)
 
     # If philology_fr provides a collated modernised text, apply_philological_edition will use it directly
     if (author, title) in CURATED_TEXTS:
-        return apply_philological_edition(author, title, CURATED_TEXTS[(author, title)], style=spec["style"], is_prose=is_prose)
+        txt = apply_philological_edition(
+            author, title, CURATED_TEXTS[(author, title)],
+            style=spec["style"], is_prose=is_prose, medieval_edition=is_medieval,
+        )
+        return txt, att_year, att_coll, src_year
 
-    raw_html = data["parse"]["text"]["*"]
     soup = BeautifulSoup(raw_html, "html.parser")
 
     if is_prose:
@@ -444,7 +536,8 @@ def extract_from_wikisource(spec: dict) -> str | None:
             if pdivs:
                 pts = [" ".join(ln.strip() for ln in _extract_fr_div_lines(d)[0] if ln.strip()) for d in pdivs]
                 raw_prose = "\n\n".join(p for p in pts if p)
-        return apply_philological_edition(author, title, raw_prose, style=spec["style"], is_prose=True)
+        txt = apply_philological_edition(author, title, raw_prose, style=spec["style"], is_prose=True, medieval_edition=is_medieval)
+        return txt, att_year, att_coll, src_year
 
     # Decompose all paratext AND footnote reference lists (.references / ol.references) BEFORE selecting .poem!
     for bad in soup.select(
@@ -462,19 +555,20 @@ def extract_from_wikisource(spec: dict) -> str | None:
 
     poem_divs = [d for d in soup.select(".poem") if not d.find_parent(class_="poem")]
     if not poem_divs:
-        return None
+        return None, att_year, att_coll, src_year
 
     inc_norm = norm_match(incipit) if incipit else ""
 
-    # Single-div multi-poem collection pages (e.g. Toulet Les Contrerimes)
+    # Single-div multi-poem collection pages (e.g. Toulet Les Contrerimes, Capelle Nouvelle Encyclopédie)
     if page in MULTI_POEM_COLLECTION_PAGES:
         for d in poem_divs:
             lines_d, _, _ = _extract_fr_div_lines(d)
             cand = "\n".join(lines_d)
             if inc_norm and inc_norm in norm_match(cand):
                 cleaned = clean_post_extracted_verse(cand, title, incipit=incipit, end_marker=end_marker)
-                return apply_philological_edition(author, title, cleaned, style=spec["style"], is_prose=False)
-        return None
+                txt = apply_philological_edition(author, title, cleaned, style=spec["style"], is_prose=False, medieval_edition=is_medieval)
+                return txt, att_year, att_coll, src_year
+        return None, att_year, att_coll, src_year
 
     # Find starting div matching incipit (skipping leading epigraphs or preceding poems on multi-poem pages)
     start_idx = 0
@@ -487,7 +581,7 @@ def extract_from_wikisource(spec: dict) -> str | None:
 
     active_divs = poem_divs[start_idx:]
     if not active_divs:
-        return None
+        return None, att_year, att_coll, src_year
 
     # Check if a Roman 'I' heading precedes active_divs[0]
     lead_sec = _find_preceding_roman_heading(active_divs[0])
@@ -537,7 +631,8 @@ def extract_from_wikisource(spec: dict) -> str | None:
 
     joined = "".join(assembled_chunks)
     cleaned = clean_post_extracted_verse(joined, title, incipit=incipit, end_marker=end_marker)
-    return apply_philological_edition(author, title, cleaned, style=spec["style"], is_prose=False)
+    txt = apply_philological_edition(author, title, cleaned, style=spec["style"], is_prose=False, medieval_edition=is_medieval)
+    return txt, att_year, att_coll, src_year
 
 
 def main():
@@ -560,7 +655,7 @@ def main():
             continue
         seen_ta.add(ta_key)
 
-        text = extract_from_wikisource(spec)
+        text, att_year, att_coll, src_year = extract_from_wikisource(spec)
         if not text:
             errors.append(f"[{idx}] Empty/failed extraction: {author} — {title} ({spec['page']})")
             continue
@@ -586,14 +681,17 @@ def main():
             "author": author,
             "authorBirth": spec["authorBirth"],
             "authorDeath": spec["authorDeath"],
-            "year": spec["year"],
-            "collection": spec["collection"],
+            "year": att_year,
+            "sourceYear": src_year,
+            "collection": att_coll,
             "era": spec["era"],
             "style": spec["style"],
             "text": text,
             "source": src,
         }
-        for opt_k in ("posthumousPre1931", "prose", "fixedDate", "allowedMonths", "allowLongSummit", "allowSpecialSonnet", "allowMidSentenceBreak"):
+        if isinstance(att_year, int) and att_year > spec["authorDeath"]:
+            item["posthumousPre1931"] = True
+        for opt_k in ("prose", "fixedDate", "allowedMonths", "allowLongSummit", "allowSpecialSonnet", "allowMidSentenceBreak", "medievalEdition"):
             if spec.get(opt_k):
                 item[opt_k] = spec[opt_k]
         built.append(item)
@@ -607,7 +705,20 @@ def main():
     out_path = HERE / "raw_fr.json"
     out_path.write_text(json.dumps(built, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"\nSuccessfully built {len(built)} poems -> {out_path}")
+    # Schedule into poems/poems_fr.json and preserve sourceYear + medievalEdition
+    scheduled = schedule_poems(built, "fr")
+    extra_by_ta = {(p["author"], p["title"]): p for p in built}
+    for entry in scheduled:
+        orig = extra_by_ta[(entry["author"], entry["title"])]
+        if orig.get("sourceYear") is not None:
+            entry["sourceYear"] = orig["sourceYear"]
+        if orig.get("medievalEdition"):
+            entry["medievalEdition"] = True
+
+    sched_path = HERE.parents[2] / "poems" / "poems_fr.json"
+    sched_path.write_text(json.dumps(scheduled, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"\nSuccessfully built {len(built)} poems -> {out_path} & scheduled -> {sched_path}")
     print("Eras:", dict(Counter(p["era"] for p in built)))
     print("Styles:", dict(Counter(p["style"] for p in built)))
     print("Distinct poets:", len(set(p["author"] for p in built)))

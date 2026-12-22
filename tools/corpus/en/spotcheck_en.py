@@ -10,8 +10,9 @@ by_len = sorted(data, key=lambda p: len([x for x in p["text"].splitlines() if x.
 special_titles = {
     "Elegy Written in a Country Churchyard", "The Owl and the Pussy-Cat", "Jabberwocky",
     "Sailing to Byzantium", "Lean Out of the Window", "London Snow", "Snake", "Piano",
-    "Jerusalem («And did those feet in ancient time»)", "The Charge of the Light Brigade",
+    "Jerusalem (“And did those feet in ancient time”)", "The Charge of the Light Brigade",
     "Our Casuarina Tree", "In the Bleak Midwinter", "Ring Out, Wild Bells", "Auld Lang Syne",
+    "Easter Wings", "Because I could not stop for Death",
 }
 
 sample = []
@@ -44,7 +45,10 @@ for tag, p in sample:
     lines_out.append("=" * 78)
     lines_out.append(f"[{tag}] {p['id']} (Day {p['day']}: {p['month']}/{p['dayOfMonth']}) | {lc} lines")
     lines_out.append(f"TITLE : {p['title']}")
-    lines_out.append(f"AUTHOR: {p['author']} ({p['authorBirth']}–{p['authorDeath']}) | YEAR: {p['year']} | COLL: {p['collection']}")
+    lifespan = f" ({p['authorBirth']}–{p['authorDeath']})" if (p["authorBirth"] and p["authorDeath"]) else ""
+    yr_str = str(p["year"]) if p["year"] is not None else f"unattested (source {p.get('sourceYear', 'pre-1931')})"
+    coll_str = p["collection"] or "—"
+    lines_out.append(f"AUTHOR: {p['author']}{lifespan} | YEAR: {yr_str} | COLL: {coll_str}")
     lines_out.append(f"ERA   : {p['era']} | STYLE: {p['style']} | SRC: {p.get('source')}")
     lines_out.append("-" * 78)
     lines_out.append(p["text"])

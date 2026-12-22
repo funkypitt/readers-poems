@@ -91,6 +91,7 @@ AUTHORS: dict[str, tuple[int | None, int | None, str, str, bool]] = {
     "Manuel González Prada": (1844, 1918, "posromanticismo_xix", "Perú", False),
     "Manuel Acuña": (1849, 1873, "posromanticismo_xix", "México", False),
     "Salomé Ureña": (1850, 1897, "posromanticismo_xix", "República Dominicana", True),
+    "Mercedes Matamoros": (1851, 1906, "posromanticismo_xix", "Cuba", True),
     "Salvador Díaz Mirón": (1853, 1928, "posromanticismo_xix", "México", False),
     "Adela Zamudio": (1854, 1928, "posromanticismo_xix", "Bolivia", True),
     "José María Gabriel y Galán": (1870, 1905, "posromanticismo_xix", "España", False),
@@ -146,9 +147,9 @@ POEM_SPECS: list[tuple] = [
     # =========================================================================
     # 1. EDAD MEDIA Y RENACIMIENTO (59 poems)
     # =========================================================================
-    ("curated", ("anon_romance_del_prisionero", "https://es.wikisource.org/wiki/Romance_del_prisionero"),
-     "Anónimo (Romancero viejo)", "Romance del prisionero («Que por mayo era, por mayo»)", None, "Romancero viejo", "romance_balada",
-     {"allowedMonths": [5]}),
+    ("curated", ("anon_romance_del_prisionero", "https://archive.org/download/dli.ministry.04974/23229.157.E.173_djvu.txt"),
+     "Anónimo (Romancero viejo)", "Romance del prisionero («Por el mes era de mayo»)", None, "Romancero viejo", "romance_balada",
+     {"allowedMonths": [5], "sourceYear": 1913}),
     ("mp", 8, "Anónimo (Romancero viejo)", "Romance del conde Arnaldos", None, "Romancero viejo", "romance_balada",
      {"fixedDate": [6, 24]}),
     ("ws", "La mañana de San Juan...", "Anónimo (Romancero viejo)", "Romance de la mañana de San Juan", None, "Romancero viejo", "romance_balada",
@@ -170,9 +171,9 @@ POEM_SPECS: list[tuple] = [
      "Marqués de Santillana", "Serranilla de Lozoyuela", 1852, "Obras", "cancion_rima", {}),
     ("ws", "Lejos de vos", "Marqués de Santillana", "Soneto («Lejos de vos y cerca de cuidado»)", 1852, "Sonetos fechos al itálico modo", "soneto", {}),
 
+    ("mp", 2, "Jorge Manrique", "Coplas a la muerte de su padre", None, "", "elegia_meditacion", {"sourceYear": 1908}),
     ("ws", "Canción: Es una muerte escondida", "Jorge Manrique", "Canción («Es una muerte escondida»)", 1511, "Cancionero general", "cancion_rima", {}),
     ("ws", "Canción: No tardes, Muerte, que muero", "Jorge Manrique", "Canción («No tardes, Muerte, que muero»)", 1511, "Cancionero general", "cancion_rima", {}),
-    ("ws", "Esparza: Yo callé males sufriendo", "Jorge Manrique", "Esparza («Yo callé males sufriendo»)", 1511, "Cancionero general", "cancion_rima", {}),
 
     ("ford", ("(End of fifteenth century)\n\n\nCANCIÓN", "Juan Álvarez Gato"),
      "Comendador Escrivá", "Canción («Ven, muerte, tan escondida»)", 1511, "Cancionero general", "cancion_rima", {}),
@@ -269,8 +270,8 @@ POEM_SPECS: list[tuple] = [
      "Lope de Vega", "Canción de la Virgen («Pues andáis en las palmas»)", 1612, "Pastores de Belén", "romance_balada",
      {"fixedDate": [12, 25]}),
     ("ws", "Un soneto me manda hacer Violante", "Lope de Vega", "Soneto de repente («Un soneto me manda hacer Violante»)", 1617, "La niña de plata", "soneto", {}),
-    ("curated", ("lope_desmayarse", "https://es.wikisource.org/wiki/Sancho_Salda%C3%B1a/09"),
-     "Lope de Vega", "Soneto CXXVI («Desmayarse, atreverse, estar furioso»)", 1602, "Rimas", "soneto", {}),
+    ("curated", ("lope_desmayarse", "https://archive.org/details/florestaderimasa03bohl"),
+     "Lope de Vega", "Soneto CXXVI («Desmayarse, atreverse, estar furioso»)", None, "", "soneto", {"sourceYear": 1825}),
     ("ws", "Ir y quedarse, y con quedar partirse", "Lope de Vega", "Soneto LXI («Ir y quedarse, y con quedar partirse»)", 1602, "Rimas", "soneto", {}),
     ("mp", 44, "Lope de Vega", "Soneto CLXXXVIII («Suelta mi manso, mayoral extraño»)", 1602, "Rimas", "soneto", {}),
     ("mp", 45, "Lope de Vega", "Soneto XVIII («¿Qué tengo yo, que mi amistad procuras?»)", 1614, "Rimas sacras", "soneto", {}),
@@ -281,10 +282,10 @@ POEM_SPECS: list[tuple] = [
     ("mp", 47, "Lope de Vega", "Temores en el favor («Cuando en mis manos, Rey eterno, os miro»)", 1614, "Rimas sacras", "soneto", {}),
 
     ("curated", ("gongora_caido_se_le_ha_un_clavel", "https://www.gutenberg.org/ebooks/41810"),
-     "Luis de Góngora", "Villancico al Nacimiento («Caído se le ha un clavel»)", 1627, "Obras en verso del Homero español", "cancion_rima",
-     {"allowedMonths": [12], "allowedDays": md_range(12, 20, 22)}),
-    ("curated", ("gongora_varia_imaginacion", "https://es.wikisource.org/wiki/A_un_sue%C3%B1o"),
-     "Luis de Góngora", "Al sueño («Varia imaginación que, en mil intentos»)", 1627, "Obras en verso del Homero español", "soneto", {}),
+     "Luis de Góngora", "Villancico al Nacimiento («Caído se le ha un clavel»)", None, "", "cancion_rima",
+     {"allowedMonths": [12], "allowedDays": md_range(12, 20, 22), "sourceYear": 1917}),
+    ("curated", ("gongora_varia_imaginacion", "https://archive.org/details/florestaderimasa03bohl"),
+     "Luis de Góngora", "Al sueño («Varia imaginación que, en mil intentos»)", None, "", "soneto", {"sourceYear": 1825}),
     ("ws", "Mientras por competir con tu cabello", "Luis de Góngora", "Soneto CLXVI («Mientras por competir con tu cabello»)", 1627, "Obras en verso del Homero español", "soneto", {}),
     ("ws", "La dulce boca que a gustar convida", "Luis de Góngora", "Soneto («La dulce boca que a gustar convida»)", 1627, "Obras en verso del Homero español", "soneto", {}),
     ("ws", "A Córdoba", "Luis de Góngora", "A Córdoba («¡Oh excelso muro, oh torres coronadas!»)", 1605, "Flores de poetas ilustres", "soneto", {}),
@@ -303,7 +304,8 @@ POEM_SPECS: list[tuple] = [
      {"fixedDate": [12, 31]}),
     ("mp", 56, "Francisco de Quevedo", "Soneto («Ya formidable y espantoso suena»)", 1648, "El Parnaso español", "soneto", {}),
     ("mp", 55, "Francisco de Quevedo", "Memoria inmortal de don Pedro Girón, duque de Osuna («Faltar pudo su patria al grande Osuna»)", 1648, "El Parnaso español", "soneto", {}),
-    ("ws", "A una nariz", "Francisco de Quevedo", "A una nariz («Érase un hombre a una nariz pegado»)", 1648, "El Parnaso español", "soneto", {}),
+    ("curated", ("quevedo_a_una_nariz", "https://archive.org/details/florestaderimasa03bohl"),
+     "Francisco de Quevedo", "A una nariz («Érase un hombre a una nariz pegado»)", None, "", "soneto", {"sourceYear": 1825}),
     ("ws", "Algunos años antes de su prisión última, me envió este excelente soneto, desde la torre", "Francisco de Quevedo", "Desde la Torre de Juan Abad («Retirado en la paz de estos desiertos»)", 1648, "El Parnaso español", "soneto", {}),
     ("ws", "Enseña a morir antes", "Francisco de Quevedo", "Enseña cómo todas las cosas avisan de la muerte", 1648, "El Parnaso español", "soneto", {}),
     ("mp", 58, "Francisco de Quevedo", "Letrilla satírica («Poderoso caballero es don Dinero»)", 1605, "Flores de poetas ilustres", "cancion_rima", {}),
@@ -362,13 +364,14 @@ POEM_SPECS: list[tuple] = [
     ("mp", 66, "Manuel María de Arjona", "La diosa del bosque", 1808, "Poesías", "oda_himno",
      {"allowedMonths": [5]}),
 
-    ("ws", "El Anauco", "Andrés Bello", "El Anauco", 1826, "Repertorio Americano", "romance_balada", {}),
-    ("ws", "Mis deseos (Bello)", "Andrés Bello", "Mis deseos", 1881, "Obras completas: Poesías", "soneto", {}),
-    ("ws", "A la victoria de Bailén", "Andrés Bello", "A la victoria de Bailén", 1881, "Obras completas: Poesías", "soneto", {}),
+    ("ws", "El Anauco", "Andrés Bello", "El Anauco", 1883, "Obras completas: Poesías", "romance_balada", {}),
+    ("ws", "Mis deseos (Bello)", "Andrés Bello", "Mis deseos", 1883, "Obras completas: Poesías", "soneto", {}),
+    ("ws", "A la victoria de Bailén", "Andrés Bello", "A la victoria de Bailén", 1883, "Obras completas: Poesías", "soneto", {}),
 
     ("mp", 74, "Duque de Rivas", "Al faro de Malta", 1834, "Poesías", "oda_himno", {}),
     ("ws", "A Lucianela", "Duque de Rivas", "A Lucianela", 1834, "Poesías", "soneto", {}),
-    ("ws", "El álamo derribado", "Duque de Rivas", "El álamo derribado", 1820, "Poesías", "soneto", {}),
+    ("curated", ("rivas_el_alamo_derribado", "https://archive.org/details/obrascompletasde01riva"),
+     "Duque de Rivas", "El álamo derribado", None, "Obras completas", "soneto", {"sourceYear": 1884}),
     ("ws", "Cual suele en la floresta deliciosa", "Duque de Rivas", "Soneto («Cual suele en la floresta deliciosa»)", 1814, "Poesías", "soneto", {}),
 
     ("mp", 73, "José María Heredia", "Niágara", 1832, "Poesías", "oda_himno", {"allowLongSummit": True}),
@@ -378,9 +381,9 @@ POEM_SPECS: list[tuple] = [
 
     ("mp", 83, "Juan Arolas", "Sé más feliz que yo", 1840, "Poesías caballerescas y orientales", "cancion_rima", {}),
 
-    ("curated", ("espronceda_cancion_del_pirata", "https://www.gutenberg.org/ebooks/65880"),
+    ("curated", ("espronceda_cancion_del_pirata", "https://es.wikisource.org/wiki/Canci%C3%B3n_del_pirata"),
      "José de Espronceda", "Canción del pirata («Con diez cañones por banda»)", 1835, "El Artista", "cancion_rima",
-     {"allowLongSummit": True}),
+     {"allowLongSummit": True, "sourceYear": 1876}),
     ("ws", "A la muerte de Torrijos y sus compañeros", "José de Espronceda", "A la muerte de Torrijos y sus compañeros", 1840, "Poesías", "soneto", {}),
     ("ws", "Fresca, lozana, pura y olorosa", "José de Espronceda", "Soneto («Fresca, lozana, pura y olorosa»)", 1840, "Poesías", "soneto", {}),
     ("ws", "La cautiva (Espronceda)", "José de Espronceda", "La cautiva", 1840, "Poesías", "romance_balada", {}),
@@ -400,7 +403,7 @@ POEM_SPECS: list[tuple] = [
     ("ford", ("Á WASHINGTON", "Á UN RUISEÑOR"), "Gertrudis Gómez de Avellaneda", "A Washington", 1841, "Poesías", "soneto", {}),
     ("ws", "A un cocuyo", "Gertrudis Gómez de Avellaneda", "A un cocuyo", 1850, "Poesías", "oda_himno", {}),
 
-    ("mp", 79, "José Zorrilla", "Introducción a los «Cantos del Trovador»", 1840, "Cantos del Trovador", "romance_balada", {}),
+    ("mp", 79, "José Zorrilla", "Introducción a los «Cantos del Trovador»", 1840, "Cantos del Trovador", "oda_himno", {}),
     ("ford", ("Á LA MEMORIA DE LARRA", "TOLEDO"), "José Zorrilla", "A la memoria desgraciada del joven literato don Mariano José de Larra", 1837, "Poesías", "elegia_meditacion", {}),
     ("ford", ("LA FUENTE", "Á LA MEMORIA DE LARRA"), "José Zorrilla", "La fuente", 1838, "Poesías", "cancion_rima", {}),
 
@@ -409,10 +412,10 @@ POEM_SPECS: list[tuple] = [
     ("ws", "A una gota de rocío", "Carolina Coronado", "A una gota de rocío", 1843, "Poesías", "soneto", {}),
     ("ws", "¡Oh, cuál te adoro!", "Carolina Coronado", "¡Oh, cuál te adoro!", 1852, "Poesías", "soneto", {}),
 
-    ("curated", ("veintimilla_quejas", "https://es.wikisource.org/wiki/Quejas_(Veintimilla)"),
-     "Dolores Veintimilla", "¡Quejas! («¡Y amarle pude!… Al sol de la existencia»)", 1885, "Lira ecuatoriana", "elegia_meditacion",
+    ("ws", "Quejas (Veintimilla)",
+     "Dolores Veintimilla", "¡Quejas! («¡Y amarle pude!… Al sol de la existencia»)", 1908, "Producciones literarias", "elegia_meditacion",
      {"allowedMonths": [4]}),
-    ("ws", "La noche y mi dolor", "Dolores Veintimilla", "La noche y mi dolor", 1885, "Lira ecuatoriana", "elegia_meditacion", {}),
+    ("ws", "La noche y mi dolor", "Dolores Veintimilla", "La noche y mi dolor", 1908, "Producciones literarias", "elegia_meditacion", {}),
 
     # =========================================================================
     # 4. POSROMANTICISMO Y SIGLO XIX (50 poems)
@@ -466,7 +469,9 @@ POEM_SPECS: list[tuple] = [
     ("ws", "No me pidas una flor", "Manuel González Prada", "Rondel («No me pidas una flor»)", 1901, "Minúsculas", "cancion_rima", {}),
     ("ws", "Adónde vas tan hermosa", "Manuel González Prada", "Rondel («¿Adónde vas tan hermosa?»)", 1901, "Minúsculas", "cancion_rima", {}),
 
-    ("ws", "A una flor (Acuña)", "Manuel Acuña", "A una flor", 1874, "Poesías", "soneto", {}),
+    ("curated", ("acuna_nocturno_a_rosario", "https://archive.org/details/poesasconunpr00acuuoft"),
+     "Manuel Acuña", "Nocturno a Rosario", None, "Poesías", "elegia_meditacion",
+     {"allowLongSummit": True, "sourceYear": 1894}),
 
     ("curated", ("urena_el_ave_y_el_nido", "https://archive.org/details/poesiasdesalomu00henrgoog"),
      "Salomé Ureña", "El ave y el nido", 1880, "Poesías", "cancion_rima", {}),
@@ -478,7 +483,9 @@ POEM_SPECS: list[tuple] = [
     ("ws", "Asonancias", "Salvador Díaz Mirón", "Asonancias («Sabedlo, soberanos y vasallos»)", 1886, "Poesías", "romance_balada", {}),
 
     ("ws", "Nacer hombre", "Adela Zamudio", "Nacer hombre", 1887, "Ensayos poéticos", "cancion_rima", {}),
-    ("ws", "Quo Vadis (poesía)", "Adela Zamudio", "Quo vadis?", 1914, "Ráfagas", "elegia_meditacion", {}),
+    ("curated", ("zamudio_poeta", "https://archive.org/download/parnaso-boliviano/Parnaso_boliviano_djvu.txt"),
+     "Adela Zamudio", "¡Poeta! («En la ruidosa fiesta del trabajo»)", None, "Parnaso boliviano", "silva_verso_moderno",
+     {"sourceYear": 1918}),
 
     ("ws", "A un sabio", "José María Gabriel y Galán", "A un sabio", 1902, "Castellanas", "soneto", {}),
     ("ws", "Almas", "José María Gabriel y Galán", "Almas", 1905, "Religiosas", "soneto", {}),
@@ -491,45 +498,47 @@ POEM_SPECS: list[tuple] = [
     ("ws", "Versos sencillos/VII", "José Martí", "Versos sencillos, VII («Para Aragón, en España»)", 1891, "Versos sencillos", "cancion_rima", {}),
     ("ws", "Versos sencillos/IX", "José Martí", "La niña de Guatemala (Versos sencillos, IX)", 1891, "Versos sencillos", "romance_balada", {}),
     ("ws", "Versos sencillos/X", "José Martí", "La bailarina española (Versos sencillos, X)", 1891, "Versos sencillos", "romance_balada", {}),
-    ("ws", "Versos sencillos/XXIII", "José Martí", "Versos sencillos, XXIII («Yo quiero salir del mundo»)", 1891, "Versos sencillos", "cancion_rima", {}),
+    ("ws", "Versos sencillos/XXIII", "José Martí", "Versos sencillos, XXIII («Yo quiero salir del mundo»)", 1891, "Versos sencillos", "cancion_rima", {"allowedMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}),
     ("ws", "Versos sencillos/XXV", "José Martí", "Versos sencillos, XXV («Yo pienso, cuando me alegro»)", 1891, "Versos sencillos", "cancion_rima", {}),
     ("ws", "Versos sencillos/XXXIX", "José Martí", "Versos sencillos, XXXIX («Cultivo una rosa blanca»)", 1891, "Versos sencillos", "cancion_rima", {}),
     ("ws", "Mi caballero", "José Martí", "Mi caballero («Por las mañanas, mi pequeñuelo»)", 1882, "Ismaelillo", "cancion_rima", {}),
 
-    ("ws", "Piu Avanti", "Almafuerte", "¡Più avanti! («No te des por vencido, ni aun vencido»)", 1906, "Lamentaciones", "soneto", {}),
+    ("ws", "Piu Avanti", "Almafuerte", "¡Più avanti! («No te des por vencido, ni aun vencido»)", 1907, "Siete sonetos medicinales", "soneto", {"sourceYear": 1925}),
     ("ws", "Como los bueyes", "Almafuerte", "Como los bueyes", 1906, "Poesías", "soneto", {}),
 
-    ("ws", "La duquesa job", "Manuel Gutiérrez Nájera", "La duquesa Job", 1884, "Poesías", "cancion_rima",
+    ("ws", "La duquesa job", "Manuel Gutiérrez Nájera", "La duquesa Job", 1897, "Poesías", "cancion_rima",
      {"allowLongSummit": True}),
-    ("ws", "Para Entonces", "Manuel Gutiérrez Nájera", "Para entonces («Quiero morir cuando decline el día»)", 1887, "Poesías", "elegia_meditacion", {}),
-    ("ws", "De blanco", "Manuel Gutiérrez Nájera", "De blanco («¿Qué cosa más blanca que cándido lirio?»)", 1888, "Poesías", "silva_verso_moderno",
+    ("ws", "Para Entonces", "Manuel Gutiérrez Nájera", "Para entonces («Quiero morir cuando decline el día»)", 1896, "Poesías", "elegia_meditacion", {}),
+    ("curated", ("najera_de_blanco", "https://archive.org/details/poesasdemanuelg00njgoog"),
+     "Manuel Gutiérrez Nájera", "De blanco («¿Qué cosa más blanca que cándido lirio?»)", 1897, "Poesías", "silva_verso_moderno",
      {"allowedMonths": [4]}),
-    ("ws", "Non omnis Moriar", "Manuel Gutiérrez Nájera", "Non omnis moriar («¡No moriré del todo, amiga mía!»)", 1893, "Poesías", "elegia_meditacion", {}),
-    ("curated", ("najera_mariposas", "https://es.wikisource.org/wiki/Mariposas"),
-     "Manuel Gutiérrez Nájera", "Mariposas", 1887, "Poesías", "silva_verso_moderno", {}),
+    ("ws", "Non omnis Moriar", "Manuel Gutiérrez Nájera", "Non omnis moriar («¡No moriré del todo, amiga mía!»)", 1897, "Poesías", "elegia_meditacion", {}),
+    ("curated", ("najera_mariposas", "https://archive.org/details/poesasdemanuelg00njgoog"),
+     "Manuel Gutiérrez Nájera", "Mariposas", 1897, "Poesías", "silva_verso_moderno", {}),
 
     ("curated", ("casal_elena", "https://archive.org/details/nievecas00casa"),
-     "Julián del Casal", "Elena", 1892, "Nieve", "soneto", {}),
-    ("curated", ("casal_nihilismo", "https://archive.org/details/casal-poesia-y-prosa"),
-     "Julián del Casal", "Nihilismo («Voz inefable que a mi estancia llega»)", 1893, "Bustos y rimas", "elegia_meditacion", {}),
+     "Julián del Casal", "Elena", 1892, "Nieve", "soneto", {"sourceYear": 1893}),
+    ("curated", ("casal_nostalgias", "https://archive.org/details/nievecas00casa"),
+     "Julián del Casal", "Nostalgias («Suspiro por las regiones»)", 1892, "Nieve", "elegia_meditacion",
+     {"allowLongSummit": True, "sourceYear": 1893}),
 
     ("curated", ("urbina_metamorfosis", "https://archive.org/details/puetasdesoll0000luis"),
      "Luis G. Urbina", "Metamorfosis («Era un cautivo beso enamorado»)", 1910, "Puestas de sol", "silva_verso_moderno", {}),
-    ("ws", "Hamlet (Urbina)", "Luis G. Urbina", "Hamlet («Allá va… mudo y triste en la suprema»)", 1910, "Puestas de sol", "soneto", {}),
+    ("ws", "Hamlet (Urbina)", "Luis G. Urbina", "Hamlet («Allá va… mudo y triste en la suprema»)", 1898, "Almanaque de las porteñas", "soneto", {}),
 
     ("ws", "Nocturno (Silva)", "José Asunción Silva", "Nocturno («Una noche, una noche toda llena de perfumes…»)", 1894, "La Lectura", "silva_verso_moderno", {}),
-    ("ws", "Los maderos de San Juan", "José Asunción Silva", "Los maderos de San Juan", 1892, "Poesías", "cancion_rima", {}),
-    ("ws", "Día de difuntos", "José Asunción Silva", "Día de difuntos", 1908, "El libro de versos", "elegia_meditacion",
+    ("ws", "Los maderos de San Juan", "José Asunción Silva", "Los maderos de San Juan", 1908, "Poesías", "cancion_rima", {}),
+    ("ws", "Día de difuntos", "José Asunción Silva", "Día de difuntos", 1908, "Poesías", "elegia_meditacion",
      {"fixedDate": [11, 2], "allowLongSummit": True}),
-    ("ws", "Vejeces", "José Asunción Silva", "Vejeces («Las cosas viejas, tristes, desteñidas»)", 1908, "El libro de versos", "silva_verso_moderno", {}),
-    ("ws", "Ars", "José Asunción Silva", "Ars («El verso es vaso santo; poned en él tan solo»)", 1908, "El libro de versos", "silva_verso_moderno", {}),
-    ("ws", "Las voces silenciosas", "José Asunción Silva", "Las voces silenciosas", 1908, "El libro de versos", "elegia_meditacion", {}),
+    ("ws", "Vejeces", "José Asunción Silva", "Vejeces («Las cosas viejas, tristes, desteñidas»)", 1908, "Poesías", "silva_verso_moderno", {}),
+    ("ws", "Ars", "José Asunción Silva", "Ars («El verso es vaso santo; poned en él tan solo»)", 1908, "Poesías", "silva_verso_moderno", {}),
+    ("ws", "Las voces silenciosas", "José Asunción Silva", "Las voces silenciosas", 1908, "Poesías", "elegia_meditacion", {}),
 
     ("ws", "Los tres reyes magos", "Rubén Darío", "Los tres Reyes Magos", 1905, "Cantos de vida y esperanza", "cancion_rima",
      {"fixedDate": [1, 6]}),
     ("ws", "Sonatina", "Rubén Darío", "Sonatina («La princesa está triste… ¿Qué tendrá la princesa?»)", 1896, "Prosas profanas y otros poemas", "silva_verso_moderno",
      {"allowedMonths": [4, 5]}),
-    ("ws", "Lo fatal", "Rubén Darío", "Lo fatal («Dichoso el árbol, que es apenas sensitivo»)", 1905, "Cantos de vida y esperanza", "elegia_meditacion", {}),
+    ("ws", "Lo fatal", "Rubén Darío", "Lo fatal («Dichoso el árbol, que es apenas sensitivo»)", 1905, "Cantos de vida y esperanza", "elegia_meditacion", {"allowedMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}),
     ("ws", "Canción de otoño en primavera", "Rubén Darío", "Canción de otoño en primavera («Juventud, divino tesoro»)", 1905, "Cantos de vida y esperanza", "cancion_rima", {}),
     ("ws", "Caupolicán", "Rubén Darío", "Caupolicán («Es algo formidable que vio la vieja raza»)", 1890, "Azul...", "soneto", {}),
     ("ws", "Yo soy aquel que ayer no más decía", "Rubén Darío", "Cantos de vida y esperanza, I («Yo soy aquel que ayer no más decía»)", 1905, "Cantos de vida y esperanza", "silva_verso_moderno",
@@ -539,7 +548,8 @@ POEM_SPECS: list[tuple] = [
      {"allowLongSummit": True}),
     ("ws", "Marcha triunfal", "Rubén Darío", "Marcha triunfal («¡Ya viene el cortejo!»)", 1905, "Cantos de vida y esperanza", "oda_himno", {}),
     ("ws", "Sinfonía en gris mayor", "Rubén Darío", "Sinfonía en gris mayor", 1896, "Prosas profanas y otros poemas", "romance_balada", {}),
-    ("ws", "Letanía de Don Quijote", "Rubén Darío", "Letanía de nuestro señor Don Quijote", 1905, "Cantos de vida y esperanza", "oda_himno", {}),
+    ("ws", "Letanía de Don Quijote", "Rubén Darío", "Letanía de nuestro señor Don Quijote", 1905, "Cantos de vida y esperanza", "oda_himno",
+     {"fixedDate": [4, 23]}),
     ("ws", "Salutación del optimista", "Rubén Darío", "Salutación del optimista («Ínclitas razas ubérrimas»)", 1905, "Cantos de vida y esperanza", "oda_himno", {}),
     ("ws", "Yo persigo una forma", "Rubén Darío", "Yo persigo una forma", 1901, "Prosas profanas y otros poemas", "soneto", {}),
     ("ws", "Ama tu ritmo", "Rubén Darío", "Ama tu ritmo", 1901, "Prosas profanas y otros poemas", "soneto", {}),
@@ -583,21 +593,22 @@ POEM_SPECS: list[tuple] = [
 
     ("ws", "El despertar", "Julio Herrera y Reissig", "El despertar («Alisia y Cloris abren de par en par la puerta»)", 1904, "Los éxtasis de la montaña", "soneto", {}),
     ("ws", "El cura", "Julio Herrera y Reissig", "El cura", 1904, "Los éxtasis de la montaña", "soneto", {}),
-    ("ws", "El regreso", "Julio Herrera y Reissig", "El regreso", 1904, "Los éxtasis de la montaña", "soneto", {}),
+    ("ws", "El regreso", "Julio Herrera y Reissig", "El regreso", 1904, "Los éxtasis de la montaña", "soneto", {"allowedMonths": [6, 7, 8]}),
     ("ws", "El ángelus", "Julio Herrera y Reissig", "El ángelus", 1904, "Los éxtasis de la montaña", "soneto", {}),
-    ("ws", "Decoración heráldica", "Julio Herrera y Reissig", "Decoración heráldica", 1919, "Los parques abandonados", "soneto", {}),
+    ("ws", "Decoración heráldica", "Julio Herrera y Reissig", "Decoración heráldica", 1909, "Los peregrinos de piedra", "soneto", {}),
 
-    ("curated", ("vaz_ferreira_estrella_misteriosa", "https://archive.org/details/LaIslaDeLosCanticos"),
+    ("curated", ("vaz_ferreira_estrella_misteriosa", "https://archive.org/download/la-isla-de-los-canticos-maria-eugenia-vaz-ferreira/La%20isla%20de%20los%20canticos%20-%20Mar%C3%ADa%20Eugenia%20Vaz%20Ferreira_djvu.txt"),
      "María Eugenia Vaz Ferreira", "La estrella misteriosa", 1925, "La isla de los cánticos", "soneto", {}),
-    ("curated", ("vaz_ferreira_holocausto", "https://archive.org/details/LaIslaDeLosCanticos"),
+    ("curated", ("vaz_ferreira_holocausto", "https://archive.org/download/la-isla-de-los-canticos-maria-eugenia-vaz-ferreira/La%20isla%20de%20los%20canticos%20-%20Mar%C3%ADa%20Eugenia%20Vaz%20Ferreira_djvu.txt"),
      "María Eugenia Vaz Ferreira", "Holocausto", 1925, "La isla de los cánticos", "soneto", {}),
-    ("curated", ("vaz_ferreira_unico_poema", "https://archive.org/details/LaIslaDeLosCanticos"),
+    ("curated", ("vaz_ferreira_unico_poema", "https://archive.org/download/la-isla-de-los-canticos-maria-eugenia-vaz-ferreira/La%20isla%20de%20los%20canticos%20-%20Mar%C3%ADa%20Eugenia%20Vaz%20Ferreira_djvu.txt"),
      "María Eugenia Vaz Ferreira", "Único poema («Mar sin nombre y sin orillas»)", 1925, "La isla de los cánticos", "elegia_meditacion", {}),
 
-    ("curated", ("borrero_las_hijas_de_ran", "https://www.cervantesvirtual.com/obra/rimas--5/"),
-     "Juana Borrero", "Las hijas de Ran", 1895, "Rimas", "soneto", {}),
-    ("curated", ("borrero_ultima_rima", "https://archive.org/details/lapoesalrica00gonz"),
-     "Juana Borrero", "Última rima", 1928, "La poesía lírica en Cuba", "elegia_meditacion", {}),
+    ("curated", ("matamoros_anhelos", "https://archive.org/download/cien-mejores-poesias-cubanas/cien-mejores-poesias-cubanaas_djvu.txt"),
+     "Mercedes Matamoros", "Anhelos («¡Quiero aromar tus rizos abundosos!»)", 1892, "Poesías completas", "soneto",
+     {"sourceYear": 1922}),
+    ("curated", ("borrero_ultima_rima", "https://archive.org/download/cien-mejores-poesias-cubanas/cien-mejores-poesias-cubanaas_djvu.txt"),
+     "Juana Borrero", "Última rima", 1922, "Las cien mejores poesías cubanas", "elegia_meditacion", {}),
 
     ("ws", "Tarde en el hospital", "Carlos Pezoa Véliz", "Tarde en el hospital", 1912, "Alma chilena", "elegia_meditacion", {}),
     ("ws", "Nada (Pezoa Véliz)", "Carlos Pezoa Véliz", "Nada («Era un pobre diablo que siempre venía»)", 1912, "Alma chilena", "romance_balada", {}),
@@ -620,7 +631,7 @@ POEM_SPECS: list[tuple] = [
     ("ws", "El candil (López Velarde)", "Ramón López Velarde", "El candil", 1919, "Zozobra", "oda_himno", {}),
     ("ws", "A la patrona de mi pueblo", "Ramón López Velarde", "A la patrona de mi pueblo", 1916, "La sangre devota", "oda_himno", {}),
 
-    ("ws", "El alma en los labios", "Medardo Ángel Silva", "El alma en los labios («Cuando de nuestro amor la llama apasionada»)", 1919, "El alma en los labios", "elegia_meditacion", {}),
+    ("ws", "El alma en los labios", "Medardo Ángel Silva", "El alma en los labios («Cuando de nuestro amor la llama apasionada»)", 1919, "El Telégrafo", "elegia_meditacion", {}),
     ("ws", "Se va con algo mío", "Medardo Ángel Silva", "Se va con algo mío", 1918, "El árbol del bien y del mal", "elegia_meditacion",
      {"allowedMonths": [4]}),
 
@@ -631,8 +642,8 @@ POEM_SPECS: list[tuple] = [
     ("ws", "A mi buitre", "Miguel de Unamuno", "A mi buitre («Este buitre voraz de ceño torvo»)", 1911, "Rosario de sonetos líricos", "soneto", {}),
     ("ws", "Al Dios de España", "Miguel de Unamuno", "Al Dios de España", 1911, "Rosario de sonetos líricos", "soneto", {}),
     ("ws", "Al Tormes", "Miguel de Unamuno", "Al Tormes", 1911, "Rosario de sonetos líricos", "soneto", {}),
-    ("curated", ("unamuno_a_la_esperanza_ii", "https://es.wikisource.org/wiki/A_la_esperanza"),
-     "Miguel de Unamuno", "A la esperanza («Pero no, tú, inmortal, por siempre duras»)", 1911, "Rosario de sonetos líricos", "soneto", {}),
+    ("curated", ("unamuno_a_la_esperanza", "https://es.wikisource.org/wiki/A_la_esperanza"),
+     "Miguel de Unamuno", "A la esperanza", 1911, "Rosario de sonetos líricos", "elegia_meditacion", {}),
     ("ws", "Horas serenas", "Miguel de Unamuno", "Horas serenas", 1925, "De Fuerteventura a París", "soneto", {}),
     ("ws", "Cuando duerme una madre junto al niño", "Miguel de Unamuno", "Cuando duerme una madre junto al niño", 1924, "Teresa", "elegia_meditacion", {}),
     ("ws", "En un cementerio de lugar castellano", "Miguel de Unamuno", "En un cementerio de lugar castellano", 1922, "Andanzas y visiones españolas", "elegia_meditacion",
@@ -654,7 +665,7 @@ POEM_SPECS: list[tuple] = [
     ("ws", "A un olmo seco", "Antonio Machado", "A un olmo seco («Al olmo viejo, hendido por el rayo»)", 1912, "Campos de Castilla", "oda_himno",
      {"allowedMonths": [5]}),
     ("ws", "La saeta (Machado)", "Antonio Machado", "La saeta («¡Oh la saeta, el cantar!»)", 1917, "Campos de Castilla", "cancion_rima",
-     {"allowedMonths": [3, 4]}),
+     {"allowedMonths": [4]}),
     ("ws", "A orillas del Duero", "Antonio Machado", "A orillas del Duero («Mediaba el mes de julio. Era un hermoso día»)", 1912, "Campos de Castilla", "silva_verso_moderno",
      {"fixedDate": [7, 15]}),
     ("ws", "A José María Palacio", "Antonio Machado", "A José María Palacio («Palacio, buen amigo»)", 1917, "Campos de Castilla", "elegia_meditacion",
@@ -665,12 +676,12 @@ POEM_SPECS: list[tuple] = [
      {"allowedMonths": [4]}),
     ("ws", "El limonero lánguido suspende", "Antonio Machado", "VII («El limonero lánguido suspende»)", 1907, "Soledades. Galerías. Otros poemas", "silva_verso_moderno",
      {"allowedMonths": [3]}),
-    ("ws", "Allá en las tierras altas", "Antonio Machado", "CXXI («Allá, en las tierras altas»)", 1917, "Campos de Castilla", "romance_balada", {}),
+    ("ws", "Allá en las tierras altas", "Antonio Machado", "CXXI («Allá, en las tierras altas»)", 1917, "Campos de Castilla", "elegia_meditacion", {}),
     ("ws", "Soñé que tu me llevabas", "Antonio Machado", "CXXII («Soñé que tú me llevabas»)", 1917, "Campos de Castilla", "elegia_meditacion", {}),
 
     ("ws", "El camino de nuestra casa", "Evaristo Carriego", "El camino de nuestra casa", 1913, "La canción del barrio", "elegia_meditacion", {}),
     ("ws", "El alma del suburbio (poesía)", "Evaristo Carriego", "El alma del suburbio", 1908, "Misas herejes", "silva_verso_moderno", {}),
-    ("ws", "En el barrio", "Evaristo Carriego", "En el barrio", 1913, "La canción del barrio", "cancion_rima", {}),
+    ("ws", "En el barrio", "Evaristo Carriego", "En el barrio", 1908, "Misas herejes", "cancion_rima", {}),
 
     ("ws", "Tu me quieres blanca", "Alfonsina Storni", "Tú me quieres blanca", 1918, "El dulce daño", "oda_himno", {}),
     ("ws", "Hombre pequeñito...", "Alfonsina Storni", "Hombre pequeñito", 1919, "Irremediablemente", "cancion_rima", {}),
@@ -807,6 +818,48 @@ def main():
         seen_text.add(tk)
         seen_open.add(ok)
 
+        # Enforce CORPUS_RULES.md §1.2 (attested colophon only on anthology-sourced poems)
+        opts_out = dict(opts)
+        if src_url == "https://www.gutenberg.org/ebooks/65880":
+            opts_out.setdefault("sourceYear", 1908)
+            year = None
+            collection = "Romancero viejo" if "Romancero viejo" in author else ""
+        elif src_url == "https://www.gutenberg.org/ebooks/41810":
+            opts_out.setdefault("sourceYear", 1917)
+            # Only keep (year, collection) when explicitly attested in Ford #41810 NOTES
+            if (year, collection) not in (
+                (1605, "Don Quijote de la Mancha"),
+                (1605, "Flores de poetas ilustres"),
+                (1612, "Pastores de Belén"),
+            ):
+                year = None
+                collection = ""
+        elif kind == "ws" and isinstance(ref, str):
+            # Record attested pre-1931 edition sourceYear where Wikisource transcludes a specific reprint
+            if ref.startswith("Rimas (Bécquer, 1925)/"):
+                opts_out.setdefault("sourceYear", 1925)
+            elif ref in ("Escrito está en mi alma vuestro gesto", "Oh dulces prendas, por mí mal halladas",
+                         "Hermosas ninfas, que, en el río metidas", "A Dafne ya los brazos le crecían",
+                         "En tanto que de rosa y azucena", "¡Oh hado esecutivo en mis dolores",
+                         "Pasando el mar Leandro el animoso"):
+                opts_out.setdefault("sourceYear", 1919)
+            elif ref in ("A la muerte de Torrijos y sus compañeros",):
+                opts_out.setdefault("sourceYear", 1876)
+            elif ref in ("A Voltaire",):
+                opts_out.setdefault("sourceYear", 1895)
+            elif ref in ("Canción de otoño en primavera", "Marcha triunfal", "Salutación del optimista"):
+                opts_out.setdefault("sourceYear", 1918)
+            elif ref in ("Los camellos",):
+                opts_out.setdefault("sourceYear", 1914)
+            elif ref in ("Tarde en el hospital", "Nada (Pezoa Véliz)", "Entierro de campo"):
+                opts_out.setdefault("sourceYear", 1927)
+            elif ref in ("La niña de la lámpara azul",):
+                opts_out.setdefault("sourceYear", 1922)
+            elif ref in ("He andado muchos caminos", "Recuerdo infantil", "El limonero lánguido suspende"):
+                opts_out.setdefault("sourceYear", 1919)
+        elif src_url == "https://es.wikisource.org/wiki/La_cigarra_y_la_hormiga_(Samaniego)":
+            opts_out.setdefault("sourceYear", 1882)
+
         entry = {
             "title": title,
             "author": author,
@@ -828,7 +881,7 @@ def main():
         if re.search(r",\s*\n\n\s*[a-záéíóúüñ]", text):
             entry["allowMidSentenceBreak"] = True
 
-        for k, v in opts.items():
+        for k, v in opts_out.items():
             entry[k] = v
 
         entries.append(entry)

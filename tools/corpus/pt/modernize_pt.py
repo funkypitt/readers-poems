@@ -18,6 +18,12 @@ from pathlib import Path
 # "PT" = Portugal, Angola, São Tomé e Príncipe
 # "BR" = Brazil
 POET_NORM: dict[str, str] = {
+    # Trovadorismo (Galician-Portuguese medieval lyric — preserved in cached PD edition spelling)
+    "Dom Dinis": "PT",
+    "Martim Codax": "PT",
+    "Nuno Fernandes Torneol": "PT",
+    "Airas Nunes": "PT",
+    "Mendinho": "PT",
     # Renaissance & Mannerism (Portugal)
     "João Roiz de Castelo Branco": "PT",
     "Gil Vicente": "PT",
@@ -76,6 +82,8 @@ POET_NORM: dict[str, str] = {
     "Machado de Assis": "BR",
     "Antero de Quental": "PT",
     "Maria Amália Vaz de Carvalho": "PT",
+    "Luís Guimarães Júnior": "BR",
+    "Adelino Fontoura": "BR",
     "Gonçalves Crespo": "PT",
     "Gomes Leal": "PT",
     "Guerra Junqueiro": "PT",
@@ -164,9 +172,15 @@ def _load_dicts():
 
     # Supplement valid modern literary/poetic words absent from basic spellcheck lists
     literary_common = {
-        "sutilmente", "ceptro", "ceptros", "aléia", "aléias", "aleia", "aleias",
+        "sutilmente", "cetro", "cetros", "ceptro", "ceptros", "aléia", "aléias", "aleia", "aleias",
+        "giolhos", "giôlhos", "mançana", "mançanas", "rutilos", "mi", "masto",
+        "water-proof", "petit-pavé", "rendez-vous", "majoration", "temporaire", "armenoville",
+        "champanhações", "alcantilações", "aplaudires", "tripinga", "tustune", "ragazzini",
+        "fieramosca", "curul", "ya", "snr", "tambéns",
         "esquálida", "esquálido", "esquálidas", "esquálidos",
-        "dúlio", "dúlia", "dúlios", "dúlias", "manitô", "manitôs", "boré", "arasoia",
+        "dulio", "dulia", "dulios", "dulias", "dúlio", "dúlia", "dúlios", "dúlias",
+        "pegureiro", "inexperto", "prudentaço", "chiton", "satirizaras", "poetizaras", "falaras",
+        "manitô", "manitôs", "boré", "arasoia",
         "bogari", "jatir", "tupã", "tupi", "tupis", "piaga", "tacape", "maracá",
         "urucungo", "candimba", "caiumbas", "caiumba", "galfarros", "galfarro",
         "papa-ceia", "poracé", "xiba", "jongo", "baobá", "guarás", "guaraz",
@@ -296,6 +310,12 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "laranjaes": "laranjais", "salgueiraes": "salgueirais", "coqueiraes": "coqueirais",
     "juncaes": "juncais", "trigaes": "trigais", "pombaes": "pombais", "cristaes": "cristais",
     "aza": "asa", "azas": "asas", "braza": "brasa", "brazas": "brasas",
+    "agonisando": "agonizando", "agonisar": "agonizar",
+    "thalia": "Talia", "bayona": "Baiona", "christandade": "cristandade",
+    "egualar": "igualar", "eguala": "iguala", "pegaso": "Pégaso",
+    "vicio": "vício", "vicios": "vícios",
+    "falláras": "falaras", "satyrisáras": "satirizaras", "poetisáras": "poetizaras",
+    "fôras": "foras", "receiosos": "receosos", "sizudos": "sisudos", "sizudo": "sisudo",
     "abrazado": "abrasado", "abrazador": "abrasador", "abrazára": "abrasara",
     "pezar": "pesar", "pezares": "pesares", "pezado": "pesado", "pezo": "peso", "péza": "pesa",
     "pizar": "pisar", "pizes": "pises", "deslisa": "desliza", "deslisava": "deslizava",
@@ -310,11 +330,13 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "fórma": "forma", "fórmas": "formas", "fôrça": "força", "fôrças": "forças",
     "pôrto": "porto", "môrto": "morto", "gôsto": "gosto", "rôsto": "rosto", "rôxa": "roxa", "roixa": "roxa",
     "sôbre": "sobre", "tôda": "toda", "tôdas": "todas", "dôce": "doce", "côro": "coro", "côlmo": "colmo",
-    "êsse": "esse", "êste": "este", "êles": "eles", "fêz": "fez", "vêz": "vez",
+    "êsse": "esse", "êste": "este", "nêste": "neste", "êles": "eles", "êlo": "elo", "fêz": "fez", "vêz": "vez",
+    "sózinhos": "sozinhos", "ráio": "raio", "essos": "esses",
     "mêdo": "medo", "sêde": "sede", "pêna": "pena", "bôca": "boca", "sôltos": "soltos",
     "póde": "pode", "pódem": "podem", "pódes": "podes", "sól": "sol", "sóes": "sóis", "soes": "sóis",
     "ár": "ar", "sólo": "solo", "córte": "corte", "rôa": "roa", "esbrôa": "esbroa",
-    "lagôa": "lagoa", "corôa": "coroa", "vôo": "voo", "prôas": "proas", "garôas": "garoas",
+    "lagôa": "lagoa", "corôa": "coroa", "vôo": "voo", "prôas": "proas", "garôas": "garoas", "garôa": "garoa",
+    "págão": "pagam", "derramão": "derramam", "chórão": "choram",
     "entôa": "entoa", "entôe": "entoe", "rebôa": "reboa", "rebôão": "reboam", "vôão": "voam", "escôão": "escoam",
     "sôa": "soa", "soão": "soam", "girão": "giram", "principião": "principiam", "espalhavão": "espalhavam",
     "fallão": "falam", "gerão": "geram", "estimão": "estimam", "vinhão": "vinham", "levão-me": "levam-me",
@@ -413,7 +435,8 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "magdalena": "Madalena", "thereza": "Teresa", "ignez": "Inês", "luiz": "Luís", "brazileira": "brasileira", "brazil": "Brasil",
     "scismas": "cismas", "scisma": "cisma", "scismando": "cismando", "scismar": "cismar", "scismadores": "cismadores",
     "sciencia": "ciência", "sciencias": "ciências", "scintillantes": "cintilantes", "scentelhas": "centelhas", "scenário": "cenário",
-    "sceptro": "ceptro", "psalmo": "salmo", "psalmos": "salmos",
+    "sceptro": "cetro", "ceptro": "cetro", "psalmo": "salmo", "psalmos": "salmos",
+    "grangeia": "granjeia", "enleiada": "enleada",
     "socego": "sossego", "socegas": "sossegas", "canceira": "canseira", "cançado": "cansado", "cançam": "cansam", "cançadas": "cansadas",
     "descanças": "descansas", "descança": "descansa", "descançarei": "descansarei",
     "anceios": "anseios", "anceia": "anseia", "ancia": "ânsia", "ancias": "ânsias",
@@ -449,7 +472,7 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "subtil": "subtil", "projecto": "projeto", "objecto": "objeto", "objectos": "objetos",
     "direito": "direito", "dereito": "direito", "sospeitas": "suspeitas", "perfia": "porfia", "aperfia": "aporfia",
     "fantesia": "fantasia", "pertendia": "pretendia", "comprende": "compreende",
-    "giolhos": "joelhos", "giôlhos": "joelhos", "tẽe": "têm", "teem": "têm", "poem": "põe",
+    "tẽe": "têm", "teem": "têm", "poem": "põe",
     "vêr": "ver", "vêr-te": "ver-te", "vér": "ver", "vér-te": "ver-te",
     "olhar": "olhar", "olhae": "olhai", "chorae": "chorai", "ficae": "ficai", "voae": "voai",
     "cobrae-a": "cobrai-a", "deixae-o": "deixai-o", "tomae": "tomai", "alegrae": "alegrai",
@@ -510,7 +533,7 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "soffrego": "sôfrego", "sofrego": "sôfrego", "tristissimo": "tristíssimo", "singularissima": "singularíssima", "lindissima": "lindíssima", "ardentissimas": "ardentíssimas",
     "numero": "número", "numeros": "números",
     "musica": "música", "unico": "único", "unica": "única",
-    "alcool": "álcool", "cinnamomos": "cinamomos", "cinamomos": "cinamomos",
+    "alcool": "álcool", "cinnamomos": "cinamomos", "cinamomos": "cinamomos", "cinnamomo": "cinamomo",
     "regio": "régio", "regios": "régios", "egregia": "egrégia", "proprio": "próprio", "propria": "própria",
     "irrisorios": "irrisórios", "finorios": "finórios", "sacrario": "sacrário", "rosario": "rosário", "calvario": "Calvário", "campanario": "campanário", "funeraria": "funerária", "mortuaria": "mortuária",
     "invio": "ínvio", "invios": "ínvios", "tibio": "tíbio", "ebrio": "ébrio", "ludibrio": "ludíbrio", "triclinio": "triclínio",
@@ -611,7 +634,7 @@ EXACT_PT_MAP: dict[str, str] = {
     "tenue": "ténue", "tênue": "ténue", "tenues": "ténues", "tênues": "ténues",
     "sutil": "subtil", "subtil": "subtil", "sutis": "subtis", "subtis": "subtis",
     "sutilmente": "subtilmente", "subtilmente": "subtilmente",
-    "cetro": "ceptro", "sceptro": "ceptro", "ceptro": "ceptro",
+    "cetro": "cetro", "sceptro": "cetro", "ceptro": "cetro",
     "humido": "húmido", "úmido": "húmido", "humida": "húmida", "úmida": "húmida",
     "humidos": "húmidos", "úmidos": "húmidos", "humidas": "húmidas", "úmidas": "húmidas",
     "humedece": "humedece", "umedece": "humedece", "humedecer-se": "humedecer-se",
@@ -674,6 +697,7 @@ EXACT_BR_MAP: dict[str, str] = {
     "indômita": "indômita", "indomita": "indômita",
     "elegáncias": "elegâncias", "escándalos": "escândalos", "auséncias": "ausências",
     "permanéncias": "permanências", "triángulo": "triângulo", "infámia": "infâmia", "ciclico": "cíclico",
+    "paulicea": "Pauliceia", "tambens": "tambéns",
     "odio": "ódio", "fóra": "fora", "ciumes": "ciúmes", "gôsto": "gosto", "horisonte": "horizonte", "horisontes": "horizontes",
     "pús": "pus", "jôrros": "jorros", "lingua": "língua", "agua-benta": "água-benta",
     "epopéia": "epopeia", "idéia": "ideia", "idéias": "ideias", "dulcinéia": "Dulcineia",
@@ -858,10 +882,10 @@ def _modernize_enclitics_and_contractions(text: str, norm: str) -> str:
     text = re.sub(r"(?m)\bO’(?=[ \t]|$)", "Ó", text)
     text = re.sub(r"\bA’[ \t]*s\b", "Às", text)
     text = re.sub(r"\bA’(?=[ \t])", "À", text)
-    text = re.sub(r"\bÁ(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "À", text)
-    text = re.sub(r"\bÁs(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "Às", text)
-    text = re.sub(r"(?m)^á(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "à", text)
-    text = re.sub(r"(?<=[ \t(«])á(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "à", text)
+    text = re.sub(r"\bÁ(?=[ \t]+[A-Za-zÀ-ÖØ-öø-ÿ’«])", "À", text)
+    text = re.sub(r"\bÁs(?=[ \t]+[A-Za-zÀ-ÖØ-öø-ÿ’«])", "Às", text)
+    text = re.sub(r"(?m)^á(?=[ \t]+[A-Za-zÀ-ÖØ-öø-ÿ’«])", "à", text)
+    text = re.sub(r"(?<=[ \t(«—])á(?=[ \t]+[A-Za-zÀ-ÖØ-öø-ÿ’«])", "à", text)
     text = re.sub(r"(?<=[ \t(«])â(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "à", text)
     text = re.sub(r"(?<=[ \t(«])ás(?=[ \t]+[a-záéíóúâêôãõçA-Z])", "às", text)
     # Modernise archaic consonant clusters around apostrophe elisions (off’rece -> of’rece, compr’hende -> compr’ende)
@@ -927,6 +951,7 @@ def _modernize_enclitics_and_contractions(text: str, norm: str) -> str:
         (r"\b([Nn])’h?umas\b", r"\1umas"),
         (r"\b([Qq])’um\b", r"\1u’um"),
         (r"\b([Ll]h)’(o|a|os|as)\b", r"\1\2"),
+        (r"\b([MmTt])’(o|a|os|as)\b", r"\1\2"),
         (r"\b([A-Za-zÀ-ÿ]+)-t’(o|a|os|as)\b", r"\1-t\2"),
         (r"\b([Dd]ir-se)-h[aá]\b", r"\1-á"),
     ]

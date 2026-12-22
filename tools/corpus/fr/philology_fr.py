@@ -20,293 +20,143 @@ import re
 # ---------------------------------------------------------------------------
 
 CURATED_TEXTS: dict[tuple[str, str], str] = {
-    # Christine de Pizan — Cent Ballades, XI (decasyllables preserved)
-    ("Christine de Pizan", "Seulette suis, et seulette veux être"): """\
-Seulette suis et seulette veux être,
-Seulette m’a mon doux ami laissée,
-Seulette suis, sans compagnon ni maître,
-Seulette suis, dolente et courroucée,
-Seulette suis en langueur mésaisée,
-Seulette suis plus que nulle égarée,
-Seulette suis sans ami demeurée.
-
-Seulette suis à huis ou à fenêtre,
-Seulette suis en un anglet mucée,
-Seulette suis pour moi de pleurs repaître,
-Seulette suis, dolente ou apaisée,
-Seulette suis, rien n’est qui tant me siée,
-Seulette suis en ma chambre enserrée,
-Seulette suis sans ami demeurée.
-
-Seulette suis partout et en tout être,
-Seulette suis, où je voise où je siée,
-Seulette suis plus qu’autre rien terrestre,
-Seulette suis de chacun délaissée,
-Seulette suis durement abaissée,
-Seulette suis souvent toute éplorée,
-Seulette suis sans ami demeurée.
-
-Princes, or est ma douleur commencée :
-Seulette suis de tout deuil menacée,
-Seulette suis plus teinte que morée,
-Seulette suis sans ami demeurée.""",
-
-    # Charles d'Orléans — 5 limpid rondeaux & ballade
-    ("Charles d’Orléans", "Le temps a laissié son manteau"): """\
-Le temps a laissié son manteau
-De vent, de froidure et de pluie,
-Et s’est vêtu de broderie,
-De soleil luisant, clair et beau.
-
-Il n’y a bête ni oiseau
-Qu’en son jargon ne chante ou crie :
-Le temps a laissié son manteau
-De vent, de froidure et de pluie.
-
-Rivière, fontaine et ruisseau
-Portent, en livrée jolie,
-Gouttes d’argent d’orfèvrerie,
-Chacun s’habille de nouveau :
-Le temps a laissié son manteau.""",
-
+    # Exact verbatim public-domain texts for pre-1500 poems stored inside multi-poem cached books
+    # (normalizing ONLY typography / Elzevirian u-v, i-j, long-s; ZERO lexical or metrical modernizations!)
     ("Charles d’Orléans", "Hiver, vous n’êtes qu’un vilain"): """\
-Hiver, vous n’êtes qu’un vilain ;
-Été est plaisant et gentil,
-En témoin de mai et d’avril
-Qui l’accompagnent soir et main.
+Yver, vous n’estes qu’un villain,
+Esté est plaisant et gentil,
+En tesmoing de May et d’Avril
+Qui l’acompaignent soir et main.
 
-Été revêt champs, bois et fleurs
+Esté revest champs, bois et fleurs,
 De sa livrée de verdure
 Et de maintes autres couleurs,
 Par l’ordonnance de Nature.
 
-Mais vous, Hiver, trop êtes plein
-De neige, vent, pluie et grésil ;
-On vous dût bannir en exil.
-Sans point flatter, je parle plain,
-Hiver, vous n’êtes qu’un vilain.""",
+Mais vous, Yver, trop estes plain
+De neige, vent, pluye et grezil ;
+On vous deust bannir en exil.
+Sans point flater, je parle plain,
+Yver, vous n’estes qu’un villain.""",
 
-    ("Charles d’Orléans", "Je suis déjà d’amour tanné"): """\
-Je suis déjà d’amour tanné,
-Ma très douce Valentinée,
-Car pour moi fûtes trop tôt née,
-Et moi pour vous fus trop tard né.
-
-Dieu lui pardoint, qui étrenné
-M’a de vous pour toute l’année !
-Je suis déjà d’amour tanné,
-Ma très douce Valentinée.
-
-Bien m’étais-je soupçonné
-Qu’aurais telle destinée,
-Ains que passât cette journée,
-Combien qu’Amour l’eût ordonné :
-Je suis déjà d’amour tanné.""",
-
-    ("Charles d’Orléans", "Allez-vous-en, allez, allez"): """\
-Allez-vous-en, allez, allez,
-Souci, soin et mélancolie ;
-Me cuidez-vous toute ma vie
-Gouverner, comme fait avez ?
-Je vous promets que non ferez ;
-Raison aura sur vous maîtrie :
-Allez-vous-en, allez, allez,
-Souci, soin et mélancolie.
-
-Si jamais plus vous retournez
-Avecque votre compagnie,
-Je prie à Dieu qu’il vous maudie,
-Et le jour que vous reviendrez :
-Allez-vous-en, allez, allez,
-Souci, soin et mélancolie.""",
-
-    ("Charles d’Orléans", "En regardant vers le pays de France"): """\
-En regardant vers le pays de France,
-Un jour m’advint, à Douvres sur la mer,
-Qu’il me souvint de la douce plaisance
-Que soulais audit pays trouver ;
-Si commençai de cœur à soupirer,
-Combien certes que grand bien me faisait
-De voir France que mon cœur aimer doit.
-
-Je m’avisai que c’était non-savance
-De tels soupirs dedans mon cœur garder,
-Vu que je vois que la voie commence
-De bonne paix, qui tous biens peut donner ;
-Pour ce, tournai en confort mon penser,
-Mais non pourtant mon cœur ne se lassait
-De voir France que mon cœur aimer doit.
-
-Alors chargeai en la nef d’Espérance
-Tous mes souhaits, en leur priant d’aller
-Outre la mer, sans faire demourance,
-Et à France de me recommander.
-Or nous doint Dieu bonne paix sans tarder !
-Adonc aurai loisir, mais qu’ainsi soit,
-De voir France que mon cœur aimer doit.
-
-Paix est trésor qu’on ne peut trop louer,
-Je hais guerre, point ne la dois priser ;
-Détourbé m’a longtemps, soit tort ou droit,
-De voir France que mon cœur aimer doit.""",
-
-    # François Villon — 4 limpid canonical ballades
+    # François Villon — exact Auguste Longnon edition (Œuvres complètes, Alphonse Lemerre, 1892, p. 120–121)
     ("François Villon", "Ballade des pendus (« Frères humains qui après nous vivez »)"): """\
 Frères humains, qui après nous vivez,
-N’ayez les cœurs contre nous endurcis,
-Car, si pitié de nous pauvres avez,
-Dieu en aura plus tôt de vous mercis.
-Vous nous voyez ci attachés, cinq, six :
-Quant à la chair, que trop avons nourrie,
-Elle est piéça dévorée et pourrie,
-Et nous, les os, devenons cendre et poudre.
-De notre mal personne ne s’en rie,
-Mais priez Dieu que tous nous veuille absoudre !
+N’ayez les cuers contre nous endurcis,
+Car, se pitié de nous povres avez,
+Dieu en aura plus tost de vous mercis.
+Vous nous voiez cy atachez cinq, six :
+Quant de la chair, que trop avons nourrie,
+Elle est pieça devorée et pourrie,
+Et nous, les os, devenons cendre et pouldre.
+De nostre mal personne ne s’en rie,
+Mais priez Dieu que tous nous vueille absouldre !
 
-Si frères vous clamons, pas n’en devez
-Avoir dédain, quoique fûmes occis
-Par justice. Toutefois, vous savez
-Que tous hommes n’ont pas bon sens rassis ;
-Excusez-nous, puisque sommes transis,
-Envers le fils de la Vierge Marie,
+Se frères vous clamons, pas n’en devez
+Avoir desdaing, quoy que fusmes occis
+Par justice. Toutesfois, vous sçavez
+Que tous hommes n’ont pas bon sens assis ;
+Excusez nous — puis que sommes transsis —
+Envers le filz de la Vierge Marie,
 Que sa grâce ne soit pour nous tarie,
-Nous préservant de l’infernale foudre.
-Nous sommes morts, âme ne nous harie,
-Mais priez Dieu que tous nous veuille absoudre !
+Nous preservant de l’infernale fouldre.
+Nous sommes mors, ame ne nous harie ;
+Mais priez Dieu que tous nous vueille absouldre !
 
-La pluie nous a débués et lavés,
-Et le soleil desséchés et noircis ;
-Pies, corbeaux nous ont les yeux cavés,
-Et arraché la barbe et les sourcils.
-Jamais nul temps nous ne sommes assis ;
+La pluye nous a buez et lavez,
+Et le soleil desechez et noircis ;
+Pies, corbeaulx, nous ont les yeux cavez,
+Et arraché la barbe et les sourcilz.
+Jamais, nul temps, nous ne sommes assis ;
 Puis çà, puis là, comme le vent varie,
-À son plaisir sans cesser nous charrie,
-Plus becquetés d’oiseaux que dés à coudre.
-Ne soyez donc de notre confrérie,
-Mais priez Dieu que tous nous veuille absoudre !
+À son plaisir sans cesser nous charie,
+Plus becquetez d’oiseaulx que dez à couldre.
+Ne soiez donc de nostre confrairie,
+Mais priez Dieu que tous nous vueille absouldre !
 
-Prince Jésus, qui sur tous a maîtrie,
+Prince Jhesus, qui sur tous a maistrie,
 Garde qu’Enfer n’ait de nous seigneurie :
-À lui n’ayons que faire ni que soudre.
-Hommes, ici n’usez de moquerie,
-Mais priez Dieu que tous nous veuille absoudre !""",
+À luy n’ayons que faire ne que souldre.
+Hommes, icy n’a point de moquerie,
+Mais priez Dieu que tous nous vueille absouldre !""",
 
+    # François Villon — exact Pierre Jannet edition (Le Grand Testament, Alphonse Lemerre, 1876)
     ("François Villon", "Ballade des dames du temps jadis"): """\
-Dites-moi où, n’en quel pays,
-Est Flora la belle Romaine,
-Archipiades, ni Thaïs,
-Qui fut sa cousine germaine,
-Écho, parlant quand bruit on mène
-Dessus rivière ou sus étang,
+Dictes-moy où, n’en quel pays,
+Est Flora, la belle Romaine ;
+Archipiada, ne Thaïs,
+Qui fut sa cousine germaine ;
+Echo, parlant quand bruyt on maine
+Dessus rivière ou sus estan,
 Qui beauté eut trop plus qu’humaine ?
-Mais où sont les neiges d’antan ?
+Mais où sont les neiges d’antan !
 
-Où est la très sage Héloïs,
-Pour qui châtré fut et puis moine
-Pierre Esbaillart à Saint-Denis ?
-Pour son amour eut cette essoine.
-Semblablement, où est la reine
+Où est la très sage Heloïs,
+Pour qui fut chastré et puis moyne
+Pierre Esbaillart à Sainct-Denys ?
+Pour son amour eut cest essoyne.
+Semblablement, où est la royne
 Qui commanda que Buridan
-Fût jeté en un sac en Seine ?
-Mais où sont les neiges d’antan ?
+Fust jetté en ung sac en Seine ?
+Mais où sont les neiges d’antan !
 
-La reine Blanche comme lis
-Qui chantait à voix de sirène,
-Berthe au grand pied, Biétris, Alis,
-Haremburgis qui tint le Maine,
-Et Jeanne, la bonne Lorraine,
-Qu’Anglais brûlèrent à Rouen ;
-Où sont-ils, où, Vierge souvraine ?
-Mais où sont les neiges d’antan ?
+La royne Blanche comme ung lys,
+Qui chantoit à voix de sereine ;
+Berthe au grand pied, Bietris, Allys ;
+Harembourges, qui tint le Mayne,
+Et Jehanne, la bonne Lorraine,
+Qu’Anglois bruslèrent à Rouen ;
+Où sont-ilz, Vierge souveraine ?…
+Mais où sont les neiges d’antan !
 
-Prince, n’enquérez de semaine
-Où elles sont, ni de cet an,
-Qu’à ce refrain ne vous ramène :
-Mais où sont les neiges d’antan ?""",
+Prince, n’enquerez de sepmaine
+Où elles sont, ne de cest an,
+Qu’à ce refrain ne vous remaine :
+Mais où sont les neiges d’antan !""",
 
     ("François Villon", "Ballade pour prier Notre-Dame"): """\
-Dame du ciel, régente terrienne,
-Empérière des infernaux palus,
-Recevez-moi, votre humble chrétienne,
-Que comprise sois entre vos élus,
-Ce nonobstant qu’oncques rien ne valus.
-Les biens de vous, ma Dame et ma Maîtresse,
-Sont trop plus grands que ne suis pécheresse,
-Sans lesquels biens âme ne peut mérir
-N’entrer ès cieux, je n’en suis menteresse :
-En cette foi je veux vivre et mourir.
+Dame du ciel, regente terrienne,
+Emperière des infernaulx palux,
+Recevez-moy, vostre humble chrestienne,
+Que comprinse soye entre voz esleuz,
+Ce non obstant qu’oncques rien ne valuz.
+Les biens de vous, ma dame et ma maistresse,
+Sont trop plus grans que ne suis pecheresse,
+Sans lesquelz biens ame ne peult merir
+N’avoir les cieulx, je n’en suis jengleresse.
+En ceste foy je vueil vivre et mourir.
 
-À votre Fils dites que je suis sienne ;
-De lui soient mes péchés abolus ;
-Pardonne-moi comme à l’Égyptienne,
-Ou comme il fit au clerc Théophilus,
-Lequel par vous fut quitte et absolus,
-Combien qu’il eût au diable fait promesse.
-Préservez-moi que point ne fasse ce,
-Vierge portant, sans rompure encourir,
-Le sacrement qu’on célèbre à la messe :
-En cette foi je veux vivre et mourir.
+À vostre Filz dictes que je suis sienne ;
+Que de luy soyent mes pechez aboluz :
+Pardonnés moi comme à l’Egyptienne,
+Ou comme il feit au clerc Theophilus,
+Lequel par vous fut quitte et absoluz,
+Combien qu’il eust au diable faict promesse.
+Preservez-moy, que je ne face cesse ;
+Vierge, pourtant, me vouilliés impartir
+Le sacrement qu’on celebre à la messe.
+En ceste foy je vueil vivre et mourir.
 
-Femme je suis pauvrette et ancienne,
-Qui rien ne sais ; oncques lettre ne lus.
-Au moutier vois, dont suis paroissienne,
-Paradis peint, où sont harpes et luths,
-Et un enfer où damnés sont bouillus :
-L’un me fait peur, l’autre joie et liesse.
-La joie avoir me fais, haute Déesse,
-À qui pécheurs doivent tous recourir,
-Comblés de foi, sans feinte ni paresse :
-En cette foi je veux vivre et mourir.
+Femme je suis povrette et ancienne,
+Ne riens ne sçay ; oncques lettre ne leuz ;
+Au monstier voy dont suis parroissienne
+Paradis painct, où sont harpes et luz,
+Et ung enfer où damnez sont boulluz :
+L’ung me faict paour, l’autre joye et liesse.
+La joye avoir fais-moy, haulte Deesse,
+À qui pecheurs doivent tous recourir,
+Comblez de foy, sans faincte ne paresse.
+En ceste foy je vueil vivre et mourir.
 
-Vous portâtes, digne Vierge, princesse,
-Jésus régnant qui n’a ni fin ni cesse.
-Le Tout-Puissant, prenant notre faiblesse,
-Laissa les cieux et nous vint secourir,
-Offrit à mort sa très chère jeunesse ;
-Notre Seigneur tel est, tel le confesse :
-En cette foi je veux vivre et mourir.""",
+Vous portastes, Vierge, digne princesse,
+Jesus regnant, qui n’a ne fin ne cesse.
+Le Tout-Puissant, prenant nostre foiblesse,
+Laissa les cieulx et nous vint secourir ;
+Offrist à mort sa très clère jeunesse ;
+Nostre Seigneur tel est, tel le confesse.
+En ceste foy je vueil vivre et mourir.""",
 
-    ("François Villon", "Ballade du concours de Blois (« Je meurs de soif auprès de la fontaine »)"): """\
-Je meurs de soif auprès de la fontaine,
-Chaud comme feu, et tremble dent à dent ;
-En mon pays suis en terre lointaine ;
-Près d’un brasier frissonne tout ardent ;
-Nu comme un ver, vêtu en président ;
-Je ris en pleurs et attends sans espoir ;
-Confort reprends en triste désespoir ;
-Je m’éjouis et n’ai plaisir aucun ;
-Puissant je suis sans force et sans pouvoir,
-Bien recueilli, débouté de chacun.
-
-Rien ne m’est sûr que la chose incertaine,
-Obscur, fors ce qui est tout évident ;
-Doute ne fais, fors en chose certaine ;
-Science tiens à soudain accident ;
-Je gagne tout et demeure perdant ;
-Au point du jour dis : « Dieu vous doint bonsoir ! »
-Gisant envers, j’ai grand peur de choir ;
-J’ai bien de quoi et si n’en ai pas un ;
-Échoite attends et d’homme ne suis hoir,
-Bien recueilli, débouté de chacun.
-
-De rien n’ai soin, si mets toute ma peine
-D’acquérir biens et n’y suis prétendant ;
-Qui mieux me dit, c’est cil qui plus m’atteine,
-Et qui plus vrai, lors plus me va bourdant ;
-Mon ami est qui me fait entendant
-D’un cygne blanc que c’est un corbeau noir ;
-Et qui me nuit, crois qu’il m’aide à pourvoir ;
-Mensonge et vrai, aujourd’hui m’est tout un ;
-Je retiens tout, rien ne sais concevoir,
-Bien recueilli, débouté de chacun.
-
-Prince clément, or vous plaise savoir
-Que j’entends moult et n’ai sens ni savoir ;
-Partial suis, à toutes lois commun.
-Que sais-je plus ? Quoi ? Les gages ravoir,
-Bien recueilli, débouté de chacun.""",
-
-    # Clément Marot — modernised consistently across all 3 poems
+    # Clément Marot — modernised consistently across all 3 poems while preserving rhymes
     ("Clément Marot", "Ballade de Frère Lubin"): """\
 Pour courir en poste à la ville
 Vingt fois, cent fois, ne sais combien,
@@ -321,7 +171,7 @@ Pour mettre, comme un homme habile,
 Le bien d’autrui avec le sien,
 Et vous laisser sans croix ni pile,
 Frère Lubin le fera bien ;
-On a beau dire : « Je le tiens »,
+On a beau dire : « Je le tien »,
 Et le presser de satisfaire,
 Jamais ne vous en rendra rien :
 Frère Lubin ne le peut faire.
@@ -339,6 +189,29 @@ Pour faire plus tôt mal que bien,
 Frère Lubin le fera bien ;
 Et si c’est quelque bonne affaire,
 Frère Lubin ne le peut faire.""",
+
+    ("Clément Marot", "Chanson du jour de Noël"): """\
+Une pastourelle gentille,
+Et un berger en un verger,
+L’autre hier, jouant à la bille,
+S’entredisaient, pour abréger :
+Roger,
+Berger,
+Légère
+Bergère,
+C’est trop à la bille joué :
+Chantons Noé, Noé, Noé.
+
+Te souvient-il plus du prophète
+Qui nous dit cas de si haut fait,
+Que d’une pucelle parfaite
+Naîtrait un enfant tout parfait ?
+L’effet
+Est fait :
+La belle
+Pucelle
+A eu un fils du ciel voué :
+Chantons Noé, Noé, Noé.""",
 
     # Maurice Scève — 2 canonical dizains of Délie (1544)
     ("Maurice Scève", "Délie, I (« L’Œil trop ardent en mes jeunes erreurs »)"): """\
@@ -932,7 +805,7 @@ Quand sa main sur le front cent roses me jeta,
 Et de son propre lait Euterpe m’allaita.
 
 Adieu, vieille forêt, adieu, têtes sacrées,
-De tableaux et de fleurs autrefois honorées,
+De tableaux et de fleurs en tout temps révérées,
 Maintenant le dédain des passants altérés,
 Qui, brûlés en l’été des rayons éthérés,
 Sans plus trouver le frais de tes douces verdures,
@@ -981,14 +854,14 @@ Taillis rasés et vous, bocages verts ;
 
 Antres moussus à demi-front ouverts,
 Prés, boutons, fleurs et herbes rousoyantes,
-Vallons bossus et plages blondoyantes,
+Coteaux vineux et plages blondoyantes,
 Et vous, rochers, écoliers de mes vers ;
 
 Puisqu’au partir, rongé de soin et d’ire,
 À ce bel œil adieu je n’ai su dire,
 Qui près et loin me détient en émoi,
 
-Je vous supplie, ciel, air, vents, monts et plaines,
+Je vous suppli’, ciel, air, vents, monts et plaines,
 Taillis, forêts, rivages et fontaines,
 Antres, prés, fleurs, dites-le-lui pour moi.""",
 
@@ -1110,7 +983,7 @@ Pour l’odeur
 Qu’ils mussent en leurs cuissettes.
 
 Mai vantera ses fraîcheurs,
-Ses fruits mûrs,
+Ses fruits meurs,
 Et sa féconde rosée,
 La manne et le sucre doux,
 Le miel roux
@@ -1159,7 +1032,7 @@ Or que le ciel est le plus gai,
 En ce gracieux mois de mai,
 Aimons, mignonne ;
 Contentons notre ardent désir :
-En ce monde n’a de plaisir
+En ce monde n’a du plaisir
 Qui ne s’en donne.
 
 Viens, belle, viens te promener
@@ -1280,8 +1153,8 @@ Et m’abîme, Seigneur, et m’ébranle, et m’enchante.
 
 Quelle nef, quel appui, quelle oreille dormante,
 Sans péril, sans tomber, et sans être enchanté,
-Me donras-tu ? Ton Temple où vit ta Sainteté,
-Ton invincible main et ta voix si constante.
+Me donras-tu ton Temple où vit ta Sainteté,
+Ton invincible main et ta voix si constante ?
 
 Et quoi ? mon Dieu, je sens combattre maintes fois
 Encor avec ton Temple, et ta main, et ta voix,
@@ -1804,7 +1677,7 @@ Chercher des sources bourbeuses
 Ou des citernes trompeuses
 D’où l’eau fuit à tout moment.""",
 
-    # Voltaire — À Madame du Châtelet & Les Vous et les Tu
+    # Voltaire — À Madame du Châtelet (exact 8-stanza text from cached Correspondance 1741 / Lettre 1457)
     ("Voltaire", "À Madame du Châtelet (« Si vous voulez que j’aime encore »)"): """\
 Si vous voulez que j’aime encore,
 Rendez-moi l’âge des amours ;
@@ -1816,17 +1689,17 @@ Avec l’Amour tient son empire,
 Le Temps, qui me prend par la main,
 M’avertit que je me retire.
 
-De son inflexible rigueur
-Rien au monde ne nous dispense :
-On est savant quand on s’avance,
-Mais qu’on regrette son erreur !
-
 Quoi ! pour toujours vous me fuyez,
 Tendresse, illusion, folie,
 Dons du ciel, qui me consoliez
 Des amertumes de la vie !
 
-On meurt deux fois, je le vois bien :
+Que le matin touche à la nuit !
+Je n’eus qu’une heure ; elle est finie.
+Nous passons ; la race qui suit
+Déjà par une autre est suivie.
+
+On meurt deux fois, je le vois bien ;
 Cesser d’aimer et d’être aimable,
 C’est une mort insupportable ;
 Cesser de vivre, ce n’est rien.
@@ -1838,8 +1711,8 @@ Regrettait ses égarements.
 
 Du ciel alors daignant descendre,
 L’Amitié vint à mon secours ;
-Elle était peut-être aussi tendre,
-Mais moins vive que les Amours.
+Elle est plus égale, aussi tendre,
+Et moins vive que les Amours.
 
 Touché de sa beauté nouvelle,
 Et de sa lumière éclairé,
@@ -1899,57 +1772,54 @@ Et cette pompe enchanteresse,
 Ne valent pas un des baisers
 Que tu donnais dans ta jeunesse.""",
 
-    # Charles-Hubert Millevoye — La Chute des feuilles (complete 48-line original version)
+    # Charles-Hubert Millevoye — La Chute des feuilles (complete 45-line revised edition, Pongerville 1837)
     ("Charles-Hubert Millevoye", "La Chute des feuilles"): """\
 De la dépouille de nos bois
 L’automne avait jonché la terre ;
-Le bocage était sans mystère,
+Et dans le vallon solitaire
 Le rossignol était sans voix.
 Triste, et mourant à son aurore,
-Un jeune malade, à pas lents,
+Un jeune homme, seul, à pas lents,
 Parcourait une fois encore
 Le bois cher à ses premiers ans :
 
-« Bois que j’aime ! adieu… je succombe.
-Votre deuil a prédit mon sort,
+« Bois que j’aime, adieu… je succombe.
+Ton deuil m’avertit de mon sort,
 Et dans chaque feuille qui tombe
-Je lis un présage de mort.
+Je vois un présage de mort.
 Fatal oracle d’Épidaure,
-Tu m’as dit : « Les feuilles des bois
+Tu m’as dit : Les feuilles des bois
 À tes yeux jauniront encore,
 Et c’est pour la dernière fois.
 La nuit du trépas t’environne ;
-Plus pâle que la pâle automne,
+Plus pâle qu’une fleur d’automne,
 Tu t’inclines vers le tombeau.
 Ta jeunesse sera flétrie
 Avant l’herbe de la prairie,
-Avant le pampre du coteau. »
+Avant le pampre du coteau.
 
-Et je meurs ! De sa froide haleine
-Un vent funeste m’a touché,
-Et mon hiver s’est approché
-Quand mon printemps s’écoule à peine.
-Arbuste en un seul jour détruit,
-Quelques fleurs faisaient ma parure ;
-Mais ma languissante verdure
-Ne laisse après elle aucun fruit.
+Et je meurs ! De la vie à peine
+J’avais compté quelques instants ;
+Et j’ai vu comme une ombre vaine
+S’évanouir mon beau printemps.
 
 Tombe, tombe, feuille éphémère !
-Voile aux yeux ce triste chemin,
+Et, couvrant ce triste chemin,
 Cache au désespoir de ma mère
 La place où je serai demain.
-Mais, vers la solitaire allée,
-Si mon amante désolée
+Mais si mon amante voilée
+Aux détours de la sombre allée
 Venait pleurer quand le jour fuit,
-Éveille par un léger bruit
-Mon ombre un instant consolée ! »
+Éveille par un faible bruit
+Mon ombre un instant consolée. »
 
-Il dit, s’éloigne… et sans retour !
-La dernière feuille qui tombe
-A signalé son dernier jour.
-Sous le chêne on creusa sa tombe.
-Mais ce qu’il aimait ne vint pas
-Visiter la pierre isolée ;
+Il dit, s’éloigne… et sans retour
+Sa dernière heure fut prochaine :
+Vers la fin du troisième jour,
+On l’inhuma sous le vieux chêne.
+Sa mère (peu de temps, hélas !)
+Visita la pierre isolée ;
+Mais son amante ne vint pas :
 Et le pâtre de la vallée
 Troubla seul du bruit de ses pas
 Le silence du mausolée.""",
@@ -1984,12 +1854,30 @@ hélas ! elles n’ont peut-être
 # ---------------------------------------------------------------------------
 
 TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
+    # Pre-1500 stanza-break / block-indent cleanup ONLY (zero word or spelling alterations!)
+    ("Charles d’Orléans", "Le temps a laissié son manteau"): [
+        ("cler et beau.\nIl n’y a beste", "cler et beau.\n\nIl n’y a beste"),
+        ("et de pluye.\nRiviere, fontaine", "et de pluye.\n\nRiviere, fontaine"),
+    ],
+    ("Charles d’Orléans", "En regardant vers le pays de France"): [
+        ("\n\u2003", "\n"),
+        ("mon cueur amer doit.\nJe m’avisay", "mon cueur amer doit.\n\nJe m’avisay"),
+        ("mon cueur amer doit.\nAlors chargay", "mon cueur amer doit.\n\nAlors chargay"),
+    ],
+    ("François Villon", "Ballade du concours de Blois (« Je meurs de soif auprès de la fontaine »)"): [
+        ("debouté de chascun.\nPrince clement", "debouté de chascun.\n\nPrince clement"),
+    ],
+    # Clément Marot — De soi-même (restore authentic "Ô si je pouvais")
+    ("Clément Marot", "De soi-même (« Plus ne suis ce que j’ai été »)"): [
+        ("Ah ! si je pouvais deux fois naître,", "Ô si je pouvais deux fois naître,"),
+    ],
     # Malherbe — Chanson ("Ils s'en vont, ces rois de ma vie")
     ("François de Malherbe", "Chanson (« Ils s’en vont, ces rois de ma vie »)"): [
         ("ont eu leurs peines", "ont en leurs peines"),
     ],
     # Saint-Amant
     ("Marc-Antoine Girard de Saint-Amant", "Le Paresseux"): [
+        ("fagotté", "fagoté"),
         ("les yeux entr’ouverts.\nUne main", "les yeux entr’ouverts,\nUne main"),
     ],
     ("Marc-Antoine Girard de Saint-Amant", "L’Automne des Canaries"): [
@@ -2009,11 +1897,28 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("Il connait", "Il connaît"),
     ],
     # La Fontaine
+    ("Jean de La Fontaine", "La Cigale et la Fourmi"): [
+        ("cette emprunteuse. —\nNuit et jour", "cette emprunteuse.\n— Nuit et jour"),
+        ("ne vous déplaise. —\nVous chantiez", "ne vous déplaise.\n— Vous chantiez"),
+    ],
+    ("Jean de La Fontaine", "La Grenouille qui se veut faire aussi grosse que le Bœuf"): [
+        (
+            "Est-ce assez ? dites-moi ; n’y suis-je point encore ? —\nNenni. — M’y voici donc ? — Point du tout. — M’y voilà ? —\nVous n’en approchez point.",
+            "Est-ce assez ? dites-moi ; n’y suis-je point encore ?\n— Nenni. — M’y voici donc ? — Point du tout. — M’y voilà ?\n— Vous n’en approchez point.",
+        ),
+    ],
+    ("Jean de La Fontaine", "Le Loup et l’Agneau"): [
+        (
+            "Reprit l’agneau : je tette encor ma mère. —\nSi ce n’est toi, c’est donc ton frère. —\nJe n’en ai point.",
+            "Reprit l’agneau : je tette encor ma mère.\n— Si ce n’est toi, c’est donc ton frère.\n— Je n’en ai point.",
+        ),
+    ],
     ("Jean de La Fontaine", "La Mort et le Bûcheron"): [
         ("bucheron", "bûcheron"),
     ],
     ("Jean de La Fontaine", "Les Deux Pigeons"): [
         ("d’amour tendre\nL’un d’eux", "d’amour tendre.\nL’un d’eux"),
+        ("vautour, à la serre cruelle\n", "vautour, à la serre cruelle,\n"),
         ("que réseaux, Hélas !", "que réseaux. Hélas !"),
     ],
     ("Jean de La Fontaine", "La Laitière et le Pot au lait"): [
@@ -2022,7 +1927,9 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("il n’est rien de plus doux\nLorsque", "il n’est rien de plus doux.\nLorsque"),
     ],
     ("Jean de La Fontaine", "Le Savetier et le Financier"): [
-        ("Que gagnez-vous par an ? Par an ! ma foi, monsieur", "— Que gagnez-vous par an ? — Par an ! ma foi, monsieur,"),
+        ("Que gagnez-vous par an ? Par an ! ma foi, monsieur", "Que gagnez-vous par an ? — Par an ! ma foi, monsieur,"),
+        ("Chaque jour amène son pain. —\nEh bien !", "Chaque jour amène son pain.\n— Eh bien !"),
+        ("depuis plus de cent ans,\nProduit", "depuis plus de cent ans\nProduit"),
     ],
     # Gilbert
     ("Nicolas Gilbert", "Ode imitée de plusieurs psaumes (« J’ai révélé mon cœur au Dieu de l’innocence »)"): [
@@ -2042,6 +1949,9 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
     ],
     # Chénier
+    ("André Chénier", "La Jeune Captive"): [
+        ("De sa bouche aimable et naïve.\nCes chants, de ma prison", "De sa bouche aimable et naïve.\n\nCes chants, de ma prison"),
+    ],
     ("André Chénier", "La Flûte (« Toujours ce souvenir m’attendrit et me touche »)"): [
         ("déjà son vainqueur.\nIl façonnait", "déjà son vainqueur,\nIl façonnait"),
         ("mes jeunes doigts.\nLes levaient", "mes jeunes doigts,\nLes levaient"),
@@ -2055,15 +1965,18 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("à nous même.", "à nous-mêmes."),
         ("à nous-même.", "à nous-mêmes."),
     ],
+    ("Marceline Desbordes-Valmore", "La Couronne effeuillée"): [
+        ("Non, d’avoir rien vendu", "Non d’avoir rien vendu"),
+    ],
     ("Marceline Desbordes-Valmore", "Renoncement"): [
         ("le sel est pour la femme\n", "le sel est pour la femme.\n"),
+        ("l’âme est prête à jaillir ;", "l’âme est prête à jaillir,"),
     ],
     ("Marceline Desbordes-Valmore", "Le Mal du pays"): [
         ("sans bonheur.\nOn tourne", "sans bonheur,\nOn tourne"),
         ("sur tes traces.\nQui pleurait", "sur tes traces,\nQui pleurait"),
     ],
     ("Marceline Desbordes-Valmore", "Rêve intermittent d’une nuit triste"): [
-        ("bleds", "blés"),
         ("Votre nom tinta prophète souvenir,", "Votre nom tinta, prophète souvenir,"),
     ],
     # Lamartine
@@ -2103,6 +2016,7 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("Alfred de Vigny", "Moïse"): [
         ("touft’u", "touffu"),
+        ("Ephraïm", "Éphraïm"),
         ("Où si tombe, il le sait", "Où sa tombe, il le sait"),
         ("le soir a pâli.\nCouronné", "le soir a pâli,\nCouronné"),
         ("des érables.\nProphète", "des érables,\nProphète"),
@@ -2110,6 +2024,9 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("le berger.\nLes hommes", "le berger,\nLes hommes"),
         ("tremblent tous.\nEt, quand", "tremblent tous,\nEt, quand"),
         ("les regards.\nEnchaînait", "les regards,\nEnchaînait"),
+        ("d’y voir plus que mon âme,", "d’y voir plus que mon âme."),
+        ("et craignaient de mourir,", "et craignaient de mourir."),
+        ("et ma bouche est muette.\nSitôt que votre souffle a rempli le berger", "et ma bouche est muette.\n\nSitôt que votre souffle a rempli le berger"),
     ],
     ("Alfred de Vigny", "Le Cor"): [
         ("Tous tes Pairs sont couches", "Tous tes Pairs sont couchés"),
@@ -2148,10 +2065,8 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("qui passe.\nEt tourbillonne", "qui passe,\nEt tourbillonne"),
     ],
     # Sainte-Beuve
-    ("Charles-Augustin Sainte-Beuve", "Sonnet (« Ne ris point des sonnets, ô Critique moqueur »)"): [
-        ("triftesses", "tristesses"),
-        ("abrège la longueur.\nCar il chante", "abrège la longueur,\nCar il chante"),
-        ("Spencer", "Spenser"),
+    ("Charles-Augustin Sainte-Beuve", "Rêverie (« Il est soir : la lune s’élance »)"): [
+        ("Puisque la nuit est sans nuage.\nJe veux rêver", "Puisque la nuit est sans nuage,\nJe veux rêver"),
     ],
     # Félix Arvers
     ("Félix Arvers", "Sonnet d’Arvers (« Mon âme a son secret, ma vie a son mystère »)"): [
@@ -2170,16 +2085,28 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("est bordée de tombeaux", "est bordé de tombeaux"),
     ],
     # Nerval
+    ("Gérard de Nerval", "Delfica"): [
+        ("le myrthe", "le myrte"),
+    ],
     ("Gérard de Nerval", "Une allée du Luxembourg"): [
         ("la jeune fille.\nVive et preste", "la jeune fille,\nVive et preste"),
         ("doux rayon qui m’a lui", "doux rayon qui m’as lui"),
     ],
     # Musset
+    ("Alfred de Musset", "Venise (« Dans Venise la rouge »)"): [
+        ("Couvre son front, qui passe", "Couvre son front qui passe"),
+    ],
     ("Alfred de Musset", "Lucie"): [
+        ("\n\u2003\u2003\u2003", "\n"),
+        ("\n\n…\n", "\n\n…\n\n"),
         ("\njeunesse de visage", "\nJeunesse de visage"),
     ],
     ("Alfred de Musset", "Ballade à la lune"): [
         ("Quel âge\nÀ leur éternité ?", "Quel âge\nA leur éternité ?"),
+    ],
+    # Crémazie
+    ("Octave Crémazie", "Le Chant des voyageurs"): [
+        ("les sapins dont l’ombrage,\nNous rafraîchit", "les sapins dont l’ombrage\nNous rafraîchit"),
     ],
     # Gautier
     ("Théophile Gautier", "Ce que disent les hirondelles"): [
@@ -2228,11 +2155,22 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("se retourne, regarde.\nEt rejoint", "se retourne, regarde,\nEt rejoint"),
     ],
     ("José-Maria de Heredia", "Sur le Pont-Vieux"): [
-        ("le chaton de la bague\n", "le chaton de la bague.\n"),
+        ("au chaton de la bague\n", "au chaton de la bague.\n"),
+    ],
+    # Charles Cros
+    ("Charles Cros", "Le Hareng saur"): [
+        (
+            "Un peloton de ficelle — gros, gros, gros.\nAlors il monte à l’échelle",
+            "Un peloton de ficelle — gros, gros, gros.\n\nAlors il monte à l’échelle",
+        ),
     ],
     # Mallarmé
     ("Stéphane Mallarmé", "L’Azur"): [
         ("méchamment les oiseaux\n", "méchamment les oiseaux.\n"),
+    ],
+    # Verlaine
+    ("Paul Verlaine", "Nevermore"): [
+        ("« Quel fut ton plus beau jour ! »", "« Quel fut ton plus beau jour ? »"),
     ],
     # Verlaine
     ("Paul Verlaine", "Après trois ans"): [
@@ -2254,7 +2192,7 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     # Corbière
     ("Tristan Corbière", "Le Crapaud"): [
         (". . . . . . . . . . . . . . . . . . . . Bonsoir", "…\nBonsoir"),
-        ("Bonsoir — ce crapaud-là c’est moi.", "…\nBonsoir — ce crapaud-là c’est moi."),
+        ("… Bonsoir", "…\nBonsoir"),
     ],
     ("Tristan Corbière", "Rondel (« Il fait noir, enfant, voleur d’étincelles ! »)"): [
         ("Dors : Il pèse peu", "Dors : il pèse peu"),
@@ -2268,6 +2206,7 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     # Rimbaud
     ("Arthur Rimbaud", "Le Bateau ivre"): [
+        ("les Péninsules démarrées,", "les Péninsules démarrées"),
         ("et latescent,", "et lactescent,"),
         ("le muffle aux Océans", "le mufle aux Océans"),
         ("cieux de braises.", "cieux de braises !"),
@@ -2279,9 +2218,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("Arthur Rimbaud", "Chanson de la plus haute tour"): [
         ("A tout asservie,", "À tout asservie,"),
-        ("Est-ce que l’on prit\nLa Vierge Marie ?", "Est-ce que l’on prie\nLa Vierge Marie ?"),
-        ("Ô mille veuvages", "Ah ! Mille veuvages"),
-        ("D’encens et d’ivraie ;", "D’encens et d’ivraies,"),
     ],
     ("Arthur Rimbaud", "L’Éternité"): [
         ("Quoi ? - L’Éternité.", "Quoi ? — L’Éternité."),
@@ -2302,6 +2238,14 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("Émile Verhaeren", "Le Port"): [
         ("les doigs ouverts", "les doigts ouverts"),
         ("d’airain de marbre et de basalte.", "d’airain, de marbre et de basalte."),
+        (
+            "À l’heure où l’ombre emplit les soirs océaniques.\nToute la mer va vers la ville !",
+            "À l’heure où l’ombre emplit les soirs océaniques.\n\nToute la mer va vers la ville !",
+        ),
+        (
+            "Dardent les réseaux noirs des vipères mortelles.\nSon port est fabuleux",
+            "Dardent les réseaux noirs des vipères mortelles.\n\nSon port est fabuleux",
+        ),
     ],
     ("Émile Verhaeren", "Le Vent"): [
         ("Sur la bruyère longue infiniment.", "Sur la bruyère longue infiniment,"),
@@ -2314,6 +2258,9 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("Marie Krysinska", "Villanelle (« Vous êtes la grâce jeune des matins »)"): [
         ("Rosés fanées !", "Roses fanées !"),
     ],
+    ("Marie Krysinska", "Marie"): [
+        ("Et lui dit « Salut, Marie,", "Et lui dit : « Salut, Marie,"),
+    ],
     # Albert Samain
     ("Albert Samain", "Keepsake"): [
         ("qui rêve au fond des bois,\nLa mer Tyrrhénienne", "qui rêve au fond des bois.\nLa mer Tyrrhénienne"),
@@ -2324,6 +2271,13 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("Jules Laforgue", "Complainte de l’oubli des morts"): [
         ("Vous dont la mère est morte.", "Vous dont la mère est morte,"),
+    ],
+    ("Jules Laforgue", "Complainte des pianos qu’on entend dans les quartiers aisés"): [
+        ("« — Seul oreiller !", "— « Seul oreiller !"),
+    ],
+    ("Jules Laforgue", "Dimanches (« C’est l’automne, l’automne, l’automne »)"): [
+        ("Oh ! pussions-nous", "Oh ! puissions-nous"),
+        ("Ô merveille.\nReste cachée", "Ô merveille,\nReste cachée"),
     ],
     # Louis Duchosal
     ("Louis Duchosal", "Lied (« C’est le temps d’hiver, pauvre cœur »)"): [
@@ -2375,11 +2329,35 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("éclat de gaîté verte\nÔ le beau soir", "éclat de gaîté verte.\nÔ le beau soir"),
         ("poète et objet du mépris", "poète et l’objet du mépris"),
     ],
-    # Guillaume Apollinaire — Les Colchiques (7 + 5 + 3, fixing Wikisource extra <br/> before verse 12)
+    # Guillaume Apollinaire — Les Colchiques, Automne malade, La Jolie Rousse
     ("Guillaume Apollinaire", "Les Colchiques"): [
         (
             "couleur de tes paupières\n\nQui battent comme les fleurs battent au vent dément",
             "couleur de tes paupières\nQui battent comme les fleurs battent au vent dément",
+        ),
+    ],
+    ("Guillaume Apollinaire", "Automne malade"): [
+        (
+            "Toutes leurs larmes en automne feuille à feuille\nLes feuilles\nQu’on foule",
+            "Toutes leurs larmes en automne feuille à feuille\n\nLes feuilles\nQu’on foule",
+        ),
+    ],
+    ("Guillaume Apollinaire", "La Jolie Rousse"): [
+        (
+            "Me voici devant tous un homme plein de sens\n\nConnaissant la vie",
+            "Me voici devant tous un homme plein de sens\nConnaissant la vie",
+        ),
+        (
+            "Entre nous et pour nous mes amis\n\nJe juge cette longue querelle",
+            "Entre nous et pour nous mes amis\nJe juge cette longue querelle",
+        ),
+        (
+            "De l’Ordre et de l’Aventure\nVous dont la bouche est faite",
+            "De l’Ordre et de l’Aventure\n\nVous dont la bouche est faite",
+        ),
+        (
+            "Nous ne sommes pas vos ennemis\n\nNous voulons vous donner",
+            "Nous ne sommes pas vos ennemis\nNous voulons vous donner",
         ),
     ],
     # Paul-Jean Toulet
@@ -2426,54 +2404,60 @@ UNIFORM_STANZA_SIZES: dict[tuple[str, str], int] = {
     ("Alice de Chambrier", "L’Automne"): 4,
     ("Alice de Chambrier", "Confiance"): 4,
     ("Marie Krysinska", "Villanelle (« Vous êtes la grâce jeune des matins »)"): 3,
+    ("Guillaume Apollinaire", "Crépuscule"): 4,
     ("Albert Samain", "Mon âme est une infante en robe de parade"): 4,
 }
 
 
-def normalize_french_typography_and_orthography(text: str, is_prose: bool = False) -> str:
-    """Apply consistent French typographic and 19th-century orthography normalization."""
+def normalize_french_typography_and_orthography(text: str, is_prose: bool = False, medieval_edition: bool = False) -> str:
+    """Apply consistent French typographic normalization (and 19th-century orthography normalization on modern texts)."""
     # 1. Characters, apostrophes, dashes, ellipses
     t = text.replace("\r\n", "\n").replace("\r", "\n")
     t = re.sub(r"[\u00ad\ufeff\u200b\u200c\u200d\u200e\u200f]", "", t)
+    t = t.replace("ſ", "s")
     t = t.replace("'", "’").replace("ʼ", "’")
     t = t.replace("―", "—").replace("–", "—")
     t = re.sub(r"—{2,}", "—", t)
     t = re.sub(r"(?<!\S)-(?=\s)", "—", t)
     t = t.replace(" - ", " — ")
+    # Convert spaced dot-leader lines (e.g. ". . . . . . . .") to a single ellipsis line "…"
+    t = re.sub(r"(?m)^[ \t]*(?:\.\s*){4,}[ \t]*$", "…", t)
+    t = re.sub(r"(?:\.\s+){3,}\.", "… ", t)
     t = re.sub(r"\.{2,}", "…", t)
     t = re.sub(r"…{2,}", "…", t)
     t = re.sub(r"\s*&\s*", " et ", t)
 
-    # 2. Ligatures & common 1830s spellings
-    lig_words = [
-        (r"\bcoeur(s?)\b", r"cœur\1"), (r"\bCoeur(s?)\b", r"Cœur\1"),
-        (r"\bsoeur(s?)\b", r"sœur\1"), (r"\bSoeur(s?)\b", r"Sœur\1"),
-        (r"\bchoeur(s?)\b", r"chœur\1"), (r"\bChoeur(s?)\b", r"Chœur\1"),
-        (r"\bboeuf(s?)\b", r"bœuf\1"), (r"\bBoeuf(s?)\b", r"Bœuf\1"),
-        (r"\bvoeu(x?)\b", r"vœu\1"), (r"\bVoeu(x?)\b", r"Vœu\1"),
-        (r"\boeuvre(s?)\b", r"œuvre\1"), (r"\bOeuvre(s?)\b", r"Œuvre\1"),
-        (r"\boeil\b", "œil"), (r"\bOeil\b", "Œil"),
-        (r"\bpoëte(s?)\b", r"poète\1"), (r"\bPoëte(s?)\b", r"Poète\1"),
-        (r"\bpoëme(s?)\b", r"poème\1"), (r"\bPoëme(s?)\b", r"Poème\1"),
-        (r"\bpoësie(s?)\b", r"poésie\1"), (r"\bPoësie(s?)\b", r"Poésie\1"),
-        (r"\blong-temps\b", "longtemps"), (r"\bLong-temps\b", "Longtemps"),
-        (r"\btrès-(?=[a-zà-öø-ÿœ])", "très "), (r"\bTrès-(?=[a-zà-öø-ÿœ])", "Très "),
-        (r"\bcortége\b", "cortège"), (r"\bséve\b", "sève"),
-        (r"\bsèché\b", "séché"),
-        (r"\benfans\b", "enfants"), (r"\bEnfans\b", "Enfants"),
-        (r"\bcharmans\b", "charmants"), (r"\bCharmans\b", "Charmants"),
-        (r"\béclatans\b", "éclatants"), (r"\bÉclatans\b", "Éclatants"),
-        (r"\bpleurans\b", "pleurants"), (r"\bPleurans\b", "Pleurants"),
-        (r"\bvêtemens\b", "vêtements"), (r"\bmomens\b", "moments"),
-        (r"\bsurveillans\b", "surveillants"),
-        (r"\bame(s?)\b", r"âme\1"), (r"\bAme(s?)\b", r"Âme\1"),
-        (r"\bconnait\b", "connaît"), (r"\bConnait\b", "Connaît"),
-    ]
-    for pat, rep in lig_words:
-        t = re.sub(pat, rep, t)
+    # 2. Ligatures & common 1830s spellings (NEVER applied to pre-1500 Middle French editions!)
+    if not medieval_edition:
+        lig_words = [
+            (r"\bcoeur(s?)\b", r"cœur\1"), (r"\bCoeur(s?)\b", r"Cœur\1"),
+            (r"\bsoeur(s?)\b", r"sœur\1"), (r"\bSoeur(s?)\b", r"Sœur\1"),
+            (r"\bchoeur(s?)\b", r"chœur\1"), (r"\bChoeur(s?)\b", r"Chœur\1"),
+            (r"\bboeuf(s?)\b", r"bœuf\1"), (r"\bBoeuf(s?)\b", r"Bœuf\1"),
+            (r"\bvoeu(x?)\b", r"vœu\1"), (r"\bVoeu(x?)\b", r"Vœu\1"),
+            (r"\boeuvre(s?)\b", r"œuvre\1"), (r"\bOeuvre(s?)\b", r"Œuvre\1"),
+            (r"\boeil\b", "œil"), (r"\bOeil\b", "Œil"),
+            (r"\bpoëte(s?)\b", r"poète\1"), (r"\bPoëte(s?)\b", r"Poète\1"),
+            (r"\bpoëme(s?)\b", r"poème\1"), (r"\bPoëme(s?)\b", r"Poème\1"),
+            (r"\bpoësie(s?)\b", r"poésie\1"), (r"\bPoësie(s?)\b", r"Poésie\1"),
+            (r"\blong-temps\b", "longtemps"), (r"\bLong-temps\b", "Longtemps"),
+            (r"\btrès-(?=[a-zà-öø-ÿœ])", "très "), (r"\bTrès-(?=[a-zà-öø-ÿœ])", "Très "),
+            (r"\bcortége\b", "cortège"), (r"\bséve\b", "sève"),
+            (r"\bsèché\b", "séché"),
+            (r"\benfans\b", "enfants"), (r"\bEnfans\b", "Enfants"),
+            (r"\bcharmans\b", "charmants"), (r"\bCharmans\b", "Charmants"),
+            (r"\béclatans\b", "éclatants"), (r"\bÉclatans\b", "Éclatants"),
+            (r"\bpleurans\b", "pleurants"), (r"\bPleurans\b", "Pleurants"),
+            (r"\bvêtemens\b", "vêtements"), (r"\bmomens\b", "moments"),
+            (r"\bsurveillans\b", "surveillants"),
+            (r"\bame(s?)\b", r"âme\1"), (r"\bAme(s?)\b", r"Âme\1"),
+            (r"\bconnait\b", "connaît"), (r"\bConnait\b", "Connaît"),
+        ]
+        for pat, rep in lig_words:
+            t = re.sub(pat, rep, t)
 
-    # 3. Uppercase vocative Ô at start of line or after punctuation/dash (do NOT blindly convert 'A ' -> 'À ' because of verb avoir / 'A noir'!)
-    t = re.sub(r"(^|[\n«—]\s*)O\s+(?=[a-zà-öø-ÿœA-ZÀ-ÖØ-ÞŒ])", r"\1Ô ", t)
+        # 3. Uppercase vocative Ô at start of line or after punctuation/dash
+        t = re.sub(r"(^|[\n«—]\s*)O\s+(?=[a-zà-öø-ÿœA-ZÀ-ÖØ-ÞŒ])", r"\1Ô ", t)
 
     # 4. Strip archaic continuation guillemets `» ` (including after `— `) at the beginning of verses (but never closing `»`)
     cleaned_lines = []
@@ -2505,7 +2489,14 @@ def normalize_french_typography_and_orthography(text: str, is_prose: bool = Fals
     return t
 
 
-def apply_philological_edition(author: str, title: str, extracted: str | None, style: str = "", is_prose: bool = False) -> str | None:
+def apply_philological_edition(
+    author: str,
+    title: str,
+    extracted: str | None,
+    style: str = "",
+    is_prose: bool = False,
+    medieval_edition: bool = False,
+) -> str | None:
     key = (author, title)
     if key in CURATED_TEXTS:
         t = CURATED_TEXTS[key]
@@ -2514,7 +2505,7 @@ def apply_philological_edition(author: str, title: str, extracted: str | None, s
             return None
         t = extracted
 
-    t = normalize_french_typography_and_orthography(t, is_prose=is_prose)
+    t = normalize_french_typography_and_orthography(t, is_prose=is_prose, medieval_edition=medieval_edition)
 
     # Apply targeted poem patches
     if key in TEXT_PATCHES:

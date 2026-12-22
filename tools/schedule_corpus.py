@@ -332,8 +332,16 @@ def schedule_poems(poems: list[dict], lang: str, seed: int = 20261222) -> list[d
         }
         if p.get("prose"):
             entry["prose"] = True
+        if p.get("sourceYear") is not None:
+            entry["sourceYear"] = p["sourceYear"]
         if p.get("posthumousPre1931"):
             entry["posthumousPre1931"] = True
+        if p.get("medievalEdition"):
+            entry["medievalEdition"] = True
+        if p.get("allowClassicalERhyme"):
+            entry["allowClassicalERhyme"] = True
+        if p.get("allowSourceComposite"):
+            entry["allowSourceComposite"] = True
         if p.get("allowMidSentenceBreak"):
             entry["allowMidSentenceBreak"] = True
         if p.get("allowLongSummit"):

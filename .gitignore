@@ -14,7 +14,9 @@ ios/build/
 **/.cache/
 *.pyc
 docs/audit-2026-12-22/
+docs/audit-2026-12-22-v1.1/
 problemes_critiques.md
+problemes_critiques_v1.1.md
 tools/corpus/es/new_ws_fetched.json
 tools/corpus/es/ws_resolved_cache.json
 tools/corpus/es/stats_es.json

@@ -56,7 +56,7 @@ def parse_65880() -> dict[int, dict]:
                 continue
             lead = len(ln) - len(ln.lstrip(" "))
             txt = ln.strip()
-            if txt == "FIN":
+            if txt in ("FIN", "INVOCACIÓN", "(HABLA LA MUERTE)", "(RESPONDE EL MAESTRE)", "ORACIÓN", "CABO"):
                 continue
             txt = re.sub(r"\[\d+\]", "", txt)
             txt = txt.replace("_", "")

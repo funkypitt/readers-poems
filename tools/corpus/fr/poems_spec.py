@@ -21,7 +21,7 @@ def entry(
     title: str,
     page: str,
     incipit: str | None,
-    year: int,
+    year: int | None,
     collection: str,
     era: str,
     style: str,
@@ -33,6 +33,9 @@ def entry(
     allow_long_summit: bool = False,
     allow_mid_sentence_break: bool = False,
     source_url: str | None = None,
+    medieval_edition: bool = False,
+    source_year: int | None = None,
+    attested_colophon: bool = False,
 ) -> dict:
     d = {
         "author": author,
@@ -46,7 +49,7 @@ def entry(
         "era": era,
         "style": style,
     }
-    if year > death:
+    if isinstance(year, int) and year > death:
         d["posthumousPre1931"] = True
     if prose:
         d["prose"] = True
@@ -62,6 +65,12 @@ def entry(
         d["allowMidSentenceBreak"] = True
     if source_url:
         d["sourceUrl"] = source_url
+    if medieval_edition:
+        d["medievalEdition"] = True
+    if source_year is not None:
+        d["sourceYear"] = source_year
+    if attested_colophon:
+        d["attestedColophon"] = True
     return d
 
 
@@ -69,57 +78,65 @@ SPECS: list[dict] = [
     # =========================================================================
     # ERA 1: MOYEN ÂGE & RENAISSANCE (53 poems)
     # =========================================================================
-    # 1. Christine de Pizan (1364–1430) [F] (1st printed ed. Maurice Roy, SATF, 1886)
+    # 1. Christine de Pizan (1364–1430) [F] (éd. Maurice Roy, SATF, Firmin-Didot, 1886)
     entry("Christine de Pizan", 1364, 1430, "Seulette suis, et seulette veux être",
           "Cent Ballades (Christine de Pisan)/Ballade XI", "Seulete suy",
-          1886, "Cent Ballades", "moyen_age_renaissance", "ballade_recit_fable"),
+          1886, "Cent Ballades", "moyen_age_renaissance", "ballade_recit_fable",
+          medieval_edition=True, source_year=1886),
 
-    # 2. Charles d'Orléans (1394–1465) — 5 poems (1st printed ed. P.-V. Chalvet, 1803)
+    # 2. Charles d'Orléans (1394–1465) — 5 poems (exact public-domain Middle French editions)
     entry("Charles d’Orléans", 1394, 1465, "Le temps a laissié son manteau",
           "Le temps a laissié son manteau", "Le temps a laissié",
-          1803, "Rondeaux", "moyen_age_renaissance", "chanson_romance",
-          fixed_date=[3, 20]),
+          None, "Poésies complètes", "moyen_age_renaissance", "chanson_romance",
+          fixed_date=[3, 20], medieval_edition=True, source_year=1915),
     entry("Charles d’Orléans", 1394, 1465, "Hiver, vous n’êtes qu’un vilain",
-          "Page:Charles d Orléans - Poésies complètes, Flammarion, 1915.djvu/328", "Yver, vous",
-          1803, "Chansons", "moyen_age_renaissance", "chanson_romance",
-          allowed_months=[1, 2]),
+          "Chanson LXXXII", "Yver, vous",
+          None, "Chansons", "moyen_age_renaissance", "chanson_romance",
+          allowed_months=[1, 2], medieval_edition=True, source_year=1915,
+          source_url="https://archive.org/details/posiescomplt00charuoft"),
     entry("Charles d’Orléans", 1394, 1465, "Je suis déjà d’amour tanné",
           "Je suis desja d'amour tanné", "Je suis",
-          1803, "Rondeaux", "moyen_age_renaissance", "chanson_romance",
-          fixed_date=[2, 14]),
+          None, "", "moyen_age_renaissance", "chanson_romance",
+          fixed_date=[2, 14], medieval_edition=True, source_year=1842),
     entry("Charles d’Orléans", 1394, 1465, "Allez-vous-en, allez, allez",
           "Nouvelle Encyclopédie poétique, tome XVIII, 1819/14", "Allez-vous-en",
-          1803, "Rondeaux", "moyen_age_renaissance", "chanson_romance"),
+          None, "", "moyen_age_renaissance", "chanson_romance",
+          medieval_edition=True, source_year=1819),
     entry("Charles d’Orléans", 1394, 1465, "En regardant vers le pays de France",
           "Ballades (Charles d’Orléans)/Ballade XXIV", "En regardant vers le pays de France",
-          1803, "Ballades", "moyen_age_renaissance", "ballade_recit_fable"),
+          None, "Ballades", "moyen_age_renaissance", "ballade_recit_fable",
+          medieval_edition=True, source_year=1915),
 
-    # 3. François Villon (1431–1463) — 4 poems (1st printed ed. Pierre Levet, 1489)
+    # 3. François Villon (1431–1463) — 4 poems (exact Longnon 1892 & Jannet/Lemerre 1876 editions)
     entry("François Villon", 1431, 1463, "Ballade des pendus (« Frères humains qui après nous vivez »)",
-          "Ballade des pendus", "Frères humains",
-          1489, "Poésies diverses", "moyen_age_renaissance", "ballade_recit_fable"),
+          "L’Épitaphe Villon", "Frères humains",
+          None, "", "moyen_age_renaissance", "ballade_recit_fable",
+          medieval_edition=True, source_year=1907,
+          source_url="https://archive.org/details/oxfordbookoffren00lucauoft"),
     entry("François Villon", 1431, 1463, "Ballade des dames du temps jadis",
-          "Anthologie des matinées poétiques/Ballade des dames du temps jadis", "Dictes-moy",
-          1489, "Le Testament", "moyen_age_renaissance", "ballade_recit_fable"),
+          "Le Grand Testament", "Dictes-moy où",
+          None, "Le Grand Testament", "moyen_age_renaissance", "ballade_recit_fable",
+          medieval_edition=True, source_year=1876),
     entry("François Villon", 1431, 1463, "Ballade pour prier Notre-Dame",
-          "Le Livre des ballades/En ceste foy, je vueil vivre & mourir", "Dame",
-          1489, "Le Testament", "moyen_age_renaissance", "ballade_recit_fable",
-          fixed_date=[8, 15]),
+          "Le Grand Testament", "Dame du ciel, regente",
+          None, "Le Grand Testament", "moyen_age_renaissance", "ballade_recit_fable",
+          fixed_date=[8, 15], medieval_edition=True, source_year=1876),
     entry("François Villon", 1431, 1463, "Ballade du concours de Blois (« Je meurs de soif auprès de la fontaine »)",
           "Ballade du concours de Blois", "Je meurs de soif",
-          1489, "Poésies diverses", "moyen_age_renaissance", "ballade_recit_fable"),
+          None, "", "moyen_age_renaissance", "ballade_recit_fable",
+          medieval_edition=True, source_year=1876),
 
     # 4. Clément Marot (1496–1544) — 3 poems
     entry("Clément Marot", 1496, 1544, "De soi-même (« Plus ne suis ce que j’ai été »)",
           "Plus ne suis ce que j’ai été", "Plus ne suis",
-          1538, "Épigrammes", "moyen_age_renaissance", "elegie_meditation"),
+          None, "", "moyen_age_renaissance", "elegie_meditation", source_year=1910),
     entry("Clément Marot", 1496, 1544, "Ballade de Frère Lubin",
           "Le Livre des ballades/Frere Lubin ne le peult faire", "Pour courir en poste",
-          1532, "L’Adolescence clémentine", "moyen_age_renaissance", "ballade_recit_fable"),
+          None, "", "moyen_age_renaissance", "ballade_recit_fable", source_year=1876),
     entry("Clément Marot", 1496, 1544, "Chanson du jour de Noël",
           "Chanson du jour de Noël", "Une pastourelle gentille",
-          1532, "L’Adolescence clémentine", "moyen_age_renaissance", "chanson_romance",
-          fixed_date=[12, 23]),
+          None, "", "moyen_age_renaissance", "chanson_romance",
+          fixed_date=[12, 23], source_year=1910),
 
     # 5. Maurice Scève (1501–1564) — 2 dizains of Délie (1544)
     entry("Maurice Scève", 1501, 1564, "Délie, I (« L’Œil trop ardent en mes jeunes erreurs »)",
@@ -222,12 +239,13 @@ SPECS: list[dict] = [
           "Contre les bucherons de la forest de Gastine", "Quiconque aura",
           1584, "Élégies", "moyen_age_renaissance", "elegie_meditation"),
     entry("Pierre de Ronsard", 1524, 1585, "Comme un chevreuil, quand le printemps détruit",
-          "Comme un chevreuil, quand le printemps destruit", "Comme un chevreuil",
-          1552, "Les Amours", "moyen_age_renaissance", "sonnet",
-          allowed_months=[3, 4, 5]),
+          "Comme un Chevreuil, quand le printemps détruit", "Comme un chevreuil",
+          None, "Les Amours", "moyen_age_renaissance", "sonnet",
+          allowed_months=[3, 4, 5], source_year=1923),
     entry("Pierre de Ronsard", 1524, 1585, "Ciel, air et vents, plains et monts découverts",
-          "Ciel, air et vents, plains et monts découverts", "plains et monts",
-          1552, "Les Amours", "moyen_age_renaissance", "sonnet"),
+          "Ciel, ær, et vents, plains et monts découvers", "plains et monts",
+          1578, "Les Amours", "moyen_age_renaissance", "sonnet",
+          source_year=1923, attested_colophon=True),
     entry("Pierre de Ronsard", 1524, 1585, "Te regardant assise auprès de ta cousine",
           "Le premier livre des Sonnets pour Hélène/Te regardant assise", "Te regardant assise",
           1578, "Sonnets pour Hélène", "moyen_age_renaissance", "sonnet"),
@@ -241,33 +259,36 @@ SPECS: list[dict] = [
           1565, "La Bergerie", "moyen_age_renaissance", "ode_hymne",
           allowed_months=[4]),
 
-    # 11. Jean Passerat (1534–1602) — 2 poems (posthumous 1606 Recueil des œuvres poétiques)
+    # 11. Jean Passerat (1534–1602) — 2 poems
     entry("Jean Passerat", 1534, 1602, "Villanelle (« J’ai perdu ma tourterelle »)",
           "1911 Encyclopædia Britannica/Villanelle", "J’ai perdu ma tourterelle",
-          1606, "Recueil des œuvres poétiques", "moyen_age_renaissance", "chanson_romance",
-          source_url="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Villanelle"),
+          None, "", "moyen_age_renaissance", "chanson_romance",
+          source_url="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Villanelle",
+          source_year=1911),
     entry("Jean Passerat", 1534, 1602, "Ode du premier jour de mai",
           "Ode du premier jour de mai", "Laissons le lit",
-          1606, "Recueil des œuvres poétiques", "moyen_age_renaissance", "ode_hymne",
-          allowed_months=[5]),
+          None, "Poésies françaises", "moyen_age_renaissance", "ode_hymne",
+          fixed_date=[5, 2], allowed_months=[5], source_year=1880),
 
     # 12. Philippe Desportes (1546–1606) — 2 poems
     entry("Philippe Desportes", 1546, 1606, "Icare (« Icare est chut ici, le jeune audacieux »)",
           "Le Livre des sonnets/Icare est cheut icy le ieune audacieux", "Icare est chut",
-          1573, "Les Amours d’Hippolyte", "moyen_age_renaissance", "sonnet"),
+          None, "", "moyen_age_renaissance", "sonnet", source_year=1893),
     entry("Philippe Desportes", 1546, 1606, "Villanelle (« Rozette, pour un peu d’absence »)",
-          "Anthologie de la poésie francaise (Gide)/Desportes/Des abysmes d’ennuis", "Rozette, pour un peu",
-          1573, "Bergeries", "moyen_age_renaissance", "chanson_romance"),
+          "Villanelle", "Rozette, pour un peu",
+          None, "Bergeries", "moyen_age_renaissance", "chanson_romance",
+          source_url="https://archive.org/details/uvresdephilippe00michgoog",
+          source_year=1858),
 
-    # 13. Jean de Sponde (1557–1595) — 2 sonnets (1st printed 1597 Raphaël du Petit Val)
+    # 13. Jean de Sponde (1557–1595) — 2 sonnets (Raphaël du Petit Val, 1604)
     entry("Jean de Sponde", 1557, 1595, "Sonnets sur la mort, II (« Mais si faut-il mourir, et la vie orgueilleuse »)",
           "Premier recueil de diverses poésies tant du feu sieur de Sponde que des sieurs Du Perron, de Bertaud, de Porchères et autres, non encor imprimées, recueillies par Raphaël Du Petit Val, 1604/Sonnets sur la mort",
           "Mais si faut-il mourir",
-          1597, "Sonnets sur la mort", "moyen_age_renaissance", "sonnet"),
+          None, "Sonnets sur la mort", "moyen_age_renaissance", "sonnet", source_year=1604),
     entry("Jean de Sponde", 1557, 1595, "Sonnets sur la mort, XII (« Tout s’enfle contre moi, tout m’assaut, tout me tente »)",
-          "Premier recueil de diverses poésies tant du feu sieur de Sponde que des sieurs Du Perron, de Bertaud, de Porchères et autres, non encor imprimées, recueillies par Raphaël Du Petit Val, 1604/Sonnets sur la mort",
+          "Page:Premier recueil de diverses poésies tant du feu sieur de Sponde que des sieurs Du Perron, de Bertaud, de Porchères et autres, non encor imprimées, recueillies par Raphaël Du Petit Val, 1604.djvu/51",
           "Tout s’enfle contre moi",
-          1597, "Sonnets sur la mort", "moyen_age_renaissance", "sonnet"),
+          None, "Sonnets sur la mort", "moyen_age_renaissance", "sonnet", source_year=1604),
 
     # 14. Agrippa d'Aubigné (1552–1630) — 1 sonnet (Le Printemps, 1st printed 1874)
     entry("Agrippa d’Aubigné", 1552, 1630, "Sonnet (« Ce doux hiver qui égale ses jours »)",
@@ -566,7 +587,7 @@ SPECS: list[dict] = [
           fixed_date=[9, 3]),
     entry("Victor Hugo", 1802, 1885, "Premier mai",
           "Les Contemplations/Premier mai", "Tout conjugue le verbe aimer",
-          1856, "Les Contemplations", "romantisme", "ode_hymne",
+          1856, "Les Contemplations", "romantisme", "chanson_romance",
           fixed_date=[5, 1]),
     entry("Victor Hugo", 1802, 1885, "Booz endormi",
           "La Légende des siècles/Booz endormi", "Booz s’était couché",
@@ -586,9 +607,10 @@ SPECS: list[dict] = [
           1840, "Les Rayons et les Ombres", "romantisme", "elegie_meditation",
           allowed_months=[6]),
     entry("Victor Hugo", 1802, 1885, "Saison des semailles. Le soir",
-          "Saison des semailles. Le soir", "C’est le moment crépusculaire",
-          1865, "Les Chansons des rues et des bois", "romantisme", "elegie_meditation",
-          allowed_months=[9, 10]),
+          "Anthologie des poètes français du XIXème siècle/Victor Hugo", "C’est le moment crépusculaire",
+          None, "Les Chansons des rues et des bois", "romantisme", "elegie_meditation",
+          allowed_months=[9, 10], end_marker="(Chansons des Rues et des Bois)",
+          source_year=1887, attested_colophon=True),
     entry("Victor Hugo", 1802, 1885, "Elle avait pris ce pli dans son âge enfantin",
           "Les Contemplations/« Elle avait pris ce pli dans son âge enfantin »", "Elle avait pris ce pli",
           1856, "Les Contemplations", "romantisme", "elegie_meditation"),
@@ -615,10 +637,11 @@ SPECS: list[dict] = [
           "La Légende des siècles/La Conscience", "Lorsque avec ses enfants vêtus de peaux de bêtes",
           1859, "La Légende des siècles", "romantisme", "ballade_recit_fable"),
 
-    # 40. Charles-Augustin Sainte-Beuve (1804–1869) — 1 sonnet
-    entry("Charles-Augustin Sainte-Beuve", 1804, 1869, "Sonnet (« Ne ris point des sonnets, ô Critique moqueur »)",
-          "Le Livre des sonnets/Ne ris point des sonnets, ô Critique moqueur", "Ne ris point des sonnets",
-          1829, "Vie, Poésies et Pensées de Joseph Delorme", "romantisme", "sonnet"),
+    # 40. Charles-Augustin Sainte-Beuve (1804–1869) — 1 original French lyric (replacing Wordsworth imitation)
+    entry("Charles-Augustin Sainte-Beuve", 1804, 1869, "Rêverie (« Il est soir : la lune s’élance »)",
+          "Vie, Poésies et Pensées de Joseph Delorme/Rêverie", "Il est soir",
+          None, "Vie, Poésies et Pensées de Joseph Delorme", "romantisme", "elegie_meditation",
+          source_year=1863),
 
     # 41. Félix Arvers (1806–1850) — 1 sonnet
     entry("Félix Arvers", 1806, 1850, "Sonnet d’Arvers (« Mon âme a son secret, ma vie a son mystère »)",
@@ -699,8 +722,8 @@ SPECS: list[dict] = [
           1830, "Contes d’Espagne et d’Italie", "romantisme", "ballade_recit_fable",
           allow_long_summit=True),
     entry("Alfred de Musset", 1810, 1857, "Lucie",
-          "Poésies nouvelles (1836-1852)/Lucie", "Mes chers amis, quand je mourrai",
-          1835, "Poésies nouvelles", "romantisme", "elegie_meditation"),
+          "Musset - Poésies, édition 1895/Lucie", "Mes chers amis, quand je mourrai",
+          None, "", "romantisme", "elegie_meditation", source_year=1895),
     entry("Alfred de Musset", 1810, 1857, "Derniers vers (« L’heure de ma mort, depuis dix-huit mois »)",
           "Œuvres posthumes (Musset)/Derniers vers d’Alfred de Musset", "L’heure de ma mort",
           1860, "Poésies posthumes", "romantisme", "elegie_meditation"),
@@ -880,7 +903,7 @@ SPECS: list[dict] = [
     entry("Alice de Chambrier", 1861, 1882, "L’Automne",
           "Au-delà/L’Automne", "L’automne nous arrive",
           1884, "Au delà", "parnasse", "elegie_meditation",
-          allowed_months=[9, 10, 11]),
+          allowed_months=[9, 10]),
     entry("Alice de Chambrier", 1861, 1882, "Confiance",
           "Au-delà/Confiance", "Si tu sens vaciller ta foi",
           1884, "Au delà", "parnasse", "chanson_romance"),
@@ -951,10 +974,10 @@ SPECS: list[dict] = [
           1866, "Poésies", "symbolisme_modernite", "ode_hymne"),
     entry("Stéphane Mallarmé", 1842, 1898, "Les Fenêtres",
           "Poésies (Mallarmé, 1914, 8e éd.)/Les Fenêtres", "Las du triste hôpital",
-          1866, "Le Parnasse contemporain", "symbolisme_modernite", "elegie_meditation"),
+          1866, "Poésies", "symbolisme_modernite", "elegie_meditation"),
     entry("Stéphane Mallarmé", 1842, 1898, "Soupir",
           "Poésies (Mallarmé, 1914, 8e éd.)/Soupir", "Mon âme vers ton front où rêve, ô calme sœur",
-          1866, "Le Parnasse contemporain", "symbolisme_modernite", "elegie_meditation",
+          1866, "Poésies", "symbolisme_modernite", "elegie_meditation",
           allowed_months=[9, 10, 11]),
     entry("Stéphane Mallarmé", 1842, 1898, "Le vierge, le vivace et le bel aujourd’hui",
           "Poésies (Mallarmé, 1914, 8e éd.)/« Le vierge, le vivace et le bel aujourd’hui »", "Le vierge, le vivace",
@@ -976,7 +999,8 @@ SPECS: list[dict] = [
     # 60. Charles Cros (1842–1888) — 4 poems
     entry("Charles Cros", 1842, 1888, "Le Hareng saur",
           "Le Coffret de santal (éd. 1879)/Le Hareng saur", "Il était un grand mur blanc",
-          1873, "Le Coffret de santal", "symbolisme_modernite", "vers_libre_moderne"),
+          None, "Le Coffret de santal", "symbolisme_modernite", "ballade_recit_fable",
+          source_year=1879),
     entry("Charles Cros", 1842, 1888, "L’Archet",
           "Le Coffret de santal (éd. 1879)/L’Archet", "Elle avait de beaux cheveux blonds",
           1873, "Le Coffret de santal", "symbolisme_modernite", "ballade_recit_fable"),
@@ -1005,7 +1029,8 @@ SPECS: list[dict] = [
           1866, "Poèmes saturniens", "symbolisme_modernite", "chanson_romance"),
     entry("Paul Verlaine", 1844, 1896, "Après trois ans",
           "Poèmes saturniens (1902)/Après trois ans", "Ayant poussé la porte étroite qui chancelle",
-          1866, "Poèmes saturniens", "symbolisme_modernite", "sonnet"),
+          None, "Poèmes saturniens", "symbolisme_modernite", "sonnet",
+          allowed_months=[5, 6, 7, 8], source_year=1902),
     entry("Paul Verlaine", 1844, 1896, "Clair de lune",
           "Fêtes galantes (1902)/Clair de lune", "Votre âme est un paysage choisi",
           1869, "Fêtes galantes", "symbolisme_modernite", "chanson_romance"),
@@ -1104,19 +1129,21 @@ SPECS: list[dict] = [
           "Poésies (Rimbaud)/éd. Vanier, 1895/Les Chercheuses de poux", "Quand le front de l’enfant, plein de rouges tourmentes",
           1883, "Les Poètes maudits", "symbolisme_modernite", "elegie_meditation"),
     entry("Arthur Rimbaud", 1854, 1891, "L’Éternité",
-          "Œuvres (Rimbaud)/Derniers vers/Fêtes de la patience/L’Éternité", "Elle est retrouvée",
-          1873, "Une saison en enfer", "symbolisme_modernite", "chanson_romance"),
+          "Illuminations (éd. 1886)/Éternité", "Elle est retrouvée",
+          1886, "Les Illuminations", "symbolisme_modernite", "chanson_romance",
+          source_year=1886),
     entry("Arthur Rimbaud", 1854, 1891, "Chanson de la plus haute tour",
-          "Œuvres complètes (Rimbaud)/Chanson de la plus haute tour", "Oisive jeunesse",
-          1873, "Une saison en enfer", "symbolisme_modernite", "chanson_romance"),
+          "Illuminations (éd. 1886)/Chanson de la plus haute tour", "Oisive jeunesse",
+          1886, "Les Illuminations", "symbolisme_modernite", "chanson_romance",
+          source_year=1886),
     entry("Arthur Rimbaud", 1854, 1891, "Aube",
           "Illuminations (éd. 1886)/Aube", "J’ai embrassé l’aube d’été",
-          1886, "Illuminations", "symbolisme_modernite", "vers_libre_moderne",
-          prose=True, allowed_months=[6, 7, 8]),
+          1886, "Les Illuminations", "symbolisme_modernite", "vers_libre_moderne",
+          prose=True, allowed_months=[6, 7, 8], source_year=1886),
     entry("Arthur Rimbaud", 1854, 1891, "Fleurs",
           "Illuminations (éd. 1886)/Fleurs", "D’un gradin d’or",
-          1886, "Illuminations", "symbolisme_modernite", "vers_libre_moderne",
-          prose=True),
+          1886, "Les Illuminations", "symbolisme_modernite", "vers_libre_moderne",
+          prose=True, source_year=1886),
 
     # 66. Georges Rodenbach (1855–1898, Belgique) — 3 poems in symbolisme_modernite (complete!)
     entry("Georges Rodenbach", 1855, 1898, "Les chambres, qu’on croirait d’inanimés décors",
@@ -1134,8 +1161,8 @@ SPECS: list[dict] = [
     # 67. Émile Verhaeren (1855–1916, Belgique) — 4 poems in symbolisme_modernite
     entry("Émile Verhaeren", 1855, 1916, "Le Vent",
           "Le Vent (Verhaeren)", "Sur la bruyère longue infiniment",
-          1895, "Les Villages illusoires", "symbolisme_modernite", "vers_libre_moderne",
-          allowed_months=[11]),
+          None, "Poèmes (IIIe série)", "symbolisme_modernite", "vers_libre_moderne",
+          allowed_months=[11], source_year=1899),
     entry("Émile Verhaeren", 1855, 1916, "Le Port",
           "Le Port (Verhaeren)", "Toute la mer va vers la ville",
           1895, "Les Villes tentaculaires", "symbolisme_modernite", "vers_libre_moderne"),
@@ -1190,10 +1217,12 @@ SPECS: list[dict] = [
     # 71. Charles Van Lerberghe (1861–1907, Belgique) — 2 poems
     entry("Charles Van Lerberghe", 1861, 1907, "Solitude",
           "Solitude (Charles Van Lerberghe)", "Mon âme est cette ensommeillée",
-          1898, "Entrevisions", "symbolisme_modernite", "elegie_meditation"),
+          1887, "Parnasse de la Jeune Belgique", "symbolisme_modernite", "elegie_meditation",
+          source_year=1887),
     entry("Charles Van Lerberghe", 1861, 1907, "Songe",
           "Songe (Charles Van Lerberghe)", "Sur mes seins, mes mains endormies",
-          1898, "Entrevisions", "symbolisme_modernite", "chanson_romance"),
+          1887, "Parnasse de la Jeune Belgique", "symbolisme_modernite", "chanson_romance",
+          source_year=1887),
 
     # 72. Max Elskamp (1862–1931, Belgique) — 2 poems
     entry("Max Elskamp", 1862, 1931, "Puis la mer monte",
@@ -1322,19 +1351,19 @@ SPECS: list[dict] = [
           "Paris vaisseau de charge", "Double vaisseau de charge aux deux rives de Seine",
           1912, "La Tapisserie de Sainte Geneviève et de Jeanne d’Arc", "belle_epoque_vingtieme", "sonnet"),
 
-    # 80. Lucie Delarue-Mardrus (1874–1945) [F] — 3 poems
+    # 80. Lucie Delarue-Mardrus (1874–1945) [F] — 3 complete canonical lyrics from her own collections
     entry("Lucie Delarue-Mardrus", 1874, 1945, "De retour (« Sur les quais de Rouen dont la masse s’allège »)",
           "La Figure de proue/De retour", "Sur les quais de Rouen",
           1908, "La Figure de proue", "belle_epoque_vingtieme", "elegie_meditation",
-          allowed_months=[8]),
-    entry("Lucie Delarue-Mardrus", 1874, 1945, "Conquête",
-          "La Figure de proue/Conquête", "L’Afrique déboisée où l’orge est déjà grande",
-          1908, "La Figure de proue", "belle_epoque_vingtieme", "elegie_meditation",
-          allowed_months=[3, 4, 5]),
-    entry("Lucie Delarue-Mardrus", 1874, 1945, "Le soleil, ce matin, te chauffe jusqu’au cœur",
-          "Muses d’aujourd’hui/Lucie Delarue-Mardrus", "Le soleil, ce matin, te chauffe",
-          1910, "Muses d’aujourd’hui", "belle_epoque_vingtieme", "elegie_meditation",
-          end_marker="Lucie Delarue-Mardrus"),
+          allowed_months=[8], source_year=1908),
+    entry("Lucie Delarue-Mardrus", 1874, 1945, "Chez nous",
+          "Horizons/Chez nous", "Les volets sont déjà fermés",
+          1904, "Horizons", "belle_epoque_vingtieme", "elegie_meditation",
+          source_year=1904),
+    entry("Lucie Delarue-Mardrus", 1874, 1945, "Coin du feu",
+          "La Figure de proue/Coin du feu", "T’attarder à la rêverie",
+          1908, "La Figure de proue", "belle_epoque_vingtieme", "chanson_romance",
+          allowed_months=[10, 11, 12, 1, 2, 3], source_year=1908),
 
     # 81. Anna de Noailles (1876–1933) [F] — 4 poems
     entry("Anna de Noailles", 1876, 1933, "Le Temps de vivre",
@@ -1349,7 +1378,7 @@ SPECS: list[dict] = [
     entry("Anna de Noailles", 1876, 1933, "Il fera longtemps clair ce soir",
           "Le Cœur innombrable/Il fera longtemps clair ce soir", "Il fera longtemps clair ce soir",
           1901, "Le Cœur innombrable", "belle_epoque_vingtieme", "elegie_meditation",
-          allowed_months=[5, 6, 7]),
+          allowed_months=[4, 5]),
 
     # 82. Henry Spiess (1876–1940, Suisse romande — Genève) — 1 poem
     entry("Henry Spiess", 1876, 1940, "Les Mains (« Les mains que je vois en rêve »)",
@@ -1395,22 +1424,22 @@ SPECS: list[dict] = [
 
     # 87. Émile Nelligan (1879–1941, Québec) — 5 poems (1904 is lifetime!)
     entry("Émile Nelligan", 1879, 1941, "Le Vaisseau d’Or",
-          "Émile Nelligan et son œuvre/Le Vaisseau d’Or", "Ce fut un grand Vaisseau taillé dans l’or massif",
-          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "sonnet"),
+          "Émile Nelligan et son œuvre/L’âme du poète/Le Vaisseau d’Or", "Ce fut un grand Vaisseau taillé dans l’or massif",
+          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "sonnet", source_year=1904),
     entry("Émile Nelligan", 1879, 1941, "Soir d’hiver",
-          "Soir d’hiver (Nelligan)", "comme la neige a neigé",
+          "Émile Nelligan et son œuvre/Les Pieds sur les Chenets/Soir d’hiver", "comme la neige a neigé",
           1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "chanson_romance",
-          allowed_months=[2]),
+          allowed_months=[2], source_year=1904),
     entry("Émile Nelligan", 1879, 1941, "La Romance du vin",
-          "La Romance du vin", "Tout se mêle en un vif éclat de gaîté verte",
+          "Émile Nelligan et son œuvre/Tristia/La Romance du vin", "Tout se mêle en un vif éclat de gaîté verte",
           1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "ode_hymne",
-          allowed_months=[5]),
+          allowed_months=[5], source_year=1904),
     entry("Émile Nelligan", 1879, 1941, "Devant deux portraits de ma mère",
-          "Émile Nelligan et son œuvre/Devant deux portraits de ma mère", "Ma mère, que je l’aime en ce portrait ancien",
-          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "sonnet"),
+          "Émile Nelligan et son œuvre/Le jardin de l’enfance/Devant deux portraits de ma mère", "Ma mère, que je l’aime en ce portrait ancien",
+          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "sonnet", source_year=1904),
     entry("Émile Nelligan", 1879, 1941, "Clair de lune intellectuel",
-          "Émile Nelligan et son œuvre/Clair de lune intellectuel", "Ma pensée est couleur de lumières lointaines",
-          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "chanson_romance"),
+          "Émile Nelligan et son œuvre/L’âme du poète/Clair de lune intellectuel", "Ma pensée est couleur de lumières lointaines",
+          1904, "Émile Nelligan et son œuvre", "belle_epoque_vingtieme", "chanson_romance", source_year=1904),
 
     # 88. Guillaume Apollinaire (1880–1918) — 12 poems (truthful styles on rhymed stanzas vs free verse!)
     entry("Guillaume Apollinaire", 1880, 1918, "Le Pont Mirabeau",
@@ -1444,9 +1473,10 @@ SPECS: list[dict] = [
           "Alcools/Nuit rhénane", "Mon verre est plein d’un vin trembleur comme une flamme",
           1913, "Alcools", "belle_epoque_vingtieme", "chanson_romance",
           fixed_date=[12, 31]),
-    entry("Guillaume Apollinaire", 1880, 1918, "La Loreley",
-          "Alcools/La Loreley", "À Bacharach il y avait une sorcière blonde",
-          1904, "Alcools", "belle_epoque_vingtieme", "ballade_recit_fable"),
+    entry("Guillaume Apollinaire", 1880, 1918, "Crépuscule",
+          "Alcools/Crépuscule", "Frôlée par les ombres des morts",
+          None, "Alcools", "belle_epoque_vingtieme", "chanson_romance",
+          source_year=1920),
     entry("Guillaume Apollinaire", 1880, 1918, "Les Cloches",
           "Alcools/Les Cloches", "Mon beau tzigane mon amant",
           1913, "Alcools", "belle_epoque_vingtieme", "chanson_romance"),
@@ -1455,10 +1485,11 @@ SPECS: list[dict] = [
           1918, "Calligrammes", "belle_epoque_vingtieme", "vers_libre_moderne",
           allowed_months=[5, 6]),
 
-    # 89. Catherine Pozzi (1882–1934) [F] — 1 poem (Commerce XXII, hiver 1929)
+    # 89. Catherine Pozzi (1882–1934) [F] — 1 poem (La Nouvelle Revue française, 1er déc. 1929)
     entry("Catherine Pozzi", 1882, 1934, "Ave",
           "Poèmes (Pozzi)/Ave", "Très haut amour, s’il se peut que je meure",
-          1929, "Commerce", "belle_epoque_vingtieme", "ode_hymne"),
+          1929, "La Nouvelle Revue française", "belle_epoque_vingtieme", "ode_hymne",
+          attested_colophon=True),
 
     # 90. Cécile Sauvage (1883–1927) [F] — 2 poems
     entry("Cécile Sauvage", 1883, 1927, "Ô fruit sauvage et vert…",
