@@ -9,7 +9,16 @@ Book-grade French public-domain anthology extractor and builder for Reader's Poe
 - Fixes <span ...>...<br/></span>\n double-spacing (e.g. Moreau La Voulzie).
 - Extracts prose poems (<p> paragraphs) cleanly when prose=True.
 - Preserves structural section Roman numerals (restoring 'I' whenever 'II, III…' are present).
-- Applies philology_fr.apply_philological_edition() for consistent modernised orthography and collated fixes.
+- In a page that holds several untitled poems, takes the poem from its incipit to the next Roman numeral,
+  across DjVu page turns (a poem is no longer cut at the first page break).
+- Applies philology_fr.apply_philological_edition(): typography, hand-modernised texts (CURATED_TEXTS) and
+  patches (TEXT_PATCHES). The output is therefore NOT a purely mechanical copy of the sources; see the
+  header of philology_fr.py and SOURCES.md.
+- Stops if a second witness named in witnesses_fr.py is missing from the cache.
+- A recueil year is shown only when the poem page proves it or when the root page of the edition followed
+  proves it (COLLECTION_YEAR_ATTESTATIONS).
+- After tools/schedule_corpus.py, applies the declared exchanges of days (CALENDAR_MOVES) and writes the
+  same bytes to poems/poems_fr.json and app/src/main/assets/poems/poems_fr.json.
 """
 
 import html
@@ -31,6 +40,7 @@ import wikisource_helper as wh
 from schedule_corpus import schedule_poems
 from poems_spec import SPECS
 from philology_fr import CURATED_TEXTS, apply_philological_edition
+from witnesses_fr import verify_witnesses
 
 ROMAN_ONLY_RE = re.compile(r"^(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX)\.?$")
 
@@ -434,6 +444,43 @@ MULTI_AUTHOR_ANTHOLOGY_PREFIXES = (
 )
 
 
+# Year of a whole recueil, proven by the index / title page of the very edition the poems are taken from
+# (root page of that edition on fr.wikisource, held in the cache). Key: (author, collection, root page);
+# value: (year, words that must stand on the cached root page). The year shown is therefore the same for
+# every poem of the recueil taken from that edition. Nothing here comes from memory: the build stops if the
+# words are not found.
+COLLECTION_YEAR_ATTESTATIONS: dict[tuple[str, str, str], tuple[int, str]] = {
+    # title page of the second edition, the one followed: « SECONDE ÉDITION … 1861 »
+    ("Charles Baudelaire", "Les Fleurs du mal", "Les Fleurs du mal (1861)"): (1861, "Poulet-Malassis et de Broise , 1861"),
+    # third (posthumous) edition, the one followed for « Recueillement »
+    ("Charles Baudelaire", "Les Fleurs du mal", "Les Fleurs du mal (1868)"): (1868, "Michel Lévy frères, Paris, 1868"),
+    # bibliographic notice of the Vanier 1902 volume: « Poèmes saturniens (1866) », « Fêtes galantes (1869) »
+    ("Paul Verlaine", "Poèmes saturniens", "Poèmes saturniens (1902)"): (1866, "Poèmes saturniens (1866)"),
+    ("Paul Verlaine", "Fêtes galantes", "Fêtes galantes (1902)"): (1869, "Fêtes galantes (1869)"),
+}
+
+_ROOT_TEXT_CACHE: dict[str, str] = {}
+
+
+def _root_page_text(root: str) -> str:
+    if root not in _ROOT_TEXT_CACHE:
+        data = wh.ws_api("fr", {"action": "parse", "page": root, "prop": "text", "redirects": "1"})
+        raw = data.get("parse", {}).get("text", {}).get("*", "") if isinstance(data, dict) else ""
+        _ROOT_TEXT_CACHE[root] = " ".join(BeautifulSoup(raw, "html.parser").get_text(" ").split()) if raw else ""
+    return _ROOT_TEXT_CACHE[root]
+
+
+def collection_year_from_root(spec: dict) -> int | None:
+    root = spec["page"].split("/")[0]
+    hit = COLLECTION_YEAR_ATTESTATIONS.get((spec["author"], (spec.get("collection") or "").strip(), root))
+    if not hit:
+        return None
+    year, words = hit
+    if words not in _root_page_text(root):
+        raise RuntimeError(f"Colophon proof lost: « {words} » not found on cached root page « {root} »")
+    return year
+
+
 def resolve_attested_colophon(spec: dict, raw_html: str) -> tuple[int | None, str, int]:
     """
     Enforce docs/CORPUS_RULES.md §1.2:
@@ -467,6 +514,10 @@ def resolve_attested_colophon(spec: dict, raw_html: str) -> tuple[int | None, st
     if spec.get("attestedColophon"):
         return spec_year, collection, source_year
 
+    root_year = collection_year_from_root(spec)
+    if root_year is not None:
+        return root_year, collection, source_year
+
     page = spec["page"]
     if any(page.startswith(pref) or page == pref for pref in MULTI_AUTHOR_ANTHOLOGY_PREFIXES):
         if not collection or collection.lower() not in body_txt.lower():
@@ -474,11 +525,11 @@ def resolve_attested_colophon(spec: dict, raw_html: str) -> tuple[int | None, st
 
     attested_year: int | None = None
     if isinstance(spec_year, int):
-        # Valéry Charmes pages explicitly attest "(1920)" in header/ws-data; Nerval Chimères attests "1ère éd. 1854"
+        # (Nerval Chimères attests "1ère éd. 1854" in its notice.) The « (1920) » printed in the notice of the
+        # Valéry pages of the 1933 N.R.F. edition is NOT a date of Charmes: those six pieces carry no year and
+        # are documented by witnesses_fr.py instead.
         if spec_year == source_year:
             attested_year = spec_year
-        elif spec["author"] == "Paul Valéry" and "(1920)" in f"{hdr} {wsdata}":
-            attested_year = 1920
         elif spec["author"] != "Leconte de Lisle" and str(spec_year) in f"{hdr} {wsdata} {body_txt[-260:]}":
             attested_year = spec_year
 
@@ -565,6 +616,20 @@ def extract_from_wikisource(spec: dict) -> tuple[str | None, int | None, str, in
             lines_d, _, _ = _extract_fr_div_lines(d)
             cand = "\n".join(lines_d)
             if inc_norm and inc_norm in norm_match(cand):
+                # A piece may run over a DjVu page turn into the following .poem div(s): keep reading until a
+                # heading / numeral / other text separates the divs or the next div opens on a Roman numeral.
+                # (v1.1.1 cut Rodenbach's « La langueur du dimanche » after 12 of its 18 lines here.)
+                d_idx = poem_divs.index(d)
+                prev_div, prev_trail = d, _extract_fr_div_lines(d)[2]
+                for nxt in poem_divs[d_idx + 1:]:
+                    nxt_lines, _, nxt_trail = _extract_fr_div_lines(nxt)
+                    nxt_body = [ln for ln in nxt_lines if ln.strip()]
+                    if not nxt_body or ROMAN_ONLY_RE.match(nxt_body[0].strip()):
+                        break
+                    if _between_divs_text(prev_div, nxt).strip() or _siblings_indicate_stanza_break(prev_div, nxt)[0]:
+                        break
+                    cand += ("\n\n" if prev_trail else "\n") + "\n".join(nxt_lines).strip("\n")
+                    prev_div, prev_trail = nxt, nxt_trail
                 cleaned = clean_post_extracted_verse(cand, title, incipit=incipit, end_marker=end_marker)
                 txt = apply_philological_edition(author, title, cleaned, style=spec["style"], is_prose=False, medieval_edition=is_medieval)
                 return txt, att_year, att_coll, src_year
@@ -635,8 +700,63 @@ def extract_from_wikisource(spec: dict) -> tuple[str | None, int | None, str, in
     return txt, att_year, att_coll, src_year
 
 
+# Calendar corrections applied AFTER tools/schedule_corpus.py, so that the 359 other poems keep the day the
+# fixed seed gave them (a new fixedDate in poems_spec.py would reshuffle the whole year). Each group is a
+# closed exchange of days: (author, title) -> (month, day). The build stops if a group is not a permutation
+# of the days its poems hold, or if it creates two neighbours with the same author, era or style.
+CALENDAR_MOVES: list[dict[tuple[str, str], tuple[int, int]]] = [
+    # Péguy's sonnet is headed « POUR LE VENDREDI 3 JANVIER 1913, FÊTE DE SAINTE GENEVIÈVE » in its source.
+    {
+        ("Charles Péguy", "Sainte Geneviève (« Comme elle avait gardé les moutons à Nanterre »)"): (1, 3),
+        ("Charles d’Orléans", "En regardant vers le pays de France"): (1, 2),
+        ("Albert Lozeau", "Musique"): (8, 27),
+        ("Pierre de Ronsard", "Ciel, air et vents, plains et monts découverts"): (8, 28),
+    },
+    # « Et maintenant voici l’hiver » stood on 28 February, the last day of winter.
+    {
+        ("Max Elskamp", "Et maintenant voici l’hiver"): (12, 8),
+        ("Victor Hugo", "Les Djinns"): (2, 28),
+    },
+]
+# Set after the moves, so that tools/validate_corpus.py keeps them in place from now on.
+CALENDAR_PINS: dict[tuple[str, str], dict] = {
+    ("Charles Péguy", "Sainte Geneviève (« Comme elle avait gardé les moutons à Nanterre »)"): {"fixedDate": [1, 3]},
+    ("Max Elskamp", "Et maintenant voici l’hiver"): {"allowedMonths": [12]},
+}
+
+
+def apply_calendar_moves(scheduled: list[dict]) -> None:
+    by_key = {(p["author"], p["title"]): p for p in scheduled}
+    day_fields = ("day", "month", "dayOfMonth", "id")
+    for group in CALENDAR_MOVES:
+        poems = [by_key[k] for k in group]
+        slot_of = {(p["month"], p["dayOfMonth"]): {f: p[f] for f in day_fields if f in p} for p in poems}
+        if set(slot_of) != set(group.values()):
+            raise RuntimeError(f"CALENDAR_MOVES: not a closed exchange of days: {sorted(slot_of)} -> {sorted(group.values())}")
+        for k, md in group.items():
+            by_key[k].update(slot_of[md])
+    for k, extra in CALENDAR_PINS.items():
+        by_key[k].update(extra)
+    scheduled.sort(key=lambda p: p["day"])
+    for i, a in enumerate(scheduled):
+        b = scheduled[(i + 1) % len(scheduled)]
+        if a["author"] == b["author"] or a["era"] == b["era"] or a["style"] == b["style"]:
+            raise RuntimeError(f"CALENDAR_MOVES: neighbours clash on days {a['day']} and {b['day']} ({a['title']} / {b['title']})")
+        for p in (a,):
+            if p.get("fixedDate") and [p["month"], p["dayOfMonth"]] != list(p["fixedDate"]):
+                raise RuntimeError(f"CALENDAR_MOVES: fixedDate broken for {p['title']}")
+            if p.get("allowedMonths") and p["month"] not in p["allowedMonths"]:
+                raise RuntimeError(f"CALENDAR_MOVES: allowedMonths broken for {p['title']}")
+
+
 def main():
     print(f"Building French anthology from {len(SPECS)} curated specs...")
+    lost = verify_witnesses()
+    if lost:
+        print("ERROR: second witnesses missing from the cache:", file=sys.stderr)
+        for ln in lost:
+            print("  -", ln, file=sys.stderr)
+        sys.exit(1)
     if len(SPECS) != 365:
         print(f"ERROR: SPECS has {len(SPECS)} entries, expected 365!", file=sys.stderr)
         sys.exit(1)
@@ -715,8 +835,14 @@ def main():
         if orig.get("medievalEdition"):
             entry["medievalEdition"] = True
 
+    apply_calendar_moves(scheduled)
+
     sched_path = HERE.parents[2] / "poems" / "poems_fr.json"
-    sched_path.write_text(json.dumps(scheduled, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    payload = json.dumps(scheduled, ensure_ascii=False, indent=2) + "\n"
+    sched_path.write_text(payload, encoding="utf-8")
+    assets_path = HERE.parents[2] / "app" / "src" / "main" / "assets" / "poems" / "poems_fr.json"
+    if assets_path.parent.is_dir():
+        assets_path.write_text(payload, encoding="utf-8")
 
     print(f"\nSuccessfully built {len(built)} poems -> {out_path} & scheduled -> {sched_path}")
     print("Eras:", dict(Counter(p["era"] for p in built)))

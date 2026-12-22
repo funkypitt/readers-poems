@@ -1,0 +1,2557 @@
+[
+ {
+  "day": 1,
+  "date": "01-01",
+  "author": "Александр Пушкин",
+  "title": "Зимнее утро",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B5%D0%B5_%D1%83%D1%82%D1%80%D0%BE_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 2,
+  "date": "01-02",
+  "author": "Владислав Ходасевич",
+  "title": "Новый год",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%93%D0%BE%D0%B4_%28%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87%29"
+ },
+ {
+  "day": 3,
+  "date": "01-03",
+  "author": "Кондратий Рылеев",
+  "title": "Бестужеву",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%81%D1%82%D1%83%D0%B6%D0%B5%D0%B2%D1%83_%28%D0%A5%D0%BE%D1%82%D1%8C_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD_%D1%81%D1%83%D0%B4_%D0%BC%D0%BD%D0%B5_%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%BD%D1%91%D1%81_%E2%80%94_%D0%A0%D1%8B%D0%BB%D0%B5%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 4,
+  "date": "01-04",
+  "author": "Иван Тургенев",
+  "title": "В дороге («Утро туманное, утро седое…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D1%86%D0%B8%D0%B8_%28%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 5,
+  "date": "01-05",
+  "author": "Михаил Кузмин",
+  "title": "Мои предки",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D0%B8_%D0%BF%D1%80%D0%B5%D0%B4%D0%BA%D0%B8_%28%D0%9A%D1%83%D0%B7%D0%BC%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 6,
+  "date": "01-06",
+  "author": "Аполлон Майков",
+  "title": "Октава",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D0%BA%D1%82%D0%B0%D0%B2%D0%B0_%28%D0%90._%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 7,
+  "date": "01-07",
+  "author": "Афанасий Фет",
+  "title": "Чудная картина…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D1%83%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 8,
+  "date": "01-08",
+  "author": "Иван Козлов",
+  "title": "Пленный грек в темнице",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B3%D1%80%D0%B5%D0%BA_%D0%B2_%D1%82%D0%B5%D0%BC%D0%BD%D0%B8%D1%86%D0%B5_%28%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 9,
+  "date": "01-09",
+  "author": "Алексей Константинович Толстой",
+  "title": "Слеза дрожит в твоём ревнивом взоре…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D0%B5%D0%B7%D0%B0_%D0%B4%D1%80%D0%BE%D0%B6%D0%B8%D1%82_%D0%B2_%D1%82%D0%B2%D0%BE%D1%91%D0%BC_%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B2%D0%BE%D0%BC_%D0%B2%D0%B7%D0%BE%D1%80%D0%B5_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 10,
+  "date": "01-10",
+  "author": "Елена Гуро",
+  "title": "Детская шарманочка",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D1%88%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%D0%BE%D1%87%D0%BA%D0%B0_%28%D0%93%D1%83%D1%80%D0%BE%29"
+ },
+ {
+  "day": 11,
+  "date": "01-11",
+  "author": "Михаил Лермонтов",
+  "title": "И скучно и грустно",
+  "source": "https://ru.wikisource.org/wiki/%D0%98_%D1%81%D0%BA%D1%83%D1%87%D0%BD%D0%BE_%D0%B8_%D0%B3%D1%80%D1%83%D1%81%D1%82%D0%BD%D0%BE_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 12,
+  "date": "01-12",
+  "author": "Максимилиан Волошин",
+  "title": "Дождь",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%BE%D0%B6%D0%B4%D1%8C_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 13,
+  "date": "01-13",
+  "author": "Иван Крылов",
+  "title": "Ворона и Лисица",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B0_%D0%B8_%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%B0_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 14,
+  "date": "01-14",
+  "author": "Николай Некрасов",
+  "title": "Вчерашний день, часу в шестом",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%87%D0%B5%D1%80%D0%B0%D1%88%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C%2C_%D1%87%D0%B0%D1%81%D1%83_%D0%B2_%D1%88%D0%B5%D1%81%D1%82%D0%BE%D0%BC_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 15,
+  "date": "01-15",
+  "author": "Евгений Баратынский",
+  "title": "Пироскаф",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B8%D1%80%D0%BE%D1%81%D0%BA%D0%B0%D1%84_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 16,
+  "date": "01-16",
+  "author": "Яков Полонский",
+  "title": "Колокольчик",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D1%87%D0%B8%D0%BA_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 17,
+  "date": "01-17",
+  "author": "Афанасий Фет",
+  "title": "Учись у них — у дуба, у берёзы…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D1%87%D0%B8%D1%81%D1%8C_%D1%83_%D0%BD%D0%B8%D1%85_%E2%80%94_%D1%83_%D0%B4%D1%83%D0%B1%D0%B0%2C_%D1%83_%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D1%8B_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 18,
+  "date": "01-18",
+  "author": "Александр Пушкин",
+  "title": "Бесы",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%81%D1%8B_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 19,
+  "date": "01-19",
+  "author": "Александр Блок",
+  "title": "Фабрика",
+  "source": "https://ru.wikisource.org/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 20,
+  "date": "01-20",
+  "author": "Вильгельм Кюхельбекер",
+  "title": "Пощада певца",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%89%D0%B0%D0%B4%D0%B0_%D0%BF%D0%B5%D0%B2%D1%86%D0%B0_%28%D0%9A%D1%8E%D1%85%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D0%BA%D0%B5%D1%80%29"
+ },
+ {
+  "day": 21,
+  "date": "01-21",
+  "author": "Иван Никитин",
+  "title": "Медленно движется время…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%B5%D0%B4%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE_%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D1%82%D1%81%D1%8F_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%28%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 22,
+  "date": "01-22",
+  "author": "Гавриил Державин",
+  "title": "Снигирь",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B8%D0%B3%D0%B8%D1%80%D1%8C_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 23,
+  "date": "01-23",
+  "author": "Алексей Кольцов",
+  "title": "Лес (Посвящено памяти А. С. Пушкина)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D1%81_%28%D0%A7%D1%82%D0%BE%2C_%D0%B4%D1%80%D0%B5%D0%BC%D1%83%D1%87%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81%2C_%D0%BF%D1%80%D0%B8%D0%B7%D0%B0%D0%B4%D1%83%D0%BC%D0%B0%D0%BB%D1%81%D1%8F_%E2%80%94_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 24,
+  "date": "01-24",
+  "author": "Иван Крылов",
+  "title": "Слон и Моська",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D0%BE%D0%BD_%D0%B8_%D0%9C%D0%BE%D1%81%D1%8C%D0%BA%D0%B0_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 25,
+  "date": "01-25",
+  "author": "Владимир Бенедиктов",
+  "title": "Вальс",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81_%28%D0%91%D0%B5%D0%BD%D0%B5%D0%B4%D0%B8%D0%BA%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 26,
+  "date": "01-26",
+  "author": "Владимир Маяковский",
+  "title": "Хорошее отношение к лошадям",
+  "source": "https://ru.wikisource.org/wiki/%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D0%B5%D0%B5_%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA_%D0%BB%D0%BE%D1%88%D0%B0%D0%B4%D1%8F%D0%BC_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 27,
+  "date": "01-27",
+  "author": "Каролина Павлова",
+  "title": "Мотылёк",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%82%D1%8B%D0%BB%D1%91%D0%BA_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 28,
+  "date": "01-28",
+  "author": "Фёдор Тютчев",
+  "title": "О, как убийственно мы любим…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%2C_%D0%BA%D0%B0%D0%BA_%D1%83%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE_%D0%BC%D1%8B_%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 29,
+  "date": "01-29",
+  "author": "Марина Цветаева",
+  "title": "Знаю, умру на заре! На которой из двух…",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%BD%D0%B0%D1%8E%2C_%D1%83%D0%BC%D1%80%D1%83_%D0%BD%D0%B0_%D0%B7%D0%B0%D1%80%D0%B5%21_%D0%9D%D0%B0_%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%B8%D0%B7_%D0%B4%D0%B2%D1%83%D1%85_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 30,
+  "date": "01-30",
+  "author": "Александр Пушкин",
+  "title": "Зимний вечер",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 31,
+  "date": "01-31",
+  "author": "Михаил Ломоносов",
+  "title": "Случились вместе два Астронома в пиру…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%81%D1%8C_%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%B4%D0%B2%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0_%D0%B2_%D0%BF%D0%B8%D1%80%D1%83_%28%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 32,
+  "date": "02-01",
+  "author": "Николай Некрасов",
+  "title": "Еду ли ночью по улице тёмной…",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D0%B4%D1%83_%D0%BB%D0%B8_%D0%BD%D0%BE%D1%87%D1%8C%D1%8E_%D0%BF%D0%BE_%D1%83%D0%BB%D0%B8%D1%86%D0%B5_%D1%82%D1%91%D0%BC%D0%BD%D0%BE%D0%B9_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 33,
+  "date": "02-02",
+  "author": "Константин Бальмонт",
+  "title": "Камыши",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D0%BC%D1%8B%D1%88%D0%B8_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 34,
+  "date": "02-03",
+  "author": "Дмитрий Веневитинов",
+  "title": "Поэт («Тебе знаком ли сын богов…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82_%28%D0%92%D0%B5%D0%BD%D0%B5%D0%B2%D0%B8%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 35,
+  "date": "02-04",
+  "author": "Игорь Северянин",
+  "title": "Это было у моря",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D1%82%D0%BE_%D0%B1%D1%8B%D0%BB%D0%BE_%D1%83_%D0%BC%D0%BE%D1%80%D1%8F_%28%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D1%8F%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 36,
+  "date": "02-05",
+  "author": "Николай Огарёв",
+  "title": "Дорога",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%28%D0%9E%D0%B3%D0%B0%D1%80%D1%91%D0%B2%29"
+ },
+ {
+  "day": 37,
+  "date": "02-06",
+  "author": "Александр Блок",
+  "title": "Вхожу я в тёмные храмы…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%85%D0%BE%D0%B6%D1%83_%D1%8F_%D0%B2_%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B5_%D1%85%D1%80%D0%B0%D0%BC%D1%8B_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 38,
+  "date": "02-07",
+  "author": "Евгений Баратынский",
+  "title": "Водопад",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%98%D0%B7%D0%B4._1827_%28%D0%92%D0%A2%29"
+ },
+ {
+  "day": 39,
+  "date": "02-08",
+  "author": "Сергей Есенин",
+  "title": "Песнь о собаке",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8C_%D0%BE_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B5_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 40,
+  "date": "02-09",
+  "author": "Яков Полонский",
+  "title": "Зимний путь",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D1%83%D1%82%D1%8C_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 41,
+  "date": "02-10",
+  "author": "Михаил Лермонтов",
+  "title": "Смерть Поэта",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 42,
+  "date": "02-11",
+  "author": "Владислав Ходасевич",
+  "title": "Музыка",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0_%28%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87%29"
+ },
+ {
+  "day": 43,
+  "date": "02-12",
+  "author": "Афанасий Фет",
+  "title": "Кот поёт, глаза прищуря…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D1%82_%D0%BF%D0%BE%D1%91%D1%82%2C_%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D0%BF%D1%80%D0%B8%D1%89%D1%83%D1%80%D1%8F_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 44,
+  "date": "02-13",
+  "author": "София Парнок",
+  "title": "Лира",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B8%D1%80%D0%B0_%28%D0%9F%D0%B0%D1%80%D0%BD%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 45,
+  "date": "02-14",
+  "author": "Александр Пушкин",
+  "title": "Я вас любил: любовь ещё, быть может…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%B2%D0%B0%D1%81_%D0%BB%D1%8E%D0%B1%D0%B8%D0%BB%3A_%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%D0%B5%D1%89%D1%91%2C_%D0%B1%D1%8B%D1%82%D1%8C_%D0%BC%D0%BE%D0%B6%D0%B5%D1%82_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 46,
+  "date": "02-15",
+  "author": "Фёдор Тютчев",
+  "title": "Чародейкою Зимою…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D0%B0%D1%80%D0%BE%D0%B4%D0%B5%D0%B9%D0%BA%D0%BE%D1%8E_%D0%97%D0%B8%D0%BC%D0%BE%D1%8E_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 47,
+  "date": "02-16",
+  "author": "Евгений Баратынский",
+  "title": "На смерть Гёте",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%93%D1%91%D1%82%D0%B5_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 48,
+  "date": "02-17",
+  "author": "Сергей Есенин",
+  "title": "Собаке Качалова",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%B1%D0%B0%D0%BA%D0%B5_%D0%9A%D0%B0%D1%87%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 49,
+  "date": "02-18",
+  "author": "Александр Полежаев",
+  "title": "Ночь («Умолкло всё вокруг меня…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%28%D0%9F%D0%BE%D0%BB%D0%B5%D0%B6%D0%B0%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 50,
+  "date": "02-19",
+  "author": "Александр Блок",
+  "title": "Россия («Опять, как в годы золотые…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 51,
+  "date": "02-20",
+  "author": "Фёдор Тютчев",
+  "title": "Зима недаром злится…",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%B0_%D0%BD%D0%B5%D0%B4%D0%B0%D1%80%D0%BE%D0%BC_%D0%B7%D0%BB%D0%B8%D1%82%D1%81%D1%8F_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 52,
+  "date": "02-21",
+  "author": "Владимир Маяковский",
+  "title": "А вы могли бы?",
+  "source": "https://ru.wikisource.org/wiki/%D0%90_%D0%B2%D1%8B_%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8_%D0%B1%D1%8B%3F_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 53,
+  "date": "02-22",
+  "author": "Зинаида Гиппиус",
+  "title": "Снежные хлопья",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5_%D1%85%D0%BB%D0%BE%D0%BF%D1%8C%D1%8F_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 54,
+  "date": "02-23",
+  "author": "Александр Пушкин",
+  "title": "Не пой, красавица, при мне…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%BF%D0%BE%D0%B9%2C_%D0%BA%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D0%B8%D1%86%D0%B0%2C_%D0%BF%D1%80%D0%B8_%D0%BC%D0%BD%D0%B5_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 55,
+  "date": "02-24",
+  "author": "Валерий Брюсов",
+  "title": "Грядущие гунны",
+  "source": "https://ru.wikisource.org/wiki/%D0%93%D1%80%D1%8F%D0%B4%D1%83%D1%89%D0%B8%D0%B5_%D0%B3%D1%83%D0%BD%D0%BD%D1%8B_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/%D0%A1%D0%B8%D0%9F_1961_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 56,
+  "date": "02-25",
+  "author": "Каролина Павлова",
+  "title": "Ты, уцелевший в сердце нищем…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%8B%2C_%D1%83%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D1%88%D0%B8%D0%B9_%D0%B2_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%BD%D0%B8%D1%89%D0%B5%D0%BC_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 57,
+  "date": "02-26",
+  "author": "Сергей Есенин",
+  "title": "Берёза",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%80%D1%91%D0%B7%D0%B0_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 58,
+  "date": "02-27",
+  "author": "Иван Дмитриев",
+  "title": "Видел славный я дворец…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B8%D0%B4%D0%B5%D0%BB_%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D1%8F_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%28%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 59,
+  "date": "02-28",
+  "author": "Марина Цветаева",
+  "title": "Домики старой Москвы",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B9_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 60,
+  "date": "03-01",
+  "author": "Иван Никитин",
+  "title": "Полно, степь моя, спать беспробудно…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%2C_%D1%81%D1%82%D0%B5%D0%BF%D1%8C_%D0%BC%D0%BE%D1%8F%2C_%D1%81%D0%BF%D0%B0%D1%82%D1%8C_%D0%B1%D0%B5%D1%81%D0%BF%D1%80%D0%BE%D0%B1%D1%83%D0%B4%D0%BD%D0%BE_%28%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 61,
+  "date": "03-02",
+  "author": "Михаил Лермонтов",
+  "title": "Пророк",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 62,
+  "date": "03-03",
+  "author": "Елена Гуро",
+  "title": "Финляндия",
+  "source": "https://ru.wikisource.org/wiki/%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F_%28%D0%93%D1%83%D1%80%D0%BE%29"
+ },
+ {
+  "day": 63,
+  "date": "03-04",
+  "author": "Афанасий Фет",
+  "title": "Я тебе ничего не скажу…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D1%82%D0%B5%D0%B1%D0%B5_%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE_%D0%BD%D0%B5_%D1%81%D0%BA%D0%B0%D0%B6%D1%83_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 64,
+  "date": "03-05",
+  "author": "Александр Пушкин",
+  "title": "Поэт («Пока не требует поэта…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 65,
+  "date": "03-06",
+  "author": "Александр Блок",
+  "title": "Ветер принёс издалёка",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%82%D0%B5%D1%80_%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BB%D1%91%D0%BA%D0%B0_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 66,
+  "date": "03-07",
+  "author": "Саша Чёрный",
+  "title": "Обстановочка",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D0%B1%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%28%D0%A1%D0%B0%D1%88%D0%B0_%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%29"
+ },
+ {
+  "day": 67,
+  "date": "03-08",
+  "author": "Николай Языков",
+  "title": "Конь",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%BD%D1%8C_%28%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 68,
+  "date": "03-09",
+  "author": "Николай Некрасов",
+  "title": "Забытая деревня",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D0%B0%D1%8F_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 69,
+  "date": "03-10",
+  "author": "Александр Пушкин",
+  "title": "Песнь о вещем Олеге",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8C_%D0%BE_%D0%B2%D0%B5%D1%89%D0%B5%D0%BC_%D0%9E%D0%BB%D0%B5%D0%B3%D0%B5_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 70,
+  "date": "03-11",
+  "author": "Сергей Есенин",
+  "title": "Мы теперь уходим понемногу…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%8B_%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C_%D1%83%D1%85%D0%BE%D0%B4%D0%B8%D0%BC_%D0%BF%D0%BE%D0%BD%D0%B5%D0%BC%D0%BD%D0%BE%D0%B3%D1%83_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 71,
+  "date": "03-12",
+  "author": "Аполлон Майков",
+  "title": "Весна! Выставляется первая рама…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%BD%D0%B0%21_%D0%92%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D1%82%D1%81%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F_%D1%80%D0%B0%D0%BC%D0%B0_%28%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 72,
+  "date": "03-13",
+  "author": "Поликсена Соловьёва",
+  "title": "В безумный месяц март",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D0%B1%D0%B5%D0%B7%D1%83%D0%BC%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B5%D1%81%D1%8F%D1%86_%D0%BC%D0%B0%D1%80%D1%82_%28%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D1%81%D0%B5%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 73,
+  "date": "03-14",
+  "author": "Алексей Константинович Толстой",
+  "title": "Край ты мой, родимый край…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D1%80%D0%B0%D0%B9_%D1%82%D1%8B_%D0%BC%D0%BE%D0%B9%2C_%D1%80%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 74,
+  "date": "03-15",
+  "author": "Дмитрий Веневитинов",
+  "title": "Завещание",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%B2%D0%B5%D1%89%D0%B0%D0%BD%D0%B8%D0%B5_%28%D0%92%D0%B5%D0%BD%D0%B5%D0%B2%D0%B8%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 75,
+  "date": "03-16",
+  "author": "Марина Цветаева",
+  "title": "Имя твоё — птица в руке… (Стихи к Блоку, 1)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8_%D0%BA_%D0%91%D0%BB%D0%BE%D0%BA%D1%83_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29/1"
+ },
+ {
+  "day": 76,
+  "date": "03-17",
+  "author": "Михаил Лермонтов",
+  "title": "Листок",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%BA_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 77,
+  "date": "03-18",
+  "author": "Яков Полонский",
+  "title": "Песня цыганки",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%D1%86%D1%8B%D0%B3%D0%B0%D0%BD%D0%BA%D0%B8_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 78,
+  "date": "03-19",
+  "author": "Василий Жуковский",
+  "title": "19 марта 1823",
+  "source": "https://ru.wikisource.org/wiki/19_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_1823_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 79,
+  "date": "03-20",
+  "author": "Александр Блок",
+  "title": "О, весна без конца и без краю",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%2C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0_%D0%B1%D0%B5%D0%B7_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_%D0%B8_%D0%B1%D0%B5%D0%B7_%D0%BA%D1%80%D0%B0%D1%8E_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 80,
+  "date": "03-21",
+  "author": "Александр Пушкин",
+  "title": "Брожу ли я вдоль улиц шумных…",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D1%80%D0%BE%D0%B6%D1%83_%D0%BB%D0%B8_%D1%8F_%D0%B2%D0%B4%D0%BE%D0%BB%D1%8C_%D1%83%D0%BB%D0%B8%D1%86_%D1%88%D1%83%D0%BC%D0%BD%D1%8B%D1%85_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 81,
+  "date": "03-22",
+  "author": "Игорь Северянин",
+  "title": "Увертюра",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D0%B2%D0%B5%D1%80%D1%82%D1%8E%D1%80%D0%B0_%28%D0%90%D0%BD%D0%B0%D0%BD%D0%B0%D1%81%D1%8B_%D0%B2_%D1%88%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%E2%80%94_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D1%8F%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 82,
+  "date": "03-23",
+  "author": "Гавриил Державин",
+  "title": "Ласточка",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B0%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B0_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 83,
+  "date": "03-24",
+  "author": "Иван Крылов",
+  "title": "Мартышка и очки",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%B0%D1%80%D1%82%D1%8B%D1%88%D0%BA%D0%B0_%D0%B8_%D0%BE%D1%87%D0%BA%D0%B8_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 84,
+  "date": "03-25",
+  "author": "Велимир Хлебников",
+  "title": "Весны пословицы и скороговорки…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%BD%D1%8B_%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B_%D0%B8_%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%BA%D0%B8_%28%D0%A5%D0%BB%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 85,
+  "date": "03-26",
+  "author": "Алексей Плещеев",
+  "title": "Весна («Уж тает снег, бегут ручьи…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%BD%D0%B0_%28%D0%A3%D0%B6_%D1%82%D0%B0%D0%B5%D1%82_%D1%81%D0%BD%D0%B5%D0%B3%2C_%D0%B1%D0%B5%D0%B3%D1%83%D1%82_%D1%80%D1%83%D1%87%D1%8C%D0%B8_%E2%80%94_%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 86,
+  "date": "03-27",
+  "author": "Александр Одоевский",
+  "title": "Бал",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B0%D0%BB_%28%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 87,
+  "date": "03-28",
+  "author": "Николай Некрасов",
+  "title": "Пророк",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 88,
+  "date": "03-29",
+  "author": "Владимир Маяковский",
+  "title": "Скрипка и немножко нервно",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%B0_%D0%B8_%D0%BD%D0%B5%D0%BC%D0%BD%D0%BE%D0%B6%D0%BA%D0%BE_%D0%BD%D0%B5%D1%80%D0%B2%D0%BD%D0%BE_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 89,
+  "date": "03-30",
+  "author": "Михаил Лермонтов",
+  "title": "Выхожу один я на дорогу…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%8B%D1%85%D0%BE%D0%B6%D1%83_%D0%BE%D0%B4%D0%B8%D0%BD_%D1%8F_%D0%BD%D0%B0_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D1%83_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1936_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 90,
+  "date": "03-31",
+  "author": "Иван Дмитриев",
+  "title": "Стонет сизый голубочек…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%BE%D0%BD%D0%B5%D1%82_%D1%81%D0%B8%D0%B7%D1%8B%D0%B9_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D1%87%D0%B5%D0%BA_%28%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 91,
+  "date": "04-01",
+  "author": "Евдокия Ростопчина",
+  "title": "Надевая албанский костюм",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B5%D0%B2%D0%B0%D1%8F_%D0%B0%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%81%D1%82%D1%8E%D0%BC_%28%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%87%D0%B8%D0%BD%D0%B0%29"
+ },
+ {
+  "day": 92,
+  "date": "04-02",
+  "author": "Василий Жуковский",
+  "title": "Море",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%80%D0%B5_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 93,
+  "date": "04-03",
+  "author": "Александр Блок",
+  "title": "Девушка пела в церковном хоре…",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0_%D0%BF%D0%B5%D0%BB%D0%B0_%D0%B2_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D0%BD%D0%BE%D0%BC_%D1%85%D0%BE%D1%80%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 94,
+  "date": "04-04",
+  "author": "Сергей Есенин",
+  "title": "Письмо матери",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE_%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 95,
+  "date": "04-05",
+  "author": "Велимир Хлебников",
+  "title": "Кузнечик",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%87%D0%B8%D0%BA_%28%D0%A5%D0%BB%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 96,
+  "date": "04-06",
+  "author": "Антон Дельвиг",
+  "title": "Романс («Прекрасный день, счастливый день…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%81_%28%D0%9F%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C%2C_%D1%81%D1%87%D0%B0%D1%81%D1%82%D0%BB%D0%B8%D0%B2%D1%8B%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C_%E2%80%94_%D0%94%D0%B5%D0%BB%D1%8C%D0%B2%D0%B8%D0%B3%29"
+ },
+ {
+  "day": 97,
+  "date": "04-07",
+  "author": "Саша Чёрный",
+  "title": "Пробуждение весны",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D1%81%D0%BD%D1%8B_%28%D0%A1%D0%B0%D1%88%D0%B0_%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%29"
+ },
+ {
+  "day": 98,
+  "date": "04-08",
+  "author": "Евгений Баратынский",
+  "title": "Весна, весна! как воздух чист…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%BD%D0%B0%2C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0%21_%D0%BA%D0%B0%D0%BA_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85_%D1%87%D0%B8%D1%81%D1%82_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 99,
+  "date": "04-09",
+  "author": "Валерий Брюсов",
+  "title": "Творчество",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1913_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 100,
+  "date": "04-10",
+  "author": "Эдуард Багрицкий",
+  "title": "Стихи о соловье и поэте",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8_%D0%BE_%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D0%B5_%D0%B8_%D0%BF%D0%BE%D1%8D%D1%82%D0%B5_%28%D0%91%D0%B0%D0%B3%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 101,
+  "date": "04-11",
+  "author": "Николай Некрасов",
+  "title": "Зелёный Шум",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9_%D0%A8%D1%83%D0%BC_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 102,
+  "date": "04-12",
+  "author": "Александр Пушкин",
+  "title": "На холмах Грузии лежит ночная мгла…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D1%85%D0%BE%D0%BB%D0%BC%D0%B0%D1%85_%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%B8_%D0%BB%D0%B5%D0%B6%D0%B8%D1%82_%D0%BD%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B3%D0%BB%D0%B0_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 103,
+  "date": "04-13",
+  "author": "Михаил Кузмин",
+  "title": "Где слог найду, чтоб описать прогулку…",
+  "source": "https://ru.wikisource.org/wiki/%D0%93%D0%B4%D0%B5_%D1%81%D0%BB%D0%BE%D0%B3_%D0%BD%D0%B0%D0%B9%D0%B4%D1%83%2C_%D1%87%D1%82%D0%BE%D0%B1_%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C_%D0%BF%D1%80%D0%BE%D0%B3%D1%83%D0%BB%D0%BA%D1%83_%28%D0%9A%D1%83%D0%B7%D0%BC%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 104,
+  "date": "04-14",
+  "author": "Фёдор Тютчев",
+  "title": "День и ночь",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D0%BD%D1%8C_%D0%B8_%D0%BD%D0%BE%D1%87%D1%8C_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 105,
+  "date": "04-15",
+  "author": "Гавриил Державин",
+  "title": "Властителям и судиям",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8F%D0%BC_%D0%B8_%D1%81%D1%83%D0%B4%D0%B8%D1%8F%D0%BC_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 106,
+  "date": "04-16",
+  "author": "Николай Языков",
+  "title": "К няне А. С. Пушкина",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%BD%D1%8F%D0%BD%D0%B5_%D0%90._%D0%A1._%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_%28%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 107,
+  "date": "04-17",
+  "author": "Александр Блок",
+  "title": "Вербочки",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%80%D0%B1%D0%BE%D1%87%D0%BA%D0%B8_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 108,
+  "date": "04-18",
+  "author": "Пётр Вяземский",
+  "title": "Слёзы",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D1%91%D0%B7%D1%8B_%28%D0%92%D1%8F%D0%B7%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 109,
+  "date": "04-19",
+  "author": "Иннокентий Анненский",
+  "title": "Старая шарманка",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%8F_%D1%88%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%D0%BA%D0%B0_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 110,
+  "date": "04-20",
+  "author": "Иван Тургенев",
+  "title": "Весенний вечер",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%28%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 111,
+  "date": "04-21",
+  "author": "Константин Случевский",
+  "title": "После казни в Женеве",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5_%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8_%D0%B2_%D0%96%D0%B5%D0%BD%D0%B5%D0%B2%D0%B5_%28%D0%A1%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 112,
+  "date": "04-22",
+  "author": "Александр Блок",
+  "title": "Незнакомка",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%BA%D0%B0_%28%D0%9F%D0%BE_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0%D0%BC_%D0%BD%D0%B0%D0%B4_%D1%80%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D0%B0%D0%BC%D0%B8_%E2%80%94_%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 113,
+  "date": "04-23",
+  "author": "Александр Пушкин",
+  "title": "Элегия («Безумных лет угасшее веселье…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D0%BB%D0%B5%D0%B3%D0%B8%D1%8F_%28%D0%91%D0%B5%D0%B7%D1%83%D0%BC%D0%BD%D1%8B%D1%85_%D0%BB%D0%B5%D1%82%E2%80%A6_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 114,
+  "date": "04-24",
+  "author": "Алексей Константинович Толстой",
+  "title": "Средь шумного бала, случайно…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%80%D0%B5%D0%B4%D1%8C_%D1%88%D1%83%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D0%BB%D0%B0%2C_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D0%BE_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 115,
+  "date": "04-25",
+  "author": "Зинаида Гиппиус",
+  "title": "Посвящение",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 116,
+  "date": "04-26",
+  "author": "Максимилиан Волошин",
+  "title": "В серо-сиреневом вечере…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D1%81%D0%B5%D1%80%D0%BE-%D1%81%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE%D0%BC_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B5_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 117,
+  "date": "04-27",
+  "author": "Михаил Лермонтов",
+  "title": "Молитва («В минуту жизни трудную…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0_%28%D0%92_%D0%BC%D0%B8%D0%BD%D1%83%D1%82%D1%83_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8_%D1%82%D1%80%D1%83%D0%B4%D0%BD%D1%83%D1%8E_%E2%80%94_%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 118,
+  "date": "04-28",
+  "author": "Аполлон Майков",
+  "title": "Емшан",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D0%BC%D1%88%D0%B0%D0%BD_%28%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 119,
+  "date": "04-29",
+  "author": "Велимир Хлебников",
+  "title": "Заклятие смехом",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%BA%D0%BB%D1%8F%D1%82%D0%B8%D0%B5_%D1%81%D0%BC%D0%B5%D1%85%D0%BE%D0%BC_%28%D0%A5%D0%BB%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 120,
+  "date": "04-30",
+  "author": "Фёдор Тютчев",
+  "title": "Весенние воды",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B4%D1%8B_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_1987_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 121,
+  "date": "05-01",
+  "author": "Мирра Лохвицкая",
+  "title": "Белые розы",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D0%BB%D1%8B%D0%B5_%D1%80%D0%BE%D0%B7%D1%8B_%28%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 122,
+  "date": "05-02",
+  "author": "Фёдор Тютчев",
+  "title": "Весенняя гроза",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8F%D1%8F_%D0%B3%D1%80%D0%BE%D0%B7%D0%B0_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 123,
+  "date": "05-03",
+  "author": "Марина Цветаева",
+  "title": "Никто ничего не отнял!..",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B8%D0%BA%D1%82%D0%BE_%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE_%D0%BD%D0%B5_%D0%BE%D1%82%D0%BD%D1%8F%D0%BB%21_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 124,
+  "date": "05-04",
+  "author": "Валерий Брюсов",
+  "title": "Сонет к форме",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD%D0%B5%D1%82_%D0%BA_%D1%84%D0%BE%D1%80%D0%BC%D0%B5_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1913_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 125,
+  "date": "05-05",
+  "author": "Александр Пушкин",
+  "title": "К *** («Я помню чудное мгновенье…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%2A%2A%2A_%D0%9A%D0%B5%D1%80%D0%BD_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 126,
+  "date": "05-06",
+  "author": "Николай Некрасов",
+  "title": "Тройка",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 127,
+  "date": "05-07",
+  "author": "Константин Батюшков",
+  "title": "Таврида",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D0%B4%D0%B0_%28%D0%91%D0%B0%D1%82%D1%8E%D1%88%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 128,
+  "date": "05-08",
+  "author": "Гавриил Державин",
+  "title": "На смерть князя Мещерского",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BA%D0%BD%D1%8F%D0%B7%D1%8F_%D0%9C%D0%B5%D1%89%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 129,
+  "date": "05-09",
+  "author": "Иннокентий Анненский",
+  "title": "Сирень на камне",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C_%D0%BD%D0%B0_%D0%BA%D0%B0%D0%BC%D0%BD%D0%B5_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 130,
+  "date": "05-10",
+  "author": "Афанасий Фет",
+  "title": "Я пришёл к тебе с приветом…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB_%D0%BA_%D1%82%D0%B5%D0%B1%D0%B5_%D1%81_%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%D0%BE%D0%BC_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 131,
+  "date": "05-11",
+  "author": "Владислав Ходасевич",
+  "title": "Перед зеркалом",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE%D0%BC_%28%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87%29"
+ },
+ {
+  "day": 132,
+  "date": "05-12",
+  "author": "Мирра Лохвицкая",
+  "title": "Прощание королевы",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%89%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_%28%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 133,
+  "date": "05-13",
+  "author": "Александр Пушкин",
+  "title": "Узник",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D0%B7%D0%BD%D0%B8%D0%BA_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 134,
+  "date": "05-14",
+  "author": "Максимилиан Волошин",
+  "title": "Сквозь сеть алмазную зазеленел восток…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BA%D0%B2%D0%BE%D0%B7%D1%8C_%D1%81%D0%B5%D1%82%D1%8C_%D0%B0%D0%BB%D0%BC%D0%B0%D0%B7%D0%BD%D1%83%D1%8E_%D0%B7%D0%B0%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B5%D0%BB_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 135,
+  "date": "05-15",
+  "author": "Евгений Баратынский",
+  "title": "Последний поэт",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BF%D0%BE%D1%8D%D1%82_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 136,
+  "date": "05-16",
+  "author": "Аполлон Григорьев",
+  "title": "Вы рождены меня терзать…",
+  "source": "https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 137,
+  "date": "05-17",
+  "author": "К. Р. (Константин Романов)",
+  "title": "Сирень",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C_%28%D0%9A._%D0%A0.%29"
+ },
+ {
+  "day": 138,
+  "date": "05-18",
+  "author": "Алексей Хомяков",
+  "title": "Сонет («В тени садов и стен Ески-Сарая…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD%D0%B5%D1%82_%28%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 139,
+  "date": "05-19",
+  "author": "Александр Блок",
+  "title": "Коршун",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D1%80%D1%88%D1%83%D0%BD_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 140,
+  "date": "05-20",
+  "author": "Александр Грибоедов",
+  "title": "А. Одоевскому",
+  "source": "https://ru.wikisource.org/wiki/%D0%90._%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC%D1%83_%28%D0%93%D1%80%D0%B8%D0%B1%D0%BE%D0%B5%D0%B4%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 141,
+  "date": "05-21",
+  "author": "Иннокентий Анненский",
+  "title": "Тоска вокзала",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D0%BE%D1%81%D0%BA%D0%B0_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 142,
+  "date": "05-22",
+  "author": "Алексей Константинович Толстой",
+  "title": "То было раннею весной…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D0%BE_%D0%B1%D1%8B%D0%BB%D0%BE_%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D1%8E_%D0%B2%D0%B5%D1%81%D0%BD%D0%BE%D0%B9_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 143,
+  "date": "05-23",
+  "author": "Константин Батюшков",
+  "title": "Мой гений",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D0%B9_%D0%93%D0%B5%D0%BD%D0%B8%D0%B9_%28%D0%91%D0%B0%D1%82%D1%8E%D1%88%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 144,
+  "date": "05-24",
+  "author": "Владимир Маяковский",
+  "title": "Левый марш",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D0%B2%D1%8B%D0%B9_%D0%BC%D0%B0%D1%80%D1%88_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 145,
+  "date": "05-25",
+  "author": "Афанасий Фет",
+  "title": "Это утро, радость эта…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D1%82%D0%BE_%D1%83%D1%82%D1%80%D0%BE%2C_%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%8C_%D1%8D%D1%82%D0%B0_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 146,
+  "date": "05-26",
+  "author": "Алексей Плещеев",
+  "title": "Вперёд! без страха и сомненья…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%28%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 147,
+  "date": "05-27",
+  "author": "Эдуард Багрицкий",
+  "title": "Арбуз",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D1%80%D0%B1%D1%83%D0%B7_%28%D0%91%D0%B0%D0%B3%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 148,
+  "date": "05-28",
+  "author": "Иван Дмитриев",
+  "title": "Всех цветочков боле…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%81%D0%B5%D1%85_%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%BA%D0%BE%D0%B2_%D0%B1%D0%BE%D0%BB%D0%B5_%28%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 149,
+  "date": "05-29",
+  "author": "Николай Некрасов",
+  "title": "Внимая ужасам войны…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BD%D0%B8%D0%BC%D0%B0%D1%8F_%D1%83%D0%B6%D0%B0%D1%81%D0%B0%D0%BC_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 150,
+  "date": "05-30",
+  "author": "Денис Давыдов",
+  "title": "Песня старого гусара",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BE_%D0%B3%D1%83%D1%81%D0%B0%D1%80%D0%B0_%28%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 151,
+  "date": "05-31",
+  "author": "К. Р. (Константин Романов)",
+  "title": "Растворил я окно, — стало грустно невмочь…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%B0%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D0%BB_%D1%8F_%D0%BE%D0%BA%D0%BD%D0%BE%2C_%E2%80%94_%D1%81%D1%82%D0%B0%D0%BB%D0%BE_%D0%B3%D1%80%D1%83%D1%81%D1%82%D0%BD%D0%BE_%D0%BD%D0%B5%D0%B2%D0%BC%D0%BE%D1%87%D1%8C_%28%D0%9A._%D0%A0.%29"
+ },
+ {
+  "day": 152,
+  "date": "06-01",
+  "author": "Иннокентий Анненский",
+  "title": "Одуванчики",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D0%B4%D1%83%D0%B2%D0%B0%D0%BD%D1%87%D0%B8%D0%BA%D0%B8_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 153,
+  "date": "06-02",
+  "author": "Фёдор Сологуб",
+  "title": "Амфора",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D0%BC%D1%84%D0%BE%D1%80%D0%B0_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1%29"
+ },
+ {
+  "day": 154,
+  "date": "06-03",
+  "author": "Фёдор Тютчев",
+  "title": "Фонтан",
+  "source": "https://ru.wikisource.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 155,
+  "date": "06-04",
+  "author": "Алексей Константинович Толстой",
+  "title": "Не ветер, вея с высоты…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B2%D0%B5%D1%82%D0%B5%D1%80%2C_%D0%B2%D0%B5%D1%8F_%D1%81_%D0%B2%D1%8B%D1%81%D0%BE%D1%82%D1%8B_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 156,
+  "date": "06-05",
+  "author": "Владимир Соловьёв",
+  "title": "В тумане утреннем неверными шагами…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D0%B5_%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%BC_%D0%BD%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%BC%D0%B8_%D1%88%D0%B0%D0%B3%D0%B0%D0%BC%D0%B8_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29"
+ },
+ {
+  "day": 157,
+  "date": "06-06",
+  "author": "Александр Пушкин",
+  "title": "Я памятник себе воздвиг нерукотворный…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D1%81%D0%B5%D0%B1%D0%B5_%D0%B2%D0%BE%D0%B7%D0%B4%D0%B2%D0%B8%D0%B3_%D0%BD%D0%B5%D1%80%D1%83%D0%BA%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 158,
+  "date": "06-07",
+  "author": "Александр Блок",
+  "title": "О доблестях, о подвигах, о славе…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E_%D0%B4%D0%BE%D0%B1%D0%BB%D0%B5%D1%81%D1%82%D1%8F%D1%85%2C_%D0%BE_%D0%BF%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%85%2C_%D0%BE_%D1%81%D0%BB%D0%B0%D0%B2%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 159,
+  "date": "06-08",
+  "author": "Константин Батюшков",
+  "title": "Разлука («Напрасно покидал страну моих отцов…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%B0%D0%B7%D0%BB%D1%83%D0%BA%D0%B0_%28%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D1%81%D0%BD%D0%BE_%D0%BF%D0%BE%D0%BA%D0%B8%D0%B4%D0%B0%D0%BB_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%83_%D0%BC%D0%BE%D0%B8%D1%85_%D0%BE%D1%82%D1%86%D0%BE%D0%B2_%E2%80%94_%D0%91%D0%B0%D1%82%D1%8E%D1%88%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 160,
+  "date": "06-09",
+  "author": "Валерий Брюсов",
+  "title": "Юному поэту",
+  "source": "https://ru.wikisource.org/wiki/%D0%AE%D0%BD%D0%BE%D0%BC%D1%83_%D0%BF%D0%BE%D1%8D%D1%82%D1%83_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1913_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 161,
+  "date": "06-10",
+  "author": "Афанасий Фет",
+  "title": "Шёпот, робкое дыханье…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A8%D1%91%D0%BF%D0%BE%D1%82%2C_%D1%80%D0%BE%D0%B1%D0%BA%D0%BE%D0%B5_%D0%B4%D1%8B%D1%85%D0%B0%D0%BD%D1%8C%D0%B5_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 162,
+  "date": "06-11",
+  "author": "Александр Одоевский",
+  "title": "Сон поэта",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%28%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 163,
+  "date": "06-12",
+  "author": "Николай Некрасов",
+  "title": "Мы с тобой бестолковые люди",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%8B_%D1%81_%D1%82%D0%BE%D0%B1%D0%BE%D0%B9_%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BB%D1%8E%D0%B4%D0%B8_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 164,
+  "date": "06-13",
+  "author": "София Парнок",
+  "title": "Люблю в романе всё пышное и роковое…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D1%8E%D0%B1%D0%BB%D1%8E_%D0%B2_%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D0%B5_%D0%B2%D1%81%D1%91_%D0%BF%D1%8B%D1%88%D0%BD%D0%BE%D0%B5_%D0%B8_%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5_%28%D0%A1%D0%BE%D1%84%D0%B8%D1%8F_%D0%9F%D0%B0%D1%80%D0%BD%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 165,
+  "date": "06-14",
+  "author": "Семён Надсон",
+  "title": "Не вини меня, друг мой, — я сын наших дней…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B2%D0%B8%D0%BD%D0%B8_%D0%BC%D0%B5%D0%BD%D1%8F%2C_%D0%B4%D1%80%D1%83%D0%B3_%D0%BC%D0%BE%D0%B9%2C%E2%80%AF%E2%80%94%E2%80%89%D1%8F_%D1%81%D1%8B%D0%BD_%D0%BD%D0%B0%D1%88%D0%B8%D1%85_%D0%B4%D0%BD%D0%B5%D0%B9_%28%D0%9D%D0%B0%D0%B4%D1%81%D0%BE%D0%BD%29"
+ },
+ {
+  "day": 166,
+  "date": "06-15",
+  "author": "Иван Суриков",
+  "title": "Рябина",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D1%82%D0%BE_%D1%88%D1%83%D0%BC%D0%B8%D1%88%D1%8C%2C_%D0%BA%D0%B0%D1%87%D0%B0%D1%8F%D1%81%D1%8C_%28%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 167,
+  "date": "06-16",
+  "author": "Иван Крылов",
+  "title": "Волк и Ягнёнок",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA_%D0%B8_%D0%AF%D0%B3%D0%BD%D1%91%D0%BD%D0%BE%D0%BA_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 168,
+  "date": "06-17",
+  "author": "Николай Языков",
+  "title": "Песня («Из страны, страны далёкой…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%98%D0%B7_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%8B%2C_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%8B_%D0%B4%D0%B0%D0%BB%D1%91%D0%BA%D0%BE%D0%B9_%E2%80%94_%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 169,
+  "date": "06-18",
+  "author": "Сергей Есенин",
+  "title": "Гой ты, Русь, моя родная…",
+  "source": "https://ru.wikisource.org/wiki/%D0%93%D0%BE%D0%B9_%D1%82%D1%8B%2C_%D0%A0%D1%83%D1%81%D1%8C%2C_%D0%BC%D0%BE%D1%8F_%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 170,
+  "date": "06-19",
+  "author": "Александр Пушкин",
+  "title": "Если жизнь тебя обманет…",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D1%81%D0%BB%D0%B8_%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C_%D1%82%D0%B5%D0%B1%D1%8F_%D0%BE%D0%B1%D0%BC%D0%B0%D0%BD%D0%B5%D1%82_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 171,
+  "date": "06-20",
+  "author": "Константин Бальмонт",
+  "title": "Будем как Солнце! Забудем о том",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D1%83%D0%B4%D0%B5%D0%BC_%D0%BA%D0%B0%D0%BA_%D0%A1%D0%BE%D0%BB%D0%BD%D1%86%D0%B5%21_%D0%97%D0%B0%D0%B1%D1%83%D0%B4%D0%B5%D0%BC_%D0%BE_%D1%82%D0%BE%D0%BC_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 172,
+  "date": "06-21",
+  "author": "Антон Дельвиг",
+  "title": "Русская песня («Соловей мой, соловей…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D0%B9_%D0%BC%D0%BE%D0%B9%2C_%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D0%B9_%E2%80%94_%D0%94%D0%B5%D0%BB%D1%8C%D0%B2%D0%B8%D0%B3%29"
+ },
+ {
+  "day": 173,
+  "date": "06-22",
+  "author": "Марина Цветаева",
+  "title": "Молитва («Христос и Бог! Я жажду чуда…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 174,
+  "date": "06-23",
+  "author": "Ольга Чюмина",
+  "title": "Свежо, вечереет… Зарёю огнистой…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B2%D0%B5%D0%B6%D0%BE%2C_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B5%D0%B5%D1%82%E2%80%A6_%D0%97%D0%B0%D1%80%D1%91%D1%8E_%D0%BE%D0%B3%D0%BD%D0%B8%D1%81%D1%82%D0%BE%D0%B9_%28%D0%A7%D1%8E%D0%BC%D0%B8%D0%BD%D0%B0%29/1889_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 175,
+  "date": "06-24",
+  "author": "Михаил Лермонтов",
+  "title": "Родина («Люблю отчизну я, но странною любовью!..»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 176,
+  "date": "06-25",
+  "author": "Дмитрий Мережковский",
+  "title": "Дети ночи",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D1%82%D0%B8_%D0%BD%D0%BE%D1%87%D0%B8_%28%D0%9C%D0%B5%D1%80%D0%B5%D0%B6%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 177,
+  "date": "06-26",
+  "author": "Александр Сумароков",
+  "title": "Тщетно я скрываю сердца скорби люты",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%89%D0%B5%D1%82%D0%BD%D0%BE_%D1%8F_%D1%81%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D1%8E_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B0_%D1%81%D0%BA%D0%BE%D1%80%D0%B1%D0%B8_%D0%BB%D1%8E%D1%82%D1%8B_%28%D0%A1%D1%83%D0%BC%D0%B0%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%29/%D0%98%D0%9F_1957_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 178,
+  "date": "06-27",
+  "author": "Александр Пушкин",
+  "title": "К Чаадаеву",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%A7%D0%B5%D0%B4%D0%B0%D0%B5%D0%B2%D1%83_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 179,
+  "date": "06-28",
+  "author": "Гавриил Державин",
+  "title": "Бог",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%BE%D0%B3_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29/%D0%A1%D0%BE%D1%87%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F_1798_%28%D0%92%D0%A2%29"
+ },
+ {
+  "day": 180,
+  "date": "06-29",
+  "author": "Иннокентий Анненский",
+  "title": "Два паруса лодки одной",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B2%D0%B0_%D0%BF%D0%B0%D1%80%D1%83%D1%81%D0%B0_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 181,
+  "date": "06-30",
+  "author": "Фёдор Глинка",
+  "title": "Воспоминание",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5_%28%D0%93%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0%29"
+ },
+ {
+  "day": 182,
+  "date": "07-01",
+  "author": "Михаил Кузмин",
+  "title": "Летний сад",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%28%D0%9A%D1%83%D0%B7%D0%BC%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 183,
+  "date": "07-02",
+  "author": "Евгений Баратынский",
+  "title": "Признание",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%B8%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 184,
+  "date": "07-03",
+  "author": "Алексей Апухтин",
+  "title": "Мухи",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%83%D1%85%D0%B8_%28%D0%90%D0%BF%D1%83%D1%85%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 185,
+  "date": "07-04",
+  "author": "Сергей Есенин",
+  "title": "Шаганэ ты моя, Шаганэ!..",
+  "source": "https://ru.wikisource.org/wiki/%D0%A8%D0%B0%D0%B3%D0%B0%D0%BD%D1%8D_%D1%82%D1%8B_%D0%BC%D0%BE%D1%8F%2C_%D0%A8%D0%B0%D0%B3%D0%B0%D0%BD%D1%8D%21_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 186,
+  "date": "07-05",
+  "author": "Аполлон Майков",
+  "title": "Сенокос",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B5%D0%BD%D0%BE%D0%BA%D0%BE%D1%81_%28%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 187,
+  "date": "07-06",
+  "author": "Поликсена Соловьёва",
+  "title": "Неразрывно",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D1%80%D0%B0%D0%B7%D1%80%D1%8B%D0%B2%D0%BD%D0%BE_%28%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D1%81%D0%B5%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 188,
+  "date": "07-07",
+  "author": "Афанасий Фет",
+  "title": "Какая ночь! Как воздух чист…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D0%BA%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C%21_%D0%9A%D0%B0%D0%BA_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85_%D1%87%D0%B8%D1%81%D1%82_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 189,
+  "date": "07-08",
+  "author": "Фёдор Сологуб",
+  "title": "Чёртовы качели",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D1%91%D1%80%D1%82%D0%BE%D0%B2%D1%8B_%D0%BA%D0%B0%D1%87%D0%B5%D0%BB%D0%B8_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1%29"
+ },
+ {
+  "day": 190,
+  "date": "07-09",
+  "author": "Кондратий Рылеев",
+  "title": "К временщику",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%89%D0%B8%D0%BA%D1%83_%28%D0%A0%D1%8B%D0%BB%D0%B5%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 191,
+  "date": "07-10",
+  "author": "Фёдор Тютчев",
+  "title": "Эти бедные селенья…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D1%82%D0%B8_%D0%B1%D0%B5%D0%B4%D0%BD%D1%8B%D0%B5_%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D1%8C%D1%8F_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 192,
+  "date": "07-11",
+  "author": "Михаил Лермонтов",
+  "title": "Когда волнуется желтеющая нива…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0_%D0%B2%D0%BE%D0%BB%D0%BD%D1%83%D0%B5%D1%82%D1%81%D1%8F_%D0%B6%D0%B5%D0%BB%D1%82%D0%B5%D1%8E%D1%89%D0%B0%D1%8F_%D0%BD%D0%B8%D0%B2%D0%B0_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 193,
+  "date": "07-12",
+  "author": "Марина Цветаева",
+  "title": "В огромном городе моём — ночь… (Бессонница, 3)",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%81%D1%81%D0%BE%D0%BD%D0%BD%D0%B8%D1%86%D0%B0_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29/3"
+ },
+ {
+  "day": 194,
+  "date": "07-13",
+  "author": "Василий Жуковский",
+  "title": "Невыразимое",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D0%B2%D1%8B%D1%80%D0%B0%D0%B7%D0%B8%D0%BC%D0%BE%D0%B5_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 195,
+  "date": "07-14",
+  "author": "Аполлон Григорьев",
+  "title": "Комета",
+  "source": "https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 196,
+  "date": "07-15",
+  "author": "Семён Надсон",
+  "title": "Наше поколенье юности не знает…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%88%D0%B5_%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D1%8C%D0%B5_%D1%8E%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BD%D0%B5_%D0%B7%D0%BD%D0%B0%D0%B5%D1%82_%28%D0%9D%D0%B0%D0%B4%D1%81%D0%BE%D0%BD%29"
+ },
+ {
+  "day": 197,
+  "date": "07-16",
+  "author": "Иван Козлов",
+  "title": "Княгине З. А. Волконской",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BD%D1%8F%D0%B3%D0%B8%D0%BD%D0%B5_%D0%97._%D0%90._%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%28%D0%AF_%D0%B0%D1%80%D1%84%D0%B0_%D1%82%D1%80%D0%B5%D0%B2%D0%BE%D0%B3%D0%B8%2C_%D1%82%D1%8B_%E2%80%94_%D0%B0%D1%80%D1%84%D0%B0_%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%E2%80%94_%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 198,
+  "date": "07-17",
+  "author": "Константин Случевский",
+  "title": "Статуя",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%8F_%28%D0%A1%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 199,
+  "date": "07-18",
+  "author": "Ольга Чюмина",
+  "title": "Арфа",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D1%80%D1%84%D0%B0_%28%D0%A7%D1%8E%D0%BC%D0%B8%D0%BD%D0%B0%29/1900_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 200,
+  "date": "07-19",
+  "author": "Константин Батюшков",
+  "title": "Пробуждение",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%91%D0%B0%D1%82%D1%8E%D1%88%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 201,
+  "date": "07-20",
+  "author": "Фёдор Тютчев",
+  "title": "К. Б.",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A._%D0%91._%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 202,
+  "date": "07-21",
+  "author": "Дмитрий Мережковский",
+  "title": "Парки",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA%D0%B8_%28%D0%9C%D0%B5%D1%80%D0%B5%D0%B6%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 203,
+  "date": "07-22",
+  "author": "Алексей Кольцов",
+  "title": "Песня пахаря",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%D0%BF%D0%B0%D1%85%D0%B0%D1%80%D1%8F_%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 204,
+  "date": "07-23",
+  "author": "Алексей Константинович Толстой",
+  "title": "Тщетно, художник, ты мнишь, что творений своих ты создатель!..",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%89%D0%B5%D1%82%D0%BD%D0%BE%2C_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%2C_%D1%82%D1%8B_%D0%BC%D0%BD%D0%B8%D1%88%D1%8C%2C_%D1%87%D1%82%D0%BE_%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%D1%81%D0%B2%D0%BE%D0%B8%D1%85_%D1%82%D1%8B_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%21_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 205,
+  "date": "07-24",
+  "author": "София Парнок",
+  "title": "Нет спутника сердцу неистовому…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D1%82_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D1%83_%D0%BD%D0%B5%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%BC%D1%83_%28%D0%A1%D0%BE%D1%84%D0%B8%D1%8F_%D0%9F%D0%B0%D1%80%D0%BD%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 206,
+  "date": "07-25",
+  "author": "Кондратий Рылеев",
+  "title": "Гражданин («Я ль буду в роковое время…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BB%D1%8C_%D0%B1%D1%83%D0%B4%D1%83_%D0%B2_%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%28%D0%A0%D1%8B%D0%BB%D0%B5%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 207,
+  "date": "07-26",
+  "author": "Фёдор Сологуб",
+  "title": "В поле не видно ни зги…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%BD%D0%B5_%D0%B2%D0%B8%D0%B4%D0%BD%D0%BE_%D0%BD%D0%B8_%D0%B7%D0%B3%D0%B8_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1%29"
+ },
+ {
+  "day": 208,
+  "date": "07-27",
+  "author": "Иван Крылов",
+  "title": "Свинья под дубом",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B2%D0%B8%D0%BD%D1%8C%D1%8F_%D0%BF%D0%BE%D0%B4_%D0%94%D1%83%D0%B1%D0%BE%D0%BC_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 209,
+  "date": "07-28",
+  "author": "Марина Цветаева",
+  "title": "Закинув голову и опустив глаза…",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%BA%D0%B8%D0%BD%D1%83%D0%B2_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%83_%D0%B8_%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%B2_%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 210,
+  "date": "07-29",
+  "author": "Александр Пушкин",
+  "title": "Туча",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%83%D1%87%D0%B0_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 211,
+  "date": "07-30",
+  "author": "Владимир Соловьёв",
+  "title": "Бедный друг, истомил тебя путь…",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D1%83%D0%B3%2C_%D0%B8%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%BB_%D1%82%D0%B5%D0%B1%D1%8F_%D0%BF%D1%83%D1%82%D1%8C_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29"
+ },
+ {
+  "day": 212,
+  "date": "07-31",
+  "author": "Михаил Лермонтов",
+  "title": "Кинжал",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 213,
+  "date": "08-01",
+  "author": "Евдокия Ростопчина",
+  "title": "Песня («Где ж ты, жизнь?.. Когда настанешь?..»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%87%D0%B8%D0%BD%D0%B0%29"
+ },
+ {
+  "day": 214,
+  "date": "08-02",
+  "author": "Николай Карамзин",
+  "title": "Весёлый час",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D1%91%D0%BB%D1%8B%D0%B9_%D1%87%D0%B0%D1%81_%28%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 215,
+  "date": "08-03",
+  "author": "Константин Бальмонт",
+  "title": "Безглагольность",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D0%B7%D0%B3%D0%BB%D0%B0%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 216,
+  "date": "08-04",
+  "author": "Александр Пушкин",
+  "title": "Пророк",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 217,
+  "date": "08-05",
+  "author": "Фёдор Тютчев",
+  "title": "Она сидела на полу…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D0%BD%D0%B0_%D1%81%D0%B8%D0%B4%D0%B5%D0%BB%D0%B0_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D1%83_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 218,
+  "date": "08-06",
+  "author": "Алексей Кольцов",
+  "title": "Разлука («На заре туманной юности…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%B0%D0%B7%D0%BB%D1%83%D0%BA%D0%B0_%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 219,
+  "date": "08-07",
+  "author": "Иван Никитин",
+  "title": "Утро («Звёзды меркнут и гаснут. В огне облака.»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D1%82%D1%80%D0%BE_%28%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 220,
+  "date": "08-08",
+  "author": "Константин Батюшков",
+  "title": "Выздоровление",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%8B%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%91%D0%B0%D1%82%D1%8E%D1%88%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 221,
+  "date": "08-09",
+  "author": "Владимир Соловьёв",
+  "title": "У царицы моей есть высокий дворец…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%BC%D0%BE%D0%B5%D0%B9_%D0%B5%D1%81%D1%82%D1%8C_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29"
+ },
+ {
+  "day": 222,
+  "date": "08-10",
+  "author": "Константин Случевский",
+  "title": "Ты не гонись за рифмой своенравной…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%8B_%D0%BD%D0%B5_%D0%B3%D0%BE%D0%BD%D0%B8%D1%81%D1%8C_%D0%B7%D0%B0_%D1%80%D0%B8%D1%84%D0%BC%D0%BE%D0%B9_%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%D0%B9_%28%D0%A1%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 223,
+  "date": "08-11",
+  "author": "Лев Мей",
+  "title": "Грёза",
+  "source": "https://ru.wikisource.org/wiki/%D0%93%D1%80%D1%91%D0%B7%D0%B0_%28%D0%9C%D0%B5%D0%B9%29"
+ },
+ {
+  "day": 224,
+  "date": "08-12",
+  "author": "Константин Фофанов",
+  "title": "Звёзды ясные, звёзды прекрасные…",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B_%D1%8F%D1%81%D0%BD%D1%8B%D0%B5%2C_%D0%B7%D0%B2%D1%91%D0%B7%D0%B4%D1%8B_%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B5_%28%D0%A4%D0%BE%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%29/1939_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 225,
+  "date": "08-13",
+  "author": "Александр Блок",
+  "title": "Река раскинулась. Течёт, грустит лениво… (На поле Куликовом, 1)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_%28%D0%91%D0%BB%D0%BE%D0%BA%29/1"
+ },
+ {
+  "day": 226,
+  "date": "08-14",
+  "author": "Михаил Лермонтов",
+  "title": "Тучи («Тучки небесные, вечные странники…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%83%D1%87%D0%B8_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 227,
+  "date": "08-15",
+  "author": "Эдуард Багрицкий",
+  "title": "Птицелов",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%82%D0%B8%D1%86%D0%B5%D0%BB%D0%BE%D0%B2_%28%D0%91%D0%B0%D0%B3%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 228,
+  "date": "08-16",
+  "author": "Афанасий Фет",
+  "title": "Одним толчком согнать ладью живую…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D0%B4%D0%BD%D0%B8%D0%BC_%D1%82%D0%BE%D0%BB%D1%87%D0%BA%D0%BE%D0%BC_%D1%81%D0%BE%D0%B3%D0%BD%D0%B0%D1%82%D1%8C_%D0%BB%D0%B0%D0%B4%D1%8C%D1%8E_%D0%B6%D0%B8%D0%B2%D1%83%D1%8E_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 229,
+  "date": "08-17",
+  "author": "Иван Крылов",
+  "title": "Лебедь, Щука и Рак",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%8C%2C_%D0%A9%D1%83%D0%BA%D0%B0_%D0%B8_%D0%A0%D0%B0%D0%BA_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 230,
+  "date": "08-18",
+  "author": "Пётр Вяземский",
+  "title": "Ещё дорожная дума",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D1%89%D1%91_%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F_%D0%B4%D1%83%D0%BC%D0%B0_%28%D0%9E%D0%BF%D1%8F%D1%82%D1%8C_%D1%8F_%D0%BD%D0%B0_%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5_%E2%80%94_%D0%92%D1%8F%D0%B7%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 231,
+  "date": "08-19",
+  "author": "Александр Пушкин",
+  "title": "Анчар",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D0%BD%D1%87%D0%B0%D1%80_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 232,
+  "date": "08-20",
+  "author": "Николай Щербина",
+  "title": "Моряк",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%80%D1%8F%D0%BA_%28%D0%A9%D0%B5%D1%80%D0%B1%D0%B8%D0%BD%D0%B0%29"
+ },
+ {
+  "day": 233,
+  "date": "08-21",
+  "author": "Евгений Баратынский",
+  "title": "Муза («Не ослеплён я Музою моею…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%83%D0%B7%D0%B0_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 234,
+  "date": "08-22",
+  "author": "Юлия Жадовская",
+  "title": "Я всё ещё его, безумная, люблю!..",
+  "source": "https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%96%D0%B0%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 235,
+  "date": "08-23",
+  "author": "Денис Давыдов",
+  "title": "Вальс",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81_%28%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 236,
+  "date": "08-24",
+  "author": "Велимир Хлебников",
+  "title": "В пору, когда в вырей…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D0%BF%D0%BE%D1%80%D1%83%2C_%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0_%D0%B2_%D0%B2%D1%8B%D1%80%D0%B5%D0%B9_%28%D0%A5%D0%BB%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 237,
+  "date": "08-25",
+  "author": "Марина Цветаева",
+  "title": "Откуда такая нежность?..",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%82%D0%BA%D1%83%D0%B4%D0%B0_%D1%82%D0%B0%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C%3F_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 238,
+  "date": "08-26",
+  "author": "Алексей Кольцов",
+  "title": "Не шуми ты, рожь",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D1%88%D1%83%D0%BC%D0%B8_%D1%82%D1%8B%2C_%D1%80%D0%BE%D0%B6%D1%8C_%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 239,
+  "date": "08-27",
+  "author": "Зинаида Гиппиус",
+  "title": "Август",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82_%28%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 240,
+  "date": "08-28",
+  "author": "Аполлон Майков",
+  "title": "Ласточки",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B0%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B8_%28%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 241,
+  "date": "08-29",
+  "author": "Гавриил Державин",
+  "title": "Памятник",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 242,
+  "date": "08-30",
+  "author": "Владимир Соловьёв",
+  "title": "Милый друг, иль ты не видишь…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%B8%D0%BB%D1%8B%D0%B9_%D0%B4%D1%80%D1%83%D0%B3%2C_%D0%B8%D0%BB%D1%8C_%D1%82%D1%8B_%D0%BD%D0%B5_%D0%B2%D0%B8%D0%B4%D0%B8%D1%88%D1%8C_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29"
+ },
+ {
+  "day": 243,
+  "date": "08-31",
+  "author": "Михаил Лермонтов",
+  "title": "Три пальмы",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B8_%D0%BF%D0%B0%D0%BB%D1%8C%D0%BC%D1%8B_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 244,
+  "date": "09-01",
+  "author": "Николай Некрасов",
+  "title": "Школьник",
+  "source": "https://ru.wikisource.org/wiki/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 245,
+  "date": "09-02",
+  "author": "Валерий Брюсов",
+  "title": "Женщине",
+  "source": "https://ru.wikisource.org/wiki/%D0%96%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D0%B5_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/Tertia_Vigilia%2C_1900_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 246,
+  "date": "09-03",
+  "author": "Александр Блок",
+  "title": "К Музе",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%9C%D1%83%D0%B7%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 247,
+  "date": "09-04",
+  "author": "Николай Языков",
+  "title": "Пловец",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BB%D0%BE%D0%B2%D0%B5%D1%86_%28%D0%9D%D0%B5%D0%BB%D1%8E%D0%B4%D0%B8%D0%BC%D0%BE_%D0%BD%D0%B0%D1%88%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_%E2%80%94_%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 248,
+  "date": "09-05",
+  "author": "Козьма Прутков",
+  "title": "Юнкер Шмидт",
+  "source": "https://ru.wikisource.org/wiki/%D0%AE%D0%BD%D0%BA%D0%B5%D1%80_%D0%A8%D0%BC%D0%B8%D0%B4%D1%82_%28%D0%9F%D1%80%D1%83%D1%82%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 249,
+  "date": "09-06",
+  "author": "Константин Бальмонт",
+  "title": "Я мечтою ловил уходящие тени",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BC%D0%B5%D1%87%D1%82%D0%BE%D1%8E_%D0%BB%D0%BE%D0%B2%D0%B8%D0%BB_%D1%83%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%B5_%D1%82%D0%B5%D0%BD%D0%B8_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 250,
+  "date": "09-07",
+  "author": "Михаил Лермонтов",
+  "title": "Бородино",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 251,
+  "date": "09-08",
+  "author": "Афанасий Фет",
+  "title": "На заре ты её не буди…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%B7%D0%B0%D1%80%D0%B5_%D1%82%D1%8B_%D0%B5%D1%91_%D0%BD%D0%B5_%D0%B1%D1%83%D0%B4%D0%B8_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 252,
+  "date": "09-09",
+  "author": "Елена Гуро",
+  "title": "Но в утро осеннее, час покорно-бледный…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE_%D0%B2_%D1%83%D1%82%D1%80%D0%BE_%D0%BE%D1%81%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5%2C_%D1%87%D0%B0%D1%81_%D0%BF%D0%BE%D0%BA%D0%BE%D1%80%D0%BD%D0%BE-%D0%B1%D0%BB%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%28%D0%93%D1%83%D1%80%D0%BE%29"
+ },
+ {
+  "day": 253,
+  "date": "09-10",
+  "author": "Александр Пушкин",
+  "title": "Няне",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D1%8F%D0%BD%D0%B5_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 254,
+  "date": "09-11",
+  "author": "Иннокентий Анненский",
+  "title": "Моя тоска",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%8F_%D1%82%D0%BE%D1%81%D0%BA%D0%B0_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 255,
+  "date": "09-12",
+  "author": "Мирра Лохвицкая",
+  "title": "Душе очарованной снятся лазурные дали…",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D1%83%D1%88%D0%B5_%D0%BE%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9_%D1%81%D0%BD%D1%8F%D1%82%D1%81%D1%8F_%D0%BB%D0%B0%D0%B7%D1%83%D1%80%D0%BD%D1%8B%D0%B5_%D0%B4%D0%B0%D0%BB%D0%B8_%28%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 256,
+  "date": "09-13",
+  "author": "Юлия Жадовская",
+  "title": "Приближающаяся туча",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%B8%D0%B1%D0%BB%D0%B8%D0%B6%D0%B0%D1%8E%D1%89%D0%B0%D1%8F%D1%81%D1%8F_%D1%82%D1%83%D1%87%D0%B0_%28%D0%96%D0%B0%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 257,
+  "date": "09-14",
+  "author": "Михаил Лермонтов",
+  "title": "Нет, не тебя так пылко я люблю…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D1%82%2C_%D0%BD%D0%B5_%D1%82%D0%B5%D0%B1%D1%8F_%D1%82%D0%B0%D0%BA_%D0%BF%D1%8B%D0%BB%D0%BA%D0%BE_%D1%8F_%D0%BB%D1%8E%D0%B1%D0%BB%D1%8E_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 258,
+  "date": "09-15",
+  "author": "София Парнок",
+  "title": "Если узнаешь, что ты другом упрямым отринут…",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D1%81%D0%BB%D0%B8_%D1%83%D0%B7%D0%BD%D0%B0%D0%B5%D1%88%D1%8C%2C_%D1%87%D1%82%D0%BE_%D1%82%D1%8B_%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%BC_%D1%83%D0%BF%D1%80%D1%8F%D0%BC%D1%8B%D0%BC_%D0%BE%D1%82%D1%80%D0%B8%D0%BD%D1%83%D1%82_%28%D0%A1%D0%BE%D1%84%D0%B8%D1%8F_%D0%9F%D0%B0%D1%80%D0%BD%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 259,
+  "date": "09-16",
+  "author": "Вильгельм Кюхельбекер",
+  "title": "К Музе",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%9C%D1%83%D0%B7%D0%B5_%28%D0%9A%D1%8E%D1%85%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D0%BA%D0%B5%D1%80%29"
+ },
+ {
+  "day": 260,
+  "date": "09-17",
+  "author": "Зинаида Гиппиус",
+  "title": "Песня («Окно моё высоко над землёю…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%9E%D0%BA%D0%BD%D0%BE_%D0%BC%D0%BE%D0%B5_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE_%D0%BD%D0%B0%D0%B4_%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D1%8E_%E2%80%94_%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 261,
+  "date": "09-18",
+  "author": "Фёдор Глинка",
+  "title": "Москва",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_%28%D0%93%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0%29"
+ },
+ {
+  "day": 262,
+  "date": "09-19",
+  "author": "Сергей Есенин",
+  "title": "Отговорила роща золотая…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D0%BB%D0%B0_%D1%80%D0%BE%D1%89%D0%B0_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 263,
+  "date": "09-20",
+  "author": "Поликсена Соловьёва",
+  "title": "Новый сон",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D0%BE%D0%BD_%28%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D1%81%D0%B5%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 264,
+  "date": "09-21",
+  "author": "Владимир Маяковский",
+  "title": "Прозаседавшиеся",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D0%B7%D0%B0%D1%81%D0%B5%D0%B4%D0%B0%D0%B2%D1%88%D0%B8%D0%B5%D1%81%D1%8F_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 265,
+  "date": "09-22",
+  "author": "Алексей Апухтин",
+  "title": "Астрам",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D0%BC_%28%D0%90%D0%BF%D1%83%D1%85%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 266,
+  "date": "09-23",
+  "author": "Александр Пушкин",
+  "title": "Что в имени тебе моём?",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D1%82%D0%BE_%D0%B2_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D1%82%D0%B5%D0%B1%D0%B5_%D0%BC%D0%BE%D1%91%D0%BC_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 267,
+  "date": "09-24",
+  "author": "Фёдор Тютчев",
+  "title": "Есть в осени первоначальной…",
+  "source": "https://ru.wikisource.org/wiki/%D0%95%D1%81%D1%82%D1%8C_%D0%B2_%D0%BE%D1%81%D0%B5%D0%BD%D0%B8_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 268,
+  "date": "09-25",
+  "author": "Максимилиан Волошин",
+  "title": "Эта светлая аллея…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D1%82%D0%B0_%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D1%8F_%D0%B0%D0%BB%D0%BB%D0%B5%D1%8F_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 269,
+  "date": "09-26",
+  "author": "Евгений Баратынский",
+  "title": "Поцелуй",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%86%D0%B5%D0%BB%D1%83%D0%B9_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 270,
+  "date": "09-27",
+  "author": "Афанасий Фет",
+  "title": "Ласточки пропали…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B0%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%BB%D0%B8_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 271,
+  "date": "09-28",
+  "author": "Валерий Брюсов",
+  "title": "Каменщик",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%89%D0%B8%D0%BA_%28%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%89%D0%B8%D0%BA%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%88%D0%B8%D0%BA%2C_%D0%B2_%D1%84%D0%B0%D1%80%D1%82%D1%83%D0%BA%D0%B5_%D0%B1%D0%B5%D0%BB%D0%BE%D0%BC_%E2%80%94_%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/Urbi_et_orbi%2C_1903_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 272,
+  "date": "09-29",
+  "author": "Владимир Бенедиктов",
+  "title": "Буря и тишь",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D1%83%D1%80%D1%8F_%D0%B8_%D1%82%D0%B8%D1%88%D1%8C_%28%D0%91%D0%B5%D0%BD%D0%B5%D0%B4%D0%B8%D0%BA%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 273,
+  "date": "09-30",
+  "author": "Каролина Павлова",
+  "title": "К могиле той заветной…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5_%D1%82%D0%BE%D0%B9_%D0%B7%D0%B0%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%B9_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 274,
+  "date": "10-01",
+  "author": "Михаил Лермонтов",
+  "title": "Парус",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B0%D1%80%D1%83%D1%81_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 275,
+  "date": "10-02",
+  "author": "Александр Блок",
+  "title": "На железной дороге",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B9_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 276,
+  "date": "10-03",
+  "author": "Иван Крылов",
+  "title": "Кукушка и Петух",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D1%83%D0%BA%D1%83%D1%88%D0%BA%D0%B0_%D0%B8_%D0%9F%D0%B5%D1%82%D1%83%D1%85_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 277,
+  "date": "10-04",
+  "author": "Сергей Есенин",
+  "title": "Я обманывать себя не стану…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BE%D0%B1%D0%BC%D0%B0%D0%BD%D1%8B%D0%B2%D0%B0%D1%82%D1%8C_%D1%81%D0%B5%D0%B1%D1%8F_%D0%BD%D0%B5_%D1%81%D1%82%D0%B0%D0%BD%D1%83_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 278,
+  "date": "10-05",
+  "author": "Фёдор Тютчев",
+  "title": "Осенний вечер",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_1987_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 279,
+  "date": "10-06",
+  "author": "София Парнок",
+  "title": "Снова знак к отплытию нам дан!..",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%BE%D0%B2%D0%B0_%D0%B7%D0%BD%D0%B0%D0%BA_%D0%BA_%D0%BE%D1%82%D0%BF%D0%BB%D1%8B%D1%82%D0%B8%D1%8E_%D0%BD%D0%B0%D0%BC_%D0%B4%D0%B0%D0%BD%21_%28%D0%A1%D0%BE%D1%84%D0%B8%D1%8F_%D0%9F%D0%B0%D1%80%D0%BD%D0%BE%D0%BA%29"
+ },
+ {
+  "day": 280,
+  "date": "10-07",
+  "author": "Николай Некрасов",
+  "title": "Я не люблю иронии твоей",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BD%D0%B5_%D0%BB%D1%8E%D0%B1%D0%BB%D1%8E_%D0%B8%D1%80%D0%BE%D0%BD%D0%B8%D0%B8_%D1%82%D0%B2%D0%BE%D0%B5%D0%B9_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 281,
+  "date": "10-08",
+  "author": "Марина Цветаева",
+  "title": "Красною кистью… (Стихи о Москве, 9)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8_%D0%BE_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B5_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29/9"
+ },
+ {
+  "day": 282,
+  "date": "10-09",
+  "author": "Василий Жуковский",
+  "title": "Песня («Минувших дней очарованье…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%9C%D0%B8%D0%BD%D1%83%D0%B2%D1%88%D0%B8%D1%85_%D0%B4%D0%BD%D0%B5%D0%B9_%D0%BE%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8C%D0%B5_%E2%80%94_%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 283,
+  "date": "10-10",
+  "author": "Козьма Прутков",
+  "title": "Осень (С персидского, из Ибн-Фета)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%9F%D1%80%D1%83%D1%82%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 284,
+  "date": "10-11",
+  "author": "Иннокентий Анненский",
+  "title": "Смычок и струны",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BC%D1%8B%D1%87%D0%BE%D0%BA_%D0%B8_%D1%81%D1%82%D1%80%D1%83%D0%BD%D1%8B_%28%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 285,
+  "date": "10-12",
+  "author": "Владислав Ходасевич",
+  "title": "Путём зерна",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%83%D1%82%D1%91%D0%BC_%D0%B7%D0%B5%D1%80%D0%BD%D0%B0_%28%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87%29"
+ },
+ {
+  "day": 286,
+  "date": "10-13",
+  "author": "Дмитрий Веневитинов",
+  "title": "Три розы",
+  "source": "https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B8_%D1%80%D0%BE%D0%B7%D1%8B_%28%D0%92%D0%B5%D0%BD%D0%B5%D0%B2%D0%B8%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 287,
+  "date": "10-14",
+  "author": "Мирра Лохвицкая",
+  "title": "Две красоты",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B2%D0%B5_%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D1%82%D1%8B_%28%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%29"
+ },
+ {
+  "day": 288,
+  "date": "10-15",
+  "author": "Алексей Константинович Толстой",
+  "title": "Осень. Обсыпается весь наш бедный сад…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C._%D0%9E%D0%B1%D1%81%D1%8B%D0%BF%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2%D0%B5%D1%81%D1%8C_%D0%BD%D0%B0%D1%88_%D0%B1%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%81%D0%B0%D0%B4_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 289,
+  "date": "10-16",
+  "author": "Фёдор Глинка",
+  "title": "Песнь узника",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8C_%D1%83%D0%B7%D0%BD%D0%B8%D0%BA%D0%B0_%28%D0%93%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0%29"
+ },
+ {
+  "day": 290,
+  "date": "10-17",
+  "author": "Александр Сумароков",
+  "title": "Летите, мои вздохи, вы к той, кого люблю",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D1%82%D0%B8%D1%82%D0%B5%2C_%D0%BC%D0%BE%D0%B8_%D0%B2%D0%B7%D0%B4%D0%BE%D1%85%D0%B8%2C_%D0%B2%D1%8B_%D0%BA_%D1%82%D0%BE%D0%B9%2C_%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BB%D1%8E%D0%B1%D0%BB%D1%8E_%28%D0%A1%D1%83%D0%BC%D0%B0%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%29/%D0%98%D0%9F_1957_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 291,
+  "date": "10-18",
+  "author": "Владимир Маяковский",
+  "title": "О дряни",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E_%D0%B4%D1%80%D1%8F%D0%BD%D0%B8_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 292,
+  "date": "10-19",
+  "author": "Александр Пушкин",
+  "title": "19 октября 1827 («Бог помочь вам, друзья мои…»)",
+  "source": "https://ru.wikisource.org/wiki/19_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_1827_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 293,
+  "date": "10-20",
+  "author": "Максимилиан Волошин",
+  "title": "Полынь",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 294,
+  "date": "10-21",
+  "author": "Сергей Есенин",
+  "title": "Не жалею, не зову, не плачу…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B6%D0%B0%D0%BB%D0%B5%D1%8E%2C_%D0%BD%D0%B5_%D0%B7%D0%BE%D0%B2%D1%83%2C_%D0%BD%D0%B5_%D0%BF%D0%BB%D0%B0%D1%87%D1%83_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 295,
+  "date": "10-22",
+  "author": "Каролина Павлова",
+  "title": "Поэт («Он вселенной гость, ему всюду пир…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 296,
+  "date": "10-23",
+  "author": "Алексей Апухтин",
+  "title": "Будущему читателю",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%BC%D1%83_%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8E_%28%D0%90%D0%BF%D1%83%D1%85%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 297,
+  "date": "10-24",
+  "author": "Константин Бальмонт",
+  "title": "Чёлн томленья",
+  "source": "https://ru.wikisource.org/wiki/%D0%A7%D1%91%D0%BB%D0%BD_%D1%82%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D1%8C%D1%8F_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 298,
+  "date": "10-25",
+  "author": "Марина Цветаева",
+  "title": "Вот опять окно… (Бессонница, 10)",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%81%D1%81%D0%BE%D0%BD%D0%BD%D0%B8%D1%86%D0%B0_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29/10"
+ },
+ {
+  "day": 299,
+  "date": "10-26",
+  "author": "Андрей Белый",
+  "title": "Родина («Те же росы, откосы, туманы…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0_%28%D0%91%D0%B5%D0%BB%D1%8B%D0%B9%29"
+ },
+ {
+  "day": 300,
+  "date": "10-27",
+  "author": "Николай Некрасов",
+  "title": "Несжатая полоса",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D1%81%D0%B6%D0%B0%D1%82%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 301,
+  "date": "10-28",
+  "author": "Михаил Лермонтов",
+  "title": "Дума («Печально я гляжу на наше поколенье!..»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D1%83%D0%BC%D0%B0_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 302,
+  "date": "10-29",
+  "author": "Михаил Ломоносов",
+  "title": "Утреннее размышление о Божием величестве",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5_%D1%80%D0%B0%D0%B7%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BE_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%BC_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5_%28%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 303,
+  "date": "10-30",
+  "author": "Владимир Маяковский",
+  "title": "Нате!",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%82%D0%B5_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 304,
+  "date": "10-31",
+  "author": "Александр Пушкин",
+  "title": "Осень",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%9E%D1%82%D1%80%D1%8B%D0%B2%D0%BE%D0%BA_%E2%80%94_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 305,
+  "date": "11-01",
+  "author": "Гавриил Державин",
+  "title": "Лебедь",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%8C_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 306,
+  "date": "11-02",
+  "author": "Николай Некрасов",
+  "title": "Перед дождём",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B4%D0%BE%D0%B6%D0%B4%D1%91%D0%BC_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 307,
+  "date": "11-03",
+  "author": "Поликсена Соловьёва",
+  "title": "Боль («Липы неслышно роняют…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C_%28%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D1%81%D0%B5%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 308,
+  "date": "11-04",
+  "author": "Алексей Плещеев",
+  "title": "После грома, после бури…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5_%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%2C_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D0%B1%D1%83%D1%80%D0%B8_%28%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_1964_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 309,
+  "date": "11-05",
+  "author": "Антон Дельвиг",
+  "title": "Вдохновение",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B4%D0%BE%D1%85%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%94%D0%B5%D0%BB%D1%8C%D0%B2%D0%B8%D0%B3%29"
+ },
+ {
+  "day": 310,
+  "date": "11-06",
+  "author": "Константин Случевский",
+  "title": "В молчаньи осени ссыпаются листы…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92_%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D1%8C%D0%B8_%D0%BE%D1%81%D0%B5%D0%BD%D0%B8_%D1%81%D1%81%D1%8B%D0%BF%D0%B0%D1%8E%D1%82%D1%81%D1%8F_%D0%BB%D0%B8%D1%81%D1%82%D1%8B_%28%D0%A1%D0%BB%D1%83%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 311,
+  "date": "11-07",
+  "author": "Иван Крылов",
+  "title": "Зеркало и Обезьяна",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE_%D0%B8_%D0%9E%D0%B1%D0%B5%D0%B7%D1%8C%D1%8F%D0%BD%D0%B0_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 312,
+  "date": "11-08",
+  "author": "Александр Сумароков",
+  "title": "Не грусти, мой свет! Мне грустно и самой",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B3%D1%80%D1%83%D1%81%D1%82%D0%B8%2C_%D0%BC%D0%BE%D0%B9_%D1%81%D0%B2%D0%B5%D1%82%21_%D0%9C%D0%BD%D0%B5_%D0%B3%D1%80%D1%83%D1%81%D1%82%D0%BD%D0%BE_%D0%B8_%D1%81%D0%B0%D0%BC%D0%BE%D0%B9_%28%D0%A1%D1%83%D0%BC%D0%B0%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%29/%D0%98%D0%9F_1957_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 313,
+  "date": "11-09",
+  "author": "Фёдор Сологуб",
+  "title": "Мы — пленённые звери…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9C%D1%8B_%E2%80%94_%D0%BF%D0%BB%D0%B5%D0%BD%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B2%D0%B5%D1%80%D0%B8_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1%29"
+ },
+ {
+  "day": 314,
+  "date": "11-10",
+  "author": "Пётр Вяземский",
+  "title": "Ночь в Венеции",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D0%B8%D1%8F_%28%D0%9F%D0%BE_%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%83_%D0%B7%D1%8B%D0%B1%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BE%D0%BB%D0%B0_%E2%80%94_%D0%92%D1%8F%D0%B7%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 315,
+  "date": "11-11",
+  "author": "Евгений Баратынский",
+  "title": "Болящий дух врачует песнопенье…",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%BE%D0%BB%D1%8F%D1%89%D0%B8%D0%B9_%D0%B4%D1%83%D1%85_%D0%B2%D1%80%D0%B0%D1%87%D1%83%D0%B5%D1%82_%D0%BF%D0%B5%D1%81%D0%BD%D0%BE%D0%BF%D0%B5%D0%BD%D1%8C%D0%B5_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 316,
+  "date": "11-12",
+  "author": "Аделаида Герцык",
+  "title": "Осень («Я знала, что я осенняя…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%93%D0%B5%D1%80%D1%86%D1%8B%D0%BA%29"
+ },
+ {
+  "day": 317,
+  "date": "11-13",
+  "author": "Яков Полонский",
+  "title": "Затворница",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D1%86%D0%B0_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 318,
+  "date": "11-14",
+  "author": "Дмитрий Мережковский",
+  "title": "Природа",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0_%28%D0%9C%D0%B5%D1%80%D0%B5%D0%B6%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 319,
+  "date": "11-15",
+  "author": "Фёдор Тютчев",
+  "title": "О чём ты воешь, ветр ночной?",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E_%D1%87%D1%91%D0%BC_%D1%82%D1%8B_%D0%B2%D0%BE%D0%B5%D1%88%D1%8C%2C_%D0%B2%D0%B5%D1%82%D1%80_%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B9_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 320,
+  "date": "11-16",
+  "author": "Сергей Есенин",
+  "title": "Нивы сжаты, рощи голы…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B8%D0%B2%D1%8B_%D1%81%D0%B6%D0%B0%D1%82%D1%8B%2C_%D1%80%D0%BE%D1%89%D0%B8_%D0%B3%D0%BE%D0%BB%D1%8B_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 321,
+  "date": "11-17",
+  "author": "Александр Пушкин",
+  "title": "Поэту («Поэт! не дорожи любовию народной…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82%D1%83_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 322,
+  "date": "11-18",
+  "author": "Николай Некрасов",
+  "title": "Памяти Добролюбова",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%D0%94%D0%BE%D0%B1%D1%80%D0%BE%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D0%B0_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 323,
+  "date": "11-19",
+  "author": "Василий Жуковский",
+  "title": "Я Музу юную, бывало…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%D0%9C%D1%83%D0%B7%D1%83_%D1%8E%D0%BD%D1%83%D1%8E%2C_%D0%B1%D1%8B%D0%B2%D0%B0%D0%BB%D0%BE_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 324,
+  "date": "11-20",
+  "author": "Михаил Ломоносов",
+  "title": "Вечернее размышление о Божием величестве при случае великого северного сияния",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B5%D0%B5_%D1%80%D0%B0%D0%B7%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BE_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%BC_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5_%D0%BF%D1%80%D0%B8_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5_%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%B8%D1%8F%D0%BD%D0%B8%D1%8F_%28%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 325,
+  "date": "11-21",
+  "author": "Гавриил Державин",
+  "title": "Река времён в своём стремленьи…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%B2%D1%80%D0%B5%D0%BC%D1%91%D0%BD_%D0%B2_%D1%81%D0%B2%D0%BE%D1%91%D0%BC_%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D1%8C%D0%B8_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 326,
+  "date": "11-22",
+  "author": "Владислав Ходасевич",
+  "title": "Баллада («Сижу, освещаемый сверху…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%91%D0%B0%D0%BB%D0%BB%D0%B0%D0%B4%D0%B0_%28%D0%A1%D0%B8%D0%B6%D1%83%2C_%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%E2%80%94_%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87%29"
+ },
+ {
+  "day": 327,
+  "date": "11-23",
+  "author": "Аполлон Майков",
+  "title": "Осень («Кроет уж лист золотой…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%9C%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 328,
+  "date": "11-24",
+  "author": "Владимир Маяковский",
+  "title": "Послушайте!",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9%D1%82%D0%B5%21_%28%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 329,
+  "date": "11-25",
+  "author": "Евгений Баратынский",
+  "title": "Разуверение",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%B0%D0%B7%D1%83%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 330,
+  "date": "11-26",
+  "author": "Алексей Хомяков",
+  "title": "Не говорите: «То былое…»",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%3A_%D0%A2%D0%BE_%D0%B1%D1%8B%D0%BB%D0%BE%D0%B5_%28%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 331,
+  "date": "11-27",
+  "author": "Валерий Брюсов",
+  "title": "Ассаргадон",
+  "source": "https://ru.wikisource.org/wiki/%D0%90%D1%81%D1%81%D0%B0%D1%80%D0%B3%D0%B0%D0%B4%D0%BE%D0%BD_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/Tertia_Vigilia%2C_1900_%28%D0%92%D0%A2%3A%D0%81%29"
+ },
+ {
+  "day": 332,
+  "date": "11-28",
+  "author": "Марина Цветаева",
+  "title": "Книги в красном переплёте",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8_%D0%B2_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BC_%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D1%91%D1%82%D0%B5_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 333,
+  "date": "11-29",
+  "author": "Николай Карамзин",
+  "title": "Осень («Веют осенние ветры…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 334,
+  "date": "11-30",
+  "author": "Сергей Есенин",
+  "title": "Заметался пожар голубой…",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D1%81%D1%8F_%D0%BF%D0%BE%D0%B6%D0%B0%D1%80_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B9_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 335,
+  "date": "12-01",
+  "author": "Александр Блок",
+  "title": "Ночь, улица, фонарь, аптека",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C%2C_%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C_%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C%2C_%D0%B0%D0%BF%D1%82%D0%B5%D0%BA%D0%B0_%28%D0%91%D0%BB%D0%BE%D0%BA%29/1923_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 336,
+  "date": "12-02",
+  "author": "Семён Надсон",
+  "title": "Поэт («Пусть песнь твоя кипит огнём негодованья…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82_%28%D0%9D%D0%B0%D0%B4%D1%81%D0%BE%D0%BD%29"
+ },
+ {
+  "day": 337,
+  "date": "12-03",
+  "author": "Михаил Лермонтов",
+  "title": "Утёс («Ночевала тучка золотая…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A3%D1%82%D0%B5%D1%81_%28%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1989_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 338,
+  "date": "12-04",
+  "author": "Фёдор Сологуб",
+  "title": "Я — бог таинственного мира…",
+  "source": "https://ru.wikisource.org/wiki/%D0%AF_%E2%80%94_%D0%B1%D0%BE%D0%B3_%D1%82%D0%B0%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B8%D1%80%D0%B0_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1%29"
+ },
+ {
+  "day": 339,
+  "date": "12-05",
+  "author": "Александр Пушкин",
+  "title": "Зимняя дорога",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D1%8F%D1%8F_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 340,
+  "date": "12-06",
+  "author": "Лев Мей",
+  "title": "Когда ты, склонясь над роялью…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0_%D1%82%D1%8B%2C_%D1%81%D0%BA%D0%BB%D0%BE%D0%BD%D1%8F%D1%81%D1%8C_%D0%BD%D0%B0%D0%B4_%D1%80%D0%BE%D1%8F%D0%BB%D1%8C%D1%8E_%28%D0%9C%D0%B5%D0%B9%29"
+ },
+ {
+  "day": 341,
+  "date": "12-07",
+  "author": "Яков Полонский",
+  "title": "Вечерний звон",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B2%D0%BE%D0%BD_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 342,
+  "date": "12-08",
+  "author": "Антон Дельвиг",
+  "title": "Элегия («Когда, душа, просилась ты…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%AD%D0%BB%D0%B5%D0%B3%D0%B8%D1%8F_%28%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%2C_%D0%B4%D1%83%D1%88%D0%B0%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D1%81%D1%8C_%D1%82%D1%8B_%E2%80%94_%D0%94%D0%B5%D0%BB%D1%8C%D0%B2%D0%B8%D0%B3%29"
+ },
+ {
+  "day": 343,
+  "date": "12-09",
+  "author": "Константин Бальмонт",
+  "title": "Снежинка",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D0%BA%D0%B0_%28%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82%29"
+ },
+ {
+  "day": 344,
+  "date": "12-10",
+  "author": "Фёдор Тютчев",
+  "title": "Silentium!",
+  "source": "https://ru.wikisource.org/wiki/Silentium%21_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_1987_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 345,
+  "date": "12-11",
+  "author": "Иван Крылов",
+  "title": "Квартет",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B5%D1%82_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 346,
+  "date": "12-12",
+  "author": "Зинаида Гиппиус",
+  "title": "Любовь — одна",
+  "source": "https://ru.wikisource.org/wiki/%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%E2%80%94_%D0%BE%D0%B4%D0%BD%D0%B0_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 347,
+  "date": "12-13",
+  "author": "Афанасий Фет",
+  "title": "Печальная берёза…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D0%B0_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 348,
+  "date": "12-14",
+  "author": "Александр Пушкин",
+  "title": "Во глубине сибирских руд…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D0%BE_%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%B5_%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D1%80%D1%83%D0%B4_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 349,
+  "date": "12-15",
+  "author": "Иван Суриков",
+  "title": "Зима («Белый снег, пушистый…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%B0_%28%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%29"
+ },
+ {
+  "day": 350,
+  "date": "12-16",
+  "author": "Александр Одоевский",
+  "title": "Струн вещих пламенные звуки…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BD_%D0%B2%D0%B5%D1%89%D0%B8%D1%85_%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B2%D1%83%D0%BA%D0%B8_%28%D0%90._%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29"
+ },
+ {
+  "day": 351,
+  "date": "12-17",
+  "author": "Сергей Есенин",
+  "title": "Поёт зима — аукает…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%91%D1%82_%D0%B7%D0%B8%D0%BC%D0%B0_%E2%80%94_%D0%B0%D1%83%D0%BA%D0%B0%D0%B5%D1%82_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 352,
+  "date": "12-18",
+  "author": "Афанасий Фет",
+  "title": "Сияла ночь. Луной был полон сад. Лежали…",
+  "source": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D1%8F%D0%BB%D0%B0_%D0%BD%D0%BE%D1%87%D1%8C._%D0%9B%D1%83%D0%BD%D0%BE%D0%B9_%D0%B1%D1%8B%D0%BB_%D0%BF%D0%BE%D0%BB%D0%BE%D0%BD_%D1%81%D0%B0%D0%B4._%D0%9B%D0%B5%D0%B6%D0%B0%D0%BB%D0%B8_%28%D0%A4%D0%B5%D1%82%29"
+ },
+ {
+  "day": 353,
+  "date": "12-19",
+  "author": "Александр Полежаев",
+  "title": "Песнь пленного ирокезца",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8C_%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%80%D0%BE%D0%BA%D0%B5%D0%B7%D1%86%D0%B0_%28%D0%9F%D0%BE%D0%BB%D0%B5%D0%B6%D0%B0%D0%B5%D0%B2%29"
+ },
+ {
+  "day": 354,
+  "date": "12-20",
+  "author": "Каролина Павлова",
+  "title": "Не раз в душе познавши смело…",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D1%80%D0%B0%D0%B7_%D0%B2_%D0%B4%D1%83%D1%88%D0%B5_%D0%BF%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%88%D0%B8_%D1%81%D0%BC%D0%B5%D0%BB%D0%BE_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29"
+ },
+ {
+  "day": 355,
+  "date": "12-21",
+  "author": "Саша Чёрный",
+  "title": "Критику",
+  "source": "https://ru.wikisource.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D1%83_%28%D0%A1%D0%B0%D1%88%D0%B0_%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%29"
+ },
+ {
+  "day": 356,
+  "date": "12-22",
+  "author": "Николай Огарёв",
+  "title": "Деревенский сторож",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6_%28%D0%9E%D0%B3%D0%B0%D1%80%D1%91%D0%B2%29"
+ },
+ {
+  "day": 357,
+  "date": "12-23",
+  "author": "Иван Никитин",
+  "title": "Вырыта заступом яма глубокая…",
+  "source": "https://ru.wikisource.org/wiki/%D0%92%D1%8B%D1%80%D1%8B%D1%82%D0%B0_%D0%B7%D0%B0%D1%81%D1%82%D1%83%D0%BF%D0%BE%D0%BC_%D1%8F%D0%BC%D0%B0_%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%28%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 358,
+  "date": "12-24",
+  "author": "Аделаида Герцык",
+  "title": "Отчего эта ночь так тиха, так бела?..",
+  "source": "https://ru.wikisource.org/wiki/%D0%9E%D1%82%D1%87%D0%B5%D0%B3%D0%BE_%D1%8D%D1%82%D0%B0_%D0%BD%D0%BE%D1%87%D1%8C_%D1%82%D0%B0%D0%BA_%D1%82%D0%B8%D1%85%D0%B0%2C_%D1%82%D0%B0%D0%BA_%D0%B1%D0%B5%D0%BB%D0%B0%3F_%28%D0%93%D0%B5%D1%80%D1%86%D1%8B%D0%BA%29"
+ },
+ {
+  "day": 359,
+  "date": "12-25",
+  "author": "Владимир Соловьёв",
+  "title": "Ночь на Рождество",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29"
+ },
+ {
+  "day": 360,
+  "date": "12-26",
+  "author": "Алексей Константинович Толстой",
+  "title": "Двух станов не боец, но только гость случайный…",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%B2%D1%83%D1%85_%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2_%D0%BD%D0%B5_%D0%B1%D0%BE%D0%B5%D1%86%2C_%D0%BD%D0%BE_%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D0%B3%D0%BE%D1%81%D1%82%D1%8C_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D0%B9_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29"
+ },
+ {
+  "day": 361,
+  "date": "12-27",
+  "author": "Андрей Белый",
+  "title": "Русь («Поля моей скудной земли…»)",
+  "source": "https://ru.wikisource.org/wiki/%D0%A0%D1%83%D1%81%D1%8C_%28%D0%91%D0%B5%D0%BB%D1%8B%D0%B9%29"
+ },
+ {
+  "day": 362,
+  "date": "12-28",
+  "author": "Сергей Есенин",
+  "title": "До свиданья, друг мой, до свиданья…",
+  "source": "https://ru.wikisource.org/wiki/%D0%94%D0%BE_%D1%81%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D1%8C%D1%8F%2C_%D0%B4%D1%80%D1%83%D0%B3_%D0%BC%D0%BE%D0%B9%2C_%D0%B4%D0%BE_%D1%81%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D1%8C%D1%8F_%28%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%29"
+ },
+ {
+  "day": 363,
+  "date": "12-29",
+  "author": "Зинаида Гиппиус",
+  "title": "Никогда",
+  "source": "https://ru.wikisource.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29"
+ },
+ {
+  "day": 364,
+  "date": "12-30",
+  "author": "Фёдор Тютчев",
+  "title": "Последняя любовь",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F_%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%28%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%29/%D0%9F%D0%A1%D0%A1_2002_%28%D0%A1%D0%9E%29"
+ },
+ {
+  "day": 365,
+  "date": "12-31",
+  "author": "Марина Цветаева",
+  "title": "Под Новый год",
+  "source": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%B4_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%93%D0%BE%D0%B4_%28%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%29"
+ }
+]

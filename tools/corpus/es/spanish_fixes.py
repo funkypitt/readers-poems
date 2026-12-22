@@ -1,7 +1,15 @@
 #!/usr/bin/env python3
 """
-Philological text normalizer, moderniser, and poem-level critical patch dictionary
-for the 365-poem Spanish public-domain anthology (Reader's Poems v1.1.0).
+Text normaliser and poem-level patch dictionary for the 365-poem Spanish public-domain anthology.
+
+What this file holds, plainly:
+- VERBATIM_CURATED_TEXTS: poems keyed in by hand from the cached source (OCR books, pages with broken
+  layout). They are not extracted mechanically; tools/collate_strict.py is the check against the cache.
+- SPECIFIC_TEXT_PATCHES: per-poem replacements applied to mechanically extracted texts: typography,
+  accents, and corrections of slips of the transcription.
+- WITNESSED_READINGS: every place where the published text knowingly differs by a word from its declared
+  source. Each one names the second witness that carries the adopted reading; the build refuses to run
+  if an adopted reading is missing from the built poem. Evidence is kept in tools/corpus/es/witnesses/.
 """
 
 import re
@@ -20,122 +28,72 @@ que ni sé cuándo es de día, ni cuándo las noches son,
 sino por una avecilla que me cantaba al albor:
 matómela un ballestero; ¡dele Dios mal galardón!""",
 
-    # --- Marqués de Santillana (modernised orthography per CORPUS_RULES.md) ---
-    "santillana_finojosa": """\
-Moza tan hermosa
-no vi en la frontera,
-como una vaquera
-de la Finojosa.
-
-Haciendo la vía
-del Calatraveño
-a Santa María,
-vencido del sueño,
-por tierra fragosa
-perdí la carrera,
-do vi la vaquera
-de la Finojosa.
-
-En un verde prado
-de rosas y flores,
-guardando ganado
-con otros pastores,
-la vi tan graciosa,
-que apenas creyera
-que fuese vaquera
-de la Finojosa.
-
-No creo las rosas
-de la primavera
-sean tan hermosas
-ni de tal manera,
-hablando sin glosa,
-si antes supiera
-de aquella vaquera
-de la Finojosa.
-
-No tanto mirara
-su mucha beldad,
-porque me dejara
-en mi libertad.
-Mas dije: «Donosa»
-(por saber quién era),
-«¿dónde es la vaquera
-de la Finojosa?»
-
-Bien como riendo,
-dijo: «Bien vengades,
-que ya bien entiendo
-lo que demandades:
-no es deseosa
-de amar, ni lo espera,
-aquesa vaquera
-de la Finojosa.»""",
 
     "santillana_lozoyuela": """\
 Después que nací,
-no vi tal serrana
+no ví tal serrana
 como esta mañana.
 
 Allá en la vegüela
-a Mata el Espino,
+a Mata'l Espino,
 en ese camino
-que va a Lozoyuela,
-de guisa la vi
-que me hizo gana
-la fruta temprana.
+que va a Loçoyuela,
+de guissa la vy
+que me fizo gana
+la fruta tenprana.
 
 Garnacha traía
 de oro, presada
 con broncha dorada,
 que bien parecía.
 A ella volví
-diciendo: —«Lozana,
-¿y sois vos villana?»
+diziendo: --"Loçana,
+¿e soys vos villana?"
 
-—«Sí soy, caballero;
-si por mí lo habedes,
-decid, ¿qué queredes?,
-hablad verdadero.»
-Yo le dije así:
-—«Juro por Santa Ana
-que no sois villana.»""",
+--"Sí soy, cavallero;
+si por mí lo avedes,
+decit ¿qué queredes?,
+fablat verdadero."
+Yo le dixe assí:
+--"Juro por Santana
+que no soys villana."
+""",
 
     # --- Juan del Encina (modernised, no rubric 'Fin') ---
     "encina_mas_vale_trocar": """\
 Más vale trocar
-placer por dolores
+plazer por dolores
 que estar sin amores.
 
 Donde es gradecido
 es dulce el morir;
-vivir en olvido,
-aquel no es vivir;
+bivir en olvido,
+aquél no es bivir;
 mejor es sufrir
-pasión y dolores
+passión y dolores
 que estar sin amores.
 
 Es vida perdida
-vivir sin amar,
+bivir sin amar
 y más es que vida
 saberla emplear;
 mejor es penar
 sufriendo dolores
 que estar sin amores.
 
-La muerte es victoria
-do vive afición,
-que espera haber gloria
-quien sufre pasión;
-más vale prisión
+La muerte es vitoria
+do bive afición,
+que espera aver gloria
+quien sufre passión;
+más vale presión
 de tales dolores
 que estar sin amores.
 
-El que es más penado
+El ques más penado
 más goza de amor,
-que el mucho cuidado
+quel mucho cuydado
 le quita el temor;
-así que es mejor
+assí ques mejor
 amar con dolores
 que estar sin amores.
 
@@ -143,16 +101,16 @@ No teme tormento
 quien ama con fe,
 si su pensamiento
 sin causa no fue;
-habiendo por qué,
+aviendo por qué
 más valen dolores
 que estar sin amores.
 
 Amor que no pena
-no pida placer,
+no pida plazer,
 pues ya le condena
 su poco querer;
 mejor es perder
-placer por dolores
+plazer por dolores
 que estar sin amores.""",
 
     # --- Gil Vicente ---
@@ -373,7 +331,7 @@ de tiniebla tan cruel,
 
 De un solo clavel ceñida
 la Virgen, Aurora bella,
-al mundo se le dio, y ella
+al mundo le dio, y ella
 quedó cual antes florida;
 a la púrpura caída
 siempre fue el heno fiel:
@@ -608,7 +566,7 @@ Habitaba la hormiga
 allí tabique en medio,
 y con mil expresiones
 de atención y respeto
-le dijo: —«Doña Hormiga,
+la dijo: —«Doña Hormiga,
 pues que en vuestros graneros
 sobran las provisiones
 para vuestro alimento,
@@ -868,9 +826,9 @@ miradas de tus ojos luminosos!
 
 Porque siempre han de ser, en mis amores,
 venenosas las más fragantes flores,
-borrascosas las noches y los días,
+borrascosos las noches y los días,
 
-y así no olvidarás tus horas bellas;
+y así no olvidará sus horas bellas;
 ¡que siempre dejan en el mundo huellas
 las tempestades locas y sombrías!""",
 
@@ -926,7 +884,7 @@ donde la nieve que baja
 del firmamento, amortaja
 el verdor
 de los campos olorosos
-y de los ríos caudalosos
+y de ríos caudalosos
 el rumor;
 donde ostenta siempre el cielo,
 a través de aéreo velo,
@@ -1246,7 +1204,7 @@ estaba la Soledad…
 De pronto un pájaro errante
 cruzó la extensión marina;
 «chojé… chojé…» repitiendo
-su quejosa marcha iba.
+su quejosa mancha iba.
 
 Sepultóse en lontananza
 goteando «chojé… chojé…»
@@ -1628,7 +1586,7 @@ Era llena de gracia, como el Ave María;
 ¡quien la vio, no la pudo ya jamás olvidar!
 
 Ingenua como el agua, diáfana como el día,
-rubia y nevada cual margarita sin par,
+rubia y nevada como margarita sin par,
 al influjo de su alma celeste amanecía…
 Era llena de gracia, como el Ave María;
 ¡quien la vio, no la pudo ya jamás olvidar!
@@ -1966,7 +1924,7 @@ si mi todo me lo quitas?
 
 Días sin cuento
 de contento
-el Señor a ti me envía;
+el Señor a ti te envía;
 mas mi vida es un solo día:
 no me lo hagas de tormento.
 
@@ -2047,6 +2005,73 @@ cimientos echaré a tu fortaleza,
 }
 
 
+# Readings adopted against the declared source, each with the witness that carries it.
+# (title substring, reading of the declared source, adopted reading, witness)
+# "cache:" = file already in tools/.cache under that URL; "witnesses/" = extract or search snippet kept in
+# tools/corpus/es/witnesses/ (fulltext_search_snippets.tsv lists the archive.org identifiers).
+WITNESSED_READINGS: list[tuple[str, str, str, str]] = [
+    ("Sinfonía en gris mayor", "pájaros marchan", "pájaros manchan",
+     "Prosas profanas y otros poemas, Buenos Aires, 1896 — witnesses/prosasprofanasyo00daro__dario_sinfonia_en_gris_mayor.txt"),
+    ("Los maderos de San Juan", "bajo la oscura sierra", "bajo la oscura tierra",
+     "Poesías, Barcelona, Maucci — witnesses/poesia00silv__silva_los_maderos_de_san_juan.txt; Repertorio Americano, 17 Nov 1924 (snippet)"),
+    ("El niño y la mariposa", "el Señor a ti me envía", "el Señor a ti te envía",
+     "Fábulas y verdades, Bogotá, Imprenta Nacional, 1916 — witnesses/fabulasyverdades00pombuoft__pombo_el_nino_y_la_mariposa.txt"),
+    ("Nostalgias", "y de los ríos caudalosos", "y de ríos caudalosos",
+     "Las cien mejores poesías cubanas, ed. Chacón y Calvo, Madrid, Reus (title page 1921) — "
+     "cache: https://archive.org/download/cien-mejores-poesias-cubanas/cien-mejores-poesias-cubanaas_djvu.txt (octosyllable)"),
+    ("Entréme donde no supe", "Yo no supe dónde estaba", "Yo no supe dónde entraba",
+     "Todas las poesías de San Juan de la Cruz y de Santa Teresa de Jesús, comp. W. Storck, 1854 — "
+     "witnesses/todaslaspoesiasd00stor__san_juan_entreme_donde_no_supe.txt"),
+    ("Esta tarde", "Tiembla mi boca y mis dedos finos,", "Tiembla mi boca y en mis dedos finos",
+     "Languidez, Buenos Aires, Cooperativa Editorial, 1920 — witnesses/languidezversos00storuoft__storni_esta_tarde.txt"),
+    ("Esta tarde", "bajando el sol de los montes", "bajando el sol tras de los montes",
+     "Languidez, Buenos Aires, Cooperativa Editorial, 1920 — witnesses/languidezversos00storuoft__storni_esta_tarde.txt"),
+    ("Gratia plena", "rubia y nevada cual margarita", "rubia y nevada como margarita",
+     "Obras completas de Amado Nervo, XII, La amada inmóvil, Madrid, Biblioteca Nueva — "
+     "witnesses/obrascompletasde12nervuoft__nervo_gratia_plena.txt"),
+    ("El cielo de Leopardi", "Dame la paz en la nada", "Dame paz en la nada",
+     "J. D. M. Ford, A Spanish Anthology, 1901 — cache: https://www.gutenberg.org/ebooks/41810 (hendecasyllable)"),
+    ("Non omnis moriar", "Tal vez para entonces", "Tal vez entonces",
+     "Poesías, 1897 — cache: https://archive.org/details/poesasdemanuelg00njgoog"),
+    ("Non omnis moriar", "abiertos de mi alma", "abiertos en mi alma",
+     "Poesías, 1897 — cache: https://archive.org/details/poesasdemanuelg00njgoog"),
+    ("La duquesa Job", "que lo descarga sobre la sien", "que le descarga sobre la sien",
+     "Poesías, 1897 — cache: https://archive.org/details/poesasdemanuelg00njgoog"),
+    ("La duquesa Job", "¿Qué vale junto de tanta gracia", "¿Qué valen junto de tanta gracia",
+     "Poesías, 1897 — cache: https://archive.org/details/poesasdemanuelg00njgoog"),
+    ("El sueño («No es el sueño", "Y lo alcanza presto el dueño", "ya lo alcanza presto el dueño",
+     "Böhl de Faber, Floresta de rimas antiguas castellanas, I, 1821 — "
+     "cache: https://archive.org/download/florestaderimasa01bohl/florestaderimasa01bohl_djvu.txt"),
+    ("Madrigal («Ojos claros", "Si cuando más piadosos", "Si cuanto más piadosos",
+     "Ford, A Spanish Anthology, 1901 — cache: https://www.gutenberg.org/ebooks/41810; "
+     "The Oxford Book of Spanish Verse, 1913 — cache: https://archive.org/download/dli.ministry.04974/23229.157.E.173_djvu.txt"),
+    ("A Lucianela", "¡Cómo late tu seno!", "¡Cómo late su seno!",
+     "Obras completas, I, 1884 — cache: https://archive.org/details/obrascompletasde01riva"),
+    ("Cual suele en la floresta deliciosa", "de mi faz serena", "de su faz serena",
+     "Biblioteca de Autores Españoles, 1957 (snippet, archive.org bibliotecadeauto0100drjo); "
+     "the Poesías of 1814 agree with the declared source («mi»)"),
+    ("A la esperanza", "vuestro llanto", "nuestro llanto",
+     "Obras completas, 1958 (snippet, archive.org obrascompletas13unam); "
+     "Rosario de sonetos líricos, 1911, agrees with the declared source («vuestro»)"),
+    ("Nocturno («Engarzado", "la cima de la Vida", "la sima de la Vida",
+     "Los cálices vacíos, 1913 (snippet, archive.org losclicesvac00agusuoft)"),
+    ("Al Nacimiento de Cristo", "que dulcemente riega", "que dulcemente la riega",
+     "Inundación castálida (snippet, archive.org A086A273); Obras completas, I, 1955 (snippet)"),
+    ("Domingos de provincia", "reflejan dulcemente", "reflejan dulcedumbre",
+     "Poesías completas y El minutero, 1963 (snippet, archive.org poesiascompletas0000unse_u4r4)"),
+    ("Domingos de provincia", "guardar en los pueblos provincianos", "guardar en pueblos provincianos",
+     "Poesías completas y El minutero, 1963 (snippet, archive.org poesiascompletas0000unse_u4r4)"),
+    ("Domingos de provincia", "En que frescos rostros", "En que frescos los rostros",
+     "Poesías completas y El minutero, 1963 (snippet, archive.org poesiascompletas0000unse_u4r4)"),
+    ("El día que me quieras", "nunca antes oídos", "nunca jamás oídos",
+     "Obras completas de Amado Nervo (snippet, archive.org obrascompletasde27nervuoft)"),
+    ("El día que me quieras", "si deshojan una, te diré inocente", "si deshojas una, te dirá su inocente",
+     "Obras completas de Amado Nervo (snippet, archive.org obrascompletasde27nervuoft)"),
+    ("El alba en la gallera", "es polvo de oro", "en polvo de oro",
+     "Antología de la poesía hispanoamericana contemporánea, 1971 (snippet, archive.org antologiadelapoe0000jose)"),
+]
+
+
 # Word/line-level critical patches keyed by (author, title_substring) or page ref
 SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     # Herrera y Reissig
@@ -2056,7 +2081,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     ("El regreso", [
         ("saludo paterno\n", "saludo paterno.\n"),
-        ("Un cielo bondadoso y un céfiro tierno", "Un cielo bondadoso y un cefirillo tierno"),
     ]),
     # Vallejo
     ("Espergesia", [
@@ -2134,7 +2158,7 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("en salir. Bueno?", "en salir. ¿Bueno?"),
     ]),
     # Quevedo
-    ("Enseña cómo todas las cosas avisan de la muerte", [
+    ("Enseña a morir antes", [
         ("Senor don Juan", "Señor don Juan"),
     ]),
     # Gutierre de Cetina
@@ -2179,7 +2203,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     # Bécquer
     ("Rima VII", [
-        ("Que sabe arrancarla!", "Que sabe arrancarlas!"),
         ('Y una voz, como Lázaro, espera\nQue le diga: "¡Levántate y anda!"',
          'Y una voz, como Lázaro, espera\nQue le diga: «Levántate y anda»!'),
     ]),
@@ -2257,7 +2280,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     ("Mi prima Águeda", [
         ("A Jesús Villalpando\n\n", ""),
-        ("Creo que hasta la debo la costumbre", "Creo que hasta le debo la costumbre"),
     ]),
     ("El retorno maléfico", [
         ("en que bañábase mi sueño crónico\n", "en que bañábase mi sueño crónico;\n"),
@@ -2329,9 +2351,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("Noviembre de 1918\n(Granada)\n\n", ""),
     ]),
     # Góngora
-    ("Ande yo caliente", [
-        ("De Yepes a Madrigar", "De Yepes a Madrigal"),
-    ]),
     ("A Córdoba", [
         ("gran rio", "gran río"),
         ("aquella ruinas", "aquellas ruinas"),
@@ -2366,7 +2385,9 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("Mas es mía el Alba de oro!", "¡Mas es mía el Alba de oro!"),
     ]),
     ("Sinfonía en gris mayor", [
-        ("El fondo bruñido de pálido gris.", "Por fondo bruñido de pálido gris."),
+        # Emendation with witness: es.wikisource (1917 Mundo Latino text) «marchan»; Prosas profanas,
+        # Buenos Aires, 1896 (archive.org prosasprofanasyo00daro) «manchan / El fondo bruñido».
+        ("Lejanas bandadas de pájaros marchan", "Lejanas bandadas de pájaros manchan"),
         ("sus biceps de atleta", "sus bíceps de atleta"),
         ("El lobo se adureme.", "El lobo se aduerme."),
     ]),
@@ -2437,7 +2458,10 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     # Gutiérrez Nájera
     ("Non omnis moriar", [
+        # Both emendations with witness: Poesías, París-México, Bouret, 1897
+        # (archive.org poesasdemanuelg00njgoog, in cache): «Tal vez entonces», «abiertos en mi alma».
         ("Tal vez para entonces por la boca inerme", "Tal vez entonces por la boca inerme"),
+        ("con los ojos abiertos de mi alma.", "con los ojos abiertos en mi alma."),
     ]),
     ("La duquesa Job", [
         ('No baila "boston ", y desconoce', "No baila «boston», y desconoce"),
@@ -2549,6 +2573,10 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("Entréme donde no supe: y quedéme no sabiendo, toda ciencia trascendiendo.",
          "Entréme donde no supe,\ny quedéme no sabiendo,\ntoda ciencia trascendiendo."),
         ("de un entender no entendiendo.", "de un entender no entendiendo,"),
+        # Emendation with witness: es.wikisource «dónde estaba» (same rhyme word two lines below);
+        # Todas las poesías de San Juan de la Cruz y de Santa Teresa, ed. Storck, 1854
+        # (archive.org todaslaspoesiasd00stor) «donde entraba».
+        ("Yo no supe dónde estaba,", "Yo no supe dónde entraba,"),
         ("y Su ciencia tanto crece", "y su ciencia tanto crece"),
     ]),
     ("Noche oscura del alma", [
@@ -2767,7 +2795,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("¡Cómo late tu seno!", "¡Cómo late su seno!"),
     ]),
     ("Niágara", [
-        ("Oceáno", "Océano"),
         ("¡Oh! ¡Si una hermosa\nDigna de mí me amase\nY de este abismo al borde turbulento\nMi vago pensamiento\nY mi andar solitario acompañase!",
          "¡Oh, si una hermosa\nDigna de mí me amase,\nY de este abismo al borde turbulento\nMi vago pensamiento\nY mi andar solitario acompañase!"),
         ("¡Cual gozara", "¡Cuál gozara"),
@@ -2797,6 +2824,9 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ("El cielo de Leopardi", [
         ("-Dame la nada", "—Dame la nada"),
         ("-repetía-", "—repetía—"),
+        # Emendation with witness: es.wikisource «Dame la paz en la nada» (12 syllables);
+        # Ford, A Spanish Anthology, 1901 (Gutenberg #41810) «Dame paz en la nada».
+        ("Dame la paz en la nada", "Dame paz en la nada"),
         ("-Espera, espera;", "—Espera, espera;"),
     ]),
     ("Las dos grandezas", [
@@ -2807,7 +2837,6 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("Adan", "Adán"),
     ]),
     ("Dicen que no hablan las plantas", [
-        ("Ni el onda", "Ni la onda"),
         ("De mí murmuran y exclaman:\n— Ahí va la loca, soñando",
          "De mí murmuran y exclaman: —«Ahí va la loca, soñando"),
         ("cubre la escarcha el prado.", "cubre la escarcha el prado.»"),
@@ -2858,6 +2887,9 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
         ("Por los mañanas", "Por las mañanas"),
     ]),
     ("Los maderos de San Juan", [
+        # Emendation with witness: es.wikisource «sierra»; Poesías, Barcelona, Maucci
+        # (archive.org poesia00silv) and Repertorio Americano 17 Nov 1924 «tierra».
+        ("bajo la oscura sierra,", "bajo la oscura tierra,"),
         ("¡Aserrán\n", "¡Aserrán!\n"),
         ("las notas vibrarán!", "¡las notas vibrarán!"),
         ("De aquella voz querida ¡las notas vibrarán!", "¡De aquella voz querida las notas vibrarán!"),
@@ -3012,6 +3044,10 @@ SPECIFIC_TEXT_PATCHES: list[tuple[str, list[tuple[str, str]]]] = [
     ]),
     ("Esta tarde", [
         ("sonañdo", "soñando"),
+        # Emendations with witness: es.wikisource drops two words (10-syllable lines);
+        # Languidez, Buenos Aires, 1920 (archive.org languidezversos00storuoft).
+        ("Tiembla mi boca y mis dedos finos,", "Tiembla mi boca y en mis dedos finos"),
+        ("Ya está bajando el sol de los montes,", "Ya está bajando el sol tras de los montes,"),
     ]),
     ("Hombre pequeñito", [
         ("Yo soy el canario, hombre pequeñito\n", "Yo soy el canario, hombre pequeñito,\n"),

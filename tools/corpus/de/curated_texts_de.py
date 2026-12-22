@@ -85,17 +85,17 @@ CURATED_POEMS: list[dict] = [
             "Daß ihr mit uns im Himmelreich\n"
             "Sollt leben nu und ewiglich.\n\n"
             "So merket nu das Zeichen recht:\n"
-            "Die Krippen, Windelein so schlecht,\n"
+            "Die Krippen, Windelin so schlecht,\n"
             "Da findet ihr das Kind gelegt,\n"
             "Das alle Welt erhält und trägt.\n\n"
             "Des laßt uns alle fröhlich sein\n"
             "Und mit den Hirten gehn hinein,\n"
             "Zu sehn, was Gott uns hat beschert,\n"
             "Mit seinem lieben Sohn verehrt.\n\n"
-            "Merk auf, mein Herz, und sieh dorthin!\n"
-            "Was liegt doch in dem Krippelein?\n"
-            "Wes ist das schöne Kindelein?\n"
-            "Es ist das liebe Jesulein.\n\n"
+            "Merk auf, mein Herz, und sieh dort hin!\n"
+            "Was liegt doch in dem Krippelin?\n"
+            "Wes ist das schöne Kindelin?\n"
+            "Es ist das liebe Jesulin.\n\n"
             "Bis willekomm, du edler Gast!\n"
             "Den Sünder nicht verschmähet hast,\n"
             "Und kommst ins Elend her zu mir:\n"
@@ -115,10 +115,10 @@ CURATED_POEMS: list[dict] = [
             "Das hat also gefallen dir,\n"
             "Die Wahrheit anzuzeigen mir,\n"
             "Wie aller Welt Macht, Ehr und Gut\n"
-            "Vor dir nichts gilt, nichts hilft noch tut.\n\n"
-            "Ach, mein herzliebes Jesulein,\n"
-            "Mach dir ein rein, sanft Bettelein,\n"
-            "Zu ruhn in meines Herzen Schrein,\n"
+            "Für dir nichts gilt, nichts hilft noch tut.\n\n"
+            "Ach, mein herzliebes Jesulin,\n"
+            "Mach dir ein rein, sanft Bettelin,\n"
+            "Zu rugen in meins Herzen Schrein,\n"
             "Daß ich nimmer vergesse dein.\n\n"
             "Davon ich allzeit fröhlich sei,\n"
             "Zu springen, singen immer frei\n"
@@ -142,20 +142,20 @@ CURATED_POEMS: list[dict] = [
             "Aus tiefer Not schrei ich zu dir,\n"
             "Herr Gott, erhör mein Rufen;\n"
             "Dein gnädig Ohren kehr zu mir\n"
-            "Und meiner Bitt sie öffne!\n"
-            "Denn so du willst das sehen an,\n"
+            "Und meiner Bitt sie offen’.\n"
+            "Denn so du willt das sehen an,\n"
             "Was Sünd und Unrecht ist getan,\n"
-            "Wer kann, Herr, vor dir bleiben?\n\n"
-            "Bei dir gilt nichts denn Gnad und Gunst,\n"
+            "Wer kann, Herr, für dir bleiben?\n\n"
+            "Bei dir gilt nichts denn Gnad und Gonst,\n"
             "Die Sünden zu vergeben;\n"
             "Es ist doch unser Tun umsonst,\n"
             "Auch in dem besten Leben.\n"
-            "Vor dir niemand sich rühmen kann,\n"
+            "Für dir niemand sich rühmen kann,\n"
             "Des muß dich fürchten jedermann\n"
-            "Und deiner Gnade leben.\n\n"
+            "Und deiner Gnaden leben.\n\n"
             "Darum auf Gott will hoffen ich,\n"
             "Auf mein Verdienst nicht bauen;\n"
-            "Auf ihn mein Herz soll lassen sich\n"
+            "Auf ihn mein Herz soll ’lassen sich\n"
             "Und seiner Güte trauen,\n"
             "Die mir zusagt sein wertes Wort,\n"
             "Das ist mein Trost und treuer Hort,\n"
@@ -164,13 +164,13 @@ CURATED_POEMS: list[dict] = [
             "Und wieder an den Morgen,\n"
             "Doch soll mein Herz an Gottes Macht\n"
             "Verzweifeln nicht noch sorgen.\n"
-            "So tu Israel rechter Art,\n"
+            "So tu’ Israel rechter Art,\n"
             "Der aus dem Geist erzeuget ward,\n"
             "Und seines Gotts erharre.\n\n"
             "Ob bei uns ist der Sünden viel,\n"
-            "Bei Gott ist viel mehr Gnade;\n"
+            "Bei Gott ist viel mehr Gnaden;\n"
             "Sein Hand zu helfen hat kein Ziel,\n"
-            "Wie groß auch sei der Schade.\n"
+            "Wie groß auch sei der Schaden.\n"
             "Er ist allein der gute Hirt,\n"
             "Der Israel erlösen wird\n"
             "Aus seinen Sünden allen."
@@ -203,7 +203,7 @@ CURATED_POEMS: list[dict] = [
             "Und verhindert viel böser Mörd.\n\n"
             "Das zeugt Davids, des Kön’ges, Tat,\n"
             "Der dem Saul oft gewehret hat\n"
-            "Mit gutem süßem Harfenspiel,\n"
+            "Mit gutem süßen Harfenspiel,\n"
             "Daß er in großen Mord nicht fiel.\n"
             "Zum göttlichen Wort und Wahrheit\n"
             "Macht sie das Herz still und bereit;\n"
@@ -375,7 +375,7 @@ CURATED_POEMS: list[dict] = [
             "Ach bleib mit deinem Schutze\n"
             "Bei uns, du starker Held,\n"
             "Daß uns der Feind nicht trutze,\n"
-            "Noch fäll’ die böse Welt.\n\n"
+            "Und fälle die böse Welt.\n\n"
             "Ach bleib mit deiner Treue\n"
             "Bei uns, mein Herr und Gott;\n"
             "Beständigkeit verleihe,\n"
@@ -405,7 +405,7 @@ CURATED_POEMS: list[dict] = [
             "Unsers Lebens, das wir führen,\n"
             "Ehe wir es inne werden,\n"
             "Auf ihr letztes Ende hin;\n"
-            "Dann kommt ohne Geist und Sinn\n"
+            "Dann kömmt ohne Geist und Sinn\n"
             "Dieses alles in die Erden.\n\n"
             "Holla, Junger, geh und frage,\n"
             "Wo der beste Trunk mag sein,\n"
@@ -423,14 +423,14 @@ CURATED_POEMS: list[dict] = [
             "Tolle sich zu kränken pflegt\n"
             "Und nicht satt zu Bette legt;\n"
             "Ich will, weil ich kann, mich letzen.\n\n"
-            "Bitte meine guten Brüder\n"
+            "Bitte meine gute Brüder\n"
             "Auf die Musik und ein Glas!\n"
             "Kein Ding schickt sich, dünkt mich, baß\n"
             "Als ein Trunk und gute Lieder.\n"
             "Laß ich schon nicht viel zu erben,\n"
             "Ei, so hab’ ich edlen Wein;\n"
             "Will mit andern lustig sein,\n"
-            "Muß ich gleich alleine sterben."
+            "Wann ich gleich allein muß sterben."
         ),
     },
     {
@@ -571,7 +571,7 @@ CURATED_POEMS: list[dict] = [
             "Die güldnen Sternlein prangen\n"
             "Am blauen Himmelssaal;\n"
             "Also werd’ ich auch stehen,\n"
-            "Wann mich wird heißen gehen\n"
+            "Wenn mich wird heißen gehen\n"
             "Mein Gott aus diesem Jammertal.\n\n"
             "Der Leib eilt nun zur Ruhe,\n"
             "Legt ab das Kleid und Schuhe,\n"
@@ -625,7 +625,7 @@ CURATED_POEMS: list[dict] = [
             "Dem Schöpfer aller Dinge,\n"
             "Dem Geber aller Güter,\n"
             "Dem frommen Menschenhüter.\n\n"
-            "Heint, als die dunklen Schatten\n"
+            "Heint, als die dunkeln Schatten\n"
             "Mich ganz umgeben hatten,\n"
             "Hat Satan mein begehret,\n"
             "Gott aber hat’s verwehret.\n\n"
@@ -648,14 +648,14 @@ CURATED_POEMS: list[dict] = [
             "Die wirst du nicht verschmähen,\n"
             "Du kannst ins Herze sehen,\n"
             "Und weißest, daß zur Gabe\n"
-            "Ich ja nichts Beßres habe.\n\n"
+            "Ich ja nicht Beßers habe.\n\n"
             "So wollst du nun vollenden\n"
             "Dein Werk an mir und senden,\n"
             "Der mich an diesem Tage\n"
             "Auf seinen Händen trage.\n\n"
             "Sprich Ja zu meinen Taten,\n"
             "Hilf selbst das Beste raten;\n"
-            "Den Anfang, Mitt’ und Ende,\n"
+            "Den Anfang, Mitt’l und Ende,\n"
             "Ach, Herr, zum besten wende!\n\n"
             "Mit Segen mich beschütte,\n"
             "Mein Herz sei deine Hütte,\n"
@@ -896,8 +896,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Es ist alles eitel",
-        "year": 1637,
-        "collection": "Sonnette",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "source": "https://de.wikisource.org/wiki/Es_ist_alles_eitel",
@@ -921,8 +921,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Tränen des Vaterlandes (Anno 1636)",
-        "year": 1643,
-        "collection": "Sonnete",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "allowedMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
@@ -947,8 +947,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Abend",
-        "year": 1650,
-        "collection": "Sonnette",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "source": "https://de.wikisource.org/wiki/Abend_(Gryphius)",
@@ -972,8 +972,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Menschliches Elend",
-        "year": 1643,
-        "collection": "Sonnete. Das erste Buch",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "source": "https://de.wikisource.org/wiki/Menschliches_Elende",
@@ -1022,8 +1022,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "An die Welt",
-        "year": 1650,
-        "collection": "Sonnette",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "source": "https://de.wikisource.org/wiki/An_die_Welt",
@@ -1047,8 +1047,8 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Andreas Gryphius",
         "title": "Über die Geburt Jesu",
-        "year": 1657,
-        "collection": "Sonnette",
+        "year": 1658,
+        "collection": "Freuden und Trauer-Spiele, auch Oden und Sonnette",
         "era": "renaissance_barock",
         "style": "sonett",
         "fixedDate": [12, 23],
@@ -1871,7 +1871,7 @@ CURATED_POEMS: list[dict] = [
             "Richtet sich auf — da wird’s still;\n"
             "Und herum im Kreis,\n"
             "Von Mordsucht heiß,\n"
-            "Lagern sich die greulichen Katzen.\n\n"
+            "Lagern die greulichen Katzen.\n\n"
             "Da fällt von des Altans Rand\n"
             "Ein Handschuh von schöner Hand\n"
             "Zwischen den Tiger und den Leu’n\n"
@@ -1955,12 +1955,12 @@ CURATED_POEMS: list[dict] = [
             "Und die Stimme, die rufende, schicket,\n"
             "Da stößet kein Nachen vom sichern Strand,\n"
             "Der ihn setze an das gewünschte Land,\n"
-            "Kein Schiffer lenket die Fähre,\n"
+            "Kein Fischer lenket die Fähre,\n"
             "Und der wilde Strom wird zum Meere.\n\n"
             "Da sinkt er ans Ufer und weint und fleht,\n"
             "Die Hände zum Zeus erhoben:\n"
             "„O hemme des Stromes Toben!\n"
-            "Es eilen die Stunden, im Mittag steht\n"
+            "Es eilen die Stunden, am Mittag steht\n"
             "Die Sonne, und wenn sie niedergeht\n"
             "Und ich kann die Stadt nicht erreichen,\n"
             "So muß der Freund mir erbleichen.“\n\n"
@@ -1988,7 +1988,7 @@ CURATED_POEMS: list[dict] = [
             "Und die Sonne versendet glühenden Brand,\n"
             "Und von der unendlichen Mühe\n"
             "Ermattet, sinken die Kniee.\n"
-            "„O hast du mich gnädig aus Räubershand,\n"
+            "„O, hast du mich gnädig aus Räuberhand,\n"
             "Aus dem Strom mich gerettet ans heilige Land,\n"
             "Und soll hier verschmachtend verderben,\n"
             "Und der Freund mir, der liebende, sterben!“\n\n"
@@ -2003,7 +2003,7 @@ CURATED_POEMS: list[dict] = [
             "Und malt auf den glänzenden Matten\n"
             "Der Bäume gigantische Schatten;\n"
             "Und zwei Wanderer sieht er die Straße ziehn,\n"
-            "Will eilenden Laufes vorüber fliehn,\n"
+            "Will eilenden Laufs vorüber fliehn,\n"
             "Da hört er die Worte sie sagen:\n"
             "„Jetzt wird er ans Kreuz geschlagen.“\n\n"
             "Und die Angst beflügelt den eilenden Fuß,\n"
@@ -2534,6 +2534,8 @@ CURATED_POEMS: list[dict] = [
             "Und der Liebe ewig Sehnen:\n"
             "Eins in Zwei zu sein,\n"
             "Eins im Andern sich zu finden,\n"
+            # Emendation: the cited Gartenlaube 1898 page prints "Freiheit"; "Zweiheit" follows
+            # Gesammelte Werke (Berlin-Wilmersdorf 1920-1922), Bd. 2, S. 14 (witnesses/guenderrode_die_eine_klage_zeno.txt).
             "Daß der Zweiheit Grenzen schwinden\n"
             "Und des Daseins Pein.\n\n"
             "Wer so ganz in Herz und Sinnen\n"
@@ -2592,7 +2594,7 @@ CURATED_POEMS: list[dict] = [
             "Und sah den Wassern zu.\n\n"
             "Sah zu der blanken Säge,\n"
             "Es war mir wie ein Traum,\n"
-            "Die bahnte lange Wege\n"
+            "Sie bahnte lange Wege\n"
             "In einen Tannenbaum.\n\n"
             "Die Tanne war wie lebend,\n"
             "In Trauermelodie,\n"
@@ -2979,8 +2981,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Eduard Mörike",
         "title": "Um Mitternacht",
-        "year": 1828,
-        "collection": "Gedichte",
+        "year": None,
+        "collection": "",
+        "sourceYear": 1921,
         "era": "romantik",
         "style": "lied_strophe",
         "source": "https://www.gutenberg.org/ebooks/8565",
@@ -3296,7 +3299,7 @@ CURATED_POEMS: list[dict] = [
             "Wo du an Gräbern stehst und klagst!\n\n"
             "Und sorge, daß dein Herze glüht\n"
             "Und Liebe hegt und Liebe trägt,\n"
-            "So lang ihm noch ein andres Herz\n"
+            "So lang ihm noch ein ander Herz\n"
             "In Liebe warm entgegenschlägt!\n\n"
             "Und wer dir seine Brust erschließt,\n"
             "O tu ihm, was du kannst, zulieb!\n"
@@ -3431,8 +3434,9 @@ CURATED_POEMS: list[dict] = [
     {
         "author": "Friedrich Hebbel",
         "title": "Nachtlied",
-        "year": 1836,
-        "collection": "Gedichte",
+        "year": None,
+        "collection": "",
+        "sourceYear": 1921,
         "era": "realismus_neunzehntes",
         "style": "lied_strophe",
         "source": "https://www.gutenberg.org/ebooks/8565",
@@ -3568,6 +3572,8 @@ CURATED_POEMS: list[dict] = [
             "Das ist die liebe Weihnachtszeit!\n"
             "Ich höre fernher Kirchenglocken\n"
             "Mich lieblich heimatlich verlocken\n"
+            # Emendation: the cited anthology (Bruns 1921) prints "Heimlichkeit"; "Herrlichkeit" follows
+            # Gedichte, 8. Aufl. 1885 (de.wikisource "Weihnachtslied (Storm)", in the project cache).
             "In märchenstille Herrlichkeit.\n\n"
             "Ein frommer Zauber hält mich wieder,\n"
             "Anbetend, staunend muß ich stehn;\n"

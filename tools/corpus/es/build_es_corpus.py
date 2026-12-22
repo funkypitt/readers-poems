@@ -18,7 +18,7 @@ sys.path.insert(0, "/home/freedomfighter/code/readers-poems/tools")
 
 from parse_gutenberg_es import parse_65880, extract_from_41810
 from ws_batch_es import batch_fetch_poems
-from spanish_fixes import VERBATIM_CURATED_TEXTS, polish_spanish_poem
+from spanish_fixes import VERBATIM_CURATED_TEXTS, WITNESSED_READINGS, polish_spanish_poem
 
 
 # Author registry: name -> (birth, death, default_era, country, is_woman)
@@ -165,8 +165,7 @@ POEM_SPECS: list[tuple] = [
     ("ws", "Romance de Gerineldo", "Anónimo (Romancero viejo)", "Romance de Gerineldo", None, "Romancero viejo", "romance_balada", {}),
     ("ws", "Romance del juramento que tomó el Cid al rey don Alfonso", "Anónimo (Romancero viejo)", "La jura de Santa Gadea («En Santa Águeda de Burgos»)", None, "Romancero viejo", "romance_balada", {}),
 
-    ("curated", ("santillana_finojosa", "https://www.gutenberg.org/ebooks/65880"),
-     "Marqués de Santillana", "Serranilla de la Finojosa («Moza tan hermosa»)", 1588, "Nobleza del Andalucía", "cancion_rima", {}),
+    ("mp", 1, "Marqués de Santillana", "Serranilla de la Finojosa («Moça tan fermosa»)", None, "", "cancion_rima", {}),
     ("curated", ("santillana_lozoyuela", "https://es.wikisource.org/wiki/Illiana,_la_serrana_de_Lozoyuela"),
      "Marqués de Santillana", "Serranilla de Lozoyuela", 1852, "Obras", "cancion_rima", {}),
     ("ws", "Lejos de vos", "Marqués de Santillana", "Soneto («Lejos de vos y cerca de cuidado»)", 1852, "Sonetos fechos al itálico modo", "soneto", {}),
@@ -283,7 +282,7 @@ POEM_SPECS: list[tuple] = [
 
     ("curated", ("gongora_caido_se_le_ha_un_clavel", "https://www.gutenberg.org/ebooks/41810"),
      "Luis de Góngora", "Villancico al Nacimiento («Caído se le ha un clavel»)", None, "", "cancion_rima",
-     {"allowedMonths": [12], "allowedDays": md_range(12, 20, 22), "sourceYear": 1917}),
+     {"allowedMonths": [12], "allowedDays": md_range(12, 20, 22), "sourceYear": 1901}),
     ("curated", ("gongora_varia_imaginacion", "https://archive.org/details/florestaderimasa03bohl"),
      "Luis de Góngora", "Al sueño («Varia imaginación que, en mil intentos»)", None, "", "soneto", {"sourceYear": 1825}),
     ("ws", "Mientras por competir con tu cabello", "Luis de Góngora", "Soneto CLXVI («Mientras por competir con tu cabello»)", 1627, "Obras en verso del Homero español", "soneto", {}),
@@ -307,7 +306,7 @@ POEM_SPECS: list[tuple] = [
     ("curated", ("quevedo_a_una_nariz", "https://archive.org/details/florestaderimasa03bohl"),
      "Francisco de Quevedo", "A una nariz («Érase un hombre a una nariz pegado»)", None, "", "soneto", {"sourceYear": 1825}),
     ("ws", "Algunos años antes de su prisión última, me envió este excelente soneto, desde la torre", "Francisco de Quevedo", "Desde la Torre de Juan Abad («Retirado en la paz de estos desiertos»)", 1648, "El Parnaso español", "soneto", {}),
-    ("ws", "Enseña a morir antes", "Francisco de Quevedo", "Enseña cómo todas las cosas avisan de la muerte", 1648, "El Parnaso español", "soneto", {}),
+    ("ws", "Enseña a morir antes", "Francisco de Quevedo", "Enseña a morir antes («Señor don Juan, pues con la fiebre apenas»)", 1648, "El Parnaso español", "soneto", {}),
     ("mp", 58, "Francisco de Quevedo", "Letrilla satírica («Poderoso caballero es don Dinero»)", 1605, "Flores de poetas ilustres", "cancion_rima", {}),
     ("ws", "Las tres musas últimas castellanas 065",
      "Francisco de Quevedo", "Definiendo el amor («Es hielo abrasador, es fuego helado»)", 1670, "Las tres musas últimas castellanas", "soneto", {}),
@@ -597,6 +596,10 @@ POEM_SPECS: list[tuple] = [
     ("ws", "El ángelus", "Julio Herrera y Reissig", "El ángelus", 1904, "Los éxtasis de la montaña", "soneto", {}),
     ("ws", "Decoración heráldica", "Julio Herrera y Reissig", "Decoración heráldica", 1909, "Los peregrinos de piedra", "soneto", {}),
 
+    # Vaz Ferreira: the cached file is the 1956 reprint (Montevideo, Biblioteca Artigas, vol. 20), whose
+    # editorial note says the first edition "apareció a comienzos de 1925, aunque fechado en 1924" and is
+    # reprinted "exactamente como en su primera edición". No sourceYear (it would be 1956). Printings
+    # before 1931 found for the three poems are listed in SOURCES.md §3 and kept in witnesses/.
     ("curated", ("vaz_ferreira_estrella_misteriosa", "https://archive.org/download/la-isla-de-los-canticos-maria-eugenia-vaz-ferreira/La%20isla%20de%20los%20canticos%20-%20Mar%C3%ADa%20Eugenia%20Vaz%20Ferreira_djvu.txt"),
      "María Eugenia Vaz Ferreira", "La estrella misteriosa", 1925, "La isla de los cánticos", "soneto", {}),
     ("curated", ("vaz_ferreira_holocausto", "https://archive.org/download/la-isla-de-los-canticos-maria-eugenia-vaz-ferreira/La%20isla%20de%20los%20canticos%20-%20Mar%C3%ADa%20Eugenia%20Vaz%20Ferreira_djvu.txt"),
@@ -732,6 +735,19 @@ POEM_SPECS: list[tuple] = [
 ]
 
 
+# First editions that a cached piece attests for poems taken from the two anthologies
+# (Gutenberg #65880 and #41810), which do not date individual poems. Nothing is filled from memory:
+# - Ford, A Spanish Anthology (Gutenberg #41810), NOTES, "GARCILASO DE LA VEGA": "His verses, along
+#   with those of Boscán, were first published by the latter's widow in 1543."
+# - Ibid., "THE ARGENSOLAS": "The Rimas of the brothers, first published by the son of Lupercio in 1634".
+# Every other anthology-sourced poem keeps year = null and collection = "".
+ANTHOLOGY_COLOPHONS_ATTESTED_IN_CACHE: dict[str, tuple[int, str]] = {
+    "Garcilaso de la Vega": (1543, "Las obras de Boscán y algunas de Garcilaso de la Vega"),
+    "Bartolomé Leonardo de Argensola": (1634, "Rimas"),
+    "Lupercio Leonardo de Argensola": (1634, "Rimas"),
+}
+
+
 def norm_key(s: str) -> str:
     s = unicodedata.normalize("NFD", s).lower()
     s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
@@ -824,8 +840,13 @@ def main():
             opts_out.setdefault("sourceYear", 1908)
             year = None
             collection = "Romancero viejo" if "Romancero viejo" in author else ""
+            if author in ANTHOLOGY_COLOPHONS_ATTESTED_IN_CACHE:
+                year, collection = ANTHOLOGY_COLOPHONS_ATTESTED_IN_CACHE[author]
         elif src_url == "https://www.gutenberg.org/ebooks/41810":
-            opts_out.setdefault("sourceYear", 1917)
+            # The cached transcription of Ford carries only "Copyright, 1901" on its title page
+            opts_out.setdefault("sourceYear", 1901)
+            if author in ANTHOLOGY_COLOPHONS_ATTESTED_IN_CACHE:
+                year, collection = ANTHOLOGY_COLOPHONS_ATTESTED_IN_CACHE[author]
             # Only keep (year, collection) when explicitly attested in Ford #41810 NOTES
             if (year, collection) not in (
                 (1605, "Don Quijote de la Mancha"),
@@ -885,6 +906,15 @@ def main():
             entry[k] = v
 
         entries.append(entry)
+
+    # Every reading adopted against the declared source must be in the built poem, and the source's
+    # reading must be gone: a rebuild cannot silently lose or duplicate an emendation.
+    for key_sub, source_reading, adopted, witness in WITNESSED_READINGS:
+        hits = [e for e in entries if e["title"] == key_sub] or [e for e in entries if key_sub in e["title"]]
+        if len(hits) != 1:
+            raise SystemExit(f"WITNESSED_READINGS: '{key_sub}' matches {len(hits)} titles (expected 1)")
+        if adopted not in hits[0]["text"] or source_reading in hits[0]["text"]:
+            raise SystemExit(f"WITNESSED_READINGS: '{adopted}' not in force in {hits[0]['title']} ({witness})")
 
     print(f"\nBuilt {len(entries)} entries.")
     if len(entries) != 365:

@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """
-Book-grade philological normalization, modernised pre-1700 editions, and collated
-textual corrections for the 365-poem French public-domain anthology (Reader's Poems v1.1).
+Typographic normalisation, hand-modernised texts and patches for the 365-poem French anthology
+(Reader's Poems).
 
-Every text in CURATED_PRE1700_TEXTS and TEXT_PATCHES is collated directly against the
-cached fr.wikisource.org / en.wikisource.org source edition, applying docs/CORPUS_RULES.md §3.1:
-- Consistent modern French orthography (i/j and u/v dissociated, modern accents, -ait/-aient,
-  -ants/-ents, âme, poète, longtemps) while strictly preserving metrical and rhyme forms
-  (encor, avecque, jusques, ores, las, heur, sourci, j’oi/doi/voi, donras, Aliscams).
-- Authentic stanza divisions (all sonnets 4+4+3+3, rondeaux in 3/2 stanzas, ballades in
-  stanzas + envoi without standalone 'ENVOI.' headers, unbroken stanzas across DjVu page turns).
+What this file really does (state of 22 December 2026, after the third audit):
+- CURATED_TEXTS holds whole texts that are NOT extracted mechanically. Most are pre-1700 poems whose
+  cached source is in old spelling: the modern spelling (and part of the punctuation) was written by hand
+  from that source, word for word. Two medieval pieces (Charles d'Orléans, from the archive.org OCR) and
+  Malherbe's « Beauté, mon cher souci » were cut out of the cached source by a script.
+- TEXT_PATCHES holds targeted replacements applied after extraction: stanza breaks, typography, misprints
+  of the transcription, and a few readings taken from a second witness.
+- Rule: a WORD may differ from the cached source only when a second public-domain witness held in the
+  cache prints it; those cases are listed, with the proving quote, in witnesses_fr.py (checked at build
+  time) and in SOURCES.md. Spelling modernisation of pre-1700 texts is not a change of word.
+  Punctuation and layout patches have no second witness; SOURCES.md says so.
+- tools/collate_corpus.py only checks that each line resembles a line of the source; the word-level
+  comparison is the strict collation report, to be re-read by a human before each release.
 """
 
 import re
@@ -38,6 +44,27 @@ De neige, vent, pluye et grezil ;
 On vous deust bannir en exil.
 Sans point flater, je parle plain,
 Yver, vous n’estes qu’un villain.""",
+
+    # Charles d'Orléans, Rondeau CX — d'Héricault (Flammarion), p. 138-139. Lines cut mechanically out of the
+    # cached archive.org OCR (posiescomplt00charuoft), margin specks removed; same wording on the fr.wikisource
+    # scan page « Page:Charles d Orléans - Poésies complètes, Flammarion, 1915.djvu/418 » and /419 (cached).
+    # The 4 + 4 + 5 division is the one this edition prints for its rondeaux (the OCR lost the blank lines here).
+    ("Charles d’Orléans", "Allez-vous-en, allez, allez"): """\
+Alez vous en, alez, alez,
+Soussy, Soing et Merencolie,
+Me cuidez vous toute ma vie
+Gouverner, comme fait avez?
+
+Je vous prometz que non ferez,
+Raison aura sur vous maistrie.
+Alez vous en, alez, alez,
+Soussy, Soing et Merencolie.
+
+Se jamais plus vous retournez
+Avecques vostre compaignie,
+Je pri à Dieu qu’il vous maudie,
+Et ce par qui vous revendrez.
+Alez vous en, alez, alez.""",
 
     # François Villon — exact Auguste Longnon edition (Œuvres complètes, Alphonse Lemerre, 1892, p. 120–121)
     ("François Villon", "Ballade des pendus (« Frères humains qui après nous vivez »)"): """\
@@ -189,29 +216,6 @@ Pour faire plus tôt mal que bien,
 Frère Lubin le fera bien ;
 Et si c’est quelque bonne affaire,
 Frère Lubin ne le peut faire.""",
-
-    ("Clément Marot", "Chanson du jour de Noël"): """\
-Une pastourelle gentille,
-Et un berger en un verger,
-L’autre hier, jouant à la bille,
-S’entredisaient, pour abréger :
-Roger,
-Berger,
-Légère
-Bergère,
-C’est trop à la bille joué :
-Chantons Noé, Noé, Noé.
-
-Te souvient-il plus du prophète
-Qui nous dit cas de si haut fait,
-Que d’une pucelle parfaite
-Naîtrait un enfant tout parfait ?
-L’effet
-Est fait :
-La belle
-Pucelle
-A eu un fils du ciel voué :
-Chantons Noé, Noé, Noé.""",
 
     # Maurice Scève — 2 canonical dizains of Délie (1544)
     ("Maurice Scève", "Délie, I (« L’Œil trop ardent en mes jeunes erreurs »)"): """\
@@ -753,7 +757,7 @@ La flamme sacrilège.""",
     ("Pierre de Ronsard", "Contre les bûcherons de la forêt de Gastine"): """\
 Quiconque aura, premier, la main embesognée
 À te couper, forêt, d’une dure cognée,
-Qu’il puisse s’enferrer de son propre bâton,
+Qu’il puisse s’enfermer de son propre bâton,
 Et sente en l’estomac la faim d’Érysichthon,
 Qui coupa de Cérès le chêne vénérable,
 Et qui, gourmand de tout, de tout insatiable,
@@ -819,7 +823,7 @@ Les biens reçus de vous, peuples vraiment grossiers,
 De massacrer ainsi leurs pères nourriciers !
 
 Que l’homme est malheureux qui au monde se fie !
-Ô Dieux, que véritable est la philosophie,
+Dieux, que véritable est la philosophie,
 Qui dit que toute chose à la fin périra,
 Et qu’en changeant de forme une autre vêtira :
 De Tempé la vallée un jour sera montagne,
@@ -1011,11 +1015,11 @@ Aussi est ferme ma foi :
 Je veux aller après elle.
 
 Ta plainte se renouvelle ?
-Toujours plaindre je me doi :
+Toujours plaindre je me dois :
 J’ai perdu ma tourterelle.
 
 En ne voyant plus la belle,
-Plus rien de beau je ne voi :
+Plus rien de beau je ne vois :
 Je veux aller après elle.
 
 Mort, que tant de fois j’appelle,
@@ -1135,13 +1139,13 @@ Et le temps crèvera cette ampoule venteuse.
 Ce beau flambeau qui lance une flamme fumeuse,
 Sur le vert de la cire éteindra ses ardeurs ;
 L’huile de ce tableau ternira ses couleurs,
-Et ces flots se rompront à la rive écumeuse.
+Et ses flots se rompront à la rive écumeuse.
 
 J’ai vu ces clairs éclairs passer devant mes yeux,
 Et le tonnerre encor qui gronde dans les cieux,
 Où d’une ou d’autre part éclatera l’orage.
 
-J’ai vu fondre la neige et ses torrents tarir,
+J’ai vu fondre la neige et ces torrents tarir,
 Ces lions rugissants, je les ai vus sans rage :
 Vivez, hommes, vivez, mais si faut-il mourir.""",
 
@@ -1291,28 +1295,30 @@ De murmurer contre elle et perdre patience,
 Vouloir ce que Dieu veut est la seule science
  Qui nous met en repos.""",
 
+    # Lines copied mechanically from the cached Wikisource page (Poésies de François Malherbe, 1842);
+    # only « avois » → « avais » is normalised (TEXT_PATCHES).
     ("François de Malherbe", "Dessein de quitter une dame qui ne le contentait que de promesse"): """\
-Beauté, mon beau souci, de qui l’âme incertaine
+Beauté, mon cher souci, de qui l’âme incertaine
 A, comme l’Océan, son flux et son reflux,
 Pensez de vous résoudre à soulager ma peine,
-Ou je me résoudrai de ne la souffrir plus.
+Ou je me résoudrai à ne la souffrir plus.
 
 Vos yeux ont des appas que j’aime et que je prise,
-Et qui peuvent beaucoup dessus ma liberté ;
+Et qui peuvent beaucoup dessus ma liberté,
 Mais pour me retenir, s’ils font cas de ma prise,
 Il leur faut de l’amour autant que de beauté.
 
 Quand je pense être au point que cela s’accomplisse,
-Quelque excuse toujours en empêche l’effet :
+Quelque excuse toujours en empêche l’effet ;
 C’est la toile sans fin de la femme d’Ulysse,
 Dont l’ouvrage du soir au matin se défait.
 
 Madame, avisez-y, vous perdez votre gloire
-De me l’avoir promis et vous rire de moi :
-S’il ne vous en souvient, vous manquez de mémoire,
-Et s’il vous en souvient, vous n’avez point de foi.
+De me l’avoir promis et vous rire de moi.
+S’il ne vous en souvient, vous manquez de mémoire ;
+Ou s’il vous en souvient, vous n’avez point de foi.
 
-J’avais toujours fait compte, aimant chose si haute,
+J’avois toujours fait compte, aimant chose si haute,
 De ne m’en séparer qu’avecque le trépas ;
 S’il arrive autrement, ce sera votre faute,
 De faire des serments et ne les tenir pas.""",
@@ -1322,7 +1328,7 @@ De faire des serments et ne les tenir pas.""",
 J’ai vécu sans nul pensement,
 Me laissant aller doucement
 À la bonne loi naturelle,
-Et je m’étonne fort pourquoi
+Et si m’étonne fort pourquoi
 La mort osa songer à moi,
 Qui ne songeai jamais à elle.""",
 
@@ -1401,7 +1407,7 @@ Le fer rouge, dessus l’enclume,
 Cette chandelle semble morte,
 Le jour la fait évanouir ;
 Le soleil vient nous éblouir :
-Vois qu’il passe à travers la porte !
+Vois qu’il passe au travers la porte !
 
 Il est jour, levons-nous, Philis :
 Allons à notre jardinage
@@ -1867,9 +1873,8 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("François Villon", "Ballade du concours de Blois (« Je meurs de soif auprès de la fontaine »)"): [
         ("debouté de chascun.\nPrince clement", "debouté de chascun.\n\nPrince clement"),
     ],
-    # Clément Marot — De soi-même (restore authentic "Ô si je pouvais")
-    ("Clément Marot", "De soi-même (« Plus ne suis ce que j’ai été »)"): [
-        ("Ah ! si je pouvais deux fois naître,", "Ô si je pouvais deux fois naître,"),
+    ("François de Malherbe", "Dessein de quitter une dame qui ne le contentait que de promesse"): [
+        ("J’avois toujours", "J’avais toujours"),
     ],
     # Malherbe — Chanson ("Ils s'en vont, ces rois de ma vie")
     ("François de Malherbe", "Chanson (« Ils s’en vont, ces rois de ma vie »)"): [
@@ -2090,7 +2095,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("Gérard de Nerval", "Une allée du Luxembourg"): [
         ("la jeune fille.\nVive et preste", "la jeune fille,\nVive et preste"),
-        ("doux rayon qui m’a lui", "doux rayon qui m’as lui"),
     ],
     # Musset
     ("Alfred de Musset", "Venise (« Dans Venise la rouge »)"): [
@@ -2154,9 +2158,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("José-Maria de Heredia", "Fuite de Centaures"): [
         ("se retourne, regarde.\nEt rejoint", "se retourne, regarde,\nEt rejoint"),
     ],
-    ("José-Maria de Heredia", "Sur le Pont-Vieux"): [
-        ("au chaton de la bague\n", "au chaton de la bague.\n"),
-    ],
     # Charles Cros
     ("Charles Cros", "Le Hareng saur"): [
         (
@@ -2205,16 +2206,29 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("ta rêverie aux anges,\n\nLe cœur gonflé", "ta rêverie aux anges,\nLe cœur gonflé"),
     ],
     # Rimbaud
+    # Base text: Poésies complètes, Vanier, 1895 (cached). Every emendation below is a reading printed in a
+    # second public-domain witness now in the cache:
+    #   [PM1904] Verlaine, Œuvres complètes, t. IV (Les Poètes maudits), Vanier-Messein, 1904
+    #            = fr.wikisource « Les Poètes maudits/Arthur Rimbaud »
+    #   [B1912]  P. Berrichon, Jean-Arthur Rimbaud le poète, Mercure de France, 1912
+    #            = fr.wikisource « Page:Berrichon - Jean-Arthur Rimbaud, 1912.djvu/118 » à 121, 164
+    # Two unwitnessed v1.1.1 retouches were withdrawn (« démarrées » without comma, « braises ! »).
     ("Arthur Rimbaud", "Le Bateau ivre"): [
-        ("les Péninsules démarrées,", "les Péninsules démarrées"),
-        ("et latescent,", "et lactescent,"),
-        ("le muffle aux Océans", "le mufle aux Océans"),
-        ("cieux de braises.", "cieux de braises !"),
-        ("Presqu’île", "Presque île"),
-        ("plein de tristesse,", "plein de tristesses,"),
+        ("et latescent,", "et lactescent,"),                    # [B1912] p. 118
+        ("le muffle aux Océans", "le mufle aux Océans"),        # [PM1904]
+        ("mers avec lenteur,", "mers avec lenteurs,"),          # [PM1904] (rime : chanteurs)
+        ("Presqu’île", "Presque île"),                          # [PM1904]
+        ("Plante folle,", "Planche folle,"),                    # [PM1904], [B1912] p. 120
+        ("plein de tristesse,", "plein de tristesses,"),        # [PM1904]
     ],
     ("Arthur Rimbaud", "Voyelles"): [
-        ("Qui bombillent", "Qui bombinent"),
+        ("Qui bombillent", "Qui bombinent"),                    # [B1912] p. 164
+    ],
+    # Witness: the autograph itself, BnF NAF 14123 f. 24 (facsimile + transcription on fr.wikisource,
+    # « Page:Rimbaud - Les Illuminations, ms, NAF 14123.djvu/54 », image kept in witnesses/); the word
+    # is missing from the 1886 La Vogue printing followed for the rest of the text.
+    ("Arthur Rimbaud", "Aube"): [
+        ("Je ris au wasserfall qui", "Je ris au wasserfall blond qui"),
     ],
     ("Arthur Rimbaud", "Chanson de la plus haute tour"): [
         ("A tout asservie,", "À tout asservie,"),
@@ -2276,7 +2290,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("« — Seul oreiller !", "— « Seul oreiller !"),
     ],
     ("Jules Laforgue", "Dimanches (« C’est l’automne, l’automne, l’automne »)"): [
-        ("Oh ! pussions-nous", "Oh ! puissions-nous"),
         ("Ô merveille.\nReste cachée", "Ô merveille,\nReste cachée"),
     ],
     # Louis Duchosal
@@ -2314,9 +2327,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("sous la pluie. Plus tard.\nDans le terrible", "sous la pluie. Plus tard,\nDans le terrible"),
         ("hennissement si pur.\nSi clair !", "hennissement si pur,\nSi clair !"),
     ],
-    ("Oscar Vladislas de Lubicz-Milosz", "Symphonie de novembre"): [
-        ("Tu seras vêtu de violet pâle", "Tu seras vêtue de violet pâle"),
-    ],
     # Émile Nelligan
     ("Émile Nelligan", "Soir d’hiver"): [
         ("où-vis-je ? où vais-je ?", "Où vis-je ? où vais-je ?"),
@@ -2327,7 +2337,6 @@ TEXT_PATCHES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("Émile Nelligan", "La Romance du vin"): [
         ("éclat de gaîté verte\nÔ le beau soir", "éclat de gaîté verte.\nÔ le beau soir"),
-        ("poète et objet du mépris", "poète et l’objet du mépris"),
     ],
     # Guillaume Apollinaire — Les Colchiques, Automne malade, La Jolie Rousse
     ("Guillaume Apollinaire", "Les Colchiques"): [

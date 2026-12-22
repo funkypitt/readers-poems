@@ -342,13 +342,15 @@ Ao seu passar
 Tudo há de acabar!""",
         MICHAELIS_URL,
     ),
+    # v1.1.2: wording and punctuation read on the printed page (witnesses/michaelis1910_p096_n119.jpg): the OCR
+    # cuts «mudáves»; «soe de ser» is kept («sói de ser»); spelling modernised by the usual rules only.
     "sm_o_sol_e_grande": (
         """O sol é grande, caem co’a calma as aves
-Do tempo em tal sazão, que sói ser fria;
-Esta água que d’alto cai acordar-me-ia
+Do tempo em tal sazão que sói de ser fria:
+Esta água, que d’alto cai, acordar-me-ia
 Do sono não, mas de cuidados graves.
 
-Ó cousas, todas vãs, todas mudaves,
+Ó coisas todas vãs, todas mudáves,
 Qual é o coração que em vós confia?
 Passando um dia vai, passa outro dia,
 Incertos todos mais que ao vento as naves!
@@ -357,8 +359,8 @@ Eu vi já por aqui sombras e flores,
 Vi águas e vi fontes e vi verdura,
 As aves vi cantar todas d’amores.
 
-Mudo e seco é já tudo e de mistura!
-Também fazendo-m’eu fui d’outras cores:
+Mudo e seco é já tudo e de mistura! —
+Também fazendo m’eu fui d’outras cores;
 E tudo o mais renova, isto é sem cura!""",
         MICHAELIS_URL,
     ),
@@ -741,7 +743,7 @@ Eu não sei se serei quem dantes era.""",
     ),
     "frl_descalca_fonte": (
         """Descalça vai para a fonte
-Leonor pela verdura;
+Lianor pela verdura!
 Vai formosa, e não segura.
 
 A talha leva pedrada,
@@ -1004,6 +1006,8 @@ Do mais fiel, mais rápido sendeiro,
 Que fora eterno… a não morrer de fome.»""",
         MICHAELIS_URL,
     ),
+    # The source prints the refrain once at the head, then «Olhos meus, etc.» after each of the nine quatrains:
+    # it is given here exactly so (the shared collator reads an expanded refrain as eight skipped source lines).
     "nt_olhos_meus": (
         """Olhos meus, cansados olhos,
 O vosso ofício é chorar.
@@ -1012,48 +1016,55 @@ Nas Caldas, nas tristes Caldas
 Alegria vim buscar;
 Quis de noite ver o Sol,
 Quis achar fogo no mar.
+Olhos meus, etc.
 
 Que importa mudar de terra,
 E baldados passos dar,
 Se a toda a parte a que os volto
-Vai comigo o meu pesar?
+Vai comigo o meu pesar.
+Olhos meus, etc.
 
 Vejo pálidos doentes
 Pela Copa passear,
 Oiço de antigas moléstias
 Tristes efeitos contar.
+Olhos meus, etc.
 
 Vejo nas férvidas águas
 Mirrados corpos banhar,
 E debalde aos surdos Céus
 Convulsos braços alçar.
+Olhos meus, etc.
 
 Vejo de perdido pranto
-Tristes ais acompanhar;
+Tristes ais acompanhar,
 Com as lágrimas alheias
 Vou as minhas misturar.
+Olhos meus, etc.
 
 Que importa ver Ninfas belas,
 Se acrescentam meu pesar?
 Gostam de atrair os olhos,
 E as almas tiranizar.
+Olhos meus, etc.
 
 Ao som de feridas cordas
 Dão doces vozes ao ar,
 Quais enganosas Sereias,
 Que cantam para matar.
+Olhos meus, etc.
 
 Se o meu pobre coração
 Se deixa uma vez tocar,
 Com escárnios, com risadas,
 Meu pranto vejo pagar.
+Olhos meus, etc.
 
-Fartai-vos, pois, olhos meus,
+Fartai-vos, pois, olhos meus
 De lágrimas derramar;
 Vós nascestes para tristes,
 E escolhestes o lugar.
-Olhos meus, cansados olhos,
-O vosso ofício é chorar.""",
+Olhos meus, etc.""",
         "https://www.gutenberg.org/ebooks/16385",
     ),
     "alorna_fresca_relva": (
@@ -1296,67 +1307,6 @@ Que essa… tinha coração!
 Tinha, que eu bem lho senti!""",
         MICHAELIS_URL,
     ),
-    "herculano_a_tempestade": (
-        """Sibila o vento. Os torreões de nuvens
-Pesam nos densos ares;
-Ruge ao largo a procela, e encurva as ondas
-Pela extensão dos mares;
-A imensa vaga ao longe vem correndo,
-Em seu terror envolta;
-E dentre as sombras, rápidas centelhas
-A tempestade solta.
-
-Do sol no ocaso um raio derradeiro,
-Que, apenas fulge, morre,
-Escapa à nuvem, que, apressada e espessa,
-Para apagá-lo corre.
-Tal nos afaga em sonhos a esperança,
-Ao despontar do dia;
-Mas, no acordar, lá vem a consciência
-Dizer que ela mentia!
-
-As ondas negro-azuis se conglobaram;
-Serras tornadas são,
-Contra as quais outras serras, que se arqueiam,
-Bater, partir-se vão.
-Ó tempestade! Eu te saúdo, ó nume,
-Da natureza açoite!
-Tu guias os vulcões, do mar princesa,
-E é teu vestido a noite!
-
-Quando pelos pinhais, entre o granizo,
-Ao sussurrar das ramas,
-Vibrando sustos, pavorosa ruges
-E assolação derramas,
-Quem porfiar contigo então ousara
-De glória e poderio,
-Tu que fazes gemer pendido o cedro,
-Turbar-se o claro rio?
-
-Quem me dera ser tu, por balouçar-me
-Das nuvens nos castelos,
-E ver dos ferros meus, enfim, quebrados
-Os rebatidos elos!
-Eu rodeara, então, o globo inteiro;
-Eu sublevara as águas;
-Eu dos vulcões com raios acendera
-Amortecidas fráguas;
-
-Do robusto carvalho e sobro antigo
-Acurvaria as frontes;
-Com furacões, os areais da Líbia
-Converteria em montes.
-Pelo fulgor da lua, lá do norte
-No polo me assentara,
-E vira prolongar-se o gelo eterno,
-Que o tempo amontoara.
-
-Ali, eu solitário, eu rei da morte,
-Erguera meu clamor,
-E dissera: — «Sou livre e tenho império;
-Aqui sou eu senhor!»""",
-        MICHAELIS_URL,
-    ),
     "varela_canto_sabias": (
         """Serão de mortos anjinhos
 O cantar de errantes almas,
@@ -1476,7 +1426,7 @@ Bíblia celeste de mistérios castos,
 Onde as estrelas aprenderam juntas,
 Com as brisas tênues, a dizer as queixas
 D’alguma dor que só Deus pode ouvir,
-Com as ondas cérulas, co’as auroras pálidas,
+Com as ondas cérulas, com as auroras pálidas,
 Com as rosas puras a chorar e a rir;
 
 Fronte em que passam doutro mundo as cismas,
@@ -1490,7 +1440,7 @@ De cuja essência a criação trescala.
 
 E quão piedosas não serão as preces
 Dos vossos lábios divinais, risonhos!
-Tranças esparsas, ajoelhada, extática,
+Tranças esparsas, joelhada, extática,
 Ingênua e cândida, escutando em sonhos,
 Por entre os cantos das esferas lúcidas,
 E os ais sentidos que o universo exala,
@@ -1552,7 +1502,7 @@ A moça, que se envergonha
 De correr, meio risonha
 Procura se desviar;
 Neste empenho os seios ambos
-Deixa ver; risonhos jambos
+Deixa ver; inconhos jambos
 De algum celeste pomar!…
 
 Forte luta, luta incrível
@@ -1569,38 +1519,6 @@ Seu rosto fica mais lindo
 Quando ela conta sorrindo
 A história do beija-flor.""",
         TOBIAS_URL,
-    ),
-    "narcisa_no_ermo": (
-        """Um dia, da quimera no regaço,
-Adormeci sorrindo;
-E os astros, lá do empíreo debruçados,
-Verteram brilho infindo…
-
-Como a flux da onda egeia um divo canto
-De Homero, o bardo cego,
-Resvalei da paixão nas vagas fúlgidas,
-De esplendores num pego!…
-
-Mas depois… densa nuvem desenhou-se
-Na safira do céu,
-E a ledice infantil fugiu tremendo
-Ao futuro escarcéu!
-
-Por que deixas, ó Deus, que o gelo queime
-Minh’alma, planta fria?!…
-Cedo descansarei (que importa?) os membros
-Na penumbra sombria,
-
-Onde a roxa saudade funerária
-Enlaça-se ao cipreste;
-Onde a lua, chorosa peregrina,
-Derrama a luz celeste!
-
-A vós, lendas de amor, sombras queridas
-Dos devaneios meus;
-A vós, que me embalastes a adolescência,
-Meu pranto e eterno adeus!…""",
-        NEBULOSAS_URL,
     ),
     "narcisa_fragmentos": (
         """Minh’alma é como a rola gemedora
@@ -2074,7 +1992,7 @@ E a Sepultura da Semi-Rami…
 Na Câmara Longínqua e Silenciosa
 Da Sepultura da Semi-Rami…
 — Relegada da Vida Gloriosa
-— Na Paz Final da Morte Misteriosa
+— Na Paz Final da Morte Misterosa
 — Fria e Saudosa
 — Dorme a Semi!…
 
@@ -2144,6 +2062,8 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         elif "Uns esperam a quaresma" in title:
             text = re.sub(r"\bpera\b", "para", text)
             text = re.sub(r"\beu m[’']ei\b", "eu m’hei", text)
+            # 1516 «poderam» after «se a virem» is the future (-am = -ão, as «nam» = não), not the preterite «puderam»
+            text = text.replace("mal se poderam salvar", "mal se poderão salvar")
             lines = [ln[0].upper() + ln[1:] if ln and ln[0].islower() else ln for ln in text.split("\n")]
             text = "\n".join(lines)
 
@@ -2186,7 +2106,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             if text.lstrip().startswith("Assi"):
                 text = "Descalça vai pela neve:\n" + text.lstrip()
         elif "Amor é um fogo" in title:
-            text = re.sub(r"\b(?:He hum|É um) ter com quem nos mata\b", "É ter com quem nos mata", text)
+            pass  # v1.1.2: «He hum ter com quem nos mata lealdade» of the declared source is kept («É um ter…»)
         elif "Menina dos olhos verdes" in title:
             text = re.sub(r"(?m)^\s*Voltas\.?\s*$", "", text)
         elif "Doces e claras águas" in title:
@@ -2217,12 +2137,12 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         elif "Buscando a Cristo" in title:
             text = text.replace("p'ra chamar-me\n", "p’ra chamar-me,\n")
         elif "Discreta e formosíssima Maria" in title:
-            text = text.replace("Te converta em flor, essa beleza", "Te converta essa flor, essa beleza")
+            pass  # v1.1.2: no hand emendation («Te converta em flor» is the reading of the cached page)
         elif "Neste mundo é mais rico" in title:
             text = text.replace("vazio a tripa", "vazo a tripa")
         elif "À Margem de uma Fonte" in title:
             text = re.sub(r"(?m)^A uma dama dormindo[^\n]*\n+", "", text)
-            text = text.replace("e rio não se ouvia,", "e o rio não se ouvia.")
+            # v1.1.2: «e rio não se ouvia,» kept as on the cached page (no article added)
             text = text.replace("tudo adora\n", "tudo adora:\n")
         elif "Aos Vícios" in title:
             text = re.sub(r"\bsi\b", "se", text)
@@ -2260,6 +2180,10 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = text.replace("harpa acordar\n", "harpa acordar.\n")
             text = text.replace("mudo suspiro,\n", "mudo suspiro.\n")
             text = re.sub(r"ao Senhor:\s*(?:[-–—\u2015]{1,2})\s*tu m[’']a d[eé]ste:", "ao Senhor: «Tu m’a deste:", text)
+        elif title == "A Tempestade":
+            # PG #25925 closes the quotation (senhor!») without opening it; the opening « stands in the other cached
+            # witness (Michaëlis, Cem Melhores Poesias, 1910: «E dissera: — «Sou livre e tenho império;»).
+            text = re.sub(r"E dissera:\s*(?:--|—)\s*sou livre", "E dissera: — «sou livre", text)
     elif author == "João de Lemos" and "A Lua de Londres" in title:
         text = text.replace("veceja", "viceja").replace("Temes a mesma saudade", "Temos a mesma saudade")
         text = text.replace("Foi na terra tua amada.", "Foi na terra tua amada,")
@@ -2467,7 +2391,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
     elif author == "Gomes Leal":
         if "À Pomba que Voou" in title:
             text = text.replace("Comtemplando", "Contemplando").replace("trístes", "tristes").replace("raizes", "raízes")
-            text = text.replace("Foste-te luz", "Foste-te, ó luz")
+            pass  # v1.1.2: the last stanza keeps the source's «Foste-te luz» (no hand harmonisation)
         elif "Palácios Antigos" in title:
             text = re.sub(r"^A Anthero[^\n]*\n+", "", text.strip())
             text = text.replace("castellãs as gothicas", "castelãs, às góticas").replace("corredôres", "corredores").replace("noute", "noite")
@@ -2561,7 +2485,7 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
         elif "Paz!" in title:
             text = text.replace("suspportar-se", "suportar-se")
         elif "Poveiro" in title:
-            text = text.replace(", si o barco", ", se o barco")
+            pass  # v1.1.2: «si o barco fôri intieiro» stays as printed (dialect, italics in the source)
         elif "Balada do Caixão" in title:
             text = text.replace("Ponteia e coze", "Ponteia e cose")
             text = re.sub(r"debruados de vell?udo\n", "debruados de veludo,\n", text)
@@ -2657,11 +2581,8 @@ def apply_philological_repairs(author: str, title: str, text: str) -> str:
             text = regroup_uniform_stanzas(text, 4)
         elif "O Menino da Sua Mãe" in title:
             text = text.replace("Raia-lhe a farda o sangue\n", "Raia-lhe a farda o sangue.\n")
-            text = re.sub(
-                r"Dera-lh[ea] a mãe\.\s*Está inteira\s*\n[EÉ] boa a cigarreira[,.;]?",
-                "Dera-lha a mãe. Está inteira\nE boa a cigarreira.",
-                text,
-            )
+            # v1.1.2: «Dera-lha» / «E boa a cigarreira.» were imposed against the cached page; the page reading
+            # («Dera-lhe a mãe. Está inteira / É boa a cigarreira,») is kept untouched.
         elif title == "Mar Português":
             text = text.replace("resaram", "rezaram")
 

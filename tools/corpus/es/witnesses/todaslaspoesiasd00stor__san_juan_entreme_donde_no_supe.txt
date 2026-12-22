@@ -1,0 +1,76 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Entréme donde no supe
+# Edition: Todas las poesías de San Juan de la Cruz y de Santa Teresa de Jesús, compiled by Wilhelm Storck, Theissing, 1854 (archive.org publisher field: «Monastero : Theissing»)
+# archive.org metadata: {"title": "Todas las poesias de San Juan de la Cruz y de Santa Teresa de Jesus", "creator": "Storck, Wilhelm, 1829-1905, compiler", "date": "1854", "year": null, "publisher": "Monastero : Theissing"}
+# URL: https://archive.org/download/todaslaspoesiasd00stor/todaslaspoesiasd00stor_djvu.txt
+# Fetched: 2026-12-22
+# Lines 715-782 of the non-blank lines of that file
+
+VI.
+EL SUMO SABER.
+Entreme donde no supe,
+y quedéme no sabiendo
+toda ciencia trascendiendo.
+Yo no supe donde entraba,
+pero cuando allá me vi,
+sin saber donde me estaba,
+grandes cosas entendí;
+no diré lo que sentí,
+que me quedé no sabiendo-
+toda ciencia.
+38
+De paz y de piedad
+era la ciencia perfecta,
+en profunda, soledad
+entendía vía recta;
+era cosa tan secreta,
+que me quedé balbuciendo
+toda ciencia.
+Estaba tan embebido,
+tan absorto y anegado,
+que se quedó mi sentido
+de todo sentir privado,
+y el espíritu dotado
+de un entender, no entendiendo
+toda ciencia.
+Él que allí llega de vero,
+de sí mismo desfallece;
+cuanto sabia primero,
+mucho bajo le parece,
+/
+39
+y su ciencia tanto crece,
+que se queda no sabiendo
+toda ciencia.
+Cuanto mas alto se sube,
+tanto raénos se entendía,
+que es la tenebrosa nube,
+que á la noche obscurecía ;
+por eso quien 1a, sabia,
+queda siempre no sabiendo
+toda ciencia.
+Este saber no sabiendo
+es de tan alto poder,
+que los sabios argüiendo
+jamas le pueden vencer,
+que no llega su saber
+á entender, no entendiendo
+toda ciencia.
+40
+Es de tan alta excelencia
+aqueste sumo saber,
+que no hay facultad, ni ciencia,
+que le puedan entender;
+¡ quien se supiere vencer
+con un saber, no sabiendo
+toda ciencia!
+Y si lo queréis oir,
+consiste esta suma ciencia
+en un subido sentir
+de la divinal esencia;
+es obra de su clemencia,
+hacer quedar no entendiendo
+toda ciencia trascendiendo.
+VIL
+CANCIONES,
+EN QUE CANTA EL ALMA LA DICHOSA

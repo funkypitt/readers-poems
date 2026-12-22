@@ -1,0 +1,34 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Único poema (pre-1931 printing)
+# Edition: Repertorio Americano, San José de Costa Rica, t. XVIII, n.º 2, 12 Jan 1929 (an essay that quotes the whole poem, with the variants «marcha» and «Se perdió en la lejanía»)
+# archive.org metadata: {"title": "Repertorio Americano  1929-01-12: Vol 18 Iss 2", "creator": null, "date": "1929-01-12", "year": null, "publisher": "The Caucasian Clinton"}
+# URL: https://archive.org/download/per_repertorio-americano-1919_repertorio-americano_1929-01-12_18_2/per_repertorio-americano-1919_repertorio-americano_1929-01-12_18_2_djvu.txt
+# Fetched: 2026-12-22
+# Lines 2727-2752 of the non-blank lines of that file
+
+varonil, llegó a concebir la vida, como
+un eterno juego de olas sin objeto. Tal.
+Unico Poerna, maravilla de imagen:
+e Mar sin nombre y sin orillas
+soñé con un mar inmenso
+que era infinito y arcano
+como el espacio y los tiempos.
+Daba máquina a sus olas
+vieja madre de la vida,
+la muerte, y ellas cesaban
+a la vez que renacían.
+Cuando nacer y morir Ae
+dentro la muerte inmortal...
+Jugando a cunas y tumbas
+estaba la soledad.
+De pronto un pájaro errante
+cruzó la extensión marina:
+«Chojé!... Chojé!...» repitiendo
+su quejosa marcha iba.
+Se perdió en la lejanía
+goteando: «Chojé!..., Chojé!...»
+- Desperté, y sobre las olas
+me eché a volar otra vez.
+Así vivió la poetisa maldita y sober-
+bia, la virgen triste desterrada del Wal-
+halla, vagando como una extraña sombra

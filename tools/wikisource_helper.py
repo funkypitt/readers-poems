@@ -21,7 +21,7 @@ EXTRA_CACHE_DIRS = [
     Path(__file__).resolve().parent.parent / "docs" / "audit-2026-12-22" / "cache",
 ]
 
-UA = "ReadersPoemsCorpusBuilder/1.1 (https://gallaz.ch; public-domain anthology; gentle rate)"
+UA = "corpus-builder/1.1 (public-domain anthology; gentle rate)"
 _LOCK_FILE = CACHE_DIR / ".net_rate.lock"
 _MIN_NET_GAP = 1.6
 

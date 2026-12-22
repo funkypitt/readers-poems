@@ -5,7 +5,7 @@
 `/home/freedomfighter/code/readers-poems/poems/poems_de.json` contains **365 German-language entries** across **87 poets** from Germany, Austria, and Switzerland, spanning four centuries from the Reformation (`1524`) to Weimar Modernism (`1929`).
 
 Selection draws on the shared canon of pre-1931 German-language reference anthologies and primary editions:
-- **H. G. Fiedler (ed.)**, *Das Oxforder Buch deutscher Dichtung vom 12. bis zum 20. Jahrhundert* (Oxford: Clarendon Press, 1911) — every cited Fiedler text has been checked against complete primary prints to exclude anthology abridgements.
+- **H. G. Fiedler (ed.)**, *Das Oxforder Buch deutscher Dichtung vom 12. bis zum 20. Jahrhundert* (Oxford: Clarendon Press, 1911) — an anthology: the 34 poems taken from it follow its text, and their completeness cannot be proved from the cache alone (no second complete print is cached for most of them).
 - **Friedrich Bruns (ed.)**, *A Book of German Lyrics* (Boston / New York: D. C. Heath, 1921).
 - **Hans Bethge (ed.)**, *Deutsche Lyrik seit Liliencron* (Leipzig: Hesse & Becker, 1921).
 - **Kurt Pinthus (ed.)**, *Menschheitsdämmerung: Symphonie jüngster Dichtung* (Berlin: Ernst Rowohlt, 1920).
@@ -18,9 +18,11 @@ Selection draws on the shared canon of pre-1931 German-language reference anthol
 
 ---
 
-## 2. Digital Text Provenance (365 Poems — Mechanically Collated)
+## 2. Digital Text Provenance (365 Poems)
 
-Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) via `tools/wikisource_helper.py` and passes 100% line-by-line mechanical collation in `tools/collate_corpus.py de` (`uncached=0`, `uncollated=0`, `middle_gaps=0`):
+Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) via `tools/wikisource_helper.py`, and `tools/collate_corpus.py de` reports `uncached=0`, `uncollated=0`, `middle_gaps=0`. **That tool is a coarse check, not a proof of the wording**: it matches lines with a fuzzy threshold and does not control the first and last lines, so it accepts single wrong words and a truncated opening (the audit of 2026-12-22 showed it passing *holen Hand* for *hohlen Hand* and *John Maynard* without its first two lines). After that audit the corpus was collated a second time word by word against the cached sources, and every remaining difference was read; what is left is spelling modernisation, the emendations listed in §3.4 and OCR noise in the scanned sources. Scanned sources (archive.org OCR, notably Fiedler and the 1734 Hofmannswaldau print) are too noisy for a word-exact proof.
+
+The sources are:
 
 1. **`https://de.wikisource.org` (272 poems)**:
    - First-edition and collected-works transcriptions (`248` extracted by `build_de.py` and `24` in `curated_texts_de.py`), verified via `#textdaten` to contain zero *Die zehnte Muse* or *Kommersbuch* pages.
@@ -61,13 +63,23 @@ Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) v
 ## 3. Editorial, Orthographic & Structural Policy
 
 1. **Orthographic Modernisation**:
-   - **Pre-1750 Reformation & Baroque texts** (`curated_texts_de.py`): Modernised editorially from their cached 16th–19th-century prints into standard reader’s orthography (`vnd` -> `und`, `jhr` -> `ihr`, `Grawen` -> `Grauen`, `Thränen` -> `Tränen`) while strictly preserving syllable count, metre, rhyme, syntax, and historical word forms (*Herze*, *gülden*, *stahn*, *Traurt jetzt*, *Heint*, *verstübt*, *Ei mein Perle*).
-   - **1750–1900 texts** (`build_de.py` + `curated_texts_de.py`): Harmonised systematically to post-1901 classical German anthology spelling (`Thal` -> `Tal`, `Muth` -> `Mut`, `todt` -> `tot`, `sey`/`bey`/`frey` -> `sei`/`bei`/`frei`, `giebt` -> `gibt`, `Indeß` -> `Indes`, `Spahn` -> `Span`, `krystallenen` -> `kristallenen`, `Schneees` -> `Schnees`, Claudius’s 1776 *Rheinweinlied* spellings, and all pre-1901 preposition-article apostrophe contractions `in’s`/`an’s`/`auf’s`/`durch’s`/`über’m`/`über’s`/`bei’m` -> `ins`/`ans`/`aufs`/`durchs`/`überm`/`übers`/`beim`).
-   - **Authorial typography preserved**: Stefan George’s lower-case nouns and raised interpuncts (`·`) and Hugo Ball’s Dada sound-poem (*Karawane*) are left intact.
+   - **Pre-1750 Reformation & Baroque texts** (`curated_texts_de.py`): Modernised editorially from their cached 16th–19th-century prints into standard reader’s orthography (`vnd` -> `und`, `jhr` -> `ihr`, `Grawen` -> `Grauen`, `Thränen` -> `Tränen`) while keeping syllable count, metre, rhyme and syntax, and historical word forms where the source has them (*Herze*, *gülden*, *stahn*, *Traurt jetzt*, *Heint*, *verstübt*, *Ei mein Perle*; Luther’s *Gonst*, *willt*, *für dir*, *rugen*, *Jesulin*, *Gnaden / Schaden*; Opitz’s *kömmt*, *meine gute Brüder*). This modernisation is done by hand and is not uniform: in some Baroque texts older forms were replaced by the modern word (e.g. *für* / *vor*), which the cached print does not show.
+   - **1750–1900 texts** (`build_de.py` + `curated_texts_de.py`): Harmonised systematically to post-1901 classical German anthology spelling (`Thal` -> `Tal`, `Muth` -> `Mut`, `todt` -> `tot`, `sey`/`bey`/`frey` -> `sei`/`bei`/`frei`, `giebt` -> `gibt`, `Indeß` -> `Indes`, `Spahn` -> `Span`, `krystallenen` -> `kristallenen`, `Schneees` -> `Schnees`, Claudius’s 1776 *Rheinweinlied* spellings, and all pre-1901 preposition-article apostrophe contractions `in’s`/`an’s`/`auf’s`/`durch’s`/`über’m`/`über’s`/`bei’m` -> `ins`/`ans`/`aufs`/`durchs`/`überm`/`übers`/`beim`). The global table in `build_de.py` only respells a word; it never turns one word into another. (Two rules that did — `hohlen` -> `holen` and `wehrt` -> `wert`, meant for Claudius’s *Rheinweinlied* — damaged Rilke, Hofmannsthal and Chamisso in v1.1.1; they now apply to the *Rheinweinlied* alone.) A few rules replace an obsolete form by its modern equivalent: `Gukuk` -> `Kuckuck`, `Hungarn` -> `Ungarn`, `Erzgebürge` -> `Erzgebirge`, `Pohlen` -> `Polen`, `Ahndest` -> `Ahnest`, `deß` -> `des`, `Sündfluth` -> `Sündflut`. Capitalised pronouns and adjectives of the old prints (*Alles*, *Der Eine*, *Du*) and some source apostrophes are left as printed, so usage is not uniform across poems.
+   - **Authorial typography**: Stefan George’s lower-case nouns and raised interpuncts (`·`) and Hugo Ball’s Dada sound-poem (*Karawane*) are kept. One exception: George’s two-dot mark (`..`) is rendered as an ellipsis (`…`), because the corpus validator rejects `..` and the app font has no two-dot leader. *Litanei* is set as in its source, in short lines with every second line indented. In *Komm in den totgesagten park* the interpuncts cannot all be proved from the OCR of the cited scan.
 2. **Stanza, Quotation & Paratext Hygiene**:
-   - Page-break stanza splits and collapsed stanzaic blocks from DjVu scans are repaired; standalone Roman section numerals and `* * *` rules are replaced by clean `\n\n` stanza breaks (with multi-part titles marked where appropriate, e.g. *Terzinen über Vergänglichkeit (I–IV)*).
+   - Page-break stanza splits and collapsed stanzaic blocks from DjVu scans are repaired; `* * *` rules are replaced by a stanza break. Section numerals are kept where the parts are separate pieces (*Terzinen über Vergänglichkeit* I–IV; *Ophelia*, whose second part is headed `II.` as in the source); elsewhere section numerals and labels were dropped (Lenau d18, Nietzsche d233, the *Chor* headings of *An die Freude*).
    - All 365 poems have balanced German typographic quotation marks (`„…“`, nested `‚…‘`), typographic apostrophes (`’`), em-dashes (`—`), and ellipses (`…`).
-3. **Verse Length Bounds**:
+3. **Declared emendations** (the corpus departs from the cited source; everything else follows it):
+   - Theodor Storm, *Weihnachtslied*: *In märchenstille Herrlichkeit* (cited Bruns 1921: *Heimlichkeit*), after *Gedichte*, 8th ed. 1885 (de.wikisource *Weihnachtslied (Storm)*, cached).
+   - Karoline von Günderrode, *Die eine Klage*: *der Zweiheit Grenzen* (cited *Gartenlaube* 1898: *Freiheit*), after *Gesammelte Werke*, Berlin-Wilmersdorf 1920–1922, vol. 2, p. 14 (`witnesses/guenderrode_die_eine_klage_zeno.txt`).
+   - Nikolaus Lenau, *Blick in den Strom*: *mit ihrem Leid* (cited page: *Leib*), after *Die Gartenlaube* 1889 (de.wikisource *Lenaus Braut*, cached).
+   - Ludwig Tieck, *Herbstlied*: *Mit süßem, wunderbarem Ton* (cited page: *süßen wunderbaren*), and Matthias Claudius, *Abendlied*: *Laß uns in Himmel kommen* (cited page: *im*), both after Hermann Kluge, *Auswahl deutscher Gedichte*, 4th ed., Altenburg 1890 (scan in the cache).
+   - Franz Werfel, *Vater und Sohn*: *hauserhabenem Frieden* (cited page: *hauserhabenen*), after Pinthus, *Menschheitsdämmerung*, 1920 (cached).
+   - Goethe, *Mignon*: text of *Wilhelm Meisters Lehrjahre*, vol. 2, 1795 (de.wikisource, cached), with two respellings of its own forms: *Mögt ich* -> *Möcht’ ich*, *Hölen* -> *Höhlen* (so also Bruns 1921).
+   - Martin Luther, *Vom Himmel hoch*: *Für dir nichts gilt* (cited edition: *Für die nichts gilt*).
+   - **Conjectures without a second witness**, to be checked on a printed edition: Georg Herwegh, *Bundeslied*: *Füllst des Überflusses Horn* (source *Füllt*); Klabund, *Davoser Elegie*: *Nachttisch*, *ein Geier* (source *Nachtisch*, *eine Geier*).
+   - **Source readings kept although they may be misprints** (no second witness found): Theodor Fontane, *Gorm Grymme*: *hinab an den Strand* (rhyme word *Mund*); C. F. Meyer, *Die Füße im Feuer*: *Dem gestern braun sich noch gekraust das Haar* (a short line). Early or variant versions are given as their cited edition has them (C. F. Meyer’s 1882 texts, e.g. *ein schmerzloses Heute*; Hauff, *Reuters Morgengesang*; Schiller, *Die Worte des Glaubens*; Heym, *Der Krieg* in ten stanzas; Schubart, *Die Forelle*).
+4. **Verse Length Bounds**:
    - **362 of 365 poems** have **6 to 84 non-empty verse lines** (min `6`, median `18`); only **3** whitelisted classical summits exceed 84 lines: Friedrich Schiller *An die Freude* (`96` lines), Johann Wolfgang von Goethe *Der Zauberlehrling* (`98` lines), and Friedrich Schiller *Die Bürgschaft* (`140` lines).
 
 ---
@@ -76,12 +88,17 @@ Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) v
 
 - **Author Death Cutoff (`authorDeath <= 1945`)**: All 87 poets died in or before **1945** (latest: Else Lasker-Schüler † January 1945, Franz Werfel † August 1945).
 - **Publication Cutoff (`year <= 1930` or `sourceYear <= 1930`)**:
-  - **362 poems** carry an attested pre-1931 `year` (`1524`–`1929`, with `sourceYear <= 1930` recorded alongside whenever the cached edition is a later pre-1931 collection or anthology).
-  - **3 poems** whose exact first-print year is not attested by their cached source anthology set `"year": null, "collection": ""` with `"sourceYear" <= 1921`:
+  - **358 poems** carry a pre-1931 `year` (`1524`–`1929`). The entries the audit of 2026-12-22 found mislabelled now carry the `year` and `collection` of the edition their cached page transcribes (for example Gryphius’s six sonnets, all from the 1658 *Freuden und Trauer-Spiele, auch Oden und Sonnette*; Goethe’s *Prometheus* and *Wandrers Nachtlied I* from the 1827 *Ausgabe letzter Hand*; Rilke’s *Buch der Bilder* poems from the 2nd edition of 1906), not the date of first printing. Other Wikisource entries may still give the first-print date while the page transcribes a later edition; `sourceYear` records that edition only where it was entered. For poems taken from Fiedler, Bruns and other anthologies, `year` and `collection` name the first collection as given by the compilers; the anthology does not attest them.
+  - **One label is not what the cached page shows**: Georg Heym, *Die Stadt*, is labelled *Umbra vitae* 1912, but the cached transcription follows the critical edition of 1964 (a fair copy passing into a draft). The validator admits no `sourceYear` after 1930, and no pre-1931 print of the poem is cached.
+  - **7 poems** whose first-print year is not attested by their cached source set `"year": null, "collection": ""` with `"sourceYear" <= 1921`:
     - Simon Dach, *Lied der Freundschaft* (`sourceYear: 1911`, Fiedler)
     - Detlev von Liliencron, *Die Musik kommt* (`sourceYear: 1921`, Bruns)
     - Friedrich Nietzsche, *Vereinsamt* (`sourceYear: 1921`, Bethge)
-  - **25 posthumous pre-1931 editions** (`year > authorDeath`, all `<= 1921`) carry `"posthumousPre1931": true`:
+    - Eduard Mörike, *Zitronenfalter im April* (`sourceYear: 1878`, *Gesammelte Schriften*, vol. 1)
+    - Eduard Mörike, *Um Mitternacht* (`sourceYear: 1921`, Bruns)
+    - Friedrich Hebbel, *Nachtlied* (`sourceYear: 1921`, Bruns)
+    - Johann Wolfgang von Goethe, *Der König in Thule* (`sourceYear: 1899`, *Die Gartenlaube*)
+  - **27 posthumous pre-1931 editions** (`year > authorDeath`, all `<= 1921`) carry `"posthumousPre1931": true`:
     - Paul Fleming († 1640): *An Sich* (1641), *Ein getreues Herze wissen* (1642), *Laß dich nur nichts nicht dauern* (1642), *Wie er wolle geküsset sein* (1642)
     - Christian Hoffmann von Hofmannswaldau († 1679): *Vergänglichkeit der Schönheit* (1695)
     - Johann Christian Günther († 1723): *Abschied (Schweig du doch nur, du Hälfte meiner Brust!)* (1724), *Studentenlied (Brüder, laßt uns lustig sein)* (1724)
@@ -89,6 +106,7 @@ Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) v
     - Novalis († 1801): *Marienlied (Ich sehe dich in tausend Bildern)* (1802), *Wenn ich ihn nur habe* (1802), *Wenn nicht mehr Zahlen und Figuren* (1802)
     - Annette von Droste-Hülshoff († 1848): *Am letzten Tage des Jahres* (1851), *Im Grase* (1860), *Mondesaufgang* (1860)
     - Clemens Brentano († 1842): *Wiegenlied (Singet leise, leise, leise)* (1852)
+    - Nikolaus Lenau († 1850): *Blick in den Strom* (1858), *Eitel nichts!* (1858)
     - Friedrich Rückert († 1866): *Ich hatte dich lieb, mein Töchterlein* (1872)
     - Karoline von Günderrode († 1806): *Die eine Klage* (1896)
     - Theodor Fontane († 1898): *Spätherbst* (1905)
@@ -129,7 +147,7 @@ Every poem’s `source` URL resolves in the local disk cache (`tools/.cache/`) v
   - `10-31` (Day 304): Martin Luther — *Ein feste Burg ist unser Gott* (1529)
   - `12-06` (Day 340): Theodor Storm — *Knecht Ruprecht* (1862)
   - `12-22` (Day 356): Theodor Storm — *Weihnachtslied* (1852)
-  - `12-23` (Day 357): Andreas Gryphius — *Über die Geburt Jesu* (1657)
+  - `12-23` (Day 357): Andreas Gryphius — *Über die Geburt Jesu* (1658)
   - `12-24` (Day 358): Joseph von Eichendorff — *Weihnachten* (1837)
   - `12-25` (Day 359): Martin Luther — *Vom Himmel hoch, da komm ich her* (1535)
   - `12-31` (Day 365): Annette von Droste-Hülshoff — *Am letzten Tage des Jahres* (1851)

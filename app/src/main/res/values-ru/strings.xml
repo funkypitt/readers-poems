@@ -24,7 +24,7 @@
     <string name="size_large">крупный</string>
     <string name="widget_name">стихотворение дня</string>
     <string name="widget_desc">Название и автор стихотворения дня</string>
-    <string name="about_line">Одно стихотворение из общественного достояния на каждый день года (издания до 1930 г.; Дикинсон 1890–96, Уилфред Оуэн 1920) · шрифт Literata (SIL OFL)</string>
+    <string name="about_line">Одно стихотворение из общественного достояния на каждый день года (стихи, опубликованные до 1930 г.; Дикинсон 1890–96, Уилфред Оуэн 1920) · шрифт Literata (SIL OFL)</string>
     <string name="change_theme">сменить тему</string>
     <string name="theme_paper">бумага</string>
     <string name="theme_dark">белый на чёрном</string>

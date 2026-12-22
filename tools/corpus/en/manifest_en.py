@@ -38,7 +38,17 @@ def P(
     wingIndent: bool = False,
     sourceYear: int | None = None,
     fixes: list[tuple[str, str]] | None = None,
+    emend: list[tuple[str, str, str]] | None = None,
+    keepSonnetBreaks: bool = False,
+    calendarWindow: list[list[int]] | None = None,
 ) -> dict:
+    # `fixes`  : (old, new) repairs of transcription artefacts of the cached source (see SOURCES.md §5).
+    # `emend`  : (source reading, emended reading, witness) — a WORD of the cached source replaced on the
+    #            evidence of a second witness that is itself in tools/.cache. Never add one from memory:
+    #            build_en.py refuses an emendation whose source reading is absent from the extraction.
+    # `keepSonnetBreaks`: keep the blank lines the source prints inside a 14-line sonnet (octave/sestet).
+    # `calendarWindow`: [[m, d], [m, d]] — after scheduling, build_en.py moves the poem into this window
+    #            by ONE swap with a poem already there (no other poem moves).
     d = {
         "title": title,
         "author": author,
@@ -55,8 +65,12 @@ def P(
         "unwrapGutenberg": unwrapGutenberg,
         "stanzaEvery": stanzaEvery,
         "wingIndent": wingIndent,
-        "fixes": fixes or [],
+        "fixes": list(fixes or []) + [(o, n) for (o, n, _w) in (emend or [])],
+        "emend": list(emend or []),
+        "keepSonnetBreaks": keepSonnetBreaks,
     }
+    if calendarWindow:
+        d["calendarWindow"] = calendarWindow
     if sourceYear is not None:
         d["sourceYear"] = sourceYear
     if fixedDate:
@@ -120,6 +134,9 @@ MANIFEST: list[dict] = [
     P("Amoretti LXVIII (“Most glorious Lord of life, that on this day”)", "Edmund Spenser", 1552, 1599, 1595, "Amoretti",
       "tudor_stuart", "sonnet", "most glorious lord of",
       ["obev:84"], (14, 14), allowedMonths=[4],
+      # Easter sonnet: Easter Sunday falls between 22 March and 25 April; with allowedMonths=[4] the
+      # window below keeps it in the first half of April.
+      calendarWindow=[[4, 1], [4, 16]],
       fixes=[("diddest dye,", "diddest die,"), ("—Love is the lesson", "Love is the lesson"), ("--Love is the lesson", "Love is the lesson")]),
     P("Amoretti LXXV (“One day I wrote her name upon the strand”)", "Edmund Spenser", 1552, 1599, 1595, "Amoretti",
       "tudor_stuart", "sonnet", "one day i wrote her name upon the strand",
@@ -135,7 +152,11 @@ MANIFEST: list[dict] = [
       ["obev:94"], (14, 14)),
     P("My True Love Hath My Heart", "Sir Philip Sidney", 1554, 1586, 1589, "The Arte of English Poesie",
       "tudor_stuart", "lyric_stanza", "my true love hath my heart",
-      ["obev:88", "palgrave:24"], (10, 14)),
+      ["obev:88", "palgrave:24"], (10, 14),
+      # PG #66619 prints "But just exchange", which gives no sense; Palgrave (PG #19221, no. 24, in cache)
+      # reads "By just exchange one to the other given". Only the word "By" is taken from Palgrave.
+      emend=[("But just exchange", "By just exchange",
+              "Palgrave, The Golden Treasury, PG #19221, no. 24: 'By just exchange one to the other given:'")]),
 
     # Tichborne, Southwell, Daniel, Drayton, Marlowe, Nashe, Campion, Dekker, Wotton, Beaumont
     P("Tichborne’s Elegy", "Chidiock Tichborne", 1558, 1586, 1586, "Verses of Praise and Joy",
@@ -297,8 +318,9 @@ MANIFEST: list[dict] = [
     # Ben Jonson (1572–1637) — 5 masterpieces
     P("On My First Son", "Ben Jonson", 1572, 1637, 1616, "The Workes of Benjamin Jonson (Epigrams)",
       "seventeenth_century", "ode_elegy", "farewell thou child of my right hand",
-      ["ws:On My First Sonne"], (12, 12),
-      fixes=[("father now. For why", "father now! For why")]),
+      # "Seven years th' wert lent to me" is the reading of the only cached witness (unsourced Wikisource
+      # sheet); no second witness found (2026-12-22), so nothing is emended here.
+      ["ws:On My First Sonne"], (12, 12)),
     P("Song: To Celia (“Drink to me only with thine eyes”)", "Ben Jonson", 1572, 1637, 1616, "The Workes of Benjamin Jonson (The Forest)",
       "seventeenth_century", "lyric_stanza", "drink to me only with thine eyes",
       ["obev:185", "palgrave:90"], (16, 16)),
@@ -322,7 +344,9 @@ MANIFEST: list[dict] = [
       ["obev:258"], (14, 14)),
     P("Upon Julia’s Clothes", "Robert Herrick", 1591, 1674, 1648, "Hesperides",
       "seventeenth_century", "lyric_stanza", "whenas in silks my julia goes",
-      ["obev:259"], (6, 6)),
+      ["obev:259"], (6, 6),
+      emend=[("The liquefaction of her clothes", "That liquefaction of her clothes",
+              "Palgrave, The Golden Treasury, PG #19221: 'That liquefaction of her clothes.'")]),
     P("To Daffodils", "Robert Herrick", 1591, 1674, 1648, "Hesperides",
       "seventeenth_century", "ode_elegy", "fair daffodils we weep to see",
       ["obev:252", "palgrave:110"], (20, 20), allowedMonths=[3, 4]),
@@ -395,7 +419,7 @@ MANIFEST: list[dict] = [
              ("task Masters eye.", "task-Master’s eye.")]),
     P("On the Late Massacre in Piedmont", "John Milton", 1608, 1674, 1673, "Poems, &c. Upon Several Occasions",
       "seventeenth_century", "sonnet", "avenge o lord thy slaughtered",
-      ["palgrave:64"], (14, 14)),
+      ["palgrave:64"], (14, 14), keepSonnetBreaks=True),
     P("When I Consider How My Light Is Spent", "John Milton", 1608, 1674, 1673, "Poems, &c. Upon Several Occasions",
       "seventeenth_century", "sonnet", "when i consider how my light",
       ["obev:318", "palgrave:71"], (14, 14),
@@ -487,11 +511,10 @@ MANIFEST: list[dict] = [
       ["pg:14353:Now hardly here and there an hackney-coach:school-boys lag with satchels in their hands"], (18, 18)),
     P("A Description of a City Shower", "Jonathan Swift", 1667, 1745, 1711, "The Poems of Jonathan Swift",
       "eighteenth_century", "ode_elegy", "careful observers may foretell",
-      ["pg:14353:Careful observers may foretell the hour:come tumbling down the flood"], (63, 63),
-      fixes=[("Old a-ches throb,", "Old aches throb,"),
-             ("\nNow in contiguous drops", "\n\nNow in contiguous drops"),
-             ("\nHere various kinds", "\n\nHere various kinds"),
-             ("\nSweepings from butchers", "\n\nSweepings from butchers")]),
+      # No fixes: "Old a-ches throb" is the source's reading (dissyllable, footnoted in PG #14353) and the
+      # source prints the poem as one block.
+      ["pg:14353:Careful observers may foretell the hour:come tumbling down the flood"], (63, 63)),
+
     P("The Spacious Firmament on High", "Joseph Addison", 1672, 1719, 1712, "The Spectator",
       "eighteenth_century", "ode_elegy", "the spacious firmament on high",
       ["obev:433"], (24, 24)),
@@ -512,8 +535,10 @@ MANIFEST: list[dict] = [
     P("Rule, Britannia!", "James Thomson", 1700, 1748, 1740, "Alfred: A Masque",
       "eighteenth_century", "ode_elegy", "when britain first at heavens command",
       ["palgrave:122"], (24, 36),
-      fixes=[("Rule Brittania! Brittania rules the waves!", "Rule, Britannia! Britannia, rule the waves!"),
-             ("Rule Britannia! Brittania rules the waves!", "Rule, Britannia! Britannia, rule the waves!")]),
+      # Palgrave's refrain is kept as printed ("Rule Britannia! Britannia rules the waves!"); only the
+      # misprint "Brittania" of PG #19221 is corrected.
+      emend=[("Brittania", "Britannia",
+              "same source, second refrain 'Rule Britannia!'; Wikisource, The Works of James Thomson/Rule, Britannia! (in cache)")]),
     P("On the Death of Dr. Robert Levet", "Samuel Johnson", 1709, 1784, 1783, "The Gentleman’s Magazine",
       "eighteenth_century", "ode_elegy", "condemnd to hopes delusive mine",
       ["obev:451"], (36, 36)),
@@ -545,7 +570,9 @@ MANIFEST: list[dict] = [
       ["obev:458", "palgrave:124"], (12, 12), allowedMonths=[1, 2]),
     P("When Lovely Woman Stoops to Folly", "Oliver Goldsmith", 1728, 1774, 1766, "The Vicar of Wakefield",
       "eighteenth_century", "lyric_stanza", "when lovely woman stoops to folly",
-      ["obev:467"], (8, 8)),
+      ["obev:467"], (8, 8),
+      emend=[("wash her tears away", "wash her guilt away",
+              "Palgrave, The Golden Treasury, PG #19221: 'What art can wash her guilt away?'")]),
     P("An Elegy on the Death of a Mad Dog", "Oliver Goldsmith", 1728, 1774, 1766, "The Vicar of Wakefield",
       "eighteenth_century", "ballad_narrative", "good people all of every sort",
       ["ws:An Elegy on the Death of a Mad Dog"], (32, 32)),
@@ -670,7 +697,10 @@ MANIFEST: list[dict] = [
       ["blake1934:EXPERIENCE:THE GARDEN OF LOVE"], (12, 12)),
     P("London", "William Blake", 1757, 1827, 1794, "Songs of Experience",
       "romantic", "lyric_stanza", "i wander through each chartered street",
-      ["blake1934:EXPERIENCE:LONDON"], (16, 16)),
+      ["blake1934:EXPERIENCE:LONDON"], (16, 16),
+      emend=[("A mark in every face", "And mark in every face",
+              "Wikisource, Songs of Innocence and of Experience (1826)/Songs of Experience/London "
+              "(transcription of Blake's plate, in cache): 'And mark in every face I meet'")]),
     P("A Poison Tree", "William Blake", 1757, 1827, 1794, "Songs of Experience",
       "romantic", "lyric_stanza", "i was angry with my friend",
       ["blake1934:EXPERIENCE:A POISON TREE"], (16, 16)),
@@ -798,7 +828,7 @@ MANIFEST: list[dict] = [
       ["obev:597", "palgrave:189"], (32, 32)),
     P("Sonnet on Chillon", "George Gordon, Lord Byron", 1788, 1824, 1816, "The Prisoner of Chillon, and Other Poems",
       "romantic", "sonnet", "eternal spirit of the chainless mind",
-      ["palgrave:209"], (14, 14)),
+      ["palgrave:209"], (14, 14), keepSonnetBreaks=True),
     P("Darkness", "George Gordon, Lord Byron", 1788, 1824, 1816, "The Prisoner of Chillon, and Other Poems",
       "romantic", "blank_dramatic", "i had a dream which was not all a dream",
       ["ws:Darkness (Byron)"], (82, 82)),
@@ -813,7 +843,7 @@ MANIFEST: list[dict] = [
     P("The Burial of Sir John Moore after Corunna", "Charles Wolfe", 1791, 1823, 1817, "Newry Telegraph",
       "romantic", "ballad_narrative", "not a drum was heard",
       ["obev:603", "palgrave:218"], (32, 32)),
-    P("Casabianca", "Felicia Dorothea Hemans", 1793, 1835, 1826, "The New Monthly Magazine",
+    P("Casabianca", "Felicia Dorothea Hemans", 1793, 1835, 1826, "The Monthly Magazine",
       "romantic", "ballad_narrative", "the boy stood on the burning deck",
       ["ws:Casabianca (Hemans)"], (40, 40),
       fixes=[("heart!F. H.", "heart!"), ("“say, Father", "“Say, father"), ("\"say, Father", "“Say, father")]),
@@ -857,8 +887,8 @@ MANIFEST: list[dict] = [
       fixes=[(" een ", " e’en ")]),
     P("First Love", "John Clare", 1793, 1864, 1920, "Poems Chiefly from Manuscript",
       "romantic", "lyric_stanza", "i neer was struck before that hour",
-      ["ws:First Love (Clare)"], (24, 24),
-      fixes=[("pale as deadly pale", "pale, a deadly pale")]),
+      # No fixes: "My face turned pale as deadly pale" is the reading of Poems Chiefly from Manuscript (1920).
+      ["ws:First Love (Clare)"], (24, 24)),
     P("Secret Love", "John Clare", 1793, 1864, 1920, "Poems Chiefly from Manuscript",
       "romantic", "lyric_stanza", "i hid my love when young",
       ["ws:Secret Love (Clare)"], (24, 24),
@@ -902,7 +932,11 @@ MANIFEST: list[dict] = [
       ["obev:637"], (14, 14)),
     P("When I Have Fears That I May Cease to Be", "John Keats", 1795, 1821, 1848, "Life, Letters, and Literary Remains, of John Keats",
       "romantic", "sonnet", "when i have fears",
-      ["obev:635", "palgrave:199"], (14, 14)),
+      ["obev:635", "palgrave:199"], (14, 14),
+      emend=[("Hold like full garners", "Hold like rich garners",
+              "Palgrave PG #19221 no. 199 and Wikisource, The complete poetical works and letters of John Keats (both in cache)"),
+             ("And feel that I may never", "And think that I may never",
+              "Palgrave PG #19221 no. 199 and Wikisource, The complete poetical works and letters of John Keats (both in cache)")]),
 
     P("Silence", "Thomas Hood", 1799, 1845, 1823, "The London Magazine",
       "romantic", "sonnet", "there is a silence where hath been no sound",
@@ -961,7 +995,9 @@ MANIFEST: list[dict] = [
       fixedDate=[2, 14], fixes=[("everyday’s", "every day’s"), ("everyday's", "every day’s")]),
     P("A Musical Instrument", "Elizabeth Barrett Browning", 1806, 1861, 1860, "The Cornhill Magazine",
       "victorian", "lyric_stanza", "what was he doing the great god pan",
-      ["obev:687"], (42, 42)),
+      ["obev:687"], (42, 42),
+      emend=[("As a reed with the reeds of the river.", "As a reed with the reeds in the river.",
+              "Wikisource, The Hundred Best Poems (lyrical) in the English language (in cache): 'the reeds in the river.'")]),
 
     P("A Psalm of Life", "Henry Wadsworth Longfellow", 1807, 1882, 1838, "The Knickerbocker",
       "victorian", "lyric_stanza", "tell me not in mournful numbers",
@@ -1034,9 +1070,10 @@ MANIFEST: list[dict] = [
     P("Porphyria’s Lover", "Robert Browning", 1812, 1889, 1836, "Monthly Repository",
       "victorian", "ballad_narrative", "the rain set early in tonight",
       ["obev:720"], (60, 60)),
-    P("My Last Duchess", "Robert Browning", 1812, 1889, 1842, "Dramatic Romances",
+    P("My Last Duchess", "Robert Browning", 1812, 1889, None, "Dramatic Romances",
       "victorian", "blank_dramatic", "thats my last duchess painted on the wall",
       ["pg:4253:That’s my last Duchess painted on the wall:Which Claus of Innsbruck cast in bronze for me"], (56, 56),
+      sourceYear=1898,  # PG #4253: "From the edition of Browning's poems published by Thomas Y. Crowell and Company, New York, in 1898."
       fixes=[("\nthe curtain I have drawn", "\nThe curtain I have drawn")]),
     P("Home-Thoughts, from Abroad", "Robert Browning", 1812, 1889, 1845, "Dramatic Romances and Lyrics",
       "victorian", "lyric_stanza", "o to be in england",
@@ -1059,7 +1096,7 @@ MANIFEST: list[dict] = [
     P("Remembrance", "Emily Brontë", 1818, 1848, 1846, "Poems by Currer, Ellis, and Acton Bell",
       "victorian", "ode_elegy", "cold in the earth",
       ["obev:736"], (32, 32), allowedMonths=[12, 1, 2, 3]),
-    P("Love and Friendship", "Emily Brontë", 1818, 1848, 1846, "Poems by Currer, Ellis, and Acton Bell",
+    P("Love and Friendship", "Emily Brontë", 1818, 1848, 1908, "The Complete Poems of Emily Brontë",
       "victorian", "lyric_stanza", "love is like the wild rose",
       ["ws:Love and Friendship (Brontë)"], (12, 12), allowedMonths=[12, 1],
       fixes=[("contantly", "constantly"), ("who wil ", "who will ")]),
@@ -1139,7 +1176,7 @@ MANIFEST: list[dict] = [
     P("Silent Noon", "Dante Gabriel Rossetti", 1828, 1882, 1881, "The House of Life",
       "victorian", "sonnet", "your hands lie open in the long fresh grass",
       ["pg:3692:Your hands lie open in the long fresh grass:When twofold silence was the song of love"], (14, 14),
-      allowedMonths=[6, 7, 8]),
+      allowedMonths=[6, 7, 8], keepSonnetBreaks=True),
     P("Modern Love: L (“Thus piteously Love closed what he begat”)", "George Meredith", 1828, 1909, 1862, "Modern Love",
       "victorian", "sonnet", "thus piteously love closed what he begat",
       ["ws:Modern Love/Sonnet L"], (16, 16), allowSpecialSonnet=True),
@@ -1185,7 +1222,9 @@ MANIFEST: list[dict] = [
     # Christina Rossetti (1830–1894) — 6 masterpieces
     P("Up-Hill", "Christina Rossetti", 1830, 1894, 1861, "Macmillan’s Magazine",
       "victorian", "lyric_stanza", "does the road wind up hill all the way",
-      ["obev:783"], (16, 16)),
+      ["obev:783"], (16, 16),
+      emend=[("keep you waiting at that door", "keep you standing at that door",
+              "Wikisource, Goblin Market and Other Poems (1862)/Up-Hill (in cache)")]),
     P("Song (“When I am dead, my dearest”)", "Christina Rossetti", 1830, 1894, 1862, "Goblin Market and Other Poems",
       "victorian", "lyric_stanza", "when i am dead my dearest",
       ["obev:781"], (16, 16)),
@@ -1216,7 +1255,7 @@ MANIFEST: list[dict] = [
       ["pg:35402:Here, where the world is quiet:In an eternal night"], (96, 96), allowLongSummit=True),
     P("Hap", "Thomas Hardy", 1840, 1928, 1898, "Wessex Poems and Other Verses",
       "victorian", "sonnet", "if but some vengeful god would call to me",
-      ["pg:3167:If but some vengeful god would call to me:Blisses about my pilgrimage as pain"], (14, 14)),
+      ["pg:3167:If but some vengeful god would call to me:Blisses about my pilgrimage as pain"], (14, 14), keepSonnetBreaks=True),
     P("Neutral Tones", "Thomas Hardy", 1840, 1928, 1898, "Wessex Poems and Other Verses",
       "victorian", "lyric_stanza", "we stood by a pond that winter day",
       ["pg:3167:We stood by a pond that winter day:pond edged with grayish leaves"], (16, 16), allowedMonths=[12, 1, 2]),
@@ -1249,7 +1288,9 @@ MANIFEST: list[dict] = [
     P("Felix Randal", "Gerard Manley Hopkins", 1844, 1889, 1918, "Poems of Gerard Manley Hopkins",
       "victorian", "sonnet", "felix randal the farrier",
       ["ws:Poems of Gerard Manley Hopkins/Felix Randal"], (14, 14),
-      fixes=[("the farrier, he is dead then?", "the farrier, O is he dead then?")]),
+      # The Wikisource transcription drops "O"; the same edition (Poems, ed. Bridges, 1918) in PG #22403 prints it.
+      emend=[("the farrier, he is dead then?", "the farrier, O he is dead then?",
+              "Poems of Gerard Manley Hopkins (1918), PG #22403 (in cache): 'FELIX RANDAL the farrier, O he is dead then?'")]),
     P("Inversnaid", "Gerard Manley Hopkins", 1844, 1889, 1918, "Poems of Gerard Manley Hopkins",
       "victorian", "lyric_stanza", "this darksome burn horseback brown",
       ["ws:Poems of Gerard Manley Hopkins/Inversnaid"], (16, 16)),
@@ -1341,6 +1382,8 @@ MANIFEST: list[dict] = [
       fixes=[("Colour Sergeant", "Colour-Sergeant")]),
     P("Recessional", "Rudyard Kipling", 1865, 1936, 1897, "McClure’s Magazine",
       "victorian", "ode_elegy", "god of our fathers known of old",
+      # The source (McClure's Magazine, 1897) closes with "Amen." on a line of its own. It is left out:
+      # tools/validate_corpus.py rejects a standalone "Amen." as paratext. Stated in SOURCES.md.
       ["ws:Recessional (Kipling)"], (30, 30),
       fixes=[("Lord!  Amen.", "Lord!"), ("Lord! Amen.", "Lord!")]),
     P("Vitae Summa Brevis Spem Nos Vetat Incohare Longam", "Ernest Dowson", 1867, 1900, 1896, "Verses",
@@ -1370,7 +1413,7 @@ MANIFEST: list[dict] = [
     P("A Man Said to the Universe", "Stephen Crane", 1871, 1900, 1899, "War Is Kind",
       "victorian", "free_modern", "a man said to the universe",
       ["ws:War is Kind & Other Lines/A Man Said to the Universe"], (6, 8)),
-    P("We Wear the Mask", "Paul Laurence Dunbar", 1872, 1906, 1913, "The Complete Poems of Paul Laurence Dunbar",
+    P("We Wear the Mask", "Paul Laurence Dunbar", 1872, 1906, 1896, "Lyrics of Lowly Life",
       "victorian", "lyric_stanza", "we wear the mask that grins and lies",
       ["ws:Lyrics of Lowly Life/We Wear the Mask", "ws:We Wear the Mask"], (15, 15)),
     P("Ships That Pass in the Night", "Paul Laurence Dunbar", 1872, 1906, 1913, "The Complete Poems of Paul Laurence Dunbar",
@@ -1475,12 +1518,10 @@ MANIFEST: list[dict] = [
       ["ws:Leisure (Davies)"], (14, 14)),
     P("O Black and Unknown Bards", "James Weldon Johnson", 1871, 1938, 1908, "The Century Magazine",
       "modern_pre1931", "ode_elegy", "o black and unknown bards of long ago",
-      ["pg:11986:O black and unknown bards of long ago:wood and stone to Christ"], (48, 48),
-      fixes=[("melts the heart to tears.", "melts the heart to tears?"),
-             ("no exulting pean", "no exulting paean")]),
+      ["pg:11986:O black and unknown bards of long ago:wood and stone to Christ"], (48, 48)),
     P("Mother Night", "James Weldon Johnson", 1871, 1938, 1910, "The Century Magazine",
       "modern_pre1931", "sonnet", "eternities before the first born day",
-      ["pg:11986:Eternities before the first-born day:into the quiet bosom of the Night"], (14, 14)),
+      ["pg:11986:Eternities before the first-born day:into the quiet bosom of the Night"], (14, 14), keepSonnetBreaks=True),
     P("In Flanders Fields", "John McCrae", 1872, 1918, 1919, "In Flanders Fields and Other Poems",
       "modern_pre1931", "lyric_stanza", "in flanders fields the poppies blow",
       ["ws:In Flanders Fields and Other Poems/In Flanders Fields", "ws:In Flanders Fields"], (15, 15),
@@ -1543,10 +1584,10 @@ MANIFEST: list[dict] = [
       ["ws:Nets to Catch the Wind/Velvet Shoes", "ws:Velvet Shoes"], (20, 20), allowedMonths=[12, 1, 2]),
     P("The Dead (“Blow out, you bugles, over the rich Dead!”)", "Rupert Brooke", 1887, 1915, 1915, "New Numbers",
       "modern_pre1931", "sonnet", "blow out you bugles over the rich dead",
-      ["pg:8820:Blow out, you bugles, over the rich Dead:come into our heritage"], (14, 14)),
+      ["pg:8820:Blow out, you bugles, over the rich Dead:come into our heritage"], (14, 14), keepSonnetBreaks=True),
     P("The Soldier", "Rupert Brooke", 1887, 1915, 1915, "New Numbers",
       "modern_pre1931", "sonnet", "if i should die think only this of me",
-      ["pg:8820:If I should die, think only this of me:under an English heaven"], (14, 14)),
+      ["pg:8820:If I should die, think only this of me:under an English heaven"], (14, 14), keepSonnetBreaks=True),
     P("I Have a Rendezvous with Death", "Alan Seeger", 1888, 1916, 1916, "The North American Review",
       "modern_pre1931", "ode_elegy", "i have a rendezvous with death",
       ["pg:8820:I have a rendezvous with Death:fail that rendezvous"], (24, 25), allowedMonths=[4, 5]),
@@ -1577,7 +1618,7 @@ MANIFEST: list[dict] = [
       ["pg:1034:He sat in a wheeled chair, waiting for dark:And put him into bed? Why don’t they come"], (45, 45)),
     P("Anthem for Doomed Youth", "Wilfred Owen", 1893, 1918, 1920, "Poems",
       "modern_pre1931", "sonnet", "what passing bells for these who die as cattle",
-      ["pg:1034:What passing-bells for these who die as cattle:drawing-down of blinds"], (14, 14)),
+      ["pg:1034:What passing-bells for these who die as cattle:drawing-down of blinds"], (14, 14), keepSonnetBreaks=True),
     P("Dulce et Decorum Est", "Wilfred Owen", 1893, 1918, 1920, "Poems",
       "modern_pre1931", "ode_elegy", "bent double like old beggars under sacks",
       ["pg:1034:Bent double, like old beggars under sacks:Pro patria mori"], (28, 28)),

@@ -15,12 +15,14 @@ import subprocess
 import sys
 import urllib.parse
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 TOOLS_DIR = Path("/home/freedomfighter/code/readers-poems/tools")
 CORPUS_DIR = TOOLS_DIR / "corpus" / "en"
 RAW_OUT = CORPUS_DIR / "raw_en.json"
 OUT_POEMS = Path("/home/freedomfighter/code/readers-poems/poems/poems_en.json")
+ASSET_POEMS = Path("/home/freedomfighter/code/readers-poems/app/src/main/assets/poems/poems_en.json")
 
 sys.path.insert(0, str(TOOLS_DIR))
 sys.path.insert(0, str(CORPUS_DIR))
@@ -760,6 +762,18 @@ def normalise_poem(raw: str, entry: dict) -> str:
     # Sonnet uniform formatting: solid flush-left 14-line block (or authorial 8+6 for Hopkins's Windhover),
     # capitalised line starts (never capitalising the lowercase second half of a hyphen-split word like Hopkins's `king-\ndom`)
     ne_lines = [ln for ln in text.split("\n") if ln.strip()]
+    # Positions (0-based index among the 14 lines) that the SOURCE precedes with a blank line
+    src_breaks: set[int] = set()
+    _k = 0
+    _prev_blank = False
+    for _ln in text.split("\n"):
+        if not _ln.strip():
+            _prev_blank = True
+            continue
+        if _prev_blank and _k > 0:
+            src_breaks.add(_k)
+        _prev_blank = False
+        _k += 1
     if style == "sonnet" and len(ne_lines) == 14 and not entry.get("allowSpecialSonnet"):
         cap_lines = []
         for idx_s, ln in enumerate(ne_lines):
@@ -770,6 +784,9 @@ def normalise_poem(raw: str, entry: dict) -> str:
             cap_lines.append(body_l)
         if author == "Gerard Manley Hopkins":
             text = "\n".join(cap_lines[:8]) + "\n\n" + "\n".join(cap_lines[8:])
+        elif entry.get("keepSonnetBreaks"):
+            # Keep the stanza breaks exactly where the source prints them (octave/sestet, quatrains/tercets)
+            text = "\n".join(("\n" + l if i in src_breaks else l) for i, l in enumerate(cap_lines))
         else:
             text = "\n".join(cap_lines)
 
@@ -900,11 +917,24 @@ def resolve_manifest() -> tuple[list[dict], list[tuple[str, str, str]]]:
                 continue
             picked_text = cand
             picked_url = url
+            picked_spec = spec
             break
 
         if not picked_text or not picked_url:
             failed.append((author, title, "; ".join(reasons)))
             continue
+
+        # Witnessed emendations (manifest `emend=`): the source reading must really be in the extraction
+        # (so a stale or mistyped emendation cannot pass silently) and the emended reading in the result.
+        if entry.get("emend"):
+            emend_pairs = {(o, n) for (o, n, _w) in entry["emend"]}
+            plain_entry = dict(entry)
+            plain_entry["fixes"] = [f for f in entry.get("fixes", []) if tuple(f) not in emend_pairs]
+            raw_again, _u = se.fetch_from_spec(picked_spec, title, incipit)
+            plain_text = normalise_poem(raw_again, plain_entry)
+            for old_r, new_r, witness in entry["emend"]:
+                if old_r not in plain_text or new_r not in picked_text or not witness.strip():
+                    raise RuntimeError(f"Emendation not applicable for {author} — {title}: {old_r!r} -> {new_r!r}")
 
         ta_k = (se.norm(author), se.norm(title))
         tx_k = se.norm(picked_text)
@@ -934,7 +964,7 @@ def resolve_manifest() -> tuple[list[dict], list[tuple[str, str, str]]]:
             item["allowFirstLineUnindented"] = True
         if att_year is not None and entry["authorDeath"] is not None and att_year > entry["authorDeath"]:
             item["posthumousPre1931"] = True
-        for opt_k in ("fixedDate", "allowedMonths", "pairedAfter", "allowLongSummit", "allowSpecialSonnet"):
+        for opt_k in ("fixedDate", "allowedMonths", "pairedAfter", "allowLongSummit", "allowSpecialSonnet", "calendarWindow"):
             if entry.get(opt_k) is not None:
                 item[opt_k] = entry[opt_k]
         resolved.append(item)
@@ -973,6 +1003,69 @@ def select_365(resolved: list[dict]) -> list[dict]:
     return selected
 
 
+def _day0(month: int, dom: int) -> int:
+    return (date(2026, month, dom) - date(2026, 1, 1)).days
+
+
+def apply_calendar_windows(scheduled: list[dict], selected: list[dict]) -> list[str]:
+    """Move each poem that declares `calendarWindow=[[m, d], [m, d]]` into that window by ONE swap with a
+    poem already scheduled there. Nothing else moves. The swap must keep every hard rule: fixed dates and
+    pairs untouched, both poems inside their allowedMonths, zero adjacent author/era/style repeat, and no
+    same author within 9 days. Among valid days the one nearest the middle of the window is taken."""
+    raw_by_key = {(p["author"], p["title"]): p for p in selected}
+    locked_titles = {p["title"] for p in selected if p.get("fixedDate") or p.get("pairedAfter")}
+    locked_titles |= {p["pairedAfter"] for p in selected if p.get("pairedAfter")}
+    keep = ("id", "day", "month", "dayOfMonth")
+    log: list[str] = []
+    n = len(scheduled)
+
+    def conflicts(order: list[dict], i: int) -> bool:
+        me = order[i]
+        for nb in ((i - 1) % n, (i + 1) % n):
+            o = order[nb]
+            if o["author"] == me["author"] or o["era"] == me["era"] or o["style"] == me["style"]:
+                return True
+        for delta in range(-9, 10):
+            if delta and order[(i + delta) % n]["author"] == me["author"] and me["author"] != "Anonymous":
+                return True
+        return False
+
+    for sp in list(scheduled):
+        win = raw_by_key.get((sp["author"], sp["title"]), {}).get("calendarWindow")
+        if not win:
+            continue
+        lo, hi = _day0(*win[0]), _day0(*win[1])
+        a = next(i for i, x in enumerate(scheduled) if x["title"] == sp["title"] and x["author"] == sp["author"])
+        if lo <= a <= hi:
+            continue
+        centre = (lo + hi) / 2
+        best = None
+        for c in sorted(range(lo, hi + 1), key=lambda d: (abs(d - centre), d)):
+            pa, pb = scheduled[a], scheduled[c]
+            if pb["title"] in locked_titles or pa["title"] in locked_titles:
+                continue
+            if pa.get("allowedMonths") and scheduled[c]["month"] not in pa["allowedMonths"]:
+                continue
+            if pb.get("allowedMonths") and scheduled[a]["month"] not in pb["allowedMonths"]:
+                continue
+            trial = list(scheduled)
+            trial[a] = {**{k: pa[k] for k in keep}, **{k: v for k, v in pb.items() if k not in keep}}
+            trial[c] = {**{k: pb[k] for k in keep}, **{k: v for k, v in pa.items() if k not in keep}}
+            if conflicts(trial, a) or conflicts(trial, c):
+                continue
+            best = (c, trial)
+            break
+        if best is None:
+            raise RuntimeError(f"No valid swap puts '{sp['title']}' inside calendarWindow={win}")
+        c, trial = best
+        log.append(
+            f"calendarWindow: '{scheduled[a]['title']}' {scheduled[a]['month']:02d}-{scheduled[a]['dayOfMonth']:02d} "
+            f"<-> '{scheduled[c]['title']}' {scheduled[c]['month']:02d}-{scheduled[c]['dayOfMonth']:02d}"
+        )
+        scheduled[:] = trial
+    return log
+
+
 def main():
     resolved, failed = resolve_manifest()
     print(f"Resolved: {len(resolved)} / {len(MANIFEST)} | Failed: {len(failed)}")
@@ -1003,7 +1096,11 @@ def main():
             sp["sourceYear"] = orig["sourceYear"]
         if orig.get("allowFirstLineUnindented"):
             sp["allowFirstLineUnindented"] = True
+    for msg in apply_calendar_windows(scheduled_poems, selected):
+        print("  [CAL] " + msg)
     OUT_POEMS.write_text(json.dumps(scheduled_poems, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # The app ships a byte-identical copy
+    ASSET_POEMS.write_bytes(OUT_POEMS.read_bytes())
 
     subprocess.run(
         [sys.executable, str(TOOLS_DIR / "collate_corpus.py"), "en"],

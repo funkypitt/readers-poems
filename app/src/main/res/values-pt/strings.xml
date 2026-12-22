@@ -24,7 +24,7 @@
     <string name="size_large">grande</string>
     <string name="widget_name">poema do dia</string>
     <string name="widget_desc">O título e o autor do poema do dia</string>
-    <string name="about_line">Um poema em domínio público em cada dia do ano (edições até 1930; Dickinson 1890–96, Wilfred Owen 1920) · fonte Literata (SIL OFL)</string>
+    <string name="about_line">Um poema em domínio público em cada dia do ano (poemas publicados até 1930; Dickinson 1890–96, Wilfred Owen 1920) · fonte Literata (SIL OFL)</string>
     <string name="change_theme">mudar de tema</string>
     <string name="theme_paper">papel</string>
     <string name="theme_dark">branco sobre preto</string>

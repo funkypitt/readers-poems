@@ -38,12 +38,12 @@ S = {
         "Название и автор стихотворения дня",
     ],
     "about_line": [
-        "One public-domain poem each day of the year (texts from editions up to 1930; Dickinson 1890–96, Wilfred Owen 1920) · Literata font (SIL OFL)",
-        "Un poème du domaine public chaque jour de l’année (éditions antérieures à 1931 ; Dickinson 1890–96, Wilfred Owen 1920) · police Literata (SIL OFL)",
-        "Jeden Tag im Jahr ein gemeinfreies Gedicht (Ausgaben bis 1930; Dickinson 1890–96, Wilfred Owen 1920) · Schrift Literata (SIL OFL)",
-        "Un poema de dominio público cada día del año (ediciones hasta 1930; Dickinson 1890–96, Wilfred Owen 1920) · fuente Literata (SIL OFL)",
-        "Um poema em domínio público em cada dia do ano (edições até 1930; Dickinson 1890–96, Wilfred Owen 1920) · fonte Literata (SIL OFL)",
-        "Одно стихотворение из общественного достояния на каждый день года (издания до 1930 г.; Дикинсон 1890–96, Уилфред Оуэн 1920) · шрифт Literata (SIL OFL)",
+        "One public-domain poem each day of the year (poems first published by 1930; Dickinson 1890–96, Wilfred Owen 1920) · Literata font (SIL OFL)",
+        "Un poème du domaine public chaque jour de l’année (poèmes parus au plus tard en 1930 ; Dickinson 1890–96, Wilfred Owen 1920) · police Literata (SIL OFL)",
+        "Jeden Tag im Jahr ein gemeinfreies Gedicht (bis 1930 erschienene Gedichte; Dickinson 1890–96, Wilfred Owen 1920) · Schrift Literata (SIL OFL)",
+        "Un poema de dominio público cada día del año (poemas publicados hasta 1930; Dickinson 1890–96, Wilfred Owen 1920) · fuente Literata (SIL OFL)",
+        "Um poema em domínio público em cada dia do ano (poemas publicados até 1930; Dickinson 1890–96, Wilfred Owen 1920) · fonte Literata (SIL OFL)",
+        "Одно стихотворение из общественного достояния на каждый день года (стихи, опубликованные до 1930 г.; Дикинсон 1890–96, Уилфред Оуэн 1920) · шрифт Literata (SIL OFL)",
     ],
     "change_theme": ["change theme", "changer de thème", "Design wechseln", "cambiar de tema", "mudar de tema", "сменить тему"],
     # Shared Reader's colour theme names (+ book-paper default)

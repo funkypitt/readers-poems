@@ -12,7 +12,7 @@ STRICT LEGAL & EDITORIAL COMPLIANCE (docs/CORPUS_RULES.md):
   Kyukhelbeker's 1939 Uchast russkikh poetov are strictly excluded).
 - 100% original Russian compositions (translations/adaptations such as Zhukovsky's Tiedge/German romance
   translations and Maikov's modern Greek folk-song adaptation are excluded).
-- Pushkin leads the Russian canon (#1 with 24 masterpieces); 12 women poets contribute 40+ poems.
+- Pushkin leads the Russian canon (#1 with 25 poems); 11 women poets contribute 47 poems.
 """
 
 POETS = [
@@ -92,7 +92,9 @@ POETS = [
         "tags": ["Дмитриев"],
         "priority": [
             "Стонет сизый голубочек (Дмитриев)",
-            "Муха (Дмитриев)",
+            # «Муха (Дмитриев)» removed: its cached page calls it a translation of Pierre de Villiers
+            # (CORPUS_RULES §1.4). Replaced by an original song first printed in 1794.
+            "Видел славный я дворец (Дмитриев)",
             "Два Голубя (Дмитриев)",
             "Всех цветочков боле (Дмитриев)",
         ],
@@ -221,7 +223,9 @@ POETS = [
         "default_collection": "Думы и стихотворения",
         "tags": ["Рылеев"],
         "priority": [
-            "Гражданин (Рылеев)",
+            # 20-line text. «Гражданин (Рылеев)» (Полярная звезда, 1856) has only 16 lines: it lacks the
+            # quatrain «Пусть с хладною душой…» (audit 2026-12-22, review3_ru, day 206).
+            "Я ль буду в роковое время (Рылеев)",
             "К временщику (Рылеев)",
             "Бестужеву (Хоть Пушкин суд мне строгий произнёс — Рылеев)",
             "Смерть Ермака (Рылеев)",
@@ -1134,7 +1138,7 @@ POETS = [
         "birth": 1885,
         "death": 1933,
         "female": True,
-        "target": 4,
+        "target": 5,
         "default_collection": "Стихотворения (1916)",
         "tags": ["София Парнок", "Парнок"],
         "priority": [
@@ -1175,18 +1179,10 @@ POETS = [
             "Увертюра (Ананасы в шампанском — Северянин)",
         ],
     },
-    {
-        "author": "Елизавета Кузьмина-Караваева",
-        "birth": 1891,
-        "death": 1945,
-        "female": True,
-        "target": 1,
-        "default_collection": "Руфь",
-        "tags": ["Кузьмина-Караваева"],
-        "priority": [
-            "Бодрствуйте, молитесь обо мне (Кузьмина-Караваева)",
-        ],
-    },
+    # Елизавета Кузьмина-Караваева (мать Мария, † Ravensbrück 1945) removed after the 2026-12-22 audit: deported member of
+    # the French Resistance; if her death record carries the mention « Mort pour la France », French law
+    # (CPI L. 123-10) adds 30 years of protection. Not settled on any document, so her poem is withdrawn
+    # (audit 2026-12-22, review3_ru, day 164) and its day goes to a fifth poem by София Парнок.
     {
         "author": "Марина Цветаева",
         "birth": 1892,

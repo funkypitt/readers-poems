@@ -379,12 +379,13 @@
     "author": "Emily Brontë",
     "authorBirth": 1818,
     "authorDeath": 1848,
-    "year": 1846,
-    "collection": "Poems by Currer, Ellis, and Acton Bell",
+    "year": 1908,
+    "collection": "The Complete Poems of Emily Brontë",
     "era": "victorian",
     "style": "lyric_stanza",
     "text": "Love is like the wild rose-brier;\nFriendship like the holly-tree.\nThe holly is dark when the rose-brier blooms,\nBut which will bloom most constantly?\n\nThe wild rose-brier is sweet in spring,\nIts summer blossoms scent the air;\nYet wait till winter comes again,\nAnd who will call the wild-brier fair!\n\nThen, scorn the silly rose-wreath now,\nAnd deck thee with the holly’s sheen,\nThat, when December blights thy brow,\nHe still may leave thy garland green.",
     "source": "https://en.wikisource.org/wiki/The_Complete_Poems_of_Emily_Bront%C3%AB/Love_and_Friendship",
+    "posthumousPre1931": true,
     "allowedMonths": [
       12,
       1
@@ -665,7 +666,7 @@
     "collection": "Poems of Gerard Manley Hopkins",
     "era": "victorian",
     "style": "sonnet",
-    "text": "Felix Randal the farrier, O is he dead then? my duty all ended,\nWho have watched his mould of man, big-boned and hardy-handsome\nPining, pining, till time when reason rambled in it and some\nFatal four disorders, fleshed there, all contended?\nSickness broke him. Impatient he cursed at first, but mended\nBeing anointed and all; though a heavenlier heart began some\nMonths earlier, since I had our sweet reprieve and ransom\nTendered to him. Ah well, God rest him all road ever he offended!\n\nThis seeing the sick endears them to us, us too it endears.\nMy tongue had taught thee comfort, touch had quenched thy tears,\nThy tears that touched my heart, child, Felix, poor Felix Randal;\nHow far from then forethought of, all thy more boisterous years,\nWhen thou at the random grim forge, powerful amidst peers,\nDidst fettle for the great grey drayhorse his bright and battering sandal!",
+    "text": "Felix Randal the farrier, O he is dead then? my duty all ended,\nWho have watched his mould of man, big-boned and hardy-handsome\nPining, pining, till time when reason rambled in it and some\nFatal four disorders, fleshed there, all contended?\nSickness broke him. Impatient he cursed at first, but mended\nBeing anointed and all; though a heavenlier heart began some\nMonths earlier, since I had our sweet reprieve and ransom\nTendered to him. Ah well, God rest him all road ever he offended!\n\nThis seeing the sick endears them to us, us too it endears.\nMy tongue had taught thee comfort, touch had quenched thy tears,\nThy tears that touched my heart, child, Felix, poor Felix Randal;\nHow far from then forethought of, all thy more boisterous years,\nWhen thou at the random grim forge, powerful amidst peers,\nDidst fettle for the great grey drayhorse his bright and battering sandal!",
     "source": "https://en.wikisource.org/wiki/Poems_of_Gerard_Manley_Hopkins/Felix_Randal",
     "posthumousPre1931": true
   },
@@ -1158,7 +1159,7 @@
     "collection": "",
     "era": "seventeenth_century",
     "style": "sonnet",
-    "text": "Avenge, O Lord! Thy slaughter’d Saints, whose bones\nLie scatter’d on the Alpine mountains cold;\nEven them who kept Thy truth so pure of old\nWhen all our fathers worshipt stocks and stones.\nForget not: In Thy book record their groans\nWho were Thy sheep, and in their ancient fold\nSlain by the bloody Piemontese, that roll’d\nMother with infant down the rocks. Their moans\nThe vales redoubled to the hills, and they\nTo Heaven. Their martyr’d blood and ashes sow\nO’er all the Italian field, where still doth sway\nThe triple tyrant, that from these may grow\nA hundred-fold, who, having learnt Thy way,\nEarly may fly the Babylonian woe.",
+    "text": "Avenge, O Lord! Thy slaughter’d Saints, whose bones\nLie scatter’d on the Alpine mountains cold;\nEven them who kept Thy truth so pure of old\nWhen all our fathers worshipt stocks and stones.\n\nForget not: In Thy book record their groans\nWho were Thy sheep, and in their ancient fold\nSlain by the bloody Piemontese, that roll’d\nMother with infant down the rocks. Their moans\n\nThe vales redoubled to the hills, and they\nTo Heaven. Their martyr’d blood and ashes sow\nO’er all the Italian field, where still doth sway\nThe triple tyrant, that from these may grow\nA hundred-fold, who, having learnt Thy way,\nEarly may fly the Babylonian woe.",
     "source": "https://www.gutenberg.org/ebooks/19221",
     "sourceYear": 1875
   },
@@ -1175,7 +1176,7 @@
     "collection": "",
     "era": "modern_pre1931",
     "style": "ode_elegy",
-    "text": "O black and unknown bards of long ago,\nHow came your lips to touch the sacred fire?\nHow, in your darkness, did you come to know\nThe power and beauty of the minstrel’s lyre?\nWho first from midst his bonds lifted his eyes?\nWho first from out the still watch, lone and long,\nFeeling the ancient faith of prophets rise\nWithin his dark-kept soul, burst into song?\n\nHeart of what slave poured out such melody\nAs “Steal away to Jesus”? On its strains\nHis spirit must have nightly floated free,\nThough still about his hands he felt his chains.\nWho heard great “Jordan roll”? Whose starward eye\nSaw chariot “swing low”? And who was he\nThat breathed that comforting, melodic sigh,\n“Nobody knows de trouble I see”?\n\nWhat merely living clod, what captive thing,\nCould up toward God through all its darkness grope,\nAnd find within its deadened heart to sing\nThese songs of sorrow, love and faith, and hope?\nHow did it catch that subtle undertone,\nThat note in music heard not with the ears?\nHow sound the elusive reed so seldom blown,\nWhich stirs the soul or melts the heart to tears?\n\nNot that great German master in his dream\nOf harmonies that thundered amongst the stars\nAt the creation, ever heard a theme\nNobler than “Go down, Moses.” Mark its bars\nHow like a mighty trumpet-call they stir\nThe blood. Such are the notes that men have sung\nGoing to valorous deeds; such tones there were\nThat helped make history when Time was young.\n\nThere is a wide, wide wonder in it all,\nThat from degraded rest and servile toil\nThe fiery spirit of the seer should call\nThese simple children of the sun and soil.\nO black slave singers, gone, forgot, unfamed,\nYou—you alone, of all the long, long line\nOf those who’ve sung untaught, unknown, unnamed,\nHave stretched out upward, seeking the divine.\n\nYou sang not deeds of heroes or of kings;\nNo chant of bloody war, no exulting paean\nOf arms-won triumphs; but your humble strings\nYou touched in chord with music empyrean.\nYou sang far better than you knew; the songs\nThat for your listeners’ hungry hearts sufficed\nStill live,—but more than this to you belongs:\nYou sang a race from wood and stone to Christ.",
+    "text": "O black and unknown bards of long ago,\nHow came your lips to touch the sacred fire?\nHow, in your darkness, did you come to know\nThe power and beauty of the minstrel’s lyre?\nWho first from midst his bonds lifted his eyes?\nWho first from out the still watch, lone and long,\nFeeling the ancient faith of prophets rise\nWithin his dark-kept soul, burst into song?\n\nHeart of what slave poured out such melody\nAs “Steal away to Jesus”? On its strains\nHis spirit must have nightly floated free,\nThough still about his hands he felt his chains.\nWho heard great “Jordan roll”? Whose starward eye\nSaw chariot “swing low”? And who was he\nThat breathed that comforting, melodic sigh,\n“Nobody knows de trouble I see”?\n\nWhat merely living clod, what captive thing,\nCould up toward God through all its darkness grope,\nAnd find within its deadened heart to sing\nThese songs of sorrow, love and faith, and hope?\nHow did it catch that subtle undertone,\nThat note in music heard not with the ears?\nHow sound the elusive reed so seldom blown,\nWhich stirs the soul or melts the heart to tears.\n\nNot that great German master in his dream\nOf harmonies that thundered amongst the stars\nAt the creation, ever heard a theme\nNobler than “Go down, Moses.” Mark its bars\nHow like a mighty trumpet-call they stir\nThe blood. Such are the notes that men have sung\nGoing to valorous deeds; such tones there were\nThat helped make history when Time was young.\n\nThere is a wide, wide wonder in it all,\nThat from degraded rest and servile toil\nThe fiery spirit of the seer should call\nThese simple children of the sun and soil.\nO black slave singers, gone, forgot, unfamed,\nYou—you alone, of all the long, long line\nOf those who’ve sung untaught, unknown, unnamed,\nHave stretched out upward, seeking the divine.\n\nYou sang not deeds of heroes or of kings;\nNo chant of bloody war, no exulting pean\nOf arms-won triumphs; but your humble strings\nYou touched in chord with music empyrean.\nYou sang far better than you knew; the songs\nThat for your listeners’ hungry hearts sufficed\nStill live,—but more than this to you belongs:\nYou sang a race from wood and stone to Christ.",
     "source": "https://www.gutenberg.org/ebooks/11986",
     "sourceYear": 1922
   },
@@ -1381,7 +1382,7 @@
     "collection": "",
     "era": "romantic",
     "style": "sonnet",
-    "text": "Eternal Spirit of the chainless Mind!\nBrightest in dungeons, Liberty, thou art—\nFor there thy habitation is the heart—\nThe heart which love of Thee alone can bind;\nAnd when thy sons to fetters are consign’d,\nTo fetters, and the damp vault’s dayless gloom,\nTheir country conquers with their martyrdom\nAnd Freedom’s fame finds wings on every wind.\nChillon! thy prison is a holy place\nAnd thy sad floor an altar, for ’twas trod\nUntil his very steps have left a trace\nWorn as if thy cold pavement were a sod,\nBy Bonnivard! May none those marks efface!\nFor they appeal from tyranny to God.",
+    "text": "Eternal Spirit of the chainless Mind!\nBrightest in dungeons, Liberty, thou art—\nFor there thy habitation is the heart—\nThe heart which love of Thee alone can bind;\n\nAnd when thy sons to fetters are consign’d,\nTo fetters, and the damp vault’s dayless gloom,\nTheir country conquers with their martyrdom\nAnd Freedom’s fame finds wings on every wind.\n\nChillon! thy prison is a holy place\nAnd thy sad floor an altar, for ’twas trod\nUntil his very steps have left a trace\n\nWorn as if thy cold pavement were a sod,\nBy Bonnivard! May none those marks efface!\nFor they appeal from tyranny to God.",
     "source": "https://www.gutenberg.org/ebooks/19221",
     "sourceYear": 1875
   },
@@ -1701,7 +1702,7 @@
     "collection": "",
     "era": "seventeenth_century",
     "style": "ode_elegy",
-    "text": "Farewell, thou child of my right hand, and joy,\nMy sin was too much hope of thee, loved boy;\nSeven years th’ wert lent to me, and I thee pay,\nExacted by thy fate, on the just day.\nO, could I lose all father now! For why\nWill man lament the state he should envy?\nTo have so soon ’scaped world’s and flesh’s rage,\nAnd, if no other misery, yet age?\nRest in soft peace, and, asked, say here doth lie\nBen Jonson his best piece of poetry;\nFor whose sake, henceforth, all his vows be such\nAs what he loves may never like too much.",
+    "text": "Farewell, thou child of my right hand, and joy,\nMy sin was too much hope of thee, loved boy;\nSeven years th’ wert lent to me, and I thee pay,\nExacted by thy fate, on the just day.\nO, could I lose all father now. For why\nWill man lament the state he should envy?\nTo have so soon ’scaped world’s and flesh’s rage,\nAnd, if no other misery, yet age?\nRest in soft peace, and, asked, say here doth lie\nBen Jonson his best piece of poetry;\nFor whose sake, henceforth, all his vows be such\nAs what he loves may never like too much.",
     "source": "https://en.wikisource.org/wiki/On_My_First_Sonne",
     "sourceYear": 1900
   },
@@ -1710,16 +1711,20 @@
     "day": 97,
     "month": 4,
     "dayOfMonth": 7,
-    "title": "Miniver Cheevy",
-    "author": "Edwin Arlington Robinson",
-    "authorBirth": 1869,
-    "authorDeath": 1935,
-    "year": 1910,
-    "collection": "The Town Down the River",
-    "era": "modern_pre1931",
-    "style": "ballad_narrative",
-    "text": "Miniver Cheevy, child of scorn,\nGrew lean while he assailed the seasons;\nHe wept that he was ever born,\nAnd he had reasons.\n\nMiniver loved the days of old\nWhen swords were bright and steeds were prancing;\nThe vision of a warrior bold\nWould set him dancing.\n\nMiniver sighed for what was not,\nAnd dreamed, and rested from his labors;\nHe dreamed of Thebes and Camelot,\nAnd Priam’s neighbors.\n\nMiniver mourned the ripe renown\nThat made so many a name so fragrant;\nHe mourned Romance, now on the town,\nAnd Art, a vagrant.\n\nMiniver loved the Medici,\nAlbeit he had never seen one;\nHe would have sinned incessantly\nCould he have been one.\n\nMiniver cursed the commonplace\nAnd eyed a khaki suit with loathing;\nHe missed the mediæval grace\nOf iron clothing.\n\nMiniver scorned the gold he sought,\nBut sore annoyed was he without it;\nMiniver thought, and thought, and thought,\nAnd thought about it.\n\nMiniver Cheevy, born too late,\nScratched his head and kept on thinking;\nMiniver coughed, and called it fate,\nAnd kept on drinking.",
-    "source": "https://en.wikisource.org/wiki/The_town_down_the_river%3B_a_book_of_poems/Miniver_Cheevy"
+    "title": "Amoretti LXVIII (“Most glorious Lord of life, that on this day”)",
+    "author": "Edmund Spenser",
+    "authorBirth": 1552,
+    "authorDeath": 1599,
+    "year": null,
+    "collection": "",
+    "era": "tudor_stuart",
+    "style": "sonnet",
+    "text": "Most glorious Lord of Life! that, on this day,\nDidst make Thy triumph over death and sin;\nAnd, having harrow’d hell, didst bring away\nCaptivity thence captive, us to win:\nThis joyous day, dear Lord, with joy begin;\nAnd grant that we, for whom thou diddest die,\nBeing with Thy dear blood clean wash’d from sin,\nMay live for ever in felicity!\nAnd that Thy love we weighing worthily,\nMay likewise love Thee for the same again;\nAnd for Thy sake, that all like dear didst buy,\nWith love may one another entertain!\nSo let us love, dear Love, like as we ought,\nLove is the lesson which the Lord us taught.",
+    "source": "https://www.gutenberg.org/ebooks/66619",
+    "sourceYear": 1900,
+    "allowedMonths": [
+      4
+    ]
   },
   {
     "id": "en-098",
@@ -2113,20 +2118,16 @@
     "day": 119,
     "month": 4,
     "dayOfMonth": 29,
-    "title": "Amoretti LXVIII (“Most glorious Lord of life, that on this day”)",
-    "author": "Edmund Spenser",
-    "authorBirth": 1552,
-    "authorDeath": 1599,
-    "year": null,
-    "collection": "",
-    "era": "tudor_stuart",
-    "style": "sonnet",
-    "text": "Most glorious Lord of Life! that, on this day,\nDidst make Thy triumph over death and sin;\nAnd, having harrow’d hell, didst bring away\nCaptivity thence captive, us to win:\nThis joyous day, dear Lord, with joy begin;\nAnd grant that we, for whom thou diddest die,\nBeing with Thy dear blood clean wash’d from sin,\nMay live for ever in felicity!\nAnd that Thy love we weighing worthily,\nMay likewise love Thee for the same again;\nAnd for Thy sake, that all like dear didst buy,\nWith love may one another entertain!\nSo let us love, dear Love, like as we ought,\nLove is the lesson which the Lord us taught.",
-    "source": "https://www.gutenberg.org/ebooks/66619",
-    "sourceYear": 1900,
-    "allowedMonths": [
-      4
-    ]
+    "title": "Miniver Cheevy",
+    "author": "Edwin Arlington Robinson",
+    "authorBirth": 1869,
+    "authorDeath": 1935,
+    "year": 1910,
+    "collection": "The Town Down the River",
+    "era": "modern_pre1931",
+    "style": "ballad_narrative",
+    "text": "Miniver Cheevy, child of scorn,\nGrew lean while he assailed the seasons;\nHe wept that he was ever born,\nAnd he had reasons.\n\nMiniver loved the days of old\nWhen swords were bright and steeds were prancing;\nThe vision of a warrior bold\nWould set him dancing.\n\nMiniver sighed for what was not,\nAnd dreamed, and rested from his labors;\nHe dreamed of Thebes and Camelot,\nAnd Priam’s neighbors.\n\nMiniver mourned the ripe renown\nThat made so many a name so fragrant;\nHe mourned Romance, now on the town,\nAnd Art, a vagrant.\n\nMiniver loved the Medici,\nAlbeit he had never seen one;\nHe would have sinned incessantly\nCould he have been one.\n\nMiniver cursed the commonplace\nAnd eyed a khaki suit with loathing;\nHe missed the mediæval grace\nOf iron clothing.\n\nMiniver scorned the gold he sought,\nBut sore annoyed was he without it;\nMiniver thought, and thought, and thought,\nAnd thought about it.\n\nMiniver Cheevy, born too late,\nScratched his head and kept on thinking;\nMiniver coughed, and called it fate,\nAnd kept on drinking.",
+    "source": "https://en.wikisource.org/wiki/The_town_down_the_river%3B_a_book_of_poems/Miniver_Cheevy"
   },
   {
     "id": "en-120",
@@ -3073,7 +3074,7 @@
     "collection": "",
     "era": "modern_pre1931",
     "style": "sonnet",
-    "text": "If I should die, think only this of me:\nThat there’s some corner of a foreign field\nThat is for ever England. There shall be\nIn that rich earth a richer dust concealed;\nA dust whom England bore, shaped, made aware,\nGave once her flowers to love, her ways to roam,\nA body of England’s, breathing English air,\nWashed by the rivers, blest by suns of home.\nAnd think this heart, all evil shed away,\nA pulse in the eternal mind, no less\nGives somewhere back the thoughts by England given;\nHer sights and sounds; dreams happy as her day;\nAnd laughter, learnt of friends; and gentleness,\nIn hearts at peace, under an English heaven.",
+    "text": "If I should die, think only this of me:\nThat there’s some corner of a foreign field\nThat is for ever England. There shall be\nIn that rich earth a richer dust concealed;\nA dust whom England bore, shaped, made aware,\nGave once her flowers to love, her ways to roam,\nA body of England’s, breathing English air,\nWashed by the rivers, blest by suns of home.\n\nAnd think this heart, all evil shed away,\nA pulse in the eternal mind, no less\nGives somewhere back the thoughts by England given;\nHer sights and sounds; dreams happy as her day;\nAnd laughter, learnt of friends; and gentleness,\nIn hearts at peace, under an English heaven.",
     "source": "https://www.gutenberg.org/ebooks/8820",
     "sourceYear": 1917
   },
@@ -3186,7 +3187,7 @@
     "collection": "",
     "era": "seventeenth_century",
     "style": "lyric_stanza",
-    "text": "Whenas in silks my Julia goes,\nThen, then, methinks, how sweetly flows\nThe liquefaction of her clothes!\n\nNext, when I cast mine eyes and see\nThat brave vibration each way free,\n—O how that glittering taketh me!",
+    "text": "Whenas in silks my Julia goes,\nThen, then, methinks, how sweetly flows\nThat liquefaction of her clothes!\n\nNext, when I cast mine eyes and see\nThat brave vibration each way free,\n—O how that glittering taketh me!",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -3405,13 +3406,12 @@
     "author": "Paul Laurence Dunbar",
     "authorBirth": 1872,
     "authorDeath": 1906,
-    "year": 1913,
-    "collection": "The Complete Poems of Paul Laurence Dunbar",
+    "year": 1896,
+    "collection": "Lyrics of Lowly Life",
     "era": "victorian",
     "style": "lyric_stanza",
     "text": "We wear the mask that grins and lies,\nIt hides our cheeks and shades our eyes,—\nThis debt we pay to human guile;\nWith torn and bleeding hearts we smile,\nAnd mouth with myriad subtleties.\n\nWhy should the world be over-wise,\nIn counting all our tears and sighs?\nNay, let them only see us, while\nWe wear the mask.\n\nWe smile, but, O great Christ, our cries\nTo thee from tortured souls arise.\nWe sing, but oh the clay is vile\nBeneath our feet, and long the mile;\nBut let the world dream otherwise,\nWe wear the mask!",
-    "source": "https://en.wikisource.org/wiki/Lyrics_of_Lowly_Life/We_wear_the_Mask",
-    "posthumousPre1931": true
+    "source": "https://en.wikisource.org/wiki/Lyrics_of_Lowly_Life/We_wear_the_Mask"
   },
   {
     "id": "en-191",
@@ -3426,7 +3426,7 @@
     "collection": "",
     "era": "modern_pre1931",
     "style": "sonnet",
-    "text": "Blow out, you bugles, over the rich Dead!\nThere’s none of these so lonely and poor of old,\nBut, dying, has made us rarer gifts than gold.\nThese laid the world away; poured out the red\nSweet wine of youth; gave up the years to be\nOf work and joy, and that unhoped serene,\nThat men call age; and those who would have been,\nTheir sons, they gave, their immortality.\nBlow, bugles, blow! They brought us, for our dearth,\nHoliness, lacked so long, and Love, and Pain.\nHonour has come back, as a king, to earth,\nAnd paid his subjects with a royal wage;\nAnd Nobleness walks in our ways again;\nAnd we have come into our heritage.",
+    "text": "Blow out, you bugles, over the rich Dead!\nThere’s none of these so lonely and poor of old,\nBut, dying, has made us rarer gifts than gold.\nThese laid the world away; poured out the red\nSweet wine of youth; gave up the years to be\nOf work and joy, and that unhoped serene,\nThat men call age; and those who would have been,\nTheir sons, they gave, their immortality.\n\nBlow, bugles, blow! They brought us, for our dearth,\nHoliness, lacked so long, and Love, and Pain.\nHonour has come back, as a king, to earth,\nAnd paid his subjects with a royal wage;\nAnd Nobleness walks in our ways again;\nAnd we have come into our heritage.",
     "source": "https://www.gutenberg.org/ebooks/8820",
     "sourceYear": 1917
   },
@@ -3443,7 +3443,7 @@
     "collection": "Poems Chiefly from Manuscript",
     "era": "romantic",
     "style": "lyric_stanza",
-    "text": "I ne’er was struck before that hour\nWith love so sudden and so sweet.\nHer face it bloomed like a sweet flower\nAnd stole my heart away complete.\nMy face turned pale, a deadly pale,\nMy legs refused to walk away,\nAnd when she looked “what could I ail?”\nMy life and all seemed turned to clay.\n\nAnd then my blood rushed to my face\nAnd took my sight away.\nThe trees and bushes round the place\nSeemed midnight at noonday.\nI could not see a single thing,\nWords from my eyes did start;\nThey spoke as chords do from the string\nAnd blood burnt round my heart.\n\nAre flowers the winter’s choice?\nIs love’s bed always snow?\nShe seemed to hear my silent voice\nAnd love’s appeal to know.\nI never saw so sweet a face\nAs that I stood before:\nMy heart has left its dwelling-place\nAnd can return no more.",
+    "text": "I ne’er was struck before that hour\nWith love so sudden and so sweet.\nHer face it bloomed like a sweet flower\nAnd stole my heart away complete.\nMy face turned pale as deadly pale,\nMy legs refused to walk away,\nAnd when she looked “what could I ail?”\nMy life and all seemed turned to clay.\n\nAnd then my blood rushed to my face\nAnd took my sight away.\nThe trees and bushes round the place\nSeemed midnight at noonday.\nI could not see a single thing,\nWords from my eyes did start;\nThey spoke as chords do from the string\nAnd blood burnt round my heart.\n\nAre flowers the winter’s choice?\nIs love’s bed always snow?\nShe seemed to hear my silent voice\nAnd love’s appeal to know.\nI never saw so sweet a face\nAs that I stood before:\nMy heart has left its dwelling-place\nAnd can return no more.",
     "source": "https://en.wikisource.org/wiki/John_Clare,_Poems_Chiefly_from_Manuscript/First_Love",
     "posthumousPre1931": true
   },
@@ -3713,7 +3713,7 @@
     "collection": "",
     "era": "tudor_stuart",
     "style": "lyric_stanza",
-    "text": "My true love hath my heart, and I have his,\n But just exchange one for another given:\nI hold his dear, and mine he cannot miss,\n There never was a better bargain driven:\n   My true love hath my heart, and I have his.\n\nHis heart in me keeps him and me in one,\n My heart in him his thoughts and senses guides:\nHe loves my heart, for once it was his own,\n I cherish his because in me it bides:\n   My true love hath my heart, and I have his.",
+    "text": "My true love hath my heart, and I have his,\n By just exchange one for another given:\nI hold his dear, and mine he cannot miss,\n There never was a better bargain driven:\n   My true love hath my heart, and I have his.\n\nHis heart in me keeps him and me in one,\n My heart in him his thoughts and senses guides:\nHe loves my heart, for once it was his own,\n I cherish his because in me it bides:\n   My true love hath my heart, and I have his.",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -3894,12 +3894,13 @@
     "author": "Robert Browning",
     "authorBirth": 1812,
     "authorDeath": 1889,
-    "year": 1842,
+    "year": null,
     "collection": "Dramatic Romances",
     "era": "victorian",
     "style": "blank_dramatic",
     "text": "That’s my last Duchess painted on the wall,\nLooking as if she were alive. I call\nThat piece a wonder, now: Fra Pandolf’s hands\nWorked busily a day, and there she stands.\nWill’t please you sit and look at her? I said\n“Fra Pandolf” by design, for never read\nStrangers like you that pictured countenance,\nThe depth and passion of its earnest glance,\nBut to myself they turned (since none puts by\nThe curtain I have drawn for you, but I)\nAnd seemed as they would ask me, if they durst,\nHow such a glance came there; so, not the first\nAre you to turn and ask thus. Sir, ’twas not\nHer husband’s presence only, called that spot\nOf joy into the Duchess’ cheek: perhaps\nFra Pandolf chanced to say “Her mantle laps\nOver my lady’s wrist too much,” or “Paint\nMust never hope to reproduce the faint\nHalf-flush that dies along her throat”; such stuff\nWas courtesy, she thought, and cause enough\nFor calling up that spot of joy. She had\nA heart—how shall I say—too soon made glad,\nToo easily impressed; she liked whate’er\nShe looked on, and her looks went everywhere.\nSir, ’twas all one! My favour at her breast,\nThe dropping of the daylight in the West,\nThe bough of cherries some officious fool\nBroke in the orchard for her, the white mule\nShe rode with round the terrace—all and each\nWould draw from her alike the approving speech,\nOr blush, at least. She thanked men—good! but thanked\nSomehow—I know not how—as if she ranked\nMy gift of a nine-hundred-years-old name\nWith anybody’s gift. Who’d stoop to blame\nThis sort of trifling? Even had you skill\nIn speech (which I have not) to make your will\nQuite clear to such an one, and say, “Just this\nOr that in you disgusts me; here you miss,\nOr there exceed the mark”—and if she let\nHerself be lessoned so, nor plainly set\nHer wits to yours, forsooth, and made excuse,\nE’en that would be some stooping; and I choose\nNever to stoop. Oh sir, she smiled, no doubt,\nWhene’er I passed her; but who passed without\nMuch the same smile? This grew; I gave commands;\nThen all smiles stopped together. There she stands\nAs if alive. Will’t please you rise? We’ll meet\nThe company below, then. I repeat,\nThe Count your master’s known munificence\nIs ample warrant that no just pretence\nOf mine for dowry will be disallowed;\nThough his fair daughter’s self, as I avowed\nAt starting, is my object. Nay, we’ll go\nTogether down, sir. Notice Neptune, though,\nTaming a sea-horse, thought a rarity,\nWhich Claus of Innsbruck cast in bronze for me!",
-    "source": "https://www.gutenberg.org/ebooks/4253"
+    "source": "https://www.gutenberg.org/ebooks/4253",
+    "sourceYear": 1898
   },
   {
     "id": "en-220",
@@ -3983,7 +3984,7 @@
     "collection": "Wessex Poems and Other Verses",
     "era": "victorian",
     "style": "sonnet",
-    "text": "If but some vengeful god would call to me\nFrom up the sky, and laugh: “Thou suffering thing,\nKnow that thy sorrow is my ecstasy,\nThat thy love’s loss is my hate’s profiting!”\nThen would I bear, and clench myself, and die,\nSteeled by the sense of ire unmerited;\nHalf-eased in that a Powerfuller than I\nHad willed and meted me the tears I shed.\nBut not so. How arrives it joy lies slain,\nAnd why unblooms the best hope ever sown?\n—Crass Casualty obstructs the sun and rain,\nAnd dicing Time for gladness casts a moan …\nThese purblind Doomsters had as readily strown\nBlisses about my pilgrimage as pain.",
+    "text": "If but some vengeful god would call to me\nFrom up the sky, and laugh: “Thou suffering thing,\nKnow that thy sorrow is my ecstasy,\nThat thy love’s loss is my hate’s profiting!”\n\nThen would I bear, and clench myself, and die,\nSteeled by the sense of ire unmerited;\nHalf-eased in that a Powerfuller than I\nHad willed and meted me the tears I shed.\n\nBut not so. How arrives it joy lies slain,\nAnd why unblooms the best hope ever sown?\n—Crass Casualty obstructs the sun and rain,\nAnd dicing Time for gladness casts a moan …\nThese purblind Doomsters had as readily strown\nBlisses about my pilgrimage as pain.",
     "source": "https://www.gutenberg.org/ebooks/3167"
   },
   {
@@ -4218,7 +4219,7 @@
     "collection": "The House of Life",
     "era": "victorian",
     "style": "sonnet",
-    "text": "Your hands lie open in the long fresh grass,—\nThe finger-points look through the rosy blooms:\nYour eyes smile peace. The pasture gleams and glooms\n’Neath billowing skies that scatter and amass.\nAll round our nest, far as the eye can pass,\nAre golden kingcup-fields with silver edge\nWhere the cow-parsley skirts the hawthorn-hedge.\n’Tis visible silence, still as the hour-glass.\nDeep in the sun-searched growths the dragon-fly\nHangs like a blue thread loosened from the sky:\nSo this wing’d hour is dropt to us from above.\nOh! clasp we to our hearts, for deathless dower,\nThis close-companioned inarticulate hour\nWhen twofold silence was the song of love.",
+    "text": "Your hands lie open in the long fresh grass,—\nThe finger-points look through the rosy blooms:\nYour eyes smile peace. The pasture gleams and glooms\n’Neath billowing skies that scatter and amass.\nAll round our nest, far as the eye can pass,\nAre golden kingcup-fields with silver edge\nWhere the cow-parsley skirts the hawthorn-hedge.\n’Tis visible silence, still as the hour-glass.\n\nDeep in the sun-searched growths the dragon-fly\nHangs like a blue thread loosened from the sky:\nSo this wing’d hour is dropt to us from above.\nOh! clasp we to our hearts, for deathless dower,\nThis close-companioned inarticulate hour\nWhen twofold silence was the song of love.",
     "source": "https://www.gutenberg.org/ebooks/3692",
     "allowedMonths": [
       6,
@@ -4452,7 +4453,7 @@
     "collection": "",
     "era": "eighteenth_century",
     "style": "lyric_stanza",
-    "text": "When lovely woman stoops to folly,\n And finds too late that men betray,\nWhat charm can soothe her melancholy?\n What art can wash her tears away?\n\nThe only art her guilt to cover,\n To hide her shame from ev’ry eye,\nTo give repentance to her lover,\n And wring his bosom is—to die.",
+    "text": "When lovely woman stoops to folly,\n And finds too late that men betray,\nWhat charm can soothe her melancholy?\n What art can wash her guilt away?\n\nThe only art her guilt to cover,\n To hide her shame from ev’ry eye,\nTo give repentance to her lover,\n And wring his bosom is—to die.",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -4616,7 +4617,7 @@
     "authorBirth": 1793,
     "authorDeath": 1835,
     "year": 1826,
-    "collection": "The New Monthly Magazine",
+    "collection": "The Monthly Magazine",
     "era": "romantic",
     "style": "ballad_narrative",
     "text": "The boy stood on the burning deck\n Whence all but him had fled;\nThe flame that lit the battle’s wreck,\n Shone round him o’er the dead.\n\nYet beautiful and bright he stood,\n As born to rule the storm;\nA creature of heroic blood,\n A proud, though child-like form.\n\nThe flames rolled on—he would not go,\n Without his Father’s word;\nThat Father, faint in death below,\n His voice no longer heard.\n\nHe called aloud:—“Say, father, say\n If yet my task is done?”\nHe knew not that the chieftain lay\n Unconscious of his son.\n\n“Speak, Father!” once again he cried,\n “If I may yet begone!\nAnd”—but the booming shots replied,\n And fast the flames rolled on.\n\nUpon his brow he felt their breath,\n And in his waving hair,\nAnd looked from that lone post of death,\n In still, yet brave despair.\n\nAnd shouted but once more aloud,\n “My Father! must I stay?”\nWhile o’er him fast, through sail and shroud,\n The wreathing fires made way.\n\nThey wrapt the ship in splendour wild,\n They caught the flag on high,\nAnd streamed above the gallant child,\n Like banners in the sky.\n\nThere came a burst of thunder sound—\n The boy—oh! where was he?\nAsk of the winds that far around\n With fragments strewed the sea!\n\nWith mast, and helm, and pennon fair,\n That well had borne their part—\nBut the noblest thing which perished there\n Was that young faithful heart!",
@@ -4652,7 +4653,7 @@
     "collection": "",
     "era": "eighteenth_century",
     "style": "ode_elegy",
-    "text": "When Britain first at Heaven’s command\n Arose from out the azure main,\nThis was the charter of her land,\n And guardian angels sung the strain:\nRule, Britannia! Britannia, rule the waves!\n  Britons never shall be slaves.\n\nThe nations not so blest as thee\n Must in their turn to tyrants fall,\nWhilst thou shalt flourish great and free\n The dread and envy of them all.\n\nStill more majestic shalt thou rise,\n More dreadful from each foreign stroke;\nAs the loud blast that tears the skies\n Serves but to root thy native oak.\n\nThee haughty tyrants ne’er shall tame;\n All their attempts to bend thee down\nWill but arouse thy generous flame,\n And work their woe and thy renown.\n\nTo thee belongs the rural reign;\n Thy cities shall with commerce shine;\nAll thine shall be the subject main,\n And every shore it circles thine!\n\nThe Muses, still with Freedom found,\n Shall to thy happy coast repair;\nBlest Isle, with matchless beauty crown’d,\n And manly hearts to guard the fair:—\nRule, Britannia! Britannia, rule the waves!\n  Britons never shall be slaves!",
+    "text": "When Britain first at Heaven’s command\n Arose from out the azure main,\nThis was the charter of her land,\n And guardian angels sung the strain:\nRule Britannia! Britannia rules the waves!\n  Britons never shall be slaves.\n\nThe nations not so blest as thee\n Must in their turn to tyrants fall,\nWhilst thou shalt flourish great and free\n The dread and envy of them all.\n\nStill more majestic shalt thou rise,\n More dreadful from each foreign stroke;\nAs the loud blast that tears the skies\n Serves but to root thy native oak.\n\nThee haughty tyrants ne’er shall tame;\n All their attempts to bend thee down\nWill but arouse thy generous flame,\n And work their woe and thy renown.\n\nTo thee belongs the rural reign;\n Thy cities shall with commerce shine;\nAll thine shall be the subject main,\n And every shore it circles thine!\n\nThe Muses, still with Freedom found,\n Shall to thy happy coast repair;\nBlest Isle, with matchless beauty crown’d,\n And manly hearts to guard the fair:—\nRule Britannia! Britannia rules the waves!\n  Britons never shall be slaves!",
     "source": "https://www.gutenberg.org/ebooks/19221",
     "sourceYear": 1875
   },
@@ -4824,7 +4825,7 @@
     "collection": "The Poems of Jonathan Swift",
     "era": "eighteenth_century",
     "style": "ode_elegy",
-    "text": "Careful observers may foretell the hour,\n(By sure prognostics,) when to dread a shower.\nWhile rain depends, the pensive cat gives o’er\nHer frolics, and pursues her tail no more.\nReturning home at night, you’ll find the sink\nStrike your offended sense with double stink.\nIf you be wise, then, go not far to dine:\nYou’ll spend in coach-hire more than save in wine.\nA coming shower your shooting corns presage,\nOld aches throb, your hollow tooth will rage;\nSauntering in coffeehouse is Dulman seen;\nHe damns the climate, and complains of spleen.\nMeanwhile the South, rising with dabbled wings,\nA sable cloud athwart the welkin flings,\nThat swill’d more liquor than it could contain,\nAnd, like a drunkard, gives it up again.\nBrisk Susan whips her linen from the rope,\nWhile the first drizzling shower is borne aslope;\nSuch is that sprinkling which some careless quean\nFlirts on you from her mop, but not so clean:\nYou fly, invoke the gods; then, turning, stop\nTo rail; she singing, still whirls on her mop.\nNot yet the dust had shunn’d the unequal strife,\nBut, aided by the wind, fought still for life,\nAnd wafted with its foe by violent gust,\n’Twas doubtful which was rain, and which was dust.\nAh! where must needy poet seek for aid,\nWhen dust and rain at once his coat invade?\nSole coat! where dust, cemented by the rain,\nErects the nap, and leaves a cloudy stain!\n\nNow in contiguous drops the flood comes down,\nThreatening with deluge this devoted town.\nTo shops in crowds the daggled females fly,\nPretend to cheapen goods, but nothing buy.\nThe Templar spruce, while every spout’s abroach,\nStays till ’tis fair, yet seems to call a coach.\nThe tuck’d-up sempstress walks with hasty strides,\nWhile streams run down her oil’d umbrella’s sides.\n\nHere various kinds, by various fortunes led,\nCommence acquaintance underneath a shed.\nTriumphant Tories, and desponding Whigs,\nForget their feuds, and join to save their wigs.\nBox’d in a chair the beau impatient sits,\nWhile spouts run clattering o’er the roof by fits,\nAnd ever and anon with frightful din\nThe leather sounds; he trembles from within.\nSo when Troy chairmen bore the wooden steed,\nPregnant with Greeks impatient to be freed,\n(Those bully Greeks, who, as the moderns do,\nInstead of paying chairmen, ran them through,)\nLaocoon struck the outside with his spear,\nAnd each imprison’d hero quaked for fear.\n Now from all parts the swelling kennels flow,\nAnd bear their trophies with them as they go:\nFilth of all hues and odour, seem to tell\nWhat street they sail’d from, by their sight and smell.\nThey, as each torrent drives with rapid force,\nFrom Smithfield to St. Pulchre’s shape their course,\nAnd in huge confluence join’d at Snowhill ridge,\nFall from the conduit prone to Holborn bridge.\nSweeping from butchers’ stalls, dung, guts, and blood,\nDrown’d puppies, stinking sprats, all drench’d in mud,\nDead cats, and turnip-tops, come tumbling down the flood.",
+    "text": "Careful observers may foretell the hour,\n(By sure prognostics,) when to dread a shower.\nWhile rain depends, the pensive cat gives o’er\nHer frolics, and pursues her tail no more.\nReturning home at night, you’ll find the sink\nStrike your offended sense with double stink.\nIf you be wise, then, go not far to dine:\nYou’ll spend in coach-hire more than save in wine.\nA coming shower your shooting corns presage,\nOld a-ches throb, your hollow tooth will rage;\nSauntering in coffeehouse is Dulman seen;\nHe damns the climate, and complains of spleen.\nMeanwhile the South, rising with dabbled wings,\nA sable cloud athwart the welkin flings,\nThat swill’d more liquor than it could contain,\nAnd, like a drunkard, gives it up again.\nBrisk Susan whips her linen from the rope,\nWhile the first drizzling shower is borne aslope;\nSuch is that sprinkling which some careless quean\nFlirts on you from her mop, but not so clean:\nYou fly, invoke the gods; then, turning, stop\nTo rail; she singing, still whirls on her mop.\nNot yet the dust had shunn’d the unequal strife,\nBut, aided by the wind, fought still for life,\nAnd wafted with its foe by violent gust,\n’Twas doubtful which was rain, and which was dust.\nAh! where must needy poet seek for aid,\nWhen dust and rain at once his coat invade?\nSole coat! where dust, cemented by the rain,\nErects the nap, and leaves a cloudy stain!\nNow in contiguous drops the flood comes down,\nThreatening with deluge this devoted town.\nTo shops in crowds the daggled females fly,\nPretend to cheapen goods, but nothing buy.\nThe Templar spruce, while every spout’s abroach,\nStays till ’tis fair, yet seems to call a coach.\nThe tuck’d-up sempstress walks with hasty strides,\nWhile streams run down her oil’d umbrella’s sides.\nHere various kinds, by various fortunes led,\nCommence acquaintance underneath a shed.\nTriumphant Tories, and desponding Whigs,\nForget their feuds, and join to save their wigs.\nBox’d in a chair the beau impatient sits,\nWhile spouts run clattering o’er the roof by fits,\nAnd ever and anon with frightful din\nThe leather sounds; he trembles from within.\nSo when Troy chairmen bore the wooden steed,\nPregnant with Greeks impatient to be freed,\n(Those bully Greeks, who, as the moderns do,\nInstead of paying chairmen, ran them through,)\nLaocoon struck the outside with his spear,\nAnd each imprison’d hero quaked for fear.\n Now from all parts the swelling kennels flow,\nAnd bear their trophies with them as they go:\nFilth of all hues and odour, seem to tell\nWhat street they sail’d from, by their sight and smell.\nThey, as each torrent drives with rapid force,\nFrom Smithfield to St. Pulchre’s shape their course,\nAnd in huge confluence join’d at Snowhill ridge,\nFall from the conduit prone to Holborn bridge.\nSweeping from butchers’ stalls, dung, guts, and blood,\nDrown’d puppies, stinking sprats, all drench’d in mud,\nDead cats, and turnip-tops, come tumbling down the flood.",
     "source": "https://www.gutenberg.org/ebooks/14353"
   },
   {
@@ -4974,7 +4975,7 @@
     "collection": "Songs of Experience",
     "era": "romantic",
     "style": "lyric_stanza",
-    "text": "I wander through each chartered street,\n  Near where the chartered Thames does flow,\nA mark in every face I meet,\n  Marks of weakness, marks of woe.\n\nIn every cry of every man,\n  In every infant’s cry of fear,\nIn every voice, in every ban,\n  The mind-forged manacles I hear:\n\nHow the chimney-sweeper’s cry\n  Every blackening church appals,\nAnd the hapless soldier’s sigh\n  Runs in blood down palace-walls.\n\nBut most, through midnight streets I hear\n  How the youthful harlot’s curse\nBlasts the new-born infant’s tear,\n  And blights with plagues the marriage hearse.",
+    "text": "I wander through each chartered street,\n  Near where the chartered Thames does flow,\nAnd mark in every face I meet,\n  Marks of weakness, marks of woe.\n\nIn every cry of every man,\n  In every infant’s cry of fear,\nIn every voice, in every ban,\n  The mind-forged manacles I hear:\n\nHow the chimney-sweeper’s cry\n  Every blackening church appals,\nAnd the hapless soldier’s sigh\n  Runs in blood down palace-walls.\n\nBut most, through midnight streets I hear\n  How the youthful harlot’s curse\nBlasts the new-born infant’s tear,\n  And blights with plagues the marriage hearse.",
     "source": "https://www.gutenberg.org/ebooks/1934"
   },
   {
@@ -5073,7 +5074,7 @@
     "collection": "",
     "era": "victorian",
     "style": "lyric_stanza",
-    "text": "Does the road wind uphill all the way?\n Yes, to the very end.\nWill the day’s journey take the whole long day?\n From morn to night, my friend.\n\nBut is there for the night a resting-place?\n A roof for when the slow, dark hours begin.\nMay not the darkness hide it from my face?\n You cannot miss that inn.\n\nShall I meet other wayfarers at night?\n Those who have gone before.\nThen must I knock, or call when just in sight?\n They will not keep you waiting at that door.\n\nShall I find comfort, travel-sore and weak?\n Of labour you shall find the sum.\nWill there be beds for me and all who seek?\n Yea, beds for all who come.",
+    "text": "Does the road wind uphill all the way?\n Yes, to the very end.\nWill the day’s journey take the whole long day?\n From morn to night, my friend.\n\nBut is there for the night a resting-place?\n A roof for when the slow, dark hours begin.\nMay not the darkness hide it from my face?\n You cannot miss that inn.\n\nShall I meet other wayfarers at night?\n Those who have gone before.\nThen must I knock, or call when just in sight?\n They will not keep you standing at that door.\n\nShall I find comfort, travel-sore and weak?\n Of labour you shall find the sum.\nWill there be beds for me and all who seek?\n Yea, beds for all who come.",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -5090,7 +5091,7 @@
     "collection": "",
     "era": "modern_pre1931",
     "style": "sonnet",
-    "text": "Eternities before the first-born day,\nOr ere the first sun fledged his wings of flame,\nCalm Night, the everlasting and the same,\nA brooding mother over chaos lay.\nAnd whirling suns shall blaze and then decay,\nShall run their fiery courses and then claim\nThe haven of the darkness whence they came;\nBack to Nirvanic peace shall grope their way.\nSo when my feeble sun of life burns out,\nAnd sounded is the hour for my long sleep,\nI shall, full weary of the feverish light,\nWelcome the darkness without fear or doubt,\nAnd heavy-lidded, I shall softly creep\nInto the quiet bosom of the Night.",
+    "text": "Eternities before the first-born day,\nOr ere the first sun fledged his wings of flame,\nCalm Night, the everlasting and the same,\nA brooding mother over chaos lay.\nAnd whirling suns shall blaze and then decay,\nShall run their fiery courses and then claim\nThe haven of the darkness whence they came;\nBack to Nirvanic peace shall grope their way.\n\nSo when my feeble sun of life burns out,\nAnd sounded is the hour for my long sleep,\nI shall, full weary of the feverish light,\nWelcome the darkness without fear or doubt,\nAnd heavy-lidded, I shall softly creep\nInto the quiet bosom of the Night.",
     "source": "https://www.gutenberg.org/ebooks/11986",
     "sourceYear": 1922
   },
@@ -5450,7 +5451,7 @@
     "collection": "",
     "era": "victorian",
     "style": "lyric_stanza",
-    "text": "What was he doing, the great god Pan,\n Down in the reeds by the river?\nSpreading ruin and scattering ban,\nSplashing and paddling with hoofs of a goat,\nAnd breaking the golden lilies afloat\n With the dragon-fly on the river.\n\nHe tore out a reed, the great god Pan,\n From the deep cool bed of the river;\nThe limpid water turbidly ran,\nAnd the broken lilies a-dying lay,\nAnd the dragon-fly had fled away,\n Ere he brought it out of the river.\n\nHigh on the shore sat the great god Pan,\n While turbidly flow’d the river;\nAnd hack’d and hew’d as a great god can\nWith his hard bleak steel at the patient reed,\nTill there was not a sign of the leaf indeed\n To prove it fresh from the river.\n\nHe cut it short, did the great god Pan\n (How tall it stood in the river!),\nThen drew the pith, like the heart of a man,\nSteadily from the outside ring,\nAnd notch’d the poor dry empty thing\n In holes, as he sat by the river.\n\n‘This is the way’ laugh’d the great god Pan\n(Laugh’d while he sat by the river),\n‘The only way, since gods began\nTo make sweet music, they could succeed.’\nThen dropping his mouth to a hole in the reed,\n He blew in power by the river.\n\nSweet, sweet, sweet, O Pan!\n Piercing sweet by the river!\nBlinding sweet, O great god Pan!\nThe sun on the hill forgot to die,\nAnd the lilies revived, and the dragon-fly\n Came back to dream on the river.\n\nYet half a beast is the great god Pan,\n To laugh as he sits by the river,\nMaking a poet out of a man:\nThe true gods sigh for the cost and pain—\nFor the reed which grows nevermore again\n As a reed with the reeds of the river.",
+    "text": "What was he doing, the great god Pan,\n Down in the reeds by the river?\nSpreading ruin and scattering ban,\nSplashing and paddling with hoofs of a goat,\nAnd breaking the golden lilies afloat\n With the dragon-fly on the river.\n\nHe tore out a reed, the great god Pan,\n From the deep cool bed of the river;\nThe limpid water turbidly ran,\nAnd the broken lilies a-dying lay,\nAnd the dragon-fly had fled away,\n Ere he brought it out of the river.\n\nHigh on the shore sat the great god Pan,\n While turbidly flow’d the river;\nAnd hack’d and hew’d as a great god can\nWith his hard bleak steel at the patient reed,\nTill there was not a sign of the leaf indeed\n To prove it fresh from the river.\n\nHe cut it short, did the great god Pan\n (How tall it stood in the river!),\nThen drew the pith, like the heart of a man,\nSteadily from the outside ring,\nAnd notch’d the poor dry empty thing\n In holes, as he sat by the river.\n\n‘This is the way’ laugh’d the great god Pan\n(Laugh’d while he sat by the river),\n‘The only way, since gods began\nTo make sweet music, they could succeed.’\nThen dropping his mouth to a hole in the reed,\n He blew in power by the river.\n\nSweet, sweet, sweet, O Pan!\n Piercing sweet by the river!\nBlinding sweet, O great god Pan!\nThe sun on the hill forgot to die,\nAnd the lilies revived, and the dragon-fly\n Came back to dream on the river.\n\nYet half a beast is the great god Pan,\n To laugh as he sits by the river,\nMaking a poet out of a man:\nThe true gods sigh for the cost and pain—\nFor the reed which grows nevermore again\n As a reed with the reeds in the river.",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -5554,7 +5555,7 @@
     "collection": "",
     "era": "romantic",
     "style": "sonnet",
-    "text": "When I have fears that I may cease to be\nBefore my pen has glean’d my teeming brain,\nBefore high-pilèd books, in charact’ry,\nHold like full garners the full-ripen’d grain;\nWhen I behold, upon the night’s starr’d face,\nHuge cloudy symbols of a high romance,\nAnd feel that I may never live to trace\nTheir shadows, with the magic hand of chance;\nAnd when I feel, fair creature of an hour!\nThat I shall never look upon thee more,\nNever have relish in the faery power\nOf unreflecting love;—then on the shore\nOf the wide world I stand alone, and think,\nTill Love and Fame to nothingness do sink.",
+    "text": "When I have fears that I may cease to be\nBefore my pen has glean’d my teeming brain,\nBefore high-pilèd books, in charact’ry,\nHold like rich garners the full-ripen’d grain;\nWhen I behold, upon the night’s starr’d face,\nHuge cloudy symbols of a high romance,\nAnd think that I may never live to trace\nTheir shadows, with the magic hand of chance;\nAnd when I feel, fair creature of an hour!\nThat I shall never look upon thee more,\nNever have relish in the faery power\nOf unreflecting love;—then on the shore\nOf the wide world I stand alone, and think,\nTill Love and Fame to nothingness do sink.",
     "source": "https://www.gutenberg.org/ebooks/66619",
     "sourceYear": 1900
   },
@@ -6077,7 +6078,7 @@
     "collection": "Poems",
     "era": "modern_pre1931",
     "style": "sonnet",
-    "text": "What passing-bells for these who die as cattle?\nOnly the monstrous anger of the guns.\nOnly the stuttering rifles’ rapid rattle\nCan patter out their hasty orisons.\nNo mockeries for them; no prayers nor bells,\nNor any voice of mourning save the choirs,—\nThe shrill, demented choirs of wailing shells;\nAnd bugles calling for them from sad shires.\nWhat candles may be held to speed them all?\nNot in the hands of boys, but in their eyes\nShall shine the holy glimmers of goodbyes.\nThe pallor of girls’ brows shall be their pall;\nTheir flowers the tenderness of patient minds,\nAnd each slow dusk a drawing-down of blinds.",
+    "text": "What passing-bells for these who die as cattle?\nOnly the monstrous anger of the guns.\nOnly the stuttering rifles’ rapid rattle\nCan patter out their hasty orisons.\nNo mockeries for them; no prayers nor bells,\nNor any voice of mourning save the choirs,—\nThe shrill, demented choirs of wailing shells;\nAnd bugles calling for them from sad shires.\n\nWhat candles may be held to speed them all?\nNot in the hands of boys, but in their eyes\nShall shine the holy glimmers of goodbyes.\nThe pallor of girls’ brows shall be their pall;\nTheir flowers the tenderness of patient minds,\nAnd each slow dusk a drawing-down of blinds.",
     "source": "https://www.gutenberg.org/ebooks/1034",
     "posthumousPre1931": true
   },

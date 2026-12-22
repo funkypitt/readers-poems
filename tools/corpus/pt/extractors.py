@@ -299,3 +299,56 @@ def extract_gutenberg_slice(
     res = "\n".join(cleaned_lines)
     res = re.sub(r"\n{3,}", "\n\n", res)
     return postclean_verse_block(res, title)
+
+
+def extract_cached_ocr_slice(
+    url: str,
+    start_anchor: str,
+    end_anchor: str,
+    ocr_repairs: list[tuple[str, str]] | None = None,
+    drop_line_patterns: list[str] | None = None,
+    more_segments: list[tuple[str, str]] | None = None,
+    line_subs: list[tuple[str, str]] | None = None,
+    join_elisions: bool = False,
+) -> str | None:
+    """Cut one poem out of a cached plain-text volume (Archive.org DjVu OCR) between two anchors.
+
+    Nothing is typed: the verse lines are the bytes of the cached file. The only departures are
+    - the declared `ocr_repairs` (exact OCR string -> printed reading, checked on the page image or evident
+      from the OCR itself; each pair must match exactly once, so a repair can neither fail silently nor spread),
+    - the dropped running heads and page numbers (`drop_line_patterns`, full-line regexes),
+    - `line_subs` (regex, replacement) for marginal verse numbers,
+    - `join_elisions`: the space the printer sets after an elision apostrophe (voss’ amigo) is closed up.
+    `more_segments` continues the poem after a page break (footnotes and running heads lie in between).
+    Blank lines of a DjVu text are layout noise: the caller regroups the stanzas.
+    """
+    full = pt_ws.cached_get(url).replace("\r\n", "\n").replace("\r", "\n")
+    chunk = ""
+    pos = 0
+    for s_anc, e_anc in [(start_anchor, end_anchor)] + list(more_segments or []):
+        i = full.find(s_anc, pos)
+        if i == -1:
+            return None
+        j = full.find(e_anc, i + len(s_anc))
+        if j == -1:
+            return None
+        chunk += full[i + len(s_anc) : j] + "\n"
+        pos = j
+    for old, new in ocr_repairs or []:
+        if chunk.count(old) != 1:
+            raise ValueError(f"OCR repair {old!r} matches {chunk.count(old)} times in slice of {url}")
+        chunk = chunk.replace(old, new)
+    lines = []
+    for ln in chunk.split("\n"):
+        s = re.sub(r"\s+", " ", ln).strip()
+        for pat, rep in line_subs or []:
+            s = re.sub(pat, rep, s).strip()
+        if not s:
+            continue
+        if any(re.fullmatch(pat, s) for pat in (drop_line_patterns or [])):
+            continue
+        s = re.sub(r"\s+([;:!?,.])", r"\1", s)
+        if join_elisions:
+            s = re.sub(r"(?<=\w)(['’])\s+(?=\w)", r"\1", s)
+        lines.append(s)
+    return "\n".join(lines)

@@ -161,6 +161,14 @@ def fuzzy_title_key(s: str) -> str:
     return re.sub(r"[\W_]+", "", s)
 
 
+# Pages whose first verses repeat the title (the generic heading stripper would eat them).
+# page -> exact printed heading line to remove.
+OPENING_REPEATS_TITLE: dict[str, str] = {
+    # Source opens: "John Maynard!" / „Wer ist John Maynard?“ / „John Maynard war unser Steuermann,
+    "John Maynard (Fontane)": "John Maynard.",
+}
+
+
 def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None:
     data = ws_api("de", {
         "action": "parse",
@@ -254,6 +262,15 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
     author_last = author.split()[-1].lower() if author else ""
 
     changed = True
+    if page in OPENING_REPEATS_TITLE:
+        # The poem itself opens with lines that repeat its title: strip the printed heading only
+        # (one exact line), never the verses below it.
+        heading = OPENING_REPEATS_TITLE[page]
+        assert lines[0].strip() == heading, f"{page}: expected heading {heading!r}, got {lines[0]!r}"
+        lines = lines[1:]
+        while lines and not lines[0].strip():
+            lines.pop(0)
+        changed = False
     while changed and len(lines) >= 2:
         changed = False
         l0 = lines[0].strip()
@@ -417,7 +434,11 @@ def extract_de_poem(page: str, clean_title: str, author: str = "") -> str | None
     return "\n".join(res_lines).strip()
 
 
-# Consistent post-1901 classical German anthology orthography replacements (preserves meter & rhyme 100%)
+# Post-1901 spelling replacements applied to EVERY non-George poem. A rule belongs here only if it can
+# never turn one word into another anywhere in the corpus (`hohlen -> holen` and `wehrt -> wert`, once
+# listed here for the Rheinweinlied, damaged Rilke, Hofmannsthal and Chamisso: such rules go into the
+# per-poem branch of apply_philological_repairs). Every rule was replayed against all sources on
+# 2026-12-22; see SOURCES.md §3.
 _ORTHO_EXACT_WORDS: list[tuple[str, str]] = [
     (r"\bUeber", "Über"),
     (r"\bueber", "über"),
@@ -545,7 +566,7 @@ _ORTHO_EXACT_WORDS: list[tuple[str, str]] = [
     (r"\bGluth\b", "Glut"),
     (r"\bFeuersgluth\b", "Feuersglut"),
     (r"\bFluth(en)?\b", r"Flut\1"),
-    (r"\bSündfluth\b", "Sintflut"),
+    (r"\bSündfluth\b", "Sündflut"),
     (r"\bMeersfluth\b", "Meersflut"),
     (r"\bfluthen\b", "fluten"),
     (r"\bBlüth(?=’|\b)", "Blüt"),
@@ -648,10 +669,8 @@ _ORTHO_EXACT_WORDS: list[tuple[str, str]] = [
     (r"\bSchneees\b", "Schnees"),
     (r"\bfrölich(\w*)\b", r"fröhlich\1"),
     (r"\bPohlen\b", "Polen"),
-    (r"\bhohlen\b", "holen"),
     (r"\bwayland\b", "weiland"),
     (r"\bCreter\b", "Kreter"),
-    (r"\bwehrt\b", "wert"),
     (r"\bdabey\b", "dabei"),
     (r"\bDabey\b", "Dabei"),
     (r"\bErzgebürge\b", "Erzgebirge"),
@@ -659,7 +678,7 @@ _ORTHO_EXACT_WORDS: list[tuple[str, str]] = [
     (r"\bQueer\b", "Quer"),
     (r"\bSanct\b", "Sankt"),
     (r"\bHungarn\b", "Ungarn"),
-    (r"\bMusicir’n\b", "Musiziern"),
+    (r"\bMusicir’n\b", "Musizier’n"),
     (r"\bTirelir’n\b", "Tirilier’n"),
     (r"\beinmarschir’n\b", "einmarschier’n"),
 ]
@@ -714,7 +733,14 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Claudius ---
     elif page == "Abendlied (Matthias Claudius)":
+        # Declared emendation: cited page prints "im Himmel"; "in Himmel" is the reading of two cached
+        # witnesses (Kluge, Auswahl deutscher Gedichte, 1901; Google-scanned anthology). See SOURCES.md.
         text = text.replace("Laß uns im Himmel kommen,", "Laß uns in Himmel kommen,")
+
+    elif page == "Rheinweinlied":
+        # 1776 spellings of "holen" and "wert", bounded to this poem (never global)
+        assert text.count("hohlen") == 2 and text.count("der Stelle wehrt") == 1
+        text = text.replace("hohlen", "holen").replace("der Stelle wehrt", "der Stelle wert")
 
     # --- Hölty ---
     elif page == "Aufmunterung zur Freude":
@@ -741,6 +767,12 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
     elif page == "Der König von Thule":
         if text.startswith("„") and text.endswith("“"):
             text = text[1:-1].strip()
+
+    elif page == "Kennst du das Land? wo die Citronen blühn":
+        # Lehrjahre 1795 print. Two 1795 spellings modernised like everywhere else; the modern forms are
+        # those of the cached witness Bruns, A Book of German Lyrics (1921): "Möcht' ich", "Höhlen".
+        assert text.count("Mögt ich") == 2 and text.count("Hölen") == 1
+        text = text.replace("Mögt ich", "Möcht’ ich").replace("Hölen", "Höhlen")
 
     elif page == "Heidenröslein":
         text = text.replace("Mußte es eben leiden.", "Mußt’ es eben leiden.")
@@ -793,6 +825,7 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Tieck ---
     elif page == "Herbstlied (Tieck)":
+        # Declared emendation (cited page: "süßen wunderbaren"); reading of a cached Google-scanned anthology.
         text = text.replace("Mit süßen wunderbaren Ton:", "Mit süßem, wunderbarem Ton:")
 
     # --- Chamisso ---
@@ -884,6 +917,8 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Lenau ---
     elif page == "Blick in den Strom":
+        # Declared emendation (cited page: "Leib"); "Leid" is the reading quoted in the cached witness
+        # de.wikisource "Lenaus Braut" (Die Gartenlaube 1889, Heft 49).
         text = text.replace("Die Seele sieht mit ihrem Leib", "Die Seele sieht mit ihrem Leid")
 
     elif page == "Eitel nichts!":
@@ -928,6 +963,7 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Herwegh ---
     elif page == "Bundeslied für den Allgemeinen deutschen Arbeiterverein":
+        # Declared emendation of an evident misprint (cited page: "Füllt" between "Schürfst" and "Füllst")
         text = text.replace("Füllt des Ueberflusses Horn,", "Füllst des Überflusses Horn,").replace(
             "Füllt des Überflusses Horn,", "Füllst des Überflusses Horn,"
         )
@@ -982,6 +1018,10 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
             )
         )
         text = re.sub(r"\n*\*\s*\*\s*\*\n*", "\n\n", text)
+        # Opening as printed: "John Maynard!" and the question, each followed by a blank line
+        # (the source indents both lines alike; a leading indent cannot be kept on a first line).
+        opening = "John Maynard!\n\n„Wer ist John Maynard?“\n\n„John Maynard war unser Steuermann,"
+        assert text.startswith(opening), text[:80]
 
     elif page == "Gorm Grymme (Fontane)":
         text = (
@@ -1004,10 +1044,8 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
         )
 
     elif page == "Die Füße im Feuer":
-        text = text.replace(
-            "Dem gestern braun sich noch gekraust das Haar.",
-            "Dem gestern dunkelbraun sich noch gekraust das Haar.",
-        )
+        # "Dem gestern braun sich noch gekraust das Haar." is the reading of the cited 1882 first edition;
+        # the later "dunkelbraun" was typed without a witness in v1.1.0 and has been withdrawn.
         # Replace nested „…“ inside the courier's direct-speech monologue with single quotes ‚…‘
         # while keeping top-level direct speech in the dream („Gesteh!“ … „Gib ihn heraus!“) in outer „…“
         text = (
@@ -1056,12 +1094,15 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Stefan George ---
     elif page == "Litanei":
-        # Rejoin George's 32 caesura-broken half-lines into 16 full verses in 4 quatrains
+        # Source layout kept: 8 stanzas of 4 short lines, every second line indented (as printed)
         raw_stanzas = [s for s in text.split("\n\n") if s.strip()]
-        half_lines = [ln.strip() for st in raw_stanzas for ln in st.split("\n") if ln.strip()]
-        assert len(half_lines) == 32, f"Expected 32 half-lines in Litanei, got {len(half_lines)}"
-        full_lines = [f"{half_lines[k]} {half_lines[k + 1]}" for k in range(0, 32, 2)]
-        text = "\n\n".join("\n".join(full_lines[i : i + 4]) for i in range(0, 16, 4))
+        assert len(raw_stanzas) == 8, f"Expected 8 stanzas in Litanei, got {len(raw_stanzas)}"
+        out_stanzas = []
+        for st in raw_stanzas:
+            ls = [ln.strip() for ln in st.split("\n") if ln.strip()]
+            assert len(ls) == 4, f"Expected 4 lines per Litanei stanza, got {len(ls)}"
+            out_stanzas.append("\n".join([ls[0], "\u2003" + ls[1], ls[2], "\u2003" + ls[3]]))
+        text = "\n\n".join(out_stanzas)
 
     # --- Christian Morgenstern ---
     elif page == "Die unmögliche Tatsache":
@@ -1092,8 +1133,10 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
         )
 
     elif page == "Terzinen über Vergänglichkeit (I–IV)":
-        # Strip standalone Roman section numerals I..IV per CORPUS_RULES.md §2 while keeping stanza breaks
-        text = re.sub(r"(?m)^(?:I|II|III|IV)\.?\n", "", text)
+        # Four separate pieces: the source numerals I..IV are kept, each on its own line before its piece
+        parts = re.split(r"(?m)^(I|II|III|IV)\n", text)
+        assert parts[0] == "" and parts[1::2] == ["I", "II", "III", "IV"], parts[1::2]
+        text = "\n\n".join(f"{num}\n\n{body.strip()}" for num, body in zip(parts[1::2], parts[2::2]))
 
     # --- Rainer Maria Rilke ---
     elif page == "Herbsttag":
@@ -1122,10 +1165,17 @@ def apply_philological_repairs(text: str, author: str, page: str, clean_title: s
 
     # --- Georg Heym ---
     elif page == "Ophelia":
-        # Strip standalone Roman numeral II. per CORPUS_RULES.md §2 while keeping clean quatrain break
-        text = re.sub(r"(?m)^(?:I|II)\.?\n", "", text)
+        # Two parts: the source numeral "II." is kept on its own line (the source prints no "I.")
+        assert text.count("\nII.\n") == 1
+        text = text.replace("\nII.\n", "\nII.\n\n")
 
     # --- Franz Werfel ---
+    elif page == "Vater und Sohn (Werfel)":
+        # Declared emendation (cited page: "hauserhabenen"); reading of the cached scan of
+        # Menschheitsdämmerung (Rowohlt, 1920): "An des Tisches hauserhabenem Frieden,"
+        assert text.count("hauserhabenen Frieden") == 1
+        text = text.replace("hauserhabenen Frieden", "hauserhabenem Frieden")
+
     elif page == "Eine alte Frau geht":
         text = text.replace(
             "Da wir brachen in die Zeiten ein.\n\nWie wir in dem Unbekannten hängen,",
@@ -1166,7 +1216,7 @@ NON_DEC = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 NO_DEC_JAN = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 
 # 251 verified de.wikisource.org poems (author, ws_page, clean_title, year, collection, era, style, extra_opts)
-WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
+WIKISOURCE_ITEMS: list[tuple[str, str, str, int | None, str, str, str, dict]] = [
     # =========================================================================
     # AUFKLÄRUNG & STURM UND DRANG
     # =========================================================================
@@ -1188,14 +1238,14 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     # Goethe Sturm und Drang / early Weimar lyrics (1771–1789)
     ("Johann Wolfgang von Goethe", "Erlkönig", "Erlkönig", 1782, "Die Fischerin", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
     ("Johann Wolfgang von Goethe", "Heidenröslein", "Heidenröslein", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
-    ("Johann Wolfgang von Goethe", "Wandrers Nachtlied", "Wandrers Nachtlied I (Der du von dem Himmel bist)", 1780, "Christliches Magazin", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Wandrers Nachtlied", "Wandrers Nachtlied I (Der du von dem Himmel bist)", 1827, "Werke. Vollständige Ausgabe letzter Hand", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
     ("Johann Wolfgang von Goethe", "Ein Gleiches", "Wandrers Nachtlied II (Über allen Gipfeln)", 1815, "Werke", "klassik", "lied_strophe", {}),
     ("Johann Wolfgang von Goethe", "An den Mond", "An den Mond", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "lied_strophe", {}),
-    ("Johann Wolfgang von Goethe", "Prometheus (Gedicht, späte Fassung)", "Prometheus", 1785, "Über die Lehre des Spinoza", "aufklaerung_sturm_und_drang", "freier_vers_moderne", {}),
+    ("Johann Wolfgang von Goethe", "Prometheus (Gedicht, späte Fassung)", "Prometheus", 1827, "Werke. Vollständige Ausgabe letzter Hand", "aufklaerung_sturm_und_drang", "freier_vers_moderne", {}),
     ("Johann Wolfgang von Goethe", "Ganymed", "Ganymed", 1789, "Goethes Schriften", "aufklaerung_sturm_und_drang", "freier_vers_moderne", {"allowedMonths": [3, 4, 5]}),
     ("Johann Wolfgang von Goethe", "Gränzen der Menschheit (1789)", "Grenzen der Menschheit", 1789, "Goethes Schriften", "klassik", "freier_vers_moderne", {}),
-    ("Johann Wolfgang von Goethe", "Der König von Thule", "Der König in Thule", 1782, "Volks- und andere Lieder", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {}),
-    ("Johann Wolfgang von Goethe", "Kennst du das Land, wo die Citronen blühn", "Mignon (Kennst du das Land)", 1795, "Wilhelm Meisters Lehrjahre", "klassik", "lied_strophe", {}),
+    ("Johann Wolfgang von Goethe", "Der König von Thule", "Der König in Thule", None, "", "aufklaerung_sturm_und_drang", "ballade_erzaehlung", {"sourceYear": 1899}),
+    ("Johann Wolfgang von Goethe", "Kennst du das Land? wo die Citronen blühn", "Mignon (Kennst du das Land)", 1795, "Wilhelm Meisters Lehrjahre", "klassik", "lied_strophe", {}),
     ("Johann Wolfgang von Goethe", "Der Zauberlehrling (1827)", "Der Zauberlehrling", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "ballade_erzaehlung", {}),
     ("Johann Wolfgang von Goethe", "Gefunden", "Gefunden", 1815, "Werke", "klassik", "lied_strophe", {}),
 
@@ -1214,7 +1264,7 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Friedrich Hölderlin", "Abendphantasie (Friedrich Hölderlin)", "Abendphantasie", 1799, "Britischer Damenkalender auf das Jahr 1800", "klassik", "ode_hymne", {}),
     ("Friedrich Hölderlin", "Die Heimath", "Die Heimat", 1799, "Taschenbuch für Frauenzimmer von Bildung 1800", "klassik", "ode_hymne", {}),
     ("Friedrich Hölderlin", "Sokrates und Alcibiades", "Sokrates und Alkibiades", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
-    ("Friedrich Hölderlin", "An den Aether", "An den Äther", 1797, "Die Horen", "klassik", "ode_hymne", {}),
+    ("Friedrich Hölderlin", "An den Aether", "An den Äther", 1797, "Musen-Almanach für das Jahr 1798", "klassik", "ode_hymne", {}),
     ("Friedrich Hölderlin", "Die Nacht (Hölderlin)", "Die Nacht", 1806, "Musenalmanach für das Jahr 1807", "klassik", "elegie_reflexion", {}),
     ("Friedrich Hölderlin", "Abbitte", "Abbitte", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
     ("Friedrich Hölderlin", "Die Kürze", "Die Kürze", 1798, "Musen-Almanach für das Jahr 1799", "klassik", "ode_hymne", {}),
@@ -1231,8 +1281,8 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Adelbert von Chamisso", "Tragische Geschichte", "Tragische Geschichte", 1822, "Gedichte", "romantik", "ballade_erzaehlung", {}),
     ("Adelbert von Chamisso", "Die Löwenbraut", "Die Löwenbraut", 1827, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NO_DEC_JAN}),
     ("Ludwig Uhland", "Frühlingsglaube", "Frühlingsglaube", 1813, "Deutscher Dichterwald", "romantik", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
-    ("Ludwig Uhland", "Der gute Kamerad (Uhland 1815)", "Der gute Kamerad", 1809, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": NON_DEC}),
-    ("Ludwig Uhland", "Der Wirthin Töchterlein (Uhland)", "Der Wirtin Töchterlein", 1809, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Ludwig Uhland", "Der gute Kamerad (Uhland 1815)", "Der gute Kamerad", 1815, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Ludwig Uhland", "Der Wirthin Töchterlein (Uhland)", "Der Wirtin Töchterlein", 1815, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
     ("Ludwig Uhland", "Die Kapelle", "Die Kapelle", 1806, "Musenalmanach für das Jahr 1807", "romantik", "lied_strophe", {}),
     ("Ludwig Uhland", "Schäfers Sonntagslied", "Schäfers Sonntagslied", 1806, "Musenalmanach für das Jahr 1807", "romantik", "ode_hymne", {}),
     ("Joseph von Eichendorff", "Mondnacht", "Mondnacht", 1837, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": [5, 6, 7]}),
@@ -1258,7 +1308,7 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Wilhelm Müller", "Des Baches Wiegenlied", "Des Baches Wiegenlied", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
     ("Wilhelm Müller", "Der Neugierige", "Der Neugierige", 1821, "Die schöne Müllerin", "romantik", "lied_strophe", {}),
     ("August von Platen", "Das Grab im Busento", "Das Grab im Busento", 1821, "Lyrische Blätter", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
-    ("Wilhelm Hauff", "Reuters Morgengesang", "Reiters Morgenlied", 1824, "Kriegs- und Volkslieder", "romantik", "lied_strophe", {}),
+    ("Wilhelm Hauff", "Reuters Morgengesang", "Reuters Morgengesang", 1824, "Kriegs- und Volkslieder", "romantik", "lied_strophe", {}),
     ("Wilhelm Hauff", "Soldatenliebe", "Soldatenliebe", 1824, "Kriegs- und Volkslieder", "romantik", "lied_strophe", {}),
 
     # Heine Buch der Lieder (1827 edition attested on cached Wikisource #textdaten -> romantik)
@@ -1278,9 +1328,9 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Eduard Mörike", "Im Frühling", "Im Frühling", 1829, "Morgenblatt für gebildete Stände", "romantik", "elegie_reflexion", {"allowedMonths": [3, 4, 5]}),
     ("Eduard Mörike", "An einem Wintermorgen, vor Sonnenaufgang", "An einem Wintermorgen, vor Sonnenaufgang", 1838, "Gedichte", "romantik", "ode_hymne", {"allowedMonths": [12, 1, 2]}),
     ("Eduard Mörike", "Der Feuerreiter", "Der Feuerreiter", 1841, "Gedichte", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC, "sourceYear": 1888}),
-    ("Eduard Mörike", "Gebet (Mörike)", "Gebet", 1832, "Maler Nolten", "romantik", "elegie_reflexion", {}),
+    ("Eduard Mörike", "Gebet (Mörike)", "Gebet", 1848, "Gedichte", "romantik", "elegie_reflexion", {}),
     ("Eduard Mörike", "Elfenlied", "Elfenlied", 1832, "Maler Nolten", "romantik", "lied_strophe", {}),
-    ("Eduard Mörike", "Citronenfalter im April", "Zitronenfalter im April", 1838, "Gedichte", "romantik", "lied_strophe", {"allowedMonths": [4]}),
+    ("Eduard Mörike", "Citronenfalter im April", "Zitronenfalter im April", None, "", "romantik", "lied_strophe", {"allowedMonths": [4], "sourceYear": 1878}),
     ("Eduard Mörike", "Die Geister am Mummelsee", "Die Geister am Mummelsee", 1829, "Damen-Zeitung", "romantik", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
 
     # =========================================================================
@@ -1292,7 +1342,7 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Annette von Droste-Hülshoff", "Am Thurme", "Am Turme", 1842, "Morgenblatt für gebildete Leser", "realismus_neunzehntes", "elegie_reflexion", {}),
     ("Heinrich Heine", "Nachtgedanken (Heine)", "Nachtgedanken", 1843, "Neue Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
     ("Heinrich Heine", "Die schlesischen Weber", "Die schlesischen Weber", 1847, "Album. Originalpoesien", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
-    ("Heinrich Heine", "Leise zieht durch mein Gemüth", "Leise zieht durch mein Gemüt", 1831, "Neue Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
+    ("Heinrich Heine", "Leise zieht durch mein Gemüth", "Leise zieht durch mein Gemüt", 1844, "Neue Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
     ("Heinrich Heine", "Der Asra", "Der Asra", 1851, "Romanzero", "realismus_neunzehntes", "ballade_erzaehlung", {}),
     ("Heinrich Heine", "Enfant Perdu", "Enfant perdu", 1851, "Romanzero", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
     ("Heinrich Heine", "Gedächtnißfeier", "Gedächtnisfeier", 1851, "Romanzero", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": NON_DEC}),
@@ -1300,13 +1350,13 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("August Heinrich Hoffmann von Fallersleben", "Frühlings Ankunft", "Frühlings Ankunft", 1843, "Fünfzig Kinderlieder", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [3, 4, 5]}),
     ("August Kopisch", "Historie von Noah", "Historie von Noah", 1836, "Gedichte", "realismus_neunzehntes", "ballade_erzaehlung", {}),
     ("Nikolaus Lenau", "Winternacht (Nikolaus Lenau)", "Winternacht", 1832, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [12, 1, 2]}),
-    ("Nikolaus Lenau", "Blick in den Strom", "Blick in den Strom", 1844, "Neuere Gedichte", "realismus_neunzehntes", "elegie_reflexion", {}),
+    ("Nikolaus Lenau", "Blick in den Strom", "Blick in den Strom", 1858, "Dichterischer Nachlaß", "realismus_neunzehntes", "elegie_reflexion", {}),
     ("Nikolaus Lenau", "Herbstentschluss", "Herbstentschluß", 1834, "Gedichte", "realismus_neunzehntes", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
     ("Nikolaus Lenau", "Herbst (Lenau)", "Herbst", 1836, "Neuere Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
-    ("Nikolaus Lenau", "Eitel nichts!", "Eitel nichts!", 1844, "Gedichte", "realismus_neunzehntes", "sonett", {}),
+    ("Nikolaus Lenau", "Eitel nichts!", "Eitel nichts!", 1858, "Dichterischer Nachlaß", "realismus_neunzehntes", "sonett", {}),
     ("Nikolaus Lenau", "An meine Rose", "An meine Rose", 1838, "Neuere Gedichte", "realismus_neunzehntes", "lied_strophe", {}),
     ("Ferdinand Freiligrath", "Von unten auf", "Von unten auf!", 1846, "Ça ira!", "realismus_neunzehntes", "ode_hymne", {"allowedMonths": NON_DEC}),
-    ("Georg Herwegh", "Bundeslied für den Allgemeinen deutschen Arbeiterverein", "Bundeslied", 1863, "Bundeslied", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": NON_DEC}),
+    ("Georg Herwegh", "Bundeslied für den Allgemeinen deutschen Arbeiterverein", "Bundeslied", 1863, "Vorwärts (hrsg. von Rudolf Lavant)", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": NON_DEC, "sourceYear": 1886}),
     ("Georg Herwegh", "Achtzehnter März", "Achtzehnter März", 1873, "Der Volksstaat", "realismus_neunzehntes", "ode_hymne", {"fixedDate": [3, 18]}),
     ("Georg Weerth", "Das Hungerlied", "Das Hungerlied", 1848, "Neue Rheinische Zeitung", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": NON_DEC}),
     ("Georg Weerth", "Der Kanonengießer", "Der Kanonengießer", 1846, "Gesellschaftsspiegel", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
@@ -1341,7 +1391,7 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Ada Christen", "Abendbild", "Abendbild", 1870, "Aus der Asche", "realismus_neunzehntes", "lied_strophe", {}),
     ("Wilhelm Busch", "Es sitzt ein Vogel auf dem Leim", "Es sitzt ein Vogel auf dem Leim", 1874, "Kritik des Herzens", "realismus_neunzehntes", "lied_strophe", {}),
     ("Wilhelm Busch", "Summa summarum", "Summa summarum", 1874, "Dideldum!", "realismus_neunzehntes", "elegie_reflexion", {}),
-    ("Detlev von Liliencron", "Trutz, Blanke Hans", "Trutz, Blanke Hans", 1890, "Der Haidegänger", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Detlev von Liliencron", "Trutz, Blanke Hans", "Trutz, Blanke Hans", 1883, "Adjutantenritte und andere Gedichte", "realismus_neunzehntes", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
     ("Detlev von Liliencron", "April (Liliencron)", "April", 1889, "Gedichte", "realismus_neunzehntes", "lied_strophe", {"allowedMonths": [4]}),
     ("Friedrich Nietzsche", "Sils-Maria", "Sils-Maria", 1887, "Lieder des Prinzen Vogelfrei", "realismus_neunzehntes", "elegie_reflexion", {}),
     ("Friedrich Nietzsche", "Nach neuen Meeren", "Nach neuen Meeren", 1887, "Lieder des Prinzen Vogelfrei", "realismus_neunzehntes", "lied_strophe", {}),
@@ -1376,8 +1426,8 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Hugo von Hofmannsthal", "Erlebnis", "Erlebnis", 1892, "Blätter für die Kunst", "moderne", "elegie_reflexion", {"allowedMonths": [5, 6]}),
     ("Hugo von Hofmannsthal", "Ein Traum von großer Magie", "Ein Traum von großer Magie", 1896, "Blätter für die Kunst", "moderne", "ode_hymne", {}),
     ("Hugo von Hofmannsthal", "Lebenslied", "Lebenslied", 1896, "Wiener Rundschau", "moderne", "ode_hymne", {}),
-    ("Rainer Maria Rilke", "Der Panther", "Der Panther", 1903, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
-    ("Rainer Maria Rilke", "Herbsttag", "Herbsttag", 1902, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10]}),
+    ("Rainer Maria Rilke", "Der Panther", "Der Panther", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Rainer Maria Rilke", "Herbsttag", "Herbsttag", 1906, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10]}),
     ("Rainer Maria Rilke", "Archaïscher Torso Apollos", "Archaischer Torso Apollos", 1908, "Der neuen Gedichte anderer Teil", "moderne", "sonett", {"allowMidSentenceBreak": True}),
     ("Rainer Maria Rilke", "Das Karussell", "Das Karussell", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
     ("Rainer Maria Rilke", "Römische Fontäne", "Römische Fontäne", 1907, "Neue Gedichte", "moderne", "sonett", {"allowMidSentenceBreak": True}),
@@ -1387,10 +1437,10 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Rainer Maria Rilke", "Spätherbst in Venedig", "Spätherbst in Venedig", 1908, "Der neuen Gedichte anderer Teil", "moderne", "sonett", {"allowMidSentenceBreak": True, "allowedMonths": [10, 11]}),
     ("Rainer Maria Rilke", "Spanische Tänzerin (Neue Gedichte)", "Spanische Tänzerin", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
     ("Rainer Maria Rilke", "Liebes-Lied", "Liebes-Lied", 1907, "Neue Gedichte", "moderne", "lied_strophe", {}),
-    ("Rainer Maria Rilke", "Herbst (Rilke)", "Herbst", 1902, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10, 11], "sourceYear": 1906}),
+    ("Rainer Maria Rilke", "Herbst (Rilke)", "Herbst", 1906, "Das Buch der Bilder", "moderne", "elegie_reflexion", {"allowedMonths": [9, 10, 11]}),
     ("Rainer Maria Rilke", "Ernste Stunde", "Ernste Stunde", 1906, "Das Buch der Bilder", "moderne", "elegie_reflexion", {}),
     ("Rainer Maria Rilke", "Der Schwan (Rilke)", "Der Schwan", 1907, "Neue Gedichte", "moderne", "elegie_reflexion", {}),
-    ("Rainer Maria Rilke", "Eingang (Rainer Maria Rilke)", "Eingang", 1902, "Das Buch der Bilder", "moderne", "lied_strophe", {}),
+    ("Rainer Maria Rilke", "Eingang (Rainer Maria Rilke)", "Eingang", 1906, "Das Buch der Bilder", "moderne", "lied_strophe", {}),
     ("Georg Trakl", "Grodek", "Grodek", 1915, "Der Brenner", "moderne", "freier_vers_moderne", {"posthumousPre1931": True, "allowedMonths": [9, 10, 11]}),
     ("Georg Trakl", "Verklärter Herbst", "Verklärter Herbst", 1913, "Gedichte", "moderne", "lied_strophe", {"allowedMonths": [9, 10, 11]}),
     ("Georg Trakl", "De profundis", "De profundis", 1913, "Gedichte", "moderne", "freier_vers_moderne", {"allowedMonths": [9, 10, 11]}),
@@ -1417,7 +1467,7 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Else Lasker-Schüler", "Weltflucht", "Weltflucht", 1917, "Die gesammelten Gedichte", "moderne", "freier_vers_moderne", {}),
     ("Else Lasker-Schüler", "Mein stilles Lied", "Mein stilles Lied", 1917, "Die gesammelten Gedichte", "moderne", "freier_vers_moderne", {"allowMidSentenceBreak": True}),
     ("Alfred Lichtenstein", "Die Dämmerung", "Die Dämmerung", 1911, "Der Sturm", "moderne", "elegie_reflexion", {}),
-    ("Alfred Lichtenstein", "Punkt", "Punkt", 1913, "Die Dämmerung", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
+    ("Alfred Lichtenstein", "Punkt", "Punkt", 1914, "Die Aktion", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
     ("Alfred Lichtenstein", "Die Stadt (Alfred Lichtenstein)", "Die Stadt", 1913, "Die Aktion", "moderne", "elegie_reflexion", {"allowedMonths": NON_DEC}),
     ("August Stramm", "Patrouille", "Patrouille", 1915, "Der Sturm", "moderne", "freier_vers_moderne", {"allowedMonths": NO_DEC_JAN}),
     ("August Stramm", "Sturmangriff", "Sturmangriff", 1915, "Der Sturm", "moderne", "freier_vers_moderne", {"allowedMonths": NO_DEC_JAN}),
@@ -1428,9 +1478,9 @@ WIKISOURCE_ITEMS: list[tuple[str, str, str, int, str, str, str, dict]] = [
     ("Franz Werfel", "Als mich dein Wandeln an den Tod verzückte", "Als mich dein Wandeln an den Tod verzückte", 1913, "Wir sind", "moderne", "sonett", {"allowedMonths": NON_DEC}),
     ("Franz Werfel", "Vater und Sohn (Werfel)", "Vater und Sohn", 1913, "Wir sind", "moderne", "ode_hymne", {}),
     ("Franz Werfel", "Eine alte Frau geht", "Eine alte Frau geht", 1913, "Wir sind", "moderne", "elegie_reflexion", {"allowedMonths": [10, 11]}),
-    ("Karl Kraus", "Bekenntnis (Kraus)", "Bekenntnis", 1917, "Worte in Versen", "moderne", "elegie_reflexion", {}),
-    ("Karl Kraus", "Flieder (Kraus)", "Flieder", 1916, "Worte in Versen", "moderne", "lied_strophe", {"allowedMonths": [5]}),
-    ("Klabund", "Der Deserteur (Klabund)", "Der Deserteur", 1917, "Die weißen Blätter", "moderne", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
+    ("Karl Kraus", "Bekenntnis (Kraus)", "Bekenntnis", 1920, "Ausgewählte Gedichte", "moderne", "elegie_reflexion", {}),
+    ("Karl Kraus", "Flieder (Kraus)", "Flieder", 1920, "Ausgewählte Gedichte", "moderne", "lied_strophe", {"allowedMonths": [5]}),
+    ("Klabund", "Der Deserteur (Klabund)", "Der Deserteur", 1916, "Dragoner und Husaren", "moderne", "ballade_erzaehlung", {"allowedMonths": NON_DEC}),
     ("Klabund", "Davoser Elegie", "Davoser Elegie", 1927, "Die Harfenjule", "moderne", "freier_vers_moderne", {"allowedMonths": [1, 2]}),
     ("Erich Mühsam", "Der Revoluzzer", "Der Revoluzzer", 1909, "Der Krater", "moderne", "ballade_erzaehlung", {"sourceYear": 1914}),
     ("Joachim Ringelnatz", "Ich habe dich so lieb", "Ich habe dich so lieb", 1928, "Allerdings", "moderne", "lied_strophe", {}),

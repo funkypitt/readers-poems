@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
 """
-Deterministic mechanical source-cache, line-alignment, middle-gap, boundary, and Russian ё-rhyme collator
-for Reader's Poems (v1.1.1).
+Coarse mechanical source-cache collator for Reader's Poems.
 
-Addresses every root cause identified in problemes_critiques_v1.1.md:
-1. Every poem's `source` URL MUST exist in the local disk cache (no dead red links, no Autor: pages,
+What it checks, and what it does not:
+1. Every poem's `source` URL must resolve in the local disk cache (no dead red links, no Autor: pages,
    no secondary wikipedia.org URLs).
-2. Every poem's lines are mechanically aligned word-by-word against its cached primary source text,
-   flagging any fabricated lines, synonym rewrites, or silently dropped middle stanzas.
-3. Source boundaries immediately before line 1 and after the last line are inspected to catch
-   page-break truncations and multi-part excerpts (e.g. Sonnet II without Sonnet I).
-4. Russian poems undergo a strict mechanical rhyme & metrical stress check for restored `ё` vs `е`
-   and standard Russian `!..` / `?..` typography.
+2. Every poem line must have a similar line in the cached source (similarity >= 0.72 after a wide
+   orthographic folding). This catches invented lines and wrong sources. It does NOT catch a replaced
+   word inside a line.
+3. Middle gaps: four or more source verse lines skipped between two matched lines are flagged.
+   Lines missing before the first verse or after the last one are NOT checked here.
+4. Russian poems get a line-end rhyme check for restored `ё` vs `е` and `!..` / `?..` typography.
+
+Passing this tool is not proof of a word-for-word collation. The strict word and boundary report is
+`tools/collate_strict.py`; its findings need a human reading.
 """
 
 from __future__ import annotations
@@ -256,8 +258,11 @@ class SourceCacheIndex:
         return None, f"Uncached external URL '{url}'"
 
 
-def extract_plain_lines_from_source(raw: str, full_page: bool = False) -> list[str]:
-    """Convert HTML, MediaWiki wikitext, or plain/DjVu text into clean sequential lines."""
+def extract_plain_lines_from_source(raw: str, full_page: bool = False, keep_blank: bool = False) -> list[str]:
+    """Convert HTML, MediaWiki wikitext, or plain/DjVu text into clean sequential lines.
+
+    With keep_blank, runs of empty lines are kept as one "" entry (stanza breaks), for tools/collate_strict.py.
+    """
     chunks: list[str] = []
     raw_l = raw.lstrip()
     is_wikitext = raw_l.startswith("{{") or ("<poem" in raw and "mw-parser-output" not in raw and "<!DOCTYPE" not in raw)
@@ -298,6 +303,8 @@ def extract_plain_lines_from_source(raw: str, full_page: bool = False) -> list[s
     for ln in combined.split("\n"):
         s = ln.strip()
         if not s:
+            if keep_blank and out and out[-1] != "":
+                out.append("")
             continue
         # Skip DjVu running page headers like "28 POETAS CONTEMPORÂNEOS" or "- 217 -"
         if re.match(r"^(?:\d{1,4}\s+[A-ZÀ-ÖØ-Þ\s]{5,}|[A-ZÀ-ÖØ-Þ\s]{5,}\s+\d{1,4}|[-—–\s]*\d{1,4}[-—–\s]*)$", s):
@@ -497,8 +504,11 @@ def _ru_rhyme_tail_from_vowel(w: str, idx: int) -> str:
     return coda
 
 
-def check_russian_yo_rhymes_and_typography(text: str) -> list[str]:
-    """Detect any Russian line where restored `ё` clashes with an `е` rhyme partner or metrical stress."""
+def check_russian_yo_rhymes_and_typography(text: str, unrhymed: bool = False) -> list[str]:
+    """Detect any Russian line where restored `ё` clashes with an `е` rhyme partner or metrical stress.
+
+    `unrhymed` (poem field `unrhymed: true`) skips the line-end rhyme pairing for blank or free verse.
+    """
     issues: list[str] = []
 
     for rx, msg in RU_FALSE_YO_PHRASES:
@@ -508,7 +518,7 @@ def check_russian_yo_rhymes_and_typography(text: str) -> list[str]:
     if "!…" in text or "?…" in text:
         issues.append("Russian typography uses '!…' or '?…' instead of standard '!..' / '?..'")
 
-    stanzas = [st for st in text.split("\n\n") if st.strip()]
+    stanzas = [] if unrhymed else [st for st in text.split("\n\n") if st.strip()]
     global_line = 0
     for st in stanzas:
         st_lines = [ln.strip() for ln in st.split("\n") if ln.strip()]
@@ -608,10 +618,10 @@ def main() -> None:
                         f"{label} matched={res['matched_ratio']} unmatched={len(res['unmatched_lines'])}/{res['line_count']} "
                         f"sample={res['unmatched_lines'][:2]}"
                     )
-                if res["middle_gap"] >= 4:
+                if res["middle_gap"] >= 4 and not p.get("allowSourceComposite"):
                     gaps.append(f"{label} skipped ~{res['middle_gap']} verse lines in middle of source!")
             if lg == "ru":
-                for iss in check_russian_yo_rhymes_and_typography(p["text"]):
+                for iss in check_russian_yo_rhymes_and_typography(p["text"], unrhymed=bool(p.get("unrhymed"))):
                     ru_yo.append(f"{label} {iss}")
 
         print(
@@ -631,7 +641,7 @@ def main() -> None:
     if total_issues:
         print(f"\nCOLLATION FOUND {total_issues} ISSUES TO RESOLVE.")
         sys.exit(1)
-    print("\nALL REQUESTED CORPORA 100% MECHANICALLY COLLATED AGAINST CACHED PRIMARY SOURCES!")
+    print("\nCoarse collation passed (sources cached, every line found). Word-level check: tools/collate_strict.py")
 
 
 if __name__ == "__main__":

@@ -26,13 +26,14 @@ sys.path.insert(0, str(PT_DIR))
 import validate_corpus as vc
 import pt_ws
 import extractors as ex
-from modernize_pt import POET_NORM, clean_typography, format_sonnet_4433, modernize_poem_text
+from modernize_pt import POET_NORM, clean_typography, format_sonnet_4433, modernize_poem_text, regroup_uniform_stanzas
 from curated_texts_pt import CURATED_TEXTS, apply_philological_repairs
 
 EPIGRAPH_ATTR_PAT = re.compile(
     r"^(?:V\.\s*HUGO\.?|VICTOR HUGO\.?|SHELLEY\.?|OSSIAN\.?|CHATEAUBRIAND\.?|Shakesp\.?|Filinto\.?|Camoens\.?|"
     r"Tibulo\.?|METASTASIO\.?|TURQUETY\.?|S\.\s*BEUVE\.?|\(Laurindo\.?\)|\(Dante\.?\)|\(F\.[^\)]*\)|"
-    r"\(Palavra do Senhor a Jeremias\)\.?|\(Velha Comedia Italiana\)\.?|DANTE,?\s*Purgat[óo]rio\.?)$",
+    r"\(Palavra do Senhor a Jeremias\)\.?|\(Velha Comedia Italiana\)\.?|DANTE,?\s*Purgat[óo]rio\.?|"
+    r"FR\.\s*LU[IÍ]S DE SOUSA\.?)$",
     flags=re.IGNORECASE,
 )
 
@@ -99,7 +100,7 @@ def strip_paratext(title: str, text: str) -> str:
         last = lines[-1].strip()
         if last in ("*", "«", "»") or re.match(r"^\*?[IVXLCDM]+\*?$", last):
             lines.pop()
-        elif re.match(r"^(?:Coimbra|Evora|Évora|Silves|Lisboa|Porto|Luanda)\.$", last):
+        elif re.match(r"^(?:Coimbra|Evora|Évora|Silves|Lisboa|Porto|Luanda|Messines)\.$", last):
             lines.pop()
         elif re.match(
             r"^(?:Paris|Lisboa|Porto|Coimbra|Natal|Rio|Luanda|Julho|Agosto|Março|Maio|Junho|Novembro|Outubro|Dezembro)[^\n]{0,35}\b1[89]\d{2}[^\n]{0,20}$",
@@ -136,11 +137,53 @@ CANDIDATES = [
     # =========================================================================
     # ERA 0: trovadorismo (5 iconic, limpid medieval cantigas — exact PD text)
     # =========================================================================
-    (("ws", "Ai flores, ai flores do verde pino"), "Ai flores, ai flores do verde pino", "Dom Dinis", 1261, 1325, None, "Cancioneiro da Biblioteca Nacional", "trovadorismo", "cancao_redondilha", {"sourceYear": 1875, "medievalEdition": True}),
-    (("ws", "Quer'eu em maneira de proençal"), "Quer’eu em maneira de proençal", "Dom Dinis", 1261, 1325, None, "Cancioneiro da Biblioteca Nacional", "trovadorismo", "cancao_redondilha", {"sourceYear": 1875, "medievalEdition": True}),
-    (("ws", "Ondas do mar de Vigo"), "Ondas do mar de Vigo", "Martim Codax", 1230, 1297, None, "Cancioneiro da Biblioteca Nacional", "trovadorismo", "cancao_redondilha", {"sourceYear": 1875, "medievalEdition": True}),
+    # v1.1.2: the four cantigas below were taken from Wikisource pages that name no edition. They now carry the exact
+    # text of a printed edition: A. F. G. Bell, The Oxford Book of Portuguese Verse (Oxford, 1925), n.os 71, 20, 50, and
+    # Caetano Lopes de Moura, Cancioneiro d'el-rei D. Diniz (Paris, Aillaud, 1847), pp. 64-65. Every OCR repair was read
+    # on the page image kept in witnesses/ (bell1925_p*.jpg, moura1847_p*.jpg). No spelling is modernised.
+    # (Lang's critical text, Halle 1894, n.º XLIII, was collated too — witnesses/lang1894_p*.jpg — but his apparatus
+    # sits between the stanzas at the page break and the shared collator reads it as a dropped stanza.)
+    (("ocr", "https://archive.org/download/oxfordbookofport0000aubr/oxfordbookofport0000aubr_djvu.txt", "pesa-mi pois mentio a seu grado, \nAi madre, moiro d’ amor! \n\n\nCossante \n", "\n72, Cossante", {
+        "stanza": 3, "join_elisions": True,
+        "drop": [r"64", r"KING DINIS"],
+        "repairs": [
+            ("\nI flores, ai flores do verde pino,", "\nAi flores, ai flores do verde pino,"),  # drop cap «AI»
+            ("que é viv’ e sano, \nAi Deus, e u é? \n\nE eu ben vos digo que é san’", "que é viv’ e sano. \nAi Deus, e u é? \n\nE eu ben vos digo que é san’"),  # p. 65: full stop
+            ("e sera vosc’ ant’ o prazo saido.", "e será vosc’ ant’ o prazo saido."),
+            ("e sera vosc’ ant’ o prazo passado, \nAi Deus, ce u é?", "e será vosc’ ant’ o prazo passado. \nAi Deus, e u é?"),
+        ],
+    }), "Ai flores, ai flores do verde pino", "Dom Dinis", 1261, 1325, None, "", "trovadorismo", "cancao_redondilha", {"sourceYear": 1925, "medievalEdition": True}),
+    (("ocr", "https://archive.org/download/cancioneirodelre00dini/cancioneirodelre00dini_djvu.txt", "\n^    64    '^ \n", "\nMesura  '  seria", {
+        "stanza": 7, "join_elisions": True,
+        "drop": [r"\^ 65 -\^"],
+        "repairs": [
+            ("agora  ura  cantar", "agora  um  cantar"), ("muyfy  loar", "muyt' y  loar"), ("do  mundo  vai", "do  mundo  val"),
+            ("hu  deve  \\  er  deu  Ihi", "hu  deve;  er  deu  lhi"), ("non  Ihi  fez", "non  lhi  fez"), ("que  Ih' outra", "que  lh' outra"),
+            ("seu  ben ,  ai.", "seu  ben ,  al."),
+        ],
+    }), "Quer’eu en maneyra de proençal", "Dom Dinis", 1261, 1325, None, "", "trovadorismo", "cancao_redondilha", {"sourceYear": 1847, "medievalEdition": True}),
+    (("ocr", "https://archive.org/download/oxfordbookofport0000aubr/oxfordbookofport0000aubr_djvu.txt", "MARTIN CODAX \n\n\nBarcarola \n", "\n13 \n\n\nfl. 1250", {
+        "stanza": 3,
+        "repairs": [
+            ("NDAS do mar de Vigo,", "Ondas do mar de Vigo,"),  # drop cap «ONDAS»
+            ("se vistes meu amigo? \nAi Deus, se verr4 cedo !", "se vistes meu amigo? \nAi Deus, se verrá cedo !"),
+            ("se vistes meu amado? \nAi Deus, se verra cedo !", "se vistes meu amado? \nAi Deus, se verrá cedo !"),
+            ("© por que sospiro, \nAi Deus, se verra cedo !", "o por que sospiro, \nAi Deus, se verrá cedo !"),
+            ("por quen ei gran cuidado, \nAi Deus, se verra cedo", "por quen ei gran cuidado, \nAi Deus, se verrá cedo"),  # p. 13: no final mark printed
+        ],
+    }), "Ondas do mar de Vigo", "Martim Codax", 1230, 1297, None, "", "trovadorismo", "cancao_redondilha", {"sourceYear": 1925, "medievalEdition": True}),
     (("curated", "torneol_levad_amigo"), "Alvorada («Levad’, amigo! que dormides as manhanas frias!»)", "Nuno Fernandes Torneol", 1225, 1285, None, "", "trovadorismo", "cancao_redondilha", {"sourceYear": 1910, "medievalEdition": True}),
-    (("ws", "Bailemos nós ja todas tres, ai amigas"), "Bailemos nós ja todas tres, ai amigas", "Airas Nunes", 1230, 1293, None, "Cancioneiro da Biblioteca Nacional", "trovadorismo", "cancao_redondilha", {"sourceYear": 1875, "medievalEdition": True}),
+    (("ocr", "https://archive.org/download/oxfordbookofport0000aubr/oxfordbookofport0000aubr_djvu.txt", "\n50. Bailada \n", "\n\n\n51. Cantiga de amor", {
+        "stanza": 6, "join_elisions": True,
+        "drop": [r"32", r"AIRAS NUNEZ"],
+        "repairs": [
+            ("AILEMOS nos ja", "Bailemos nos ja"),                       # drop cap
+            ("frolidas \nverra bailar, \n", "frolidas \nverrá bailar. \n"),   # p. 32
+            ("lougana como nos loucanas", "louçana como nos louçanas"),
+            ("avelanas \n\nverra bailar.", "avelanas \n\nverrá bailar."),
+            ("bailamos \n\nverra bailar.", "bailamos \n\nverrá bailar."),
+        ],
+    }), "Bailada («Bailemos nos ja todas, todas, ai amigas»)", "Airas Nunes", 1230, 1293, None, "", "trovadorismo", "cancao_redondilha", {"sourceYear": 1925, "medievalEdition": True}),
 
     # =========================================================================
     # ERA 1: renascimento_maneirismo (Target ~48 poems)
@@ -291,7 +334,7 @@ CANDIDATES = [
     (("ws", "À morte de Leandro e Hero"), "À Morte de Leandro e Hero", "Manuel Maria Barbosa du Bocage", 1765, 1805, 1799, "Rimas", "barroco_arcadismo", "soneto", {}),
     (("ws", "Chorosos versos meus desentoados"), "Chorosos versos meus desentoados", "Manuel Maria Barbosa du Bocage", 1765, 1805, 1799, "Rimas", "barroco_arcadismo", "soneto", {}),
     (("ws", "Convite a Marília"), "Convite a Marília", "Manuel Maria Barbosa du Bocage", 1765, 1805, 1799, "Rimas", "barroco_arcadismo", "soneto", {"allowedMonths": [3, 4, 9, 10]}),
-    (("pg", "23109", "+SONETO VIII.+", "+SONETO IX.+"), "Adeus ao Tejo («Não mais, ó Tejo meu, formoso e brando»)", "Manuel Maria Barbosa du Bocage", 1765, 1805, None, "Improvisos de Bocage", "barroco_arcadismo", "soneto", {"sourceYear": 1854}),
+    (("pg", "23109", "+SONETO VIII.+", "+SONETO IX.+"), "Adeus ao Tejo («Não mais, ó Tejo meu, formoso e brando»)", "Manuel Maria Barbosa du Bocage", 1765, 1805, 1805, "Improvisos de Bocage", "barroco_arcadismo", "soneto", {}),  # cached title page: «Lisboa: Impressão Regia, 1805»
     (("ws", "A Ulina"), "A Ulina", "Manuel Maria Barbosa du Bocage", 1765, 1805, 1799, "Rimas", "barroco_arcadismo", "cancao_redondilha", {}),
 
     # =========================================================================
@@ -312,7 +355,8 @@ CANDIDATES = [
     # Alexandre Herculano (1810–1877) — 3 short/medium poems
     (("pg", "25925", "\nA ROSA.\n", "\nO MENDIGO.\n"), "A Rosa", "Alexandre Herculano", 1810, 1877, 1850, "Poesias", "romantismo", "elegia", {}),
     (("pg", "25925", "\nA FELICIDADE.\n", "\nOS INFANTES EM CEUTA.\n"), "A Felicidade", "Alexandre Herculano", 1810, 1877, 1850, "Poesias", "romantismo", "elegia", {}),
-    (("curated", "herculano_a_tempestade"), "A Tempestade («Sibila o vento. Os torreões de nuvens»)", "Alexandre Herculano", 1810, 1877, None, "", "romantismo", "ode_hino", {"sourceYear": 1910}),
+    # Whole poem (140 lines) from the cached Poesias, 2.ª ed. 1860 (PG #25925); v1.1.1 printed 52 lines of it.
+    (("pg", "25925", "\nA TEMPESTADE.\n", "\nO SOLDADO.\n"), "A Tempestade", "Alexandre Herculano", 1810, 1877, None, "Poesias", "romantismo", "ode_hino", {"sourceYear": 1860, "allowLongSummit": True}),
 
     # João de Lemos (1819–1890)
     (("pg", "70764", "A LUA DE LONDRES\n", "Londres 30 de março"), "A Lua de Londres", "João de Lemos", 1819, 1890, 1848, "O Trovador", "romantismo", "cancao_redondilha", {"allowLongSummit": True}),
@@ -331,7 +375,7 @@ CANDIDATES = [
     (("pg", "74854", "METASTASIO.\n", "       *       *       *       *"), "Desejo", "Gonçalves Dias", 1823, 1864, 1846, "Primeiros Cantos", "romantismo", "elegia", {"sourceYear": 1860}),
     (("pg", "74854", "S. BEUVE.\n", "       *       *       *       *"), "Inocência", "Gonçalves Dias", 1823, 1864, 1846, "Primeiros Cantos", "romantismo", "cancao_redondilha", {"sourceYear": 1860}),
     (("pg", "74854", "TURQUETY.\n", "       *       *       *       *"), "Seus Olhos", "Gonçalves Dias", 1823, 1864, 1846, "Primeiros Cantos", "romantismo", "cancao_redondilha", {"sourceYear": 1860}),
-    (("ws", "Recordação (Gonçalves Dias)"), "Recordação", "Gonçalves Dias", 1823, 1864, 1848, "Segundos Cantos", "romantismo", "elegia", {}),
+    (("ws", "Recordação (Gonçalves Dias)"), "Recordação", "Gonçalves Dias", 1823, 1864, 1846, "Primeiros Cantos", "romantismo", "elegia", {}),
 
     # Bernardo Guimarães (1825–1884)
     (("pg", "70764", "Lisboa, 1872.\n\n\nCANTIGA\n", "BERNARDO GUIMARÃES, _Novas Poesias_"), "Cantiga («Aqui neste arvoredo»)", "Bernardo Guimarães", 1825, 1884, 1876, "Novas Poesias", "romantismo", "cancao_redondilha", {}),
@@ -384,7 +428,7 @@ CANDIDATES = [
 
     # Tobias Barreto (1839–1889)
     (("curated", "tobias_pressentimento"), "Pressentimento", "Tobias Barreto", 1839, 1889, 1881, "Dias e Noites", "romantismo", "elegia", {}),
-    (("curated", "tobias_leocadia"), "Leocádia", "Tobias Barreto", 1839, 1889, None, "", "romantismo", "ode_hino", {"sourceYear": 1903}),
+    (("curated", "tobias_leocadia"), "Leocádia", "Tobias Barreto", 1839, 1889, None, "Dias e Noites", "romantismo", "ode_hino", {"sourceYear": 1903}),
     (("curated", "tobias_beija_flor"), "O Beija-Flor", "Tobias Barreto", 1839, 1889, 1881, "Dias e Noites", "romantismo", "romance_narrativo", {}),
 
     # Fagundes Varela (1841–1875) — 5 lyrics <= 84 lines
@@ -407,10 +451,25 @@ CANDIDATES = [
     (("ws", "São duas flores unidas"), "As Duas Flores", "Castro Alves", 1847, 1871, 1870, "Espumas Flutuantes", "romantismo", "cancao_redondilha", {}),
     (("ws", "A canção do africano"), "A Canção do Africano", "Castro Alves", 1847, 1871, 1883, "Os Escravos", "romantismo", "cancao_redondilha", {}),
     (("ws", "A cruz da estrada"), "A Cruz da Estrada", "Castro Alves", 1847, 1871, 1883, "Os Escravos", "romantismo", "romance_narrativo", {}),
-    (("ws", "Vozes d'África"), "Vozes d’África", "Castro Alves", 1847, 1871, 1880, "Os Escravos", "romantismo", "ode_hino", {"allowLongSummit": True}),
+    (("ws", "Vozes d'África"), "Vozes d’África", "Castro Alves", 1847, 1871, 1884, "Os Escravos", "romantismo", "ode_hino", {"allowLongSummit": True}),
 
     # Narcisa Amália (1852–1924)
-    (("curated", "narcisa_no_ermo"), "No Ermo", "Narcisa Amália", 1852, 1924, 1872, "Nebulosas", "romantismo", "elegia", {}),
+    # «Desalento» (Nebulosas, p. 38–39), whole, cut mechanically from the cached OCR. Until v1.1.1 this text was
+    # printed without its first quatrain under the title of another poem of the book («No Ermo»).
+    (("ocr", "https://archive.org/download/Nebulosas/Nebulosas_djvu.txt", "MARTINEZ DE LA ROZA. \n", "\nee E \n", {
+        "stanza": 4,
+        "drop": [r"NEBULOSAS"],
+        "repairs": [
+            ("phantasıa, 6 lindas", "phantasia, ó lindas"),   # dotless i; «ó» read as 6
+            ("no regaco,", "no regaço,"),                     # cedilla lost by the OCR (also below)
+            ("debrucados,", "debruçados,"),
+            ("paixáo", "paixão"),                             # tilde read as acute
+            ("Porque deixas, 6 Deos,", "Por que deixas, ó Deos,"),  # «ó» read as 6; BR interrogative «por que»
+            ("fria ? 1... ", "fria?!... "),                   # «!» read as 1
+            ("descancarei", "descançarei"),
+            ("Enlaca-se", "Enlaça-se"),
+        ],
+    }), "Desalento", "Narcisa Amália", 1852, 1924, 1872, "Nebulosas", "romantismo", "elegia", {}),
     (("curated", "narcisa_fragmentos"), "Fragmentos («Minh’alma é como a rola gemedora»)", "Narcisa Amália", 1852, 1924, None, "", "romantismo", "elegia", {"sourceYear": 1877}),
     (("curated", "narcisa_resignacao"), "Resignação", "Narcisa Amália", 1852, 1924, 1872, "Nebulosas", "romantismo", "elegia", {}),
 
@@ -441,13 +500,13 @@ CANDIDATES = [
 
     # Antero de Quental (1842–1891) — uniform 1886 Os Sonetos Completos!
     (("ws", "Na mão de Deus"), "Na Mão de Deus", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {"fixedDate": [11, 2]}),
-    (("ws", "Sonetos (Antero de Quental, 1880)/Mors - Amor"), "Mors-Amor", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
+    (("ws", "Sonetos (Antero de Quental, 1880)/Mors - Amor"), "Mors-Amor", "Antero de Quental", 1842, 1891, 1880, "Sonetos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "Tormanto do Ideal"), "Tormento do Ideal", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "O Palácio da Ventura"), "O Palácio da Ventura", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "Noturno (Antero de Quental)"), "Noturno", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "Hino à Razão"), "Hino à Razão", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "Ignoto Deo (Antero de Quental)"), "Ignoto Deo", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
-    (("ws", "Sonetos (Antero de Quental, 1880)/Transcendentalismo"), "Transcendentalismo", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
+    (("ws", "Sonetos (Antero de Quental, 1880)/Transcendentalismo"), "Transcendentalismo", "Antero de Quental", 1842, 1891, 1880, "Sonetos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "Sonho oriental"), "Sonho Oriental", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
     (("ws", "A um poeta (Antero de Quental)"), "A um Poeta («Surge et ambula!»)", "Antero de Quental", 1842, 1891, 1886, "Os Sonetos Completos", "realismo_parnasianismo", "soneto", {}),
 
@@ -690,7 +749,14 @@ def norm_key(s: str) -> str:
 
 def main():
     print(f"Total curated candidates in manifest: {len(CANDIDATES)}")
-    ws_pages = [c[0][1] for c in CANDIDATES if c[0][0] == "ws"]
+    # The wikitext cache is keyed by the batch URL (45 titles per call). These four pages are no longer used
+    # (the cantigas now come from printed editions) but stay in the request list, at their old place, so that every
+    # batch URL is unchanged and the build still runs from the cache alone, without network.
+    legacy_batch_pages = [
+        "Ai flores, ai flores do verde pino", "Quer'eu em maneira de proençal",
+        "Ondas do mar de Vigo", "Bailemos nós ja todas tres, ai amigas",
+    ]
+    ws_pages = legacy_batch_pages + [c[0][1] for c in CANDIDATES if c[0][0] == "ws"]
     print(f"Batch-fetching wikitext for {len(set(ws_pages))} unique pt.wikisource pages...")
     wt_map = pt_ws.batch_wikitext(ws_pages)
     print(f"Got wikitext for {len(wt_map)} pages.")
@@ -732,6 +798,16 @@ def main():
             page = spec[1]
             raw_text = pt_ws.parse_poem_html(page, title)
             src_url = f"https://pt.wikisource.org/wiki/{page.replace(' ', '_')}"
+        elif kind == "ocr":
+            # Mechanical slice of a cached Archive.org OCR text with declared OCR repairs (see extractors.py)
+            _, ocr_url, s_anc, e_anc, ocr_opts = spec
+            raw_text = ex.extract_cached_ocr_slice(
+                ocr_url, s_anc, e_anc, ocr_opts.get("repairs"), ocr_opts.get("drop"),
+                ocr_opts.get("more"), ocr_opts.get("line_subs"), bool(ocr_opts.get("join_elisions")),
+            )
+            if raw_text and ocr_opts.get("stanza"):
+                raw_text = regroup_uniform_stanzas(raw_text, ocr_opts["stanza"])
+            src_url = ocr_url
         elif kind == "pg":
             _, gid, s_anc, e_anc = spec
             raw_text = ex.extract_gutenberg_slice(gid, s_anc, e_anc, title=title)

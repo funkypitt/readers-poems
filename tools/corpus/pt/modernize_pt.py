@@ -205,12 +205,15 @@ def _load_dicts():
         "poveirinhos", "pongos", "cousa", "cousas", "inda", "oiro", "doirado", "doira",
         "doudo", "doudas", "doudeja", "endoudecido", "noute", "soidão", "soidões",
         "férvido", "férvidos", "férvida", "férvidas", "fúlgido", "fúlgidos", "fúlgida", "fúlgidas",
-        "púrpuro", "láurea", "perdões", "ludíbrio", "falaz", "minaz", "suez", "páris", "teos",
+        "púrpuro", "láurea", "perdões", "ludíbrio", "falaz", "minaz", "suez", "páris",
     }
     pt_set |= literary_common
     br_set |= literary_common
     pt_all |= literary_common
     br_all |= literary_common
+    # «Teos» (Anacreon's city) is valid only capitalised; lowercase «teos» is the old spelling of «teus»
+    pt_all.add("teos")
+    br_all.add("teos")
     pt_set |= {"vergóntea", "noctâmbula", "noctâmbulo", "epigénesis"}
     pt_all |= {"vergóntea", "noctâmbula", "noctâmbulo", "epigénesis"}
     br_set |= {"vergôntea", "notâmbula", "notâmbulo", "epigênesis"}
@@ -463,6 +466,19 @@ EXACT_COMMON_MAP: dict[str, str] = {
     "cahir": "cair", "caír": "cair", "cahida": "caída", "cahido": "caído", "cahidas": "caídas", "cahistes": "caístes", "cahindo": "caindo", "recahida": "recaída", "descahirá": "descairá",
     "sahir": "sair", "sahia": "saía", "sahistes": "saístes", "sahirás": "sairás", "sairam": "saíram",
     "trahi-me": "traí-me", "esvaiu-se-lhe": "esvaiu-se-lhe",
+    # v1.1.2 (audit 3): h marking a hiatus = stressed í (cahi = caí, cahia = caía; the subjunctive was printed «cáia»)
+    "cahi": "caí", "cahia": "caía", "cahiam": "caíam", "sahi": "saí", "sahiam": "saíam",
+    # v1.1.2 (audit 3): regular spellings that slipped through (d105, d314, d261, d239, d213, d246, d157)
+    "socega": "sossega", "socegam": "sossegam", "socegar": "sossegar",
+    "signal": "sinal", "signaes": "sinais", "officiantes": "oficiantes", "imiguo": "imigo",
+    "merencorio": "merencório", "bréjeira": "brejeira",
+    "adeos": "adeus", "chiméra": "quimera", "chimera": "quimera", "chiméras": "quimeras", "chimeras": "quimeras",
+    "egéa": "egeia", "explendor": "esplendor", "explendores": "esplendores",
+    # Herculano, Poesias 1860 (A Tempestade, whole)
+    "volcões": "vulcões", "volcão": "vulcão", "accendêra": "acendera", "areiaes": "areais", "erguèra": "erguera",
+    "podéra": "pudera", "cançada": "cansada", "accésso": "acesso", "misero": "mísero",
+    # «carmatello» (sic, Parnaso Portuguez Moderno 1877): only ll -> l; the word itself is left as printed
+    "carmatello": "carmatelo",
     "bemdito": "bendito", "bemdita": "bendita", "bemdicta": "bendita", "maldicto": "maldito", "maldicta": "maldita",
     "escripto": "escrito", "escriptura": "escritura", "victima": "vítima", "victimas": "vítimas",
     "extinctos": "extintos", "extincto": "extinto", "instincto": "instinto",
@@ -812,6 +828,8 @@ def modernize_word(token: str, norm: str) -> str:
         cand_aram = m_arao.group(1) + "aram"
         return _apply_case(token, modernize_word(cand_aram, norm))
 
+    if token == "teos":
+        return "teus"
     if low in norm_map:
         return _apply_case(token, norm_map[low])
     if low in EXACT_COMMON_MAP:
@@ -1069,6 +1087,14 @@ def clean_typography(text: str) -> str:
     return text.strip()
 
 
+# Phrases in another language inside a Portuguese poem: never run through the Portuguese moderniser.
+FOREIGN_PHRASES = [
+    "Can you dance the tarantella",
+    # Nobre, «Poveiro»: the fishermen's vow is printed in italics, in their own speech («si», «fôri», «intieiro»)
+    "si o barco fôri intieiro",
+]
+
+
 def modernize_poem_text(text: str, author: str) -> str:
     """Clean typography and modernise orthography according to the poet's national norm."""
     norm = POET_NORM.get(author, "PT")
@@ -1108,6 +1134,8 @@ def modernize_poem_text(text: str, author: str) -> str:
     text = re.sub(r"\bha\b", "há", text)
     text = re.sub(r"\bJa\b", "Já", text)
     text = re.sub(r"\bja\b", "já", text)
+    # Unaccented «es tu» of the 1840s–60s prints (= «és tu»); «es» alone is not a Portuguese word
+    text = re.sub(r"\b([Ee])s(?=[ \t]+tu\b)", lambda m: ("É" if m.group(1) == "E" else "é") + "s", text)
 
     # 3. Conjunction 'Porem'/'porem' (guard against 'a porem', 'de porem', 'para porem', 'sem porem', 'por porem')
     text = re.sub(r"(?m)^Porem\b", "Porém", text)
@@ -1122,6 +1150,17 @@ def modernize_poem_text(text: str, author: str) -> str:
         flags=re.IGNORECASE,
     )
 
+    # 4b. Foreign-language phrases are shielded from the Portuguese word pass (audit 3, d85: «the tarantella»
+    #     had become «te tarantela»). Each phrase is restored byte for byte afterwards.
+    shielded: list[str] = []
+
+    def _shield(m: re.Match) -> str:
+        shielded.append(m.group(0))
+        return f"\ue000{len(shielded) - 1}\ue001"
+
+    for foreign in FOREIGN_PHRASES:
+        text = re.sub(re.escape(foreign), _shield, text)
+
     # 5. Word-by-word dictionary-verified pass (handling hyphenated compounds cleanly too)
     def _repl_word(m: re.Match) -> str:
         tok = m.group(0)
@@ -1135,6 +1174,8 @@ def modernize_poem_text(text: str, author: str) -> str:
 
     # Match words (including 16th-c. nasal tildes ũ/ẽ and internal hyphens, NOT apostrophes so d’alma / minh’alma stay metric!)
     text = re.sub(r"[A-Za-zÀ-ÖØ-öø-ÿũŨẽẼĩĨõÕ]+(?:-[A-Za-zÀ-ÖØ-öø-ÿũŨẽẼĩĨõÕ]+)*", _repl_word, text)
+
+    text = re.sub(r"\ue000(\d+)\ue001", lambda m: shielded[int(m.group(1))], text)
 
     # Final typography polish
     text = clean_typography(text)

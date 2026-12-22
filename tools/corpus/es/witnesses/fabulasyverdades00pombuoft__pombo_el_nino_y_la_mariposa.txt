@@ -1,0 +1,65 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: El niño y la mariposa
+# Edition: Rafael Pombo, Fábulas y verdades, Bogotá, Imprenta Nacional, 1916
+# archive.org metadata: {"title": "Fabulas y verdades", "creator": "Pombo, Rafael, 1833-1912", "date": "1916", "year": null, "publisher": "Bogotá, Imprenta Nacional"}
+# URL: https://archive.org/download/fabulasyverdades00pombuoft/fabulasyverdades00pombuoft_djvu.txt
+# Fetched: 2026-12-22
+# Lines 345-401 of the non-blank lines of that file
+
+Y pan al menesteroso,
+Y al huérfano amparo y techo.
+Que te bendigamos todos
+Por tanto que te debemos,
+Y que al dormir el sueño último
+Despertemos en tu seno.
+Bogotá, enero: 1873.
+EL NIÑO Y LA MAKIPOSA
+El niño — Mariposa,
+Vagarosa
+Rica en tinte y en donaire,
+¿Qué haces tú de rosa en rosa?
+¿De qué vives en el aire?
+La mariposa — Yo, de flores
+Y de olores,
+Y de espumas de la fuente,
+Y del sol resplandeciente
+Que me viste de colores.
+El mñO'-iMe regalas
+Tus dos alas?
+¡ Son tan lindas ! ; te las pido !
+Deja que orne mi vestido
+Con la pomp? de tus galas.
+jLa mariposa — Tú, niflito
+Tan bonito.
+Tú que tienes tanto traje,
+¿Porqué envidias un ropaje
+Que me ha dado Dios bendito?
+12
+¿De qué alitas
+Necesitas
+Si no vuelas cual yo vuelo?
+¿Qué rae resta bajo el cielo
+Si mi todo me lo quitas?
+Días sin cuento
+De contento
+El Señor a ti te envía ;
+Mas mi vida es un solo día,
+No me lo hagas de tormento.
+¿ Te divierte
+Dar la muerte
+A una pobre mariposa?
+I Ay ! quizás sobre una rosa
+«Me hallarás muy pronto inerte.
+— Oyó el niño
+Con cariño
+Esta queja de amargura,
+Y una g-ota de miel pura
+Le ofreció con dulce guiño.
+Ella, ansiosa,
+Vuela y posa
+En su palma sonrosada,
+Y allí mismo, ya saciada,
+Y de gozo temblorosa.
+Expiró la mariposa.
+EL ALMA Y EL NIÑO
+«¿ Dónde esta Papá Divmo ?

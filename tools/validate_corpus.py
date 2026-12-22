@@ -501,7 +501,7 @@ def validate_language(lang: str, path: Path | None = None, cache_idx: SourceCach
                 errors.append(f"{prefix} contains ASCII ' - ' (use ' — ')")
             if "!…" in text or "?…" in text:
                 errors.append(f"{prefix} uses '!…' or '?…' instead of Russian standard '!..' / '?..'")
-            for yo_err in check_russian_yo_rhymes_and_typography(text):
+            for yo_err in check_russian_yo_rhymes_and_typography(text, unrhymed=bool(item.get("unrhymed"))):
                 if "typography" not in yo_err:
                     errors.append(f"{prefix} {yo_err}")
             if ak_tk not in RU_E_RHYME_ALLOWLIST and not item.get("allowClassicalERhyme"):

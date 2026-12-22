@@ -1,0 +1,59 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Los maderos de San Juan
+# Edition: José Asunción Silva, Poesías, pról. de Miguel de Unamuno, nueva edición, Barcelona, Maucci (archive.org date: 1908; title page mentions a 1910 prize)
+# archive.org metadata: {"title": "Poesias", "creator": "Silva, José Asunción, 1865-1896", "date": "1908", "year": null, "publisher": "Barcelona, Maucci"}
+# URL: https://archive.org/download/poesia00silv/poesia00silv_djvu.txt
+# Fetched: 2026-12-22
+# Lines 644-694 of the non-blank lines of that file
+
+piden pan ;
+los de Roque,
+Alfandoque ;
+los de Rique,
+Alfeñique ;
+Los de Trique
+Triquitrán.
+¡Triqui, triqui, triqui, trán I
+iTriqui, triqui, triqui, trán !...
+Y ien las rodillas duras ¡y firmes de la abuela
+con ¡movimiento rítmico se balancea |el niño,
+y entrambos agitados y trémulos están...
+La abuela se sonríe con maternal ¡cariño,
+mas cruza por su espíritu como un temor extraño
+por lo que en el futuro, de angustia y desengaño,
+lo8 días ignorados del nieto guardarán...
+Los maderos
+de San Juan
+piden queso,
+piden pan ;
+I triqui, triqui, triqui, trán I
+36
+POESÍAS
+jEsas arrugas hondas recuerdan una historia
+de largos sufrimientos y silenciosa angustia I
+y sus cabellos blancos como la íiieve están ;
+...de un gran dolor el sello 'm^rcó la frente mustia,
+y- son sus ojos turbios espejos que empañaron
+los años, y quie á tie'mpo las formas reflejaron
+de seres y de cosas que nunca volverán...
+...Los de Roque,
+Alfandoque...
+jTriqui, triqui, triqui, trán I...
+Mañana cuando duerma la abuela, yerta y muda,
+lejos del ¡mundo vivo, bajo la oscura tierra,
+donde otros, en la sombra, desde ¡hace tiempo están,
+del nieto á la |memoria, con grave voz que encierra
+todo el poema triste de la remota infancia,
+pasando por las sombras del tiempo y la distancia,
+de aquella voz querida las notas volverán...
+...Los de Rique,
+Alfeñique...
+{Triqui, triqui, triqui, trán !...
+En tanto, en las rodillas cansadas de la abuela
+con movimiento rítmico se balancea ^1 niño,
+y entrambos agitados y trémulos están...
+La abuela se sonríe con maternal cariño,
+mas cruza por su espíritu como un temor extraño
+por lo que en el futuro, de angustia y desengaño,
+los días ignorados del nieto guardarán...
+...Los maderos

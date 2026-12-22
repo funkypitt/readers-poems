@@ -24,7 +24,7 @@
     <string name="size_large">grand</string>
     <string name="widget_name">poème du jour</string>
     <string name="widget_desc">Le titre et l’auteur du poème du jour</string>
-    <string name="about_line">Un poème du domaine public chaque jour de l’année (éditions antérieures à 1931 ; Dickinson 1890–96, Wilfred Owen 1920) · police Literata (SIL OFL)</string>
+    <string name="about_line">Un poème du domaine public chaque jour de l’année (poèmes parus au plus tard en 1930 ; Dickinson 1890–96, Wilfred Owen 1920) · police Literata (SIL OFL)</string>
     <string name="change_theme">changer de thème</string>
     <string name="theme_paper">papier</string>
     <string name="theme_dark">blanc sur noir</string>

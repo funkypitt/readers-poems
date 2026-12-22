@@ -117,6 +117,10 @@ def parse_poem_html(page: str, title: str = "") -> str | None:
         return None
     raw_html = data["parse"]["text"]["*"]
     soup = BeautifulSoup(raw_html, "html.parser")
+    # A superscript that is printed text, not a note call (Pauliceia: «100 % <sup>nt</sup>»), stays in the line.
+    for sup in soup.find_all("sup"):
+        if "reference" not in (sup.get("class") or []) and re.fullmatch(r"[a-zà-ÿ]{1,3}", sup.get_text().strip()):
+            sup.replace_with(sup.get_text().strip())
     for bad in soup.select(
         ".ws-noexport, .pagenum, .ws-pagenum, .PageNumber, .pr1pn, .numeroverso, "
         ".reference, sup.reference, sup, .mw-editsection, .linenum, .ws-line-number, "

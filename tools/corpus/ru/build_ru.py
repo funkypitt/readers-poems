@@ -6,6 +6,7 @@ verified first-publication years <= 1930, per-poem historical eras, truthful poe
 and full-text seasonal + fixed-date calendar anchors) from ru.wikisource.org via wikisource_helper.py.
 """
 
+import datetime
 import html
 import json
 import re
@@ -27,6 +28,37 @@ import wikisource_helper as ws
 import canon_authors
 
 RU_OLD_CHARS = set("ѣѢѳѲіІѵѴ")
+
+# Unrhymed poems: the scheduled JSON gets `"unrhymed": true`, which makes the shared ё check skip its
+# line-end rhyme pairing (it took «даёт / нет» for a rhyme in «Зелёный Шум»). tools/schedule_corpus.py
+# does not carry this field, so it is attached afterwards:
+#   python3 tools/corpus/ru/build_ru.py
+#   python3 tools/schedule_corpus.py ru tools/corpus/ru/raw_ru.json poems/poems_ru.json
+#   python3 tools/corpus/ru/build_ru.py --finalize poems/poems_ru.json
+UNRHYMED_POEMS = {("Николай Некрасов", "зеленыишум")}
+
+
+def finalize_scheduled(path: str) -> None:
+    """Attach `unrhymed` to the scheduled calendar file (idempotent)."""
+    import json as _json
+    keys = {(a, norm_key(t)) for a, t in UNRHYMED_POEMS}
+    with open(path, encoding="utf-8") as fh:
+        raw = fh.read()
+    poems = _json.loads(raw)
+    hit = set()
+    for p in poems:
+        k = (p["author"], norm_key(p["title"]))
+        if k in keys:
+            p["unrhymed"] = True
+            hit.add(k)
+    if hit != keys:
+        raise SystemExit(f"finalize: unrhymed poem(s) not found in {path}: {sorted(keys - hit)}")
+    # same serialisation as the file had (detected from its first bytes)
+    indent = 2 if raw.startswith("[\n  {") else (1 if raw.startswith("[\n {") else None)
+    out = _json.dumps(poems, ensure_ascii=False, indent=indent)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(out + ("\n" if raw.endswith("\n") else ""))
+    print(f"finalize: unrhymed set on {len(hit)} poem(s) in {path}")
 
 TRANSLATION_CUES = [
     "из гёте", "из гейне", "из байрона", "из шиллера", "из беранже",
@@ -882,7 +914,7 @@ UNAMBIGUOUS_YO_MAP: dict[str, str] = {
     "определенный": "определённый", "напоенный": "напоённый", "упоенный": "упоённый", "упоенной": "упоённой",
     "рожден": "рождён", "соглашон": "соглашён", "принужденностью": "принуждённостью",
     "утес": "утёс", "клен": "клён", "кленом": "клёном", "кленов": "клёнов", "лен": "лён", "лед": "лёд", "мед": "мёд",
-    "близехонько": "близёхонько", "воронье": "вороньё",
+    "близехонько": "близёхонько",
     "трех": "трёх", "четырех": "четырёх", "времен": "времён", "пестрыми": "пёстрыми",
     "берез": "берёз", "березовый": "берёзовый", "березовые": "берёзовые", "березовым": "берёзовым",
     "блестки": "блёстки", "блесткам": "блёсткам", "гнездышком": "гнёздышком", "сережки": "серёжки",
@@ -917,9 +949,9 @@ UNAMBIGUOUS_YO_MAP: dict[str, str] = {
     "раскаленный": "раскалённый", "спаленная": "спалённая", "спаленной": "спалённой",
     "угнетенную": "угнетённую", "удивленный": "удивлённый", "удрученный": "удручённый",
     "уединенной": "уединённой", "уединенный": "уединённый", "изнуренные": "изнурённые",
-    "обращен": "обращён", "отражен": "отражён", "прельщен": "прельщён", "силен": "силён",
+    "обращен": "обращён", "отражен": "отражён", "прельщен": "прельщён",
     "сражен": "сражён", "темен": "тёмен", "углублен": "углублён", "утомлен": "утомлён", "удручен": "удручён",
-    "бережем": "бережём", "сбережем": "сбережём", "сомкнет": "сомкнёт", "увлаженные": "увлажнённые",
+    "бережем": "бережём", "сбережем": "сбережём", "сомкнет": "сомкнёт",
     # Complete Phase-2 verse-by-verse verified 'ё' lexicon additions
     "принес": "принёс", "перенес": "перенёс", "вознесся": "вознёсся",
     "зашел": "зашёл", "подошел": "подошёл", "происшел": "происшёл", "прочел": "прочёл",
@@ -954,7 +986,25 @@ UNAMBIGUOUS_YO_MAP: dict[str, str] = {
     "во всем": "во всём", "на всем": "на всём", "о всем": "о всём",
     "без счету": "без счёту", "от черта": "от чёрта", "на чаек": "на чаёк",
     "тучные зерна": "тучные зёрна", "под колеса": "под колёса",
+    # after the 2026-12-22 audit (review3_ru): missing 'ё' the cached sources print as 'е'. Each entry only swaps е -> ё
+    # (asserted below); none of these words has a stress variant without 'ё'.
+    "произнес": "произнёс", "совлек": "совлёк", "ревет": "ревёт", "орет": "орёт",
+    "черствый": "чёрствый", "бредешь": "бредёшь", "черемуху": "черёмуху", "запоешь": "запоёшь",
+    "веселыми": "весёлыми", "занесся": "занёсся", "плененной": "пленённой",
+    "щек": "щёк", "разлетом": "разлётом", "смеешься": "смеёшься",
 }
+
+# A 'ё' restoration may only turn 'е' into 'ё'. It must never add, drop or change another letter
+# (v1.1.1 printed "увлажнённые" for the source's "увлаженные": a different word that broke the metre).
+# The only spelling modernisations allowed here are listed explicitly.
+_YO_SPELLING_MODERNISATIONS = {"ея": "её", "жолуди": "жёлуди", "соглашон": "соглашён"}
+for _k, _v in UNAMBIGUOUS_YO_MAP.items():
+    if _v.replace("ё", "е") != _k and _YO_SPELLING_MODERNISATIONS.get(_k) != _v:
+        raise AssertionError(f"UNAMBIGUOUS_YO_MAP changes letters other than е->ё: {_k!r} -> {_v!r}")
+
+# Words whose 'ё' depends on stress (си́лен / силён, про́йдет / пройдёт, воро́нье / вороньё, зве́зды / звёзды...)
+# are NOT in the table above when the corpus shows both stresses; the metre decides, poem by poem,
+# in apply_specific_poem_repairs().
 
 
 def apply_case_like(src: str, dst: str) -> str:
@@ -1008,7 +1058,8 @@ def restore_russian_yo(text: str) -> str:
         (r"\b(все)\s+(оживится|обновится|поругано|кончено|прошло|миновало|забыто|тихо|глухо|пусто|темно|бело|мрачно|ясно|живо|мгновенно|необъятное|земное|былое|видимое\s+нами|в\s+движенье|в\s+пределах\s+естества|опалили)\b", "всё"),
         (r"\b(все)\s+(его\s+одело|кругом\s+укрыто|кругом\s+молчит|ваша\s+музыка|пышное\s+и\s+роковое)\b", "всё"),
         (r"\b(все),\s+(?:что(?!\s+бранью\s+днесь\s+пылают)|в\s+чём|пред\s+чем|кружась)\b", "всё"),
-        (r"\bво\s+(все)\s+вороньё\s+горло\b", "всё"),
+        (r"\bво\s+(все)\s+воронье\s+горло\b", "всё"),
+        (r"\b(все)\s+(реже|сокрушает\s+твой\s+гнев)\b", "всё"),
         (r"\bгде\s+(все)\s+это\?", "всё"),
         (r"\bпусто\s+(все)\b", "всё"),
         (r"\bповторится\s+(все),\s+как\s+встарь", "всё"),
@@ -1237,6 +1288,8 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             title = "К Чаадаеву"
         elif "узник" in tk:
             text = text.replace("Давай, улетим!", "Давай улетим!")
+            # Amphibrach «Вскорм-лён-ный в не-во-ле о-рёл мо-ло-дой»: the stress falls on the 2nd syllable.
+            text = text.replace("Вскормленный в неволе", "Вскормлённый в неволе")
         elif "19октября1827" in norm_key(page_key):
             title = "19 октября 1827 («Бог помочь вам, друзья мои…»)"
         elif "осеньотрывок" in norm_key(page_key) or tk.startswith("осень"):
@@ -1264,7 +1317,7 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
     elif author == "Михаил Ломоносов":
         if "вечернееразмышление" in tk:
             rep_pairs = [
-                ("Лице свое", "Лицо своё"), ("Лице своё", "Лицо своё"),
+                # «Лице» is the author's form on the cached page: kept (v1.1.1 printed «Лицо» from memory).
                 ("чорна тень", "чёрна тень"),
                 ("гдеж,", "где ж,"), ("гдеж ", "где ж "),
                 ("солнцель", "солнце ль"), ("льдистыль", "льдисты ль"),
@@ -1402,8 +1455,11 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
 
     # 9. Ryleev: Гражданин (4 quatrains, не найдёт)
     elif author == "Кондратий Рылеев":
-        if "гражданин" in tk:
-            text = text.replace("не найдут ни Брута", "не найдёт ни Брута")
+        if norm_key("Я ль буду в роковое время") in norm_key(page_key):
+            # 20-line text taken whole from the cached page «Я ль буду в роковое время (Рылеев)»; the page
+            # «Гражданин (Рылеев)» (Полярная звезда, 1856) lacks the quatrain «Пусть с хладною душой…» and
+            # only supplies the traditional title. No word is altered by hand.
+            title = "Гражданин («Я ль буду в роковое время…»)"
             text = regroup_flat_lines(text, 4)
 
     # 10. Venevitinov: Завещание
@@ -1419,6 +1475,8 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             text = text.replace("край любезны\n", "край любезный!\n")
             text = re.sub(r"край любезны$", "край любезный!", text)
             text = re.sub(r"Не жди меня,?\s*отец с невестой,?", "Не жди меня, отец с невестой,", text)
+            # «край любезны» / «О русской царь!» on the cached poem page; witness for both corrections:
+            # cached ru.wikisource «Стихотворения (Глинка)» (az.lib.ru text): «край любезный!», «О русский царь!».
             text = text.replace("О русской царь!", "О русский царь!")
             # Metrical stress 'при́-дет' (dactylic clausula)
             text = text.replace("Откуда ж придёт избавленье,", "Откуда ж придет избавленье,")
@@ -1437,6 +1495,8 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
     # 13. Rostopchina: Надевая албанский костюм (use norm_key so й -> и matches!)
     elif author == "Евдокия Ростопчина":
         if norm_key("албанскийкостюм") in tk:
+            # «счастья» on the cached poem page leaves the line one syllable short; witness for «счастия»:
+            # cached ru.wikisource «Стихотворения (Ростопчина)» (az.lib.ru text): «Нашла бы счастия прямого».
             text = text.replace("Нашла бы счастья прямого", "Нашла бы счастия прямого")
 
     # 14. Pavlova: Ты, уцелевший в сердце нищем (strip French Musset epigraph), Поэт (3 quatrains), Мотылёк
@@ -1476,6 +1536,9 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             text = "\n".join(ln for ln in text.split("\n") if ln.strip())
         elif norm_key("переддождем") in tk:
             text = text.replace("И струей сухой", "И струёй сухой")
+        elif norm_key("зеленыйшум") in tk:
+            # Unrhymed verse: «дает» has no «е» rhyme partner; the automatic rhyme guard wrongly paired it with «нет».
+            text = text.replace("Покоя не дает:", "Покоя не даёт:")
 
     # 17. Maikov: Сенокос, Осень, Емшан, Ласточки
     elif author == "Аполлон Майков":
@@ -1528,11 +1591,17 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
     # 20. Derzhavin: Бог, Мещерский, Снигирь, Ласточка & Лебедь
     elif author == "Гавриил Державин":
         if tk == "бог":
-            text = re.sub(r"\bесь\b", "есть", text)
+            # «есь» (2nd person, three times) is the author's form on the cached page: kept as printed.
             text = text.replace("Моё бессмертно бытие;", "Моё бессмертно бытиё;")
             text = text.replace("Мое бессмертно бытие;", "Моё бессмертно бытиё;")
         elif "мещерского" in tk:
             text = re.sub(r"Не знаем(?=\n|$)", "Не знаем.", text)
+            # Misprint of the cached page («премены»); witness: cached ru.wikisource «Стихотворения (Державин)»
+            # (az.lib.ru text) prints «Вы все пременны здесь и ложны:».
+            text = text.replace("Вы все премены здесь и ложны", "Вы все пременны здесь и ложны")
+        elif tk == "памятник":
+            # Iambic hexameter «Слух про́й-дет о-бо мне́»: classical stress, no 'ё'.
+            text = text.replace("Слух пройдёт обо мне", "Слух пройдет обо мне")
         elif "снигирь" in tk:
             text = text.replace("Тысячи воинств, стен и затворов;", "Тысячи воинств, стен и затворов")
         elif "ласточка" in tk:
@@ -1630,6 +1699,9 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             text = text.replace("первыя любви", "первые любви")
         elif "фабрика" in tk:
             text = text.replace("в жёлтых окнах", "в жолтых окнах").replace("в желтых окнах", "в жолтых окнах")
+        elif tk == norm_key("К Музе"):
+            # Rhyme «врагами / со звезда́ми»: end stress, no 'ё'.
+            text = text.replace("твердь со звёздами", "твердь со звездами")
 
     # 28. Bely: Родина
     elif author == "Андрей Белый":
@@ -1648,6 +1720,9 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
     # 30. Khodasevich: Перед зеркалом (strip Italian Dante epigraph), Музыка, Баллада
     elif author == "Владислав Ходасевич":
         if "передзеркалом" in tk:
+            # The cached page carries the epigraph «Nel mezzo del cammin di nostra vita.», which the last
+            # stanza answers. It is left out: the poem format has no epigraph field and validate_corpus.py
+            # rejects a Russian poem with a Latin-script line. To be restored when the format allows it.
             lines = [ln for ln in text.split("\n") if "Nel mezzo" not in ln and "Данте" not in ln]
             text = "\n".join(lines).strip()
         elif "баллада" in tk:
@@ -1677,6 +1752,10 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             text = "\n".join(ln for ln in text.split("\n") if ln.strip())
         elif norm_key("послушайте") in tk:
             text = re.sub(r"(?m)^\u2003+жемчужиной\?", "жемчужиной?", text)
+        elif tk == norm_key("О дряни"):
+            # Misprint of the cached page («тыши», rhyme «галифища»); witness: cached ru.wikisource
+            # «Стихотворения (1917-1921) (Маяковский)» (az.lib.ru text) prints «24 тыщи.»
+            text = text.replace("24 тыши.", "24 тыщи.")
         elif "скрипкаинемножконервно" in tk:
             text = text.replace("«Хорошо, Хорошо, Хорошо!»", "«Хорошо, хорошо, хорошо!»")
             text = text.replace("«Боже!», \nБросился", "«Боже!» —\nбросился")
@@ -1731,8 +1810,7 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
             title = "Осень (С персидского, из Ибн-Фета)"
     elif author == "Аполлон Григорьев":
         if norm_key("вырожденыменятерзать") in tk:
-            text = text.replace("И принуждённостью свободой,", "И принуждённостью свободной,")
-            text = text.replace("И принужденностью свободой,", "И принуждённостью свободной,")
+            pass  # «И принуждённостью свободой,» is the reading of the cached page: kept (no conjecture).
     elif author == "Николай Щербина":
         if norm_key("моряк") in tk:
             text = text.replace("Отсюда уйдём мы далеко,", "Отсюда уйдём мы далёко,")
@@ -1749,6 +1827,16 @@ def apply_specific_poem_repairs(page_key: str, title: str, author: str, text: st
         if tk.startswith("лес"):
             title = "Лес (Посвящено памяти А. С. Пушкина)"
             text = regroup_flat_lines(text, 4)
+    elif author == "Максимилиан Волошин":
+        if norm_key("всеросиреневомвечере") in tk:
+            # The italic dedication line of the cached page is paratext, not the first verse.
+            lns = text.split("\n")
+            if lns and norm_key(lns[0]) == norm_key("Анне Ник. Ивановой"):
+                text = "\n".join(lns[1:]).lstrip("\n")
+    elif author == "Эдуард Багрицкий":
+        if norm_key("стихиосоловьеипоэте") in tk:
+            # Rhyme «озёра / коленкора».
+            text = text.replace("холмы и озера…", "холмы и озёра…")
 
     return title, text
 
@@ -2221,6 +2309,10 @@ def infer_fulltext_allowed_months(title: str, text: str, author: str) -> list[in
     # Explicit overrides for famous poems with strong seasonal settings in their body
     explicit_map = [
         ("вербочки", [4]),
+        # Blok, «Ветер принёс издалёка / Песни весенней намёк» (29 January 1901): end of winter, not November.
+        ("ветерпринесиздалека", [2, 3]),
+        # Nekrasov, «Перед дождём»: falling leaves, a flock of jackdaws — autumn.
+        ("переддождем", [9, 10, 11]),
         ("вбезумныймесяцмарт", [3]),
         ("весенниеводы", [3, 4]),
         ("ужтаетснег", [3, 4]),
@@ -2788,6 +2880,167 @@ def extract_attested_biblio(
     return (None, sy_fallback, comp_year, "")
 
 
+# ---------------------------------------------------------------------------
+# Hand-reviewed tables added after the 2026-12-22 audit (docs/audit-2026-12-22-v1.1.1/review3_ru.md).
+# Nothing here comes from memory: each entry names the cached page that carries the evidence.
+# ---------------------------------------------------------------------------
+
+# Poems that keep a classical 'е' (no 'ё') because the rhyme or the metre demands it. Each was read in full.
+# key: (author, substring of norm_key(title)) -> the rhyme pair or the stressed form that requires 'е'.
+REVIEWED_CLASSICAL_E: dict[tuple[str, str], str] = {
+    ("Владимир Бенедиктов", "вальс"): "рифма «утомленный / постепенно»",
+    ("Зинаида Гиппиус", "снежныехлопья"): "рифма «неезженным / оснеженном»",
+    ("Александр Пушкин", "песньовещемолеге"): "амфибрахий «так же ль лего́к его бег»",
+    ("Александр Пушкин", "брожулиявдольулицшумных"): "рифма «уединенный / забвенный»",
+    ("Гавриил Державин", "ласточка"): "рифма «зарей / твоей»; амфибрахий «при́дет весна»",
+    ("Иван Дмитриев", "стонетсизыйголубочек"): "рифма «издалека́ / голубка́»",
+    ("Василий Жуковский", "море"): "амфибрахий «блещешь звезда́ми его»",
+    ("Константин Батюшков", "таврида"): "рифма «честей / под землей»",
+    ("Гавриил Державин", "насмертькнязямещерского"): "рифма «свет / сечет»",
+    ("Владимир Соловьёв", "втуманеутреннем"): "рифма «шагами / звезда́ми / снами»",
+    ("Александр Одоевский", "сонпоэта"): "рифма «обольщенный / священный»",
+    ("Александр Сумароков", "тщетнояскрываю"): "рифма «слезным / бесполезным»",
+    ("Кондратий Рылеев", "квременщику"): "рифма «надменный / разъяренный»",
+    ("Иван Крылов", "лебедьщукаирак"): "рифма «нет / не пойдет»",
+    ("Александр Пушкин", "анчар"): "рифма «раскаленной / вселенной»",
+    ("Валерий Брюсов", "женщине"): "рифма терцетов «звездной / железный»",
+    ("Фёдор Глинка", "москва"): "рифма «Полоненною / Неизменною»",
+    ("Фёдор Глинка", "песньузника"): "ямб «Откуда ж при́дет избавленье»",
+    ("Гавриил Державин", "лебедь"): "рифма «нетленный / превознесенный»",
+    ("Василий Жуковский", "ямузуюную"): "рифма «уединенной / священный»",
+    ("Михаил Ломоносов", "вечернееразмышление"): "рифма «мест / звезд»; ямб «Звезда́м числа нет»",
+    ("Иван Крылов", "квартет"): "рифма «Квартет / нейдет»",
+    # No classical 'е' at all in the next two: the flag is kept ONLY because tools/validate_corpus.py
+    # (RU_MISSING_YO_RE) wrongly lists «слезами» (слеза́ми, regular form without 'ё') as a missing 'ё'.
+    # Remove both entries once that pattern is corrected in the shared validator.
+    ("Саша Чёрный", "обстановочка"): "ложное срабатывание валидатора на «слезами»",
+    ("Александр Пушкин", "элегиябезумныхлет"): "ложное срабатывание валидатора на «слезами»",
+}
+
+# Classical 'е' inside the line, demanded by the metre or an inner rhyme, in poems that do NOT carry the flag
+# (the flag would switch off the validator's missing-'ё' check for the whole poem). Listed so that the
+# build does not report them again.
+REVIEWED_INTERIOR_E: dict[tuple[str, str], str] = {
+    ("Гавриил Державин", "памятник"): "ямб «Слух про́йдет обо мне»",
+    ("Александр Блок", "кмузе"): "рифма «врагами / со звезда́ми»",
+}
+
+# Bibliographic fields corrected by hand, keyed by the Wikisource page of `source`.
+# Only publication facts stated on a cached page are used; composition dates never become `year`.
+# value: (year, sourceYear, collection, posthumousPre1931, evidence)
+BIBLIO_OVERRIDES: dict[str, tuple[int | None, int | None, str | None, bool, str]] = {
+    "Я ль буду в роковое время (Рылеев)": (
+        None, 1856, "", False,
+        "page gives no print; first (16-line) print: Полярная звезда, кн. 2, 1856, с. 26 — cached page «Гражданин (Рылеев)»",
+    ),
+    "Княгине З. А. Волконской (Я арфа тревоги, ты — арфа любви — Козлов)": (
+        1840, None, "Собрание стихотворений Ивана Козлова", True,
+        "ДАТАПУБЛИКАЦИИ = 1840, «Первое посмертное издание… СПб., 1840, ч. 2, стр. 275» (v1.1.1 printed 1792)",
+    ),
+    "Река времён в своём стремленьи (Державин)": (
+        1816, None, "Сын отечества", True,
+        "«Впервые напечатано в „Сыне отечества“, 1816, № 30, стр. 175», after the poet's death on 8 July 1816 (v1.1.1 printed «Слово»)",
+    ),
+    "Весны пословицы и скороговорки (Хлебников)": (
+        1919, None, "Пути творчества", False,
+        "note 105: «Пути творчества», Харьков, 1919, № 5 (v1.1.1 printed «Творения», the 1986 edition)",
+    ),
+    "В пору, когда в вырей (Хлебников)": (
+        None, 1919, "", False,
+        "ДАТАПУБЛИКАЦИИ = 1919 but the note cites an earlier print («Твор., с. 53») the cache does not date: no first-print year shown",
+    ),
+    "Заклятие смехом (Хлебников)": (
+        None, 1928, "", False,
+        "ДАТАПУБЛИКАЦИИ = 1928; ИЗСБОРНИКА «Творения» is the 1986 edition, not a lifetime book",
+    ),
+    "Когда волнуется желтеющая нива (Лермонтов)/ПСС 1989 (СО)": (
+        1840, None, "", False, "ДАТАПУБЛИКАЦИИ = 1840 (publication, composed 1837)",
+    ),
+    "Бородино (Лермонтов)/ПСС 1989 (СО)": (
+        1837, None, "Современник", False, "ДАТАПУБЛИКАЦИИ = 1837, ref {{Современник|год=1837|том=6}}",
+    ),
+    "Природа (Мережковский)": (
+        1904, None, None, False, "ДАТАПУБЛИКАЦИИ = 1904; Примечания: «СС-1904» is the first print (composed 1883)",
+    ),
+    "Но в утро осеннее, час покорно-бледный (Гуро)": (
+        1912, None, "Осенний сон", False,
+        "cached page «Стихотворения (Гуро)», note 132: «ОСон» = Гуро Е. Осенний сон. СПб., 1912; it is poem № 132, "
+        "a separate piece from № 131 «Вот и лег утихший, хороший…»",
+    ),
+}
+
+
+def apply_biblio_overrides(poems: list[dict]) -> None:
+    seen = set()
+    for p in poems:
+        page = urllib.parse.unquote(p["source"].split("/wiki/", 1)[1]).replace("_", " ")
+        ov = BIBLIO_OVERRIDES.get(page)
+        if not ov:
+            continue
+        seen.add(page)
+        year, source_year, collection, posthumous, _evidence = ov
+        p["year"] = year
+        if collection is not None:
+            p["collection"] = collection
+        p.pop("sourceYear", None)
+        p.pop("posthumousPre1931", None)
+        if year is None:
+            p["sourceYear"] = source_year
+        elif posthumous:
+            p["posthumousPre1931"] = True
+    missing = sorted(set(BIBLIO_OVERRIDES) - seen)
+    if missing:
+        raise SystemExit(f"BIBLIO_OVERRIDES for pages that are not in the corpus: {missing}")
+
+
+CALENDAR_LOCK_PATH = CORPUS_DIR / "calendar_lock.json"
+
+
+def apply_calendar_lock(poems: list[dict]) -> None:
+    """
+    Keep the published calendar stable. calendar_lock.json lists, for each of the 365 days, the poem
+    (author and title; `source` is there for the reader) that occupies it. Every poem receives `allowedDays: [that day]`, which
+    tools/schedule_corpus.py honours, so a correction to one text can no longer reshuffle the other
+    364 days. The scheduler still refuses the calendar if two neighbours share author, era or style.
+    To replace or move a poem, edit the lock by hand.
+    """
+    if not CALENDAR_LOCK_PATH.exists():
+        print("  (no calendar_lock.json: the scheduler will place every poem freely)")
+        return
+    lock = json.loads(CALENDAR_LOCK_PATH.read_text(encoding="utf-8"))
+    by_key: dict[tuple[str, str], int] = {}
+    for e in lock:
+        k = (e["author"], norm_key(e["title"]))
+        if k in by_key:
+            raise SystemExit(f"calendar_lock.json: duplicate entry {e}")
+        by_key[k] = e["day"]
+    if sorted(by_key.values()) != list(range(1, 366)):
+        raise SystemExit("calendar_lock.json must name each day 1..365 exactly once")
+    unmatched = []
+    used = set()
+    for p in poems:
+        k = (p["author"], norm_key(p["title"]))
+        if k not in by_key:
+            unmatched.append(f"{p['author']} — {p['title']} <{urllib.parse.unquote(p['source'])}>")
+            continue
+        day = by_key[k]
+        used.add(k)
+        p["allowedDays"] = [day - 1]
+        if p.get("fixedDate"):
+            continue
+        month = (datetime.date(2026, 1, 1) + datetime.timedelta(days=day - 1)).month
+        if p.get("allowedMonths") and month not in p["allowedMonths"]:
+            raise SystemExit(
+                f"calendar_lock.json puts «{p['title']}» on day {day} (month {month}), outside its allowedMonths {p['allowedMonths']}"
+            )
+    stale = [f"day {d}: {k[0]} / {k[1]}" for k, d in by_key.items() if k not in used]
+    if unmatched or stale:
+        raise SystemExit(
+            "calendar_lock.json does not match the corpus.\n  poems without a day:\n    "
+            + "\n    ".join(unmatched) + "\n  days without a poem:\n    " + "\n    ".join(stale)
+        )
+
+
 def main():
     catalog_path = CORPUS_DIR / "catalog_links.json"
     cat = json.loads(catalog_path.read_text(encoding="utf-8"))
@@ -2856,15 +3109,39 @@ def main():
         re.IGNORECASE,
     )
 
-    def _retains_classical_e_for_rhyme_or_metre(v: str) -> bool:
-        if RU_CLASSICAL_E_CHECK_RE.search(v):
-            return True
-        if re.search(r"\b(?:звездам\s+числа\s+нет|так\s+же\s+ль\s+легок\s+его\s+бег|приуныв,\s+издалека)\b", v, re.IGNORECASE):
-            return True
+    def _classical_e_candidates(v: str) -> list[str]:
+        """Words that still look like a missing 'ё' after restoration (to be reviewed by a human)."""
+        found = [m.group(0) for m in RU_CLASSICAL_E_CHECK_RE.finditer(v)]
+        found += [
+            m.group(0)
+            for m in re.finditer(r"\b(?:звездам\s+числа\s+нет|так\s+же\s+ль\s+легок\s+его\s+бег|приуныв,\s+издалека)\b", v, re.IGNORECASE)
+        ]
         for w in re.findall(r"[А-Яа-яЁё]+", v):
             low = w.lower()
             if low in UNAMBIGUOUS_YO_MAP and UNAMBIGUOUS_YO_MAP[low] != low:
+                found.append(w)
+        return found
+
+    unreviewed_e: list[str] = []
+
+    def _retains_classical_e_for_rhyme_or_metre(v: str, author: str = "", title: str = "") -> bool:
+        """
+        `allowClassicalERhyme` is NOT automatic any more: it is set only for the poems listed in
+        REVIEWED_CLASSICAL_E, each read in full, with the rhyme or the metre that demands 'е'.
+        (It used to be set whenever a 'ё'-less form survived, which silenced the validator's
+        missing-'ё' check on exactly the poems that needed it.) A poem that still shows such a form
+        and is not on the list is reported at the end of the build.
+        """
+        key = (author, norm_key(title))
+        for (a, t_sub), _why in REVIEWED_CLASSICAL_E.items():
+            if a == author and norm_key(t_sub) in key[1]:
                 return True
+        for (a, t_sub), _why in REVIEWED_INTERIOR_E.items():
+            if a == author and norm_key(t_sub) in key[1]:
+                return False
+        cands = _classical_e_candidates(v)
+        if cands:
+            unreviewed_e.append((author, title, f"{author} — {title}: {sorted(set(cands))}"))
         return False
 
     OMNIBUS_ATTESTED_BIBLIO: dict[str, tuple[int | None, int, int, str]] = {
@@ -2922,7 +3199,7 @@ def main():
                     entry["sourceYear"] = source_year
                 elif pub_year > death:
                     entry["posthumousPre1931"] = True
-                if _retains_classical_e_for_rhyme_or_metre(verse):
+                if _retains_classical_e_for_rhyme_or_metre(verse, author, clean_t):
                     entry["allowClassicalERhyme"] = True
                 poet_selected.append(entry)
                 seen_ta.add((norm_key(author), norm_key(clean_t)))
@@ -3007,13 +3284,10 @@ def main():
                 era = assign_historical_era(comp_year, pub_year, author, clean_t)
                 style = assign_truthful_style(clean_t, verse, author, era)
 
-                # For Pushkin's Памятник (whose main page prints two parallel editions back-to-back),
-                # point `source` to its single-edition 1903 pre-1931 Wikisource subpage `/ДО` for 100% 1:1 collation.
-                source_page = (
-                    "Я памятник себе воздвиг нерукотворный (Пушкин)/ДО"
-                    if try_page == "Я памятник себе воздвиг нерукотворный (Пушкин)"
-                    else try_page
-                )
+                # `source` is always the page the verse is really extracted from. (v1.1.1 pointed Pushkin's
+                # Памятник to its `/ДО` subpage, the 1903 Смирновский edition, whose readings — «Нѣтъ! весь я не
+                # умру! Душа…», «оспаривай» — are NOT the ones printed here: the text is the main page's.)
+                source_page = try_page
                 src_url = f"https://ru.wikisource.org/wiki/{urllib.parse.quote(source_page.replace(' ', '_'))}"
                 accepted = {
                     "title": clean_t,
@@ -3031,10 +3305,14 @@ def main():
                     accepted["sourceYear"] = source_year
                 elif pub_year > death or (author == "Сергей Есенин" and "досвиданьядругмои" in norm_key(clean_t)):
                     accepted["posthumousPre1931"] = True
-                if _retains_classical_e_for_rhyme_or_metre(verse):
+                if _retains_classical_e_for_rhyme_or_metre(verse, author, clean_t):
                     accepted["allowClassicalERhyme"] = True
                 if len(non_empty) > 84:
                     accepted["allowLongSummit"] = True
+                if source_page == "Я памятник себе воздвиг нерукотворный (Пушкин)":
+                    # This page prints two editions one after the other (ПСС 1948, then СС 1959, whose text is
+                    # the one extracted). A line-by-line collation therefore jumps over the first copy.
+                    accepted["allowSourceComposite"] = True
                 break
 
             if accepted:
@@ -3087,6 +3365,15 @@ def main():
             if months:
                 p["allowedMonths"] = months
 
+    apply_biblio_overrides(selected_poems)
+    apply_calendar_lock(selected_poems)
+    kept = {(p["author"], p["title"]) for p in selected_poems}
+    pending_e = sorted({msg for a, t, msg in unreviewed_e if (a, t) in kept})
+    if pending_e:
+        print("\nPossible missing 'ё' NOT covered by REVIEWED_CLASSICAL_E (read the poem, then fix the text or list it):")
+        for line in pending_e:
+            print("  -", line)
+
     print(f"\nTotal poems built: {len(selected_poems)}")
     print("Distinct poets:", len(Counter(p["author"] for p in selected_poems)))
     print("Top 10 poets:", Counter(p["author"] for p in selected_poems).most_common(10))
@@ -3108,7 +3395,7 @@ def main():
             ws._cached_get(p["source"])
         else:
             col = cc.collate_poem_lines("ru", p["text"], src_raw)
-            if col["middle_gap"] >= 4 or col["unmatched_lines"]:
+            if (col["middle_gap"] >= 4 and not p.get("allowSourceComposite")) or col["unmatched_lines"]:
                 print(f"  [CACHE-DIRECT] Caching clean HTML for {p['author']} — {p['title']} (gap={col['middle_gap']}, unm={len(col['unmatched_lines'])})", flush=True)
                 ws._cached_get(p["source"])
 
@@ -3117,5 +3404,8 @@ def main():
     print(f"Wrote {out_raw}")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and len(sys.argv) >= 3 and sys.argv[1] == "--finalize":
+    for _p in sys.argv[2:]:
+        finalize_scheduled(_p)
+elif __name__ == "__main__":
     main()

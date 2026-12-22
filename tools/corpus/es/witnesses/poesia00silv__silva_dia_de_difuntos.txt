@@ -1,0 +1,27 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Día de difuntos (line kept as in the declared source)
+# Edition: José Asunción Silva, Poesías, pról. de Miguel de Unamuno, nueva edición, Barcelona, Maucci (archive.org date: 1908; title page mentions a 1910 prize)
+# archive.org metadata: {"title": "Poesias", "creator": "Silva, José Asunción, 1865-1896", "date": "1908", "year": null, "publisher": "Barcelona, Maucci"}
+# URL: https://archive.org/download/poesia00silv/poesia00silv_djvu.txt
+# Fetched: 2026-12-22
+# Lines 2211-2229 of the non-blank lines of that file
+
+hoy lo mismo que mafiana,
+A luz vaga... opaco el día...
+134
+POESIAS
+rítmica, igual y sonora,
+una campana se queja
+y la lOtra campana Hora,
+ésta tiene voz de vieja
+y esa de niña que ^ora.
+Las campanas más grandes que dan un doble recio
+suenan con acento de ¡místico desprecio ;
+mas la campana que da la hora
+ríe, no llora ;
+tiene en isu timbre seco sutiles armonías ;
+su voz parece que habla de fiestas, de alegrías,
+de citas, de placeres, de cantos y de bailes,
+de las preocupaciones que llenan nuestros días ;
+es una voz del siglo entre un coro de frailes,
+y con sus notas se ríe

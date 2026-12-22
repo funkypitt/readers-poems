@@ -1,0 +1,49 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Esta tarde
+# Edition: Alfonsina Storni, Languidez: versos, Buenos Aires, Cooperativa Editorial, 1920
+# archive.org metadata: {"title": "Languidez : versos", "creator": "Storni, Alfonsina, 1892-1938", "date": "1920", "year": null, "publisher": "Buenos Aires : Cooperativa Editorial"}
+# URL: https://archive.org/download/languidezversos00storuoft/languidezversos00storuoft_djvu.txt
+# Fetched: 2026-12-22
+# Lines 870-910 of the non-blank lines of that file
+
+Sobre mi nombre, en un registro viejo.
+Mano que ignoro trazará vma raya.
+66
+ESTA TARDE
+AiiORA quiero amar algo lejano...
+algún hombre divino
+que sea como un ave por io dulce,
+^[ue haya habido mujeres infinitas
+y sepa de otras tierras, y florezca
+la palabra en sus labios, perfumada:
+suerte de selva virgen bajo el viento
+V quiero amarlo ahora. Está la tarde
+blanda y tranquila como espeso musgo
+-67
+Tiembla mi boca y en mis dedos finos
+se deshacen mis trenzas poco a poco.
+Siento un vago rumor. . . Toda la tierra
+está cantando dulcemente. . . Lejos
+los bosques se han cargado de corolas,
+desbordan los arroyos de sus cauces
+y las aguas se filtran en la tierra
+así como mis ojos en los ojos
+que estoy soñando embelesada. . .
+Pero
+ya está bajando el sol tras de los montes,
+las aves se acurrucan en sus nidos,
+la tarde ha de morir y él está lejos. . .
+lejos como este sol que para nunca
+se marcha y me abandona, con las manos
+hundidas en las trenzas, con la boca
+húmeda y temblorosa, con el alma
+sutilizada, ardida en la esperanza
+de este amor infinito que me vuelve
+dulce y hermosa . . .
+68
+LA BELLEZA
+AE rodean los niños
+Y penetro sus almas.
+Ahondo y tengo miedo:
+La pasta humana es mala.
+Muerde una frase; viene

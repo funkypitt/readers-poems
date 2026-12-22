@@ -1,0 +1,44 @@
+# Witness extract (OCR text as served, whitespace collapsed, blank lines dropped; not corrected)
+# Poem: Gratia plena
+# Edition: Obras completas de Amado Nervo, vol. XII (La amada inmóvil), texto al cuidado de Alfonso Reyes, Madrid, Biblioteca Nueva (archive.org date: [1920-])
+# archive.org metadata: {"title": "Obras completas de Amado Nervo. [Texto al cuidado de Alfonso Reyes; ilustraciones de Marco]", "creator": ["Nervo, Amado, 1870-1919", "Reyes, Alfonso, 1889-1959"], "date": "[1920-]", "year": null, "publisher": "Madrid Biblioteca Nueva"}
+# URL: https://archive.org/download/obrascompletasde12nervuoft/obrascompletasde12nervuoft_djvu.txt
+# Fetched: 2026-12-22
+# Lines 72-107 of the non-blank lines of that file
+
+ro sitio (véase la nota final del tomo anterior),
+y son las siguientes: Ofertorio, Gratia plena,
+Fuella mea, ¿Qué más me da?, Metafisiqueos,
+Unidad, El fantasma soy yo, Me besaba mucho.
+Aquel olor.... Ya todo es imposible, ¡Qué bien
+están los muertos!, Soneto (¡Qué son diez años
+para la vida de una estrella!). Bendición a Fran-
+cia, Seis meses. Por esta selva. Un signo, La
+santidad de la muerte.
+Por diversas razones, el manuscrito se quedó
+sin publicar, y fué creciendo de manera que, al
+final, hay ya una poesía firmada en 1918.
+Las páginas en prosa que preceden a este li-
+bros—páginas únicas que ningún hombre puede
+leer sin emoeión— explican suficientemente su ca-
+rácter de reliquia íntima. Una nota manuscrita
+del poeta decía así: *Este libro es confidencial,
+U
+Amado N é r v 0
+y el hecho de obsequiarlo a un amigo significa,
+en concepto del autor y donante, una afectuosa
+distinción,*
+La Amada Inmóvil representa la crisis mayor
+en la vida del poeta. Junto al manuscrito de la
+obra, y bajo un sobre en el que se lee *Dfas me-
+morablemente tristes* y encontramos las hojas de
+un almanaque con las inscripciones siguientes:
+Iflíll, Diciembre, 17: Ultimo domingo que anduve con
+Anita en la calle.
+Lunes 18: Se sintió enferma.
+Martes 19: Enferma.
+Miércoles 20: Enferma.
+Jueves 21: Enferma.
+Viernes 22: Enferma.
+Sábado 23: Enferma.
+Domingo 24: Enferma. La Nochebuena más

@@ -19,10 +19,12 @@ Ce document fixe les règles appliquées aux six anthologies de 365 poèmes (`fr
 ## 2. Collation mécanique obligatoire (zéro reconstruction de mémoire)
 
 - **Interdiction absolue** de reconstruire, compléter après un saut de page, abréger, expurger ou réécrire un poème de mémoire, ou d'appliquer une conjecture non vérifiée sur une édition imprimée.
-- `tools/collate_corpus.py` (appelé par `tools/validate_corpus.py`) vérifie mécaniquement chaque poème contre son fichier source en cache :
-  1. Présence effective de la source en cache et existence du texte intégral dans cette source.
-  2. Alignement vers par vers (seules les normalisations orthographiques régulières documentées sont admises ; aucun synonyme, aucun vers inventé, aucune strophe retranchée).
-  3. Contrôle des bornes (avant le premier vers et après le dernier vers, par-delà les en-têtes courants de saut de page DjVu) pour détecter toute coupure avant la fin du poème ou toute section manquante (ex. sonnet II imprimé sans le sonnet I).
+- `tools/collate_corpus.py` (appelé par `tools/validate_corpus.py`) est un contrôle **grossier** de chaque poème contre son fichier source en cache :
+  1. présence effective de la source en cache ;
+  2. chaque vers du poème a un vers ressemblant dans la source (ressemblance d'au moins 72 % après pliage orthographique) : cela écarte un vers inventé ou une mauvaise source, **pas un mot remplacé dans un vers** ;
+  3. quatre vers ou plus de la source sautés entre deux vers alignés sont signalés ; **les bornes (avant le premier vers, après le dernier) ne sont pas contrôlées ici**.
+- `tools/collate_strict.py` produit le **rapport strict**, à relire par un humain avant toute publication : mots qui diffèrent de la source au-delà de la graphie, vers sans équivalent, vers de la source sautés, vers présents dans la source au-dessus du premier ou au-dessous du dernier. Sur défauts plantés (`--selftest`, 22 décembre 2026), il détecte les mots remplacés à 100 % près d'un cas, une dernière strophe ôtée dans 56 à 72 % des cas et un dernier vers ôté dans 79 à 91 % des cas, selon la langue. Il signale aussi les modernisations et émendations voulues : ce n'est pas un verrou de build.
+- Toute émendation voulue contre la source (coquille de l'édition) s'appuie sur un second témoin sur pièce, nommé dans la chaîne et dans le `SOURCES.md` de la langue.
 
 ## 3. Graphie, Moyen Âge et lisibilité
 
