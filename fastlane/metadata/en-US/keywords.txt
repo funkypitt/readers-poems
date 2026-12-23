@@ -1,1 +1,1 @@
-poetry,poem,daily,literature,classics,offline,minimalist,widget
+poetry,poem,daily,literature,classics,offline,minimalist,widget,anthology,verse
