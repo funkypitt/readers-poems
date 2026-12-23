@@ -34,6 +34,9 @@ workflows:
       vars:
         CERT_ID: "UV32QNP69H"
       ios_signing:
+        provisioning_profiles:
+          - readerspoems-app-store
+          - readerspoems-widget-app-store
         certificates:
           - iphone-dist
     scripts:
@@ -72,6 +75,9 @@ workflows:
       vars:
         CERT_ID: "UV32QNP69H"
       ios_signing:
+        provisioning_profiles:
+          - readerspoems-app-store
+          - readerspoems-widget-app-store
         certificates:
           - iphone-dist
     scripts:
