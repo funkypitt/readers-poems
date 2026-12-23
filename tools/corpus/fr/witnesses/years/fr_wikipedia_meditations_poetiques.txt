@@ -1,0 +1,96 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=M%C3%A9ditations_po%C3%A9tiques&action=raw
+FETCHED: 2026-12-23
+{{confusion|Nouvelles Méditations poétiques}}
+{{Infobox Livre
+| titre = Méditations poétiques
+| genre = [[Poésie]]
+| auteur = [[Alphonse de Lamartine]]
+| pays = {{France}}
+| lieuparution =
+| éditeur =
+| dateparution = {{date|11|03|1820|en littérature}}
+| image =
+| légende =
+| dessinateur =
+| artiste_couverture =
+| série =
+| collection =
+| type_média =
+| pages =
+| isbn =
+| précédent =
+| suivant = [[La Pervenche]]
+}}
+'''''Méditations poétiques''''' est le premier [[recueil de poèmes]] d'[[Alphonse de Lamartine]], publié en [[1820 en littérature|1820]].
+
+Ce recueil, tiré à 500 exemplaires le {{date|11|03|1820}}, contient des poèmes composés entre [[1815 en littérature|1815]] et [[1820 en littérature|1820]] et compte les plus éminents de la carrière de l'auteur : ''[[Le Lac (poème)|Le Lac]]'', ''[[L'Isolement]]'', ''[[Le Soir (Lamartine)|Le Soir]]'', ''[[Le Vallon (Lamartine)|Le Vallon]]'' ou encore ''[[s:L'Automne|L'Automne]]''.
+
+== Regards sur l'œuvre ==
+[[File:Carl Blechen Im Berliner Tiergarten.jpg|thumb|[[Carl Blechen]], ''[[Tiergarten]]'', [[1825]].
+<br>Le [[paysage]] [[nature]]l, cher aux artistes [[romantisme|romantiques]], est très présent dans les ''Méditations poétiques''.]]
+La première édition comportait 24 poèmes. D'autres éditions suivirent ; celle de [[1849 en littérature|1849]] comportait alors 41 poèmes. Ce recueil marque l'aboutissement d'un courant de poésie [[élégie|élégiaque]] caractérisé par de nombreuses allusions [[mythologie|mythologiques]], une tonalité exclamative, des interrogations ainsi qu'une abondance de [[périphrase]]s poétiques. Il fait l'effet d'une révolution car son fond est nouveau : les poèmes se fondent sur l'expression d'un [[lyrisme]] tout personnel qui exalte les moments tristes ou heureux de la vie du jeune poète.
+
+Le recueil est marqué par les soupirs de l'âme de [[Alphonse de Lamartine|Lamartine]], qui évoque les [[souvenir (mémoire)|souvenirs]] et les [[regret (émotion)|regrets]], les [[espoir (philosophie)|espérances]] et les [[désespoir]]s, l'[[angoisse]] face à la [[mort]]. Mais ces élans de l'âme sont inséparables du sentiment de la [[nature]] amie, à qui le poète confie ses joies et ses peines. L'évocation des paysages naturels reflète l'état d'âme du poète lui-même, avec par exemple les motifs récurrents du [[lac]] et du [[vallon]] (ce dernier rappelant à Lamartine la sûreté et la douceur de son enfance et de la demeure paternelle). Lamartine essaye aussi d'exprimer son rapport à l'[[vie après la mort|au-delà]]. Bien que [[christianisme|chrétien]], il n'a pas de certitudes exactes, ce qui le pousse parfois à douter, mais finalement, l'espérance envers l'[[immortalité]] triomphe.
+
+== Liste des poèmes ==
+=== Poèmes présents dans l'édition de 1820 ===
+{{Autres projets|wikisource = Méditations poétiques}}
+# ''[[L'Isolement]]''
+# ''[[L'Homme   (Lamartine)|L'Homme]]''
+# ''[[Le Soir (Lamartine)|Le Soir]]''
+# ''L'Immortalité''
+# ''[[Le Vallon (Lamartine)|Le Vallon]]''
+# ''[[Le Désespoir]]''
+# ''La Providence à l'homme''
+# ''[[Souvenir (poème de Lamartine)|Souvenir]]''
+# ''L'Enthousiasme''
+# ''[[Le Lac (poème)|Le Lac]]''
+# ''La Gloire''
+# ''La Prière''
+# ''Invocation''
+# ''La Foi''
+# ''Le Golfe de Baya''
+# ''[[Le Temple (Lamartine)|Le Temple]]''
+# ''Chants lyriques de Saül''
+# ''[[Hymne au soleil]]''
+# ''Adieu''
+# ''La Semaine sainte à la Roche-Guyon''
+# ''[[Le Chrétien mourant]]''
+# ''[[Dieu (Lamartine)|Dieu]]''
+# ''[[s:L’Automne (Lamartine)| L'Automne]]''
+# ''La Poésie sacrée''
+# ''Œuvres posthumes''
+
+=== Rajouts ultérieurs ===
+# ''[[À Elvire]]''
+# ''Ode''
+# ''Le Lis du golfe de Santa Restituta'' (1842)
+# ''La Retraite''
+# ''La Charité'' (1846)
+# ''Ode sur la naissance du Duc de Bordeaux''
+# ''Ressouvenir du Lac Léman'' (1842)
+# ''Le Génie''
+# ''Philosophie''
+# ''Le Pasteur et le Pêcheur'' (1826)
+# ''À une Fleur séchée dans un album'' (1827)
+# ''Ferrare'' (1844)
+# ''A un Enfant, fille du poète'' (1831)
+# ''Les Fleurs'' (1837)
+# ''Les Oiseaux'' (1842)
+# ''Les Pavots'' (1847)
+# ''Le Coquillage au bord de la mer''
+
+== Bibliographie ==
+* ''Nouveau Larousse illustré'', 1898-1907
+
+== Liens externes == 
+{{Liens}}
+
+{{Palette|Romantisme}}
+{{Portail|France au XIXe siècle|littérature|poésie}}
+
+{{DEFAULTSORT:Meditations poetiques}}
+[[Catégorie:Méditations poétiques|*]]
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Recueil de poèmes d'Alphonse de Lamartine]]
+[[Catégorie:Romantisme]]

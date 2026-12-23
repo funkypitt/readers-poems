@@ -1,0 +1,19 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Chansons_des_rues_et_des_bois&action=raw
+FETCHED: 2026-12-23
+{{ébauche|littérature française}}
+{{Infobox Ouvrage}}
+'''''Les Chansons des rues et des bois''''' est un recueil de poèmes de [[Victor Hugo]] publié en [[1866]] en France, mais dont l'édition originale a été publiée en [[1865]] chez Lacroix et Verboeckhoven à Bruxelles, en Belgique, où il se trouvait en exil.
+
+== Lien externe ==
+* ''[[s:Les Chansons des rues et des bois|Les Chansons des rues et des bois]]'' sur [[Wikisource]]
+
+== Liens externes ==
+{{Liens}}
+
+{{Palette Victor Hugo}}
+
+{{Portail|littérature française|XIXe siècle|poésie}}
+{{DEFAULTSORT:Chansons des rues et des bois}}
+[[Catégorie:Recueil de poèmes de Victor Hugo]]
+[[Catégorie:Poésie du XIXe siècle]]
+[[Catégorie:Livre paru en 1866]]

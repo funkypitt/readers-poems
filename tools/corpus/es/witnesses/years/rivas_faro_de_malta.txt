@@ -1,0 +1,38 @@
+SOURCE: https://www.uned.es/universidad/inicio/dam/jcr:31c88606-6029-4daf-857a-0dc237c1b093/angel%20maria%20de%20saavedra.pdf
+FETCHED: 2026-12-23
+NOTE: UNED, Museo virtual de historia de la masonería, sheet on Ángel de Saavedra (PDF, text by pdftotext -layout): list of works, then the heading of the poem as reproduced there. NB es.wikipedia (Duque de Rivas, list of works) prints "Al faro de Malta (1824)" and the chronology of the Biblioteca Virtual Miguel de Cervantes files it under 1825: the references disagree, hence circa
+
+   Sus obras se encuentran publicadas en: Duque de Rivas, Obras
+completas, BAE nº 100, Madrid, 1957.
+
+
+Obras de Teatro:
+    * Aliatar (1816)
+    * Lanuza (1822)
+    * Florinda (1826)
+    * Arias Gonzalo (1827)
+    * El desterrado
+    * Viaje al Vesubio
+    * Los Hércules
+    * El parador de Bailén
+    * El hospedador de provincia
+    * El duque de Aquitania
+    * El faro de Malta (1828)
+    * Don Álvaro o la fuerza del sino (1835)
+    * Tanto vales cuanto tienes (1840)
+    * La morisca de Alajuar (1841)
+    * El desengaño en un sueño (1842)
+    * La azucena milagrosa (1847)
+[...]
+
+
+      Al faro de Malta
+
+
+
+
+13
+Envuelve al mundo extenso triste noche;
+ronco huracán y borrascosas nubes
+confunden, y tinieblas impalpables,
+el cielo, el mar, la tierra:

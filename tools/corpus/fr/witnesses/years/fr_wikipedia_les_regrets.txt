@@ -1,0 +1,113 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Regrets&action=raw
+FETCHED: 2026-12-23
+{{Titre en italique}}
+{{Voir homonymes|Regret}}
+{{Infobox Livre
+| titre = Les Regrets
+| genre = [[Poésie lyrique]]
+| pays = {{France}}
+| lieuparution = [[Paris]]
+| éditeur = [[Fédéric Morel (1523-1583)|Fédéric Morel]] l'Ancien
+| auteur = [[Joachim du Bellay]]
+| dateparution = {{date||janvier|1558|en littérature}}
+| image =
+| légende =
+| dessinateur =
+| artiste_couverture =
+| série =
+| collection =
+| type_média =
+| pages =
+| isbn =
+| précédent = [[Les Antiquités de Rome]]
+| suivant =
+}}
+
+'''''Les Regrets''''' est un recueil de poèmes de [[Joachim du Bellay]] ([[1522]]-[[1560]]), écrit lors de sa résidence à [[Rome]] de [[1553]] à [[1557]] et publié à son retour à [[Paris]] en {{date||janvier|1558|en littérature}} par l'éditeur parisien [[Fédéric Morel (1523-1583)|Fédéric Morel]] l'Ancien<ref name="BdP">''Poètes du {{s-|XVI}}'' : « Joachim Du Bellay », [[bibliothèque de la Pléiade]], [[éditions Gallimard]], 1953, {{p.|410-411}}.</ref>.
+
+== Genèse ==
+[[Joachim du Bellay]], originaire de la région d'Anjou et ayant fait ses études à Paris, part en 1553 pour [[Rome]] avec son oncle, le cardinal [[Jean du Bellay (cardinal)|Jean du Bellay]] pour lui servir de secrétaire et d'intendant. Après la période de découverte de la « ville éternelle », il se lasse des intrigues de la [[Curie romaine]] et commence à souffrir de l'exil de sa patrie. Ces sentiments seront la source d'inspiration des sonnets écrits tout au long de son séjour romain. Il rentre en France en 1557 et fait paraître son recueil chez son ami et éditeur [[Fédéric Morel (1523-1583)|Morel]]<ref name="BdP"/>.
+
+Le recueil comprend 191 [[sonnet]]s, tous en [[alexandrin]]s. La forme adoptée par Du Bellay est nouvelle bien que le recueil soit de facture [[Pétrarque|pétrarquiste]]. Le sujet n'est pas l'amour pour une femme, mais pour son pays natal avec trois sources d'inspiration : [[Élégie|élégiaque]], [[Satire|satirique]] et [[Éloge|encomiastique]]. Revenu en France, le poète y retrouve les travers observés à Rome dans le but de rendre plus touchantes ses relations familiales.
+
+== Extrait ==
+''Les Regrets'' incluent [[Heureux qui comme Ulysse|le poème le plus célèbre de Du Bellay]]. Il est inspiré par le mythe d'[[Ulysse]] en quête du retour dans sa patrie, mais imite [[Virgile]] que les poètes de la [[Pléiade (XVIe siècle)|Pléiade]] admiraient beaucoup<ref>{{Ouvrage |langue=la |langue originale=la |auteur1=[[Virgile]] |traducteur=Jeanne Dion, Philippe Heuzé et Alain Michel |titre=Œuvres complètes |lieu=Paris |éditeur=[[Éditions Gallimard|Gallimard]] |collection=Bibliothèque de la Pléiade |année=2015 |pages totales=1386 |passage=LV |isbn=978-2-07-011684-3}}, Philippe Heuzé, La fortune de Virgile.</ref>. Ainsi, par exemple, le deuxième quatrain est très inspiré des vers 67-68 de la première ''[[Bucoliques|Bucolique]]''<ref>{{Citation étrangère|lang=la|En unquam patrios longo post tempore finos / pauperis et tuguri congestum apite culmen}} [Reverrai-je après un long temps le domaine de mes pères et le toit couvert de chaume de ma pauvre maison].</ref> et, dans le premier tercet {{citation|des palais romains le front audacieux}} fait écho au vers 461 du livre II des ''[[Géorgiques]]''<ref>{{Citation étrangère|lang=la|Si non ingentem foribus domus alta superbis}} [Ils (c.à.d. les paysans) n'ont pas de hauts palais aux fronts orgueilleux].</ref>.
+{{Vers|texte=
+Heureux qui, comme Ulysse, a fait un beau voyage,
+Ou comme cestuy-là qui conquit la toison,
+Et puis est retourné, plein d’usage et raison,
+Vivre entre ses parents le reste de son âge !
+
+Quand reverrai-je, hélas, de mon petit village
+Fumer la cheminée, et en quelle saison,
+Reverrai-je le clos de ma pauvre maison,
+Qui m’est une province, et beaucoup davantage ?
+
+Plus me plait le séjour qu’ont bâti  mes aïeux,
+Que des palais romains le front audacieux,
+Plus que le marbre dur me plait l’ardoise fine,
+
+Plus mon Loire gaulois, que le Tibre latin,
+Plus mon petit [[Liré]], que le mont Palatin,
+Et plus que l’air marin la douceur angevine.
+| auteur = Joachim du Bellay
+| ouvrage = Les Regrets
+| précision = XXXI
+}}
+
+On trouve au sonnet CXXX la [[palinodie]] du sonnet XXXI ci-dessus :
+
+{{Vers|texte=
+Et je pensais aussi ce que pensait Ulysse,
+Qu’il n’était rien plus doux que voir encore un jour
+Fumer sa cheminée, et après long séjour
+Se retrouver au sein de sa terre nourrice.
+
+Je me réjouissais d’être échappé au vice,
+Aux Circés d’Italie, aux sirènes d’amour,
+Et d’avoir rapporté en France à mon retour
+L’honneur que l’on s’acquiert d’un fidèle service.
+
+Las, mais après l’ennui de si longue saison,
+Mille soucis mordants je trouve en ma maison,
+Qui me rongent le cœur sans espoir d’allégeance.
+
+Adieu donques, Dorat, je suis encor romain,
+Si l’arc que les neuf Sœurs te mirent en la main
+Tu ne me prête ici, pour faire ma vengeance.
+| auteur = Joachim du Bellay
+| ouvrage = Les Regrets
+| précision = CXXX
+}}
+
+== Adaptations musicales ==
+* En 1970, le chanteur [[Georges Brassens]] a interprété la chanson ''[[Heureux_qui_comme_Ulysse_(chanson)|Heureux qui comme Ulysse]]'' (musique de Georges Delerue, paroles de Henri Colpi) utilisée dans la bande originale du [[Heureux_qui_comme_Ulysse_(film)|film homonyme]] dont le titre reprend le premier vers du sonnet XXXI des ''Regrets''.
+* En 2007, le chanteur [[Ridan]] a repris le sonnet XXXI des ''Regrets'' et l'a complété à sa façon dans sa chanson ''[[Ulysse (chanson de Ridan)|Ulysse]]''.
+* En 2009, la compositrice [[Michèle Reverdy]] a mis en musique le sonnet XII  des ''Regrets'' qui constitue la première pièce du cycle ''De l'ironie contre l'absurdité du monde''<ref>{{Lien web |titre=Notice de l'œuvre sur le site de Michèle Reverdy |url=http://www.michelereverdy.com/oeuvres_detail.php?id=66 |site=michelereverdy.com |brisé le=8 novembre 2026 |archive-url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.michelereverdy.com%2Foeuvres_detail.php%3Fid%3D66 |archive-date=8 juin 2015}}.</ref>.
+
+== Notes et références ==
+<references />
+
+== Annexes ==
+{{Autres projets
+|wikisource=Les Regrets (du Bellay)
+}}
+=== Bibliographie ===
+* Yvonne Bellenger, ''Du Bellay : ses « Regrets » qu'il fit dans Rome'', Paris, Nizet, 1975.
+* [[Gilbert Gadoffre]], ''Du Bellay et le sacré'', Paris, Gallimard, coll. Tel, 1978.
+* Yvonne Bellenger (dir.), ''Le sonnet à la Renaissance'', Paris, Aux Amateurs de Livre, 1988.
+* Josiane Rieu, ''L'esthétique de Du Bellay'', Paris, SEDES, 1994.
+* Yvonne Bellenger, ''Du Bellay et ses sonnets romains. Étude sur les Regrets et les Antiquités de Rome'', Paris, Champion, 1994.
+* Yvonne Bellenger (dir.), ''La poésie'', Rosny, Breal, 1999.
+* François Roudaut, ''Sur le sonnet 31 des Regrets, éléments d'histoire des idées à la Renaissance'', Paris, Classiques Garnier, 2015.
+
+=== Liens externes ===
+{{liens}}
+*[https://gallica.bnf.fr/ark:/12148/bpt6k711227.notice Édition originale numérisée en ligne à la BNF]
+
+{{Portail|littérature française|poésie|Renaissance|Royaume de France}}
+
+{{CLEDETRI:Regrets}}
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Œuvre de Joachim du Bellay]]
+[[Catégorie:Sonnet]]

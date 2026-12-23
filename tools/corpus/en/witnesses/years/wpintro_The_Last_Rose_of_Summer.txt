@@ -1,0 +1,8 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=The%20Last%20Rose%20of%20Summer
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"The Last Rose of Summer" is a poem by the Irish poet Thomas Moore. He wrote it in 1805, while staying at Jenkinstown Castle in County Kilkenny, Ireland, where he was said to have been inspired by a specimen of Rosa 'Old Blush'.
+The poem is set to a traditional tune called "Aisling an Óigfhear", or "The Young Man's Dream", which was transcribed by Edward Bunting in 1792, based on a performance by harper Denis Hempson (Donnchadh Ó hAmhsaigh) at the Belfast Harp Festival. The poem and the tune together were published in December 1813 in volume 5 of Thomas Moore's A Selection of Irish Melodies. The original piano accompaniment was written by John Andrew Stevenson, several other arrangements followed in the 19th and 20th centuries. The poem is now probably at least as well known in its song form as in the original.
+
+

@@ -1,0 +1,107 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=La_Grenouille_qui_se_veut_faire_aussi_grosse_que_le_b%C5%93uf&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes}}
+
+{{Infobox Livre
+ | titre              = La Grenouille qui se veut faire aussi grosse que le bœuf.
+ | sous-titre         = 
+ | auteur             = [[Jean de La Fontaine]]
+ | pays               = {{France}} 
+ | préface            = 
+ | directeur          = 
+ | genre              = [[Fable]]
+ | distinctions       = 
+ | lieuparution       = [[Paris]]
+ | éditeur            = [[Claude Barbin (libraire)|Claude Barbin]]
+ | collection         = 
+ | dateparution       = [[1668 en littérature|1668]]
+ | image              = Chauveau - Fables de La Fontaine - 01-03.png
+ | taille image       = 
+ | légende            = Illustration de ''La Grenouille qui se veut faire aussi grosse que le bœuf'' par [[François Chauveau]] (1613-1676)
+ | dessinateur        = 
+ | artiste_couverture = 
+ | série              = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[Le Corbeau et le Renard]]
+ | suivant            = [[Les Deux Mulets]]
+}}
+
+[[Fichier:La-grenouille-qui-se-veut-faire-aussi-grosse-que-le-boeuf.ogg|vignette|Version oralisée de la fable.]]
+
+'''''La Grenouille qui se veut faire aussi grosse que le bœuf''''' est la troisième [[fable]] du [[Livre I des Fables de La Fontaine]] situé dans le premier recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1668]].
+
+La fable raille ceux qui veulent se donner l’apparence d’une qualité qu’ils n’ont pas.
+
+À la fin du {{s-|XIX}} et au début du {{s-|XX}}, à la suite de l'analyse [[Marxisme|marxiste]] de la société, des auteurs{{qui|date=janvier 2018}} ont émis l'idée que la fable était une image véhiculant une idée politique conservatrice, selon laquelle le [[Bourgeoisie|Bourgeois]] (« la Grenouille »), quoi qu'il puisse dire, quoi qu'il puisse faire, même avec tout son argent et sa bonne volonté, ne parviendra jamais à sortir de sa [[classe sociale]] et à égaler le [[Noblesse|Noble]] (« le Bœuf ») ; tout au plus risquera-t-il le ridicule et la perte de sa renommée.   
+
+La fable véhiculerait le message selon lequel on doit se contenter d'être celui qu'on est, sans chercher à changer de statut social (message analogue à celui de la pièce de Molière, ''[[Le Bourgeois gentilhomme]]''). 
+
+Au {{s-|XX}}, dans la même idée et en guise d'hommage, l'écrivain et poète [[Jacques Charpentreau]] écrit la fable ''[[Le bœuf qui veut se faire aussi petit que la grenouille]]''. 
+
+== Texte de la fable ==
+'''LA GRENOUILLE QUI SE VEUT FAIRE AUSSI GROSSE QUE LE BŒUF'''
+
+[Phèdre<ref>{{Lien web|langue=latin|auteur1=Phèdre|titre=RANA RUPTA ET BOS|url=https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f120.item|site=gallica.bnf.fr|date=1834}}</ref>{{,}}<ref>{{Lien web|langue=français|auteur1=Phèdre|traducteur=Ernest Panckoucke|titre=LA GRENOUILLE ET LE BOEUF|url=https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f121.item|site=gallica.bnf.fr|date=1834}}</ref> + Horace]
+
+{{Vers|texte=
+''Une grenouille vit un Bœuf''
+''Qui lui sembla de belle taille.''
+''Elle qui n'était pas grosse en tout comme un œuf,''
+''Envieuse s'étend<ref>Envieuse s'étend, et s'enfle, et se travaille : la répétition des « et » marque la succession des efforts accumulés.</ref>, et s'enfle, et se travaille''<ref>se travaille : gonfle son corps avec effort.</ref>
+''Pour égaler l'animal en grosseur,''
+''Disant : « Regardez bien, ma sœur,''
+''Est-ce assez ? dites-moi : n'y suis-je point encore ?''
+''— Nenni<ref>Nenni : Non.</ref>. — M'y voici donc ? — Point du tout. — M'y voilà ?''
+''— Vous n'en approchez point. » La chétive pécore''<ref>pécore : un animal, une bête (dictionnaire de Richelet) ; et aussi une jeune fille stupide et prétentieuse</ref>
+''S'enfla si bien qu'elle creva.''
+''Le monde est plein de gens qui ne sont pas plus sages :''
+''Tout Bourgeois veut bâtir comme les grands Seigneurs,''
+''Tout petit Prince a des Ambassadeurs,
+Tout Marquis veut avoir des Pages.
+|langue=fr
+|auteur = [[Jean de La Fontaine]] | ouvrage = [[Fables de La Fontaine]] | précision = La Grenouille qui se veut faire aussi grosse que le bœuf}}
+
+== Illustrations ==
+
+<gallery>
+Fichier:PL Jean de La Fontaine Bajki 1876 page011.png|Illustration de [[Gustave Doré]] (1876).[[Fichier:GRANDVILLE-La grenouille et le boeuf.jpg|vignette|143x143px|Illustration de [[Grandville|J.J. Grandville]] (1838)]]
+Fichier:Rabier - Fables de La Fontaine - La grenouille qui veut se faire aussi grosse que le bœuf.jpg|Illustration de [[Benjamin Rabier]] (1906).
+Fichier:La Fontaine 10.jpg|Peinture murale du groupe scolaire Jules Ferry à Conflans-Sainte-Honorine réalisée en 1936 par un peintre inconnu.
+Fichier:Hellé - Fables de La Fontaine - La grenouille qui veut se faire aussi grosse que le boeuf.jpg|Illustration d'[[André Hellé]] (1946).
+</gallery>
+
+
+== Éditions ==
+<!-- liste non exhaustive -->
+* ''Les Fables de La Fontaine'', Paris, [[Louis Hachette]], 1868, dessin de [[Gustave Doré]] (1832-1883), gravé par [[Louis Édouard Fournier]] (1857-1917).
+
+== Mise en musique ==
+* [[Charles Lecocq (compositeur)|Charles Lecocq]] (1885)
+* [[Marcelle de Manziarly]] (1935)
+
+== Notes et références ==
+<references />
+
+== Annexes ==
+=== Article connexe ===
+* ''[[Le Corbeau voulant imiter l'aigle]]''
+
+=== Liens externes ===
+* {{Bases}}    
+* {{Autorité}}    
+* {{Dictionnaires}}
+{{Autres projets|commons=Category:La grenouille qui veut se faire aussi grosse que le boeuf|wikisource = La Grenouille qui se veut faire aussi grosse que le Bœuf}}
+* [http://www.la-fontaine-ch-thierry.net/greboe.htm  La Grenouille qui se veut faire aussi grosse que le bœuf ], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* La [http://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0005B?highlight=*&posInPage=60&bookmark=9b40fd9e-2df1-4ebe-8ecc-1fb053ad918a&queryid=7dba811c-0835-40b9-9925-9ba1414979c4&searchType=num ''Grenouille qui veut se faire aussi grosse que le bœuf'' (78 tours numérisé)] sur le site de la [[Médiathèque musicale de Paris]]
+* {{Lien web |titre=Texte sur poesie.webnet.fr |url=http://poesie.webnet.fr/lesgrandsclassiques/poemes/jean_de_la_fontaine/la_grenouille_qui_veut_se_faire_aussi_grosse_que_le_boeuf.html |site=webnet.fr}}
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature|herpétologie|bovidés}}
+
+{{CLEDETRI:Grenouille qui se veut faire aussi grosse que le boeuf}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Grenouille dans la littérature]]

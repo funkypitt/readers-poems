@@ -1,0 +1,183 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Ernest_Dowson&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|English writer (1867–1900)}}
+{{Use dmy dates|date=July 2021}}
+{{Use British English|date=December 2012}}
+{{Infobox person
+| name          = Ernest Dowson
+| image         = Ernest Dowson.jpg
+| alt           =
+| caption       = 
+| birth_name    = Ernest Christopher Dowson
+| birth_date    = {{Birth date|1867|08|02|df=yes}}
+| birth_place   = [[Lee, London|Lee]], Kent, England
+| death_date    = {{Death date and age|1900|02|23|1867|08|02|df=yes}}
+| death_place   = [[Catford]], Kent, England
+| nationality   = 
+| other_names   = 
+| education     = [[The Queen's College, Oxford]]
+| occupation    = Poet, novelist, and short-story writer
+| movement      = [[Decadent movement]]
+| notable_works = ''[[Non sum qualis eram bonae sub regno Cynarae]]'' (poem)
+| relatives     = [[Alfred Domett]] (great-uncle) 
+}}
+'''Ernest Christopher Dowson''' (2 August 1867{{spaced ndash}}23 February 1900) was an English poet, novelist, and short-story writer. Despite his short lifespan, he made a lasting impression on the literature of the English [[fin-de-siècle]] through his [[Decadent movement|Decadent]] poetry.
+
+After Dowson's death, his collected poetry was published in an edition illustrated by the artist [[Aubrey Beardsley]], with an introduction by the poet [[Arthur Symons]].
+
+==Biography==
+Ernest Dowson was born in [[Lee, London|Lee]], then in Kent, in 1867. His great-uncle was [[Alfred Domett]], a [[Prime Minister of New Zealand]]. Dowson attended [[The Queen's College, Oxford]], but left in March 1888 without obtaining a [[academic degree|degree]].{{sfn|Adams|2000|p=17}}
+In November 1888, Dowson started work at Dowson & Son, his father's [[dry-docking]] business in [[Limehouse]], East London. He led an active [[interpersonal relationship|social life]], carousing with medical students and law pupils, visiting [[music halls]], and taking the performers to dinner. In 1891, Dowson converted to Roman Catholicism, and in 1893 he proposed to Adelaide Foltinowicz, the daughter of a [[Poland|Polish]] restaurant-owner.<ref>Anon (1968), pp. 61-2.</ref> She rejected his proposal and later married a tailor.<ref>Richards, (n.d.)</ref>
+
+Dowson was a member of the [[Rhymers' Club]], and a contributor to [[literary magazine]]s such as ''[[The Yellow Book]]'' and ''[[The Savoy (periodical)|The Savoy]]''.<ref>Richards, (n.d.)</ref> In October 1892, he was commissioned by [[William Theodore Peters]] to write a rhyming playlet that would ultimately become ''The Pierrot of the Minute'' (1897). He collaborated with Arthur Moore on two unsuccessful novels, worked on a novel of his own, ''Madame de Viole'', and wrote reviews for ''[[The Critic (TV series)|The Critic]]''. Later in his career Dowson became a [[translation|translator]] of French fiction, including novels by [[Honoré de Balzac|Balzac]] and the [[Goncourt brothers]], and ''[[Les Liaisons dangereuses]]'' by Choderlos de Laclos.<ref>Richards, (n.d.)</ref>
+
+In August 1894, Dowson's father, suffering from [[tuberculosis]], died of an overdose of [[Chlorodyne]]. In February 1895 his mother, who also had tuberculosis, [[suicide by hanging|hanged herself]]. Soon after her death Dowson's health began to decline rapidly.<ref>Anon (1968), p. 62.</ref> [[Leonard Smithers]] gave Dowson an allowance to live in France and make translations for him.<ref>Richards, (n.d.)</ref> However, in 1897 Dowson returned to London to live with the Foltinowicz family.<ref>Anon (1968), p. 63.</ref> In 1899 [[Robert Sherard]] found Dowson almost penniless in a wine bar. Sherard took him to his cottage in [[Catford]], where Dowson spent his last six weeks. On 23 February 1900, Dowson died in Catford at the age of 32. He was interred in Lewisham Cemetery later renamed Ladywell Cemetery of the present twinned cemeteries of [[Brockley and Ladywell Cemeteries]] in London.<ref>Richards, (n.d.)</ref> 
+[[File:P1020196 ErnestDowsonGrave.jpg|thumb]]
+[[File:File ref- P1020198.jpg|thumb]]
+
+==Works==
+
+Dowson is best remembered for three phrases from his poems:
+
+* "Days of wine and roses", from the poem "Vitae Summa Brevis"{{efn|name=Horace Odes Book I, 4}}
+* "Gone with the wind", from the poem <nowiki>''</nowiki>Non sum qualis eram bonae sub regno Cynarae"{{efn|name=Horace Odes Book IV, 1}}
+* "I have been faithful ... in my fashion", from "Non sum qualis eram bonae sub regno Cynarae"
+
+[[J. P. Miller]] called a television play [[Days of Wine and Roses (Playhouse 90)|''Days of Wine and Roses'']] (1958) and the [[Days of Wine and Roses (film)|film of the same title]] was based on the play.<ref>{{Cite web|title=Days of Wine and Roses, a CurtainUp London review|url=http://www.curtainup.com/daysofwineandroses.html|access-date=2021-09-28|website=www.curtainup.com}}</ref> The phrase also inspired the song "[[Days of Wine and Roses (song)|Days of Wine and Roses]]".
+{{Quote box
+ |quote  = They are not long, the days of wine and roses:<br/>Out of a misty dream<br/>Our path emerges for a while, then closes<br/>Within a dream.
+ |source = – Ernest Dowson, from "Vitae Summa Brevis" (1896).
+ |align  = left}}
+{{Quote box
+ |quote  = I have forgot much, Cynara! gone with the wind,<br/>Flung roses, roses riotously with the throng,<br/>Dancing, to put thy pale, lost lilies out of mind;<br/>But I was desolate and sick of an old passion,<br/>Yea, all the time, because the dance was long:<br/>I have been faithful to thee, Cynara! in my fashion.
+ |source = – Ernest Dowson, from "Non sum qualis eram bonae sub regno Cynarae", third stanza (1891).
+ |align  = left
+}}[[Margaret Mitchell]], touched by the "far away, faintly sad sound I wanted" in the first line of the third stanza of "Non sum qualis eram bonae sub regno Cynarae", chose the line as the title of her novel ''[[Gone with the Wind (novel)|Gone with the Wind]]''.<ref>{{Cite web|url=https://www.awesomestories.com/asset/view/SOURCE-of-the-TITLE-GWTW-Margaret-Mitchell-Gone-with-the-Wind|title = Awesome Stories}}</ref>
+
+"Non sum qualis eram bonae sub regno Cynarae" is also the source of the phrase "I have been faithful ... in my fashion", as in the title of the film ''[[Faithful in My Fashion]]'' (1946). [[Cole Porter]] paraphrased Dowson in the song "[[Always True to You in My Fashion]]" in the musical ''[[Kiss Me, Kate]]''. [[Morrissey]] uses the lines, "In my own strange way, / I've always been true to you. / In my own sick way, / I'll always stay true to you" in the song "Speedway" on the album ''[[Vauxhall & I]]''.
+
+According to the ''[[Oxford English Dictionary]]'', Dowson provides the earliest recorded use of the word "[[soccer]]" in written language, although he spelled it "socca".{{efn|name=n2}}
+
+Dowson's prose works include the [[Short story|short stories]] collected as ''Dilemmas'' (1895), and the two novels ''A Comedy of Masks'' (1893) and ''Adrian Rome'' (each co-written with Arthur Moore).
+
+"Non sum qualis eram bonae sub regno Cynarae" was first published in ''[[The Hobby Horse|The Century Guild Hobby Horse]]'' in April 1891.<ref name="DVPP">{{cite web |title=“Non Sum Qualis Eram Bonae Sub Regno Cynarae” |website=Digital Victorian Periodical Poetry Project (DVPP) |publisher=University of Victoria |url=https://dvpp.uvic.ca/poems/hobbyhorse/1891/pom_8924_non_sum_qualis_eram_bonae_sub.html |access-date=13 February 2026}}</ref><ref name="DSJ127p25">{{cite journal |last=Armour-Chélu |first=Jane |title=The 'Old Cheshire Cheese' Connection: An Unwritten Chapter |journal=The Delius Society Journal |issue=127 |date=Spring 2000 |page=25 |url=https://www.delius.org.uk/wp-content/uploads/2019/08/journal127-1.pdf |access-date=13 February 2026}}</ref> It was later reprinted in ''The Second Book of the Rhymer's Club'' in 1894,{{sfn|Mathews|Lane|1894|pp=60–61}} and was noticed by [[Richard Le Gallienne]] in his "Wanderings in Bookland" column in ''[[The Idler (1892–1911)|The Idler]]'', Volume 9.{{sfn|The Idler Volume 9|p=889}}
+
+===Books===
+* ''A Comedy of Masks: A Novel'' (1893) With Arthur Moore.
+* ''Dilemmas, Stories and Studies in Sentiment'' (1895)
+* ''Verses'' (1896)
+* ''The Pierrot of the Minute: A Dramatic Phantasy in One Act'' (1897)
+* ''Decorations in Verse and Prose'' (1899)
+* ''Adrian Rome'' (1899), with Arthur Moore
+* ''Cynara: A Little Book of Verse'' (1907)
+* ''Studies in Sentiment'' (1915)
+* ''The Poems and Prose of Ernest Dowson, with a Memoir by Arthur Symons'' (1919)
+* ''Letters of Ernest Dowson'' (1968)
+* ''Collected Shorter Fiction'' (2003)
+
+==Legacy==
+
+* In a letter to [[Leonard Smithers]], [[Oscar Wilde]] wrote of the death of Dowson: "Poor wounded wonderful fellow that he was, a tragic reproduction of all tragic poetry, like a symbol, or a scene. I hope bay leaves will be laid on his tomb, and rue and myrtle too, for he knew what love is."<ref>[https://books.google.com/books?id=3FygQsGAzY8C&pg=PA421 Ernest Christopher Dowson, ed., ''The Letters of Ernest Dowson'', Epilogue, p. 421]; retrieved 10 August 2013</ref>
+* Arthur Moore wrote several comic novels about the young adult duo of Anthony "Tony" Wilder and Paul Morrow. Tony is based on Dowson, while Paul is based on Moore. Moore's novel ''The Eyes of Light'' is mentioned by [[E. Nesbit]] in her novel ''[[The Phoenix and the Carpet]]''. 
+* In a memoir included in ''Poems and Prose of Ernest Dowson'' (1919) [[Arthur Symons]] describes Dowson as "a man who was undoubtedly a man of genius ... There never was a poet to whom verse came more naturally. ... He had the pure lyric gift, unweighed or unballasted by any other quality of mind or emotion."{{sfn|Dowson|2007|loc=Memoir from 1990 edition}}
+* [[Frederick Delius]] set several of Dowson's poems to music in his ''[[Songs of Sunset]]'' and ''[[Cynara (Delius)|Cynara]]''.
+* [[John Ireland (composer)|John Ireland]] set Dowson's poem "I Was Not Sorrowful (Spleen)" from ''Verses'' (1896) in his 1912 [[song cycle]] ''[[Songs of a Wayfarer]]''.
+* [[T. E. Lawrence]] quotes from Dowson's poem "Impenitentia Ultima" in ''[[Seven Pillars of Wisdom]]'' (Chapter 54).
+* [[Eugene O'Neill|Eugene O"Neill]] quotes from both "Vitae Summa Brevis" and "Cynarae" in his play ''[[Long Day's Journey into Night]]'' (1941).
+* Dowson's poem ''[[Vitae Summa Brevis]]'' a/k/a "Days of Wine and Roses" is recited by the character Waldo Lydecker in the 1944 [[Otto Preminger]]-directed film noir ''[[Laura (1944 film)|Laura]]'' and in the UK-produced TV series ''[[The Durrells in Corfu]]'' (series 2, episode 4).
+* In anticipation of the anniversary of Dowson's birth on 2 August 2010 his grave, which had fallen derelict and been vandalised, was restored. The unveiling and memorial service were publicised in the ''[[South London Press]]'', on [[BBC Radio 4]] and in the ''[[Times Literary Supplement]]'', and dozens of people paid tribute to the poet 110 years after his death.
+* [[Jack London]] quotes from Dowson's poem "Impenitentia Ultima" in ''[[The Sea-Wolf]]'' (Chapter XXVI).
+* The lyrics of [[The Cure]]'s 2024 song "[[Alone (The Cure song)|Alone]]" from the album ''[[Songs of a Lost World]]'' heavily reference Dowson's poem "Dregs."
+
+==Notes==
+{{notelist|notes=
+{{efn|name=Horace Odes Book I, 4|''Vitae summa brevis'' ("Life's short sum") is a quotation from [[Horace]]'s ''Odes'', Book I, 4.}}
+{{efn|name=Horace Odes Book IV, 1|''Non sum qualis eram bonae sub regno Cynarae'' ("I am not what I was, under the reign of the good Cynara") is a quotation from Horace's ''Odes'', Book IV, 1.}}
+{{efn|name=n2|"I absolutely decline to see socca' matches." (letter by Dowson, 21 February 1889). [http://0-www.oed.com.catalogue.ulrls.lon.ac.uk/view/Entry/183733 Soccer], in [[Oxford English Dictionary]] online, {{subscription required}}, retrieved 30 April 2014.}}
+}}
+
+==References==
+'''Citations'''
+{{Reflist|30em}}
+
+'''Sources'''
+{{refbegin}}
+*{{cite book|title=Madder Music, Stronger Wine. The Life of Ernest Dowson, Poet and Decadent|url=https://books.google.com/books?id=ulMxuFr3N5UC|publisher=[[I.B. Tauris]]|location=London, England|year=2000|last=Adams|first=Jad|isbn=1-86064-714-6}}
+* Anon (1968) "Ernest Dowson", in ''Essays and Reviews from the Times Literary Supplement 1967'', London: Oxford University Press, pp.&nbsp;55–63. Originally published in the ''[[Times Literary Supplement]]'', 2 November 1967.
+* Armour-Chélu, Jane (2000). "The ‘Old Cheshire Cheese’ Connection: An Unwritten Chapter." ''The Delius Society Journal'', no. 127 (Spring): 25.
+* Digital Victorian Periodical Poetry (n.d.). "‘Non Sum Qualis Eram Bonae Sub Regno Cynarae’." Digital Victorian Periodical Poetry Project, University of Victoria. Retrieved 13 February 2026.
+*{{cite book|title=The Poems and Prose of Ernest Dowson|url=https://books.google.com/books?id=9h7NElVlR74C|publisher=The Echo Library|location=Middlesex, England|year=2007|orig-year=1900|last=Dowson|first=Ernest|isbn=978-1406-825961}}
+*{{cite journal|journal=The Idler|title=Wanderings in Bookland|first=Richard|last=Le Gallienne|page=889|url=https://books.google.com/books?id=HtAaAAAAYAAJ&pg=PA889 |publisher=Chatto & Windus|location=London|year=1896|volume=9|ref={{sfnRef|The Idler Volume 9}} }}
+*{{cite book|title=The Second Book of the Rhymers' Club|url=https://archive.org/stream/secondbookofrhym00rhym#page/60/mode/2up/search/cynara|publisher=J. Miller & Son|location=Edinburgh, UK|year=1894|last1=Mathews|first1=Elkin|last2=Lane|first2=John }}
+*Plarr, Victor (1914). ''Ernest Dowson 1888-1897: Reminiscences, Unpublished Letters and Marginalia'', with a bibliography compiled by H. Guy Harrison. New York: Laurence J. Gomme.
+* Richards, Bernard (n.d.). "[http://0-www.oxforddnb.com.catalogue.ulrls.lon.ac.uk/view/article/37369 Dowson, Ernest Christopher (1867–1900), poet]", in [[Oxford Dictionary of National Biography]] online, {{subscription required}}, retrieved 30 April 2014.
+{{refend}}
+
+==Further reading==
+'''Primary works (modern scholarly editions)'''
+* ''The Stories of Ernest Dowson'', ed. by Mark Longaker (Philadelphia: University of Pennsylvania Press, 1947)
+* ''The Poems of Ernest Dowson'', ed. by Mark Longaker (Philadelphia: [[University of Pennsylvania Press]], 1962)
+* ''The Letters of Ernest Dowson'', ed. by Desmond Flower and Henry Maas (London: Cassell, 1967)
+* ''The Poetry of Ernest Dowson'', ed. by Desmond Flower (Cranbury, NJ: [[Fairleigh Dickinson University Press]], 1970)
+* ''The Pierrot of the Minute'', restored edition with Aubrey Beardsley's illustrations (CreateSpace, 2012)
+* ''Le Pierrot de la Minute'', bilingual illustrated edition with French translation by Philippe Baudry (CreateSpace, 2012)
+
+'''Biographies'''
+* [[Jad Adams]], ''Madder Music, Stronger Wine: The Life of Ernest Dowson, Poet and Decadent'' (London: I.B. Tauris & Co., 2000)
+* Mark Longaker, ''Ernest Dowson: A Biography'' (Philadelphia: University of Pennsylvania Press, 1945)
+* Henry Maas, ''Ernest Dowson: Poetry and Love in the 1890s'' (London: Greenwich Exchange, 2009)
+* Robert Stark, ''Ernest Dowson: Lyric Lives'' (Oxford: Oxford University Press, 2023)
+
+'''Critical Studies on Dowson and the 1890s'''
+* Elisa Bizzotto, ''La mano e l'anima. Il ritratto immaginario fin de siècle'' (Milano: Cisalpino, 2001)
+* Kostas Boyiopoulos, ''The Decadent Image: The Poetry of Wilde, Symons, and Dowson'' (Edinburgh: Edinburgh University Press, 2015)
+* Jean-Jacques Chardin, ''Ernest Dowson et la crise fin de siècle anglaise'' (Paris: Editions Messene, 1995)
+* Linda Dowling, ''Language and Decadence in the Victorian Fin de Siècle'' (Princeton: Princeton University Press, 1986)
+* [[Benjamin Evans, Baron Evans of Hungershall|B. Ifor Evans]], ''English Poetry in the Later Nineteenth Century'' (London: Methuen, 1966)
+* Ian Fletcher, ''Decadence and the 1890s'' (London: Edward Arnold, 1979)
+* Jessica Gossling and Alice Condé (eds), ''In Cynara’s Shadow: Collected Essays on Ernest Dowson'' (Bern, Switzerland: Peter Lang UK, 2019)
+* [[Graham Hough]], ''The Last Romantics'' (London: Duckworth, 1949)
+* [[Holbrook Jackson]], ''The Eighteen Nineties'' (London: Jonathan Cape, 1927)
+* Agostino Lombardo, ''La poesia inglese dall'estetismo al simbolismo'' (Roma: Edizioni di Storia e Letteratura, 1950)
+* Franco Marucci, ''Storia della letteratura inglese dal 1870 al 1921'' (Firenze: Le Lettere, 2006)
+* {{cite news |title=A Gallows Sermon: Life & Death Among the Decadents |author=William Monahan |author-link=William Monahan |date=11 October 2000 |work=[[New York Press]] |url=http://www.nypress.com/13/41/news&columns/feature.cfm |access-date=6 March 2007 |url-status=dead |archive-url=https://web.archive.org/web/20070607214919/http://www.nypress.com/13/41/news%26columns/feature.cfm |archive-date=7 June 2007 }}
+* Murray G. H. Pittock, ''Spectrum of Decadence: The Literature of the 1890s'' (London: Routledge, 1993)
+* [[Mario Praz]], ''La carne, la morte e il diavolo nella letteratura romantica'' (Firenze: Sansoni, 1976)
+* Bernard Richards, ''English Poetry of the Victorian Period'' (London: Longman, 1988)
+* Robert Stark, ''Ernest Dowson: Lyric Lives'' (Oxford: Oxford University Press, 2023)
+* [[Thomas Burnett Swann]], ''Ernest Dowson'' (New York: Twayne, 1964)
+* Arthur Symons, ''The Memoirs of Arthur Symons'', ed. by Karl Beckson (University Park: Pennsylvania State University Press, 1977)
+* [[W. B. Yeats|William Butler Yeats]], ''Autobiographies'' (London: Macmillan, 1955)
+
+==External links==
+{{Wikiquote}}
+{{Wikisource|Author:Ernest Dowson|Ernest Dowson}}
+{{commons category|Ernest Dowson}}
+* [https://web.archive.org/web/20180305033324/http://poetry.elcore.net/CatholicPoets/Dowson/index.html ''Poems'' (1900)]
+* [https://web.archive.org/web/20090429233226/http://rpo.library.utoronto.ca/poet/103.html A few of Dowson's poems], through the [[University of Toronto]]
+* [https://www.victorianweb.org/authors/symons/dowson.html Arthur Symons's memoir of Dowson]
+* {{Gutenberg author |id=2775| name=Ernest Christopher Dowson}}
+* {{Internet Archive author |sname=Ernest Christopher Dowson}}
+* {{Librivox author |id=1648}}
+* [https://web.archive.org/web/20091103010040/http://www.saltpublishing.com/horizon/issues/03/text/evans_bush_katy_article.htm "Dowson, Schoenberg and the Birth of Modernism" in ''Horizon Review'']
+* Text of [https://www.timwhittingham.com/news-blog/post/days-of-wine-roses "Days of Wine and Roses"]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Dowson, Ernest}}
+[[Category:1867 births]]
+[[Category:1900 deaths]]
+[[Category:19th-century Roman Catholics]]
+[[Category:Alumni of the Queen's College, Oxford]]
+[[Category:English Catholic poets]]
+[[Category:Converts to Roman Catholicism]]
+[[Category:People from Lee, London]]
+[[Category:English Roman Catholic writers]]
+[[Category:19th-century English male poets]]
+[[Category:19th-century English poets]]
+[[Category:Burials at Brockley and Ladywell Cemeteries]]
+[[Category:French–English translators]]
+[[Category:19th-century English translators]]
+[[Category:19th-century English male non-fiction writers]]

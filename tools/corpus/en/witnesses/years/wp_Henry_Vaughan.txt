@@ -1,0 +1,180 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Henry_Vaughan&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|Welsh metaphysical poet (1621–1695)}}
+{{Other people}}
+{{Use British English|date=August 2014}}
+{{Use dmy dates|date=August 2014}}
+{{Infobox writer
+| name          = Henry Vaughan
+| image         = 
+| pen_name      = 
+| birth_name    = 
+| birth_date    = 1621
+| birth_place   = [[Llansantffraed|Newton St Bridget]], [[Brecknockshire]], Wales
+| death_date    = {{Death date and age|df=yes|1695|4|23|1621}}
+| death_place   = Scethrog House, [[Llansantffraed]], Brecknockshire, Wales
+| occupation    = Poet
+| citizenship   = 
+| education     = 
+| period        = 17th century
+| genre         = Poetry
+| subject       = 
+| movement      = 
+| notable_works = ''Silex Scintillans''
+| spouse        = Catherine Vaughan, Elizabeth Vaughan
+| partner       = 
+| children      = 
+| relatives     = Thomas Vaughan
+| awards        = 
+| signature     = 
+| website       = 
+}}
+'''Henry Vaughan''' (1621 – 23 April 1695) was a Welsh [[metaphysical poet]], author and translator writing in English, and a medical physician. His religious poetry appeared in ''Silex Scintillans'' in 1650, with a second part in 1655.<ref name="ReferenceB">''Oxford Companion to English Literature'', s. v. Henry Vaughan.</ref> In 1646 his ''Poems, with the Tenth Satire of Juvenal Englished'' was published. Meanwhile he had been persuaded by reading the religious poet [[George Herbert]] to renounce "idle verse". The prose ''Mount of Olives'' and ''Solitary Devotions'' (1652) show his authenticity and depth of convictions. Two more volumes of secular verse followed, ostensibly without his sanction, but it is his religious verse that has been acclaimed. He also translated short moral and religious works and two medical works in prose. In the 1650s he began a lifelong medical practice.<ref>[https://www.britannica.com/biography/Henry-Vaughan Britannica. Retrieved 24 November 2018.]</ref>
+
+==Early life==
+Henry Vaughan was born at Newton by Usk in the [[Llansantffraed]] (St. Bridget's) parish of [[Brecknockshire]], the eldest known child of Thomas Vaughan (c. 1586–1658) of [[Tretower]] and Denise Jenkin (born c. 1593), the only daughter and heir of David and Gwenllian Morgan of Llansantffraed.<ref>Hutchinson 1947, p. 14, citing Martin's 1st edition, p. 667.</ref> Vaughan had a twin brother, [[Thomas Vaughan (philosopher)|Thomas Vaughan]], who became a [[philosopher]] and [[alchemy|alchemist]].<ref>[https://web.archive.org/web/20121114073600/http://www.bbc.co.uk/wales/mid/sites/bookshelf/pages/henry_vaughan.shtml Powys Literary Links – Henry Vaughan] BBC Mid Wales, 3 January 2006.</ref>
+
+Vaughan was kin to two powerful Welsh families, one Catholic, one Protestant. His paternal grandfather, William, owned [[Tretower Court]].<ref name=WBO1>{{Cite DWB |id=s-VAUG-TRE-1450 |title=VAUGHAN family, of Tretower Court, parish of Llanfihangel Cwm-du, Brecknock |first=Evan David |last=Jones |author-link=E. D. Jones |year=1959 |quote=William Vaughan's children included Thomas Vaughan (died 1658), who m. the heiress of Newton in Llansantffraed; Henry Vaughan the Silurist (q. v.) and Thomas Vaughan (q. v.) were their sons.}}</ref> His paternal grandmother, Frances, was the natural daughter of [[Thomas Somerset]], who spent some 24 years in the [[Tower of London]] for adhering to Catholicism.<ref name="ReferenceA"/>{{Rp|pp. 6–7 and 243–244.}} As she survived into Vaughan's boyhood, there may have been some direct Catholic influence on his early nurturing. Vaughan shared ancestry with the Herbert family through the daughter of a famous Welsh knight, [[Dafydd Gam]], slain at [[Battle of Agincourt|Agincourt]], the "Davy Gam, esquire" of [[William Shakespeare]]'s ''[[Henry V (play)|Henry V]]''. He is not known to have claimed kinship with [[George Herbert]], but may have been aware of the tie.
+
+==Education==
+Thomas Vaughan later remarked that "English is a Language the Author was not born to."<ref>''Works of Thomas Vaughan'', Clarendon Press, Oxford, 1984, ed. Alan Rudrum with [[Jennifer Drake-Brockman]], alias Jennifer Speake.</ref> Both boys were sent to school under Matthew Herbert, Rector of [[Llangattock]], to whom both wrote tributes. Matthew Herbert may have reinforced a devotion to church and monarchy the boys had learnt at home. Like several of Vaughan's clerical acquaintances, he later proved uncompromising during the [[Interregnum (England)|interregnum]]. He was imprisoned, his [[Sequestration (Law)|property was seized]], and he narrowly avoided banishment.<ref name="Bartleby">A. W. Ward and A. R. Waller, eds [http://www.bartleby.com/217/ The Sacred Poets], ''The Cambridge History of English and American Literature'', Vol 7. {{Rp|s9, p. 21}}</ref>
+
+The buttery books of [[Jesus College, Oxford]] show Thomas Vaughan being admitted in May 1638. It is thought that Henry went up at the same time; [[Anthony Wood (antiquary)|Anthony Wood]] states, "He made his first entry into Jesus College in [[Michaelmas term]] 1638, aged 17 years. There is no clear record to establish Henry's residence or matriculation, but the assumption of his association with Oxford, supported by his inclusion in ''Athenae Oxoniensis'', is reasonable enough."
+
+Recent research in the Jesus College archives, however, suggests that Henry did not enter Jesus College before 1641, unless he did so in 1639 without matriculating or paying an admission fee, and left before the record in the surviving buttery books resumes in December of that year.<ref>Brigid Allen, "The Vaughans at Jesus College, Oxford, 1638–48", ''Scintilla, The Journal of the Usk Valley Vaughan Association'', 4:2000, pp. 68–78, cited by Alan Rudrum in the ''Oxford Dictionary of National Biography''.</ref> It has been suggested that Henry went to Oxford later, after Thomas, based on poems each wrote for a 1651 edition of the ''Comedies, Tragi-Comedies, with Other Poems'' of [[William Cartwright (dramatist)|William Cartwright]], who had died in 1643. Thomas had clearly attended Cartwright's lectures, which were a draw at the time: "When He did read, how did we flock to hear!"<ref>Rudrum, "Works of Thomas Vaughan," p. 582.</ref> Henry apparently had not, as his poem "Upon the poems and plays of the ever-memorable Mr William Cartwright" begins with the words, "I did but see thee."<ref>Rudrum, "Complete Poems of Henry Vaughan, p. 88.</ref> This and the 1647 poem "Upon Mr Fletcher's plays" are celebrations of Royalist volumes that implied "a reaffirmation of Cavalier ideals and a gesture of defiance against the society which had repudiated them."<ref>P. W. Thomas, "Sir John Berkenhead 1617–1679. ''A Royalist Career in Politics and Polemics'' (Clarendon Press, Oxford, 1969), p. 177.</ref>
+
+As the [[English Civil War|Civil War]] developed, Vaughan was recalled home from London, initially to serve as a secretary to Sir [[Marmaduke Lloyd]], a chief justice on the Brecknockshire circuit and staunch [[Cavalier|royalist]]. Vaughan is thought to have served briefly in the Royalist army.<ref>{{Cite journal |last=Mathias |first=Roland |editor=Roland |year=1975 <!-- |month=[[John Powell Ward |J. P. Ward]]--> |title=In Search of the Silurist |journal=Poetry Wales |volume=11 |issue=2 |pages=6–35 |location=Swansea |publisher=Christopher Davies}}</ref> On his return, he began to practise medicine.
+
+By 1646, Vaughan had married Catherine Wise, with whom he reared a son, Thomas, and three daughters, Lucy, Frances, and Catherine. His courtship with his first wife is reflected in "Upon the Priory Grove", in his first volume of poetry, ''Poems, with the Tenth Satire of Juvenal Englished'' (1646). After his first wife's death, he married her sister, Elizabeth, probably in 1655.<ref name=WBO2>{{Cite DWB |id=s-VAUG-HEN-1621 |title=VAUGHAN, HENRY (1621-1695), poet |first=Herbert Gladstone |last=Wright |year=1959}}</ref><ref>''Oxford Companion to English Literature'', s.v. Henry Vaughan.</ref>
+
+==Secular works==
+Vaughan took his literary inspiration from his native environment and chose the descriptive name "Silurist", derived from his homage to the [[Silures]], a [[Celt]]ic tribe of pre-Roman south [[Wales]] that strongly resisted the [[Roman invasion of Britain|Romans]]. The name reflects the love Vaughan felt for the Welsh mountains of his home, in what is now part of the [[Brecon Beacons National Park]] and the [[River Usk]] valley, where he spent most of his early and professional life.
+
+By 1647, Vaughan with his wife and children had chosen life in the countryside. This was the setting in which Vaughan wrote ''Olor Iscanus'' (The Swan of Usk). However, it was not published until 1651, over three years after it was written, which presumably reflects some crisis in Vaughan's life.<ref>[http://www.bartleby.com/217/0211.html His conversion] in ''The Cambridge History of English and American Literature''.</ref> During those years, his grandfather William Vaughan died and he was evicted from his living in Llansantffraed. Vaughan later decried the publication, having "long ago condemned these poems to obscurity."
+
+''Olor Iscanus'' is filled with odd words and [[simile]]s that beg attention, despite its dark and morbid cognitive appeal. It is founded on crises felt in Vaughan's homeland, Brecknockshire. No major battle was fought there in the Civil War, but the effects of the war were deeply felt by him and his community. The [[Puritan]] Parliament visited misfortune, ejecting [[Anglican]]s and Royalists. Vaughan also lost his home at that time.<ref name=Calhoun>{{Cite book |title=Henry Vaughan: The Achievement of the Silex Scintillans |last=Calhoun |first=Thomas O |publisher=Associated University Presses, Inc, 1981 |location=New Jersey}}</ref>{{Rp |p40}}
+
+There is a marked difference in the atmosphere Vaughan attempts to convey in this work and in his most famous work, ''Silex Scintillans''. ''Olor Iscanus'' represents a specific period in Vaughan's life, which emphasises other secular writers and provides allusions to debt and happy living. A fervent topic of Vaughan throughout the poems is the Civil War, and it reveals Vaughan's somewhat paradoxical thinking, which ultimately fails to show whether he took part or not. Vaughan states complete satisfaction at being clean of "innocent blood", but also provides seemingly eyewitness accounts of battles and his own "soldiery". Although Vaughan is thought to have been a Royalist, these poems express contempt for all current authority and show a lack of zeal for the Royalist cause.<ref name="Bartleby"/>{{Rp |s9, p. 21}} His poems generally reflect a sense of severe decline, which may mean he lamented the effects of the war on the monarchy and society. His short poem "The Timber", ostensibly about a dead tree, concludes: "thy strange resentment after death / Means only those who broke – in life – thy peace."
+
+''Olor Iscanus'' includes translations from the Latin of [[Ovid]], [[Boethius]], and the Polish poet [[Casimir Sarbiewski]].
+
+==Conversion and sacred poetry==
+It was not until the writing of ''Silex Scintillans'' that Vaughan received significant acclaim. The period shortly preceding the publication of the first volume of the work (1650) marked an important period of his life. Certain indications in the first volume and explicit statements in the preface to the second volume (1655) suggest that Vaughan suffered a prolonged sickness that inflicted much pain. Vaughan interprets this experience as an encounter with death that alerted him to a "misspent youth". Vaughan believed he had been spared to make amends and start a new course not only in his life but in the literature he would produce. He described his previous work as foul and a contribution to "corrupt literature". Perhaps the most notable mark of Vaughan's conversion is how much it is credited to [[George Herbert]]. Vaughan claims he is the least of Herbert's many "pious converts".<ref name="Bartleby"/> The influence of Herbert's poetry has been widely noted, with many of Vaughan's works based on works by Herbert.<ref>only one publication directly juxtaposes the related works: ''Henry Vaughan & George Herbert: Divine Themes and Celestial Praise'', trans. and introd. Edward Clarke, Contemplative Poetry 9 (Oxford: SLG Press, 2023), ISBN 978-0728303522</ref> It was during this period of Vaughan's life, around 1650, that he adopted the saying "Moriendo, revixi" – by dying, I gain new life.<ref name=Calhoun/>{{Rp |p132}}
+
+The first volume of ''Silex Scintillans'' was followed by ''The Mount of Olives, or Solitary Devotions'' (1652), a prose book of devotions providing prayers for various stages in the day, for prayer in church and for other purposes. It appears as a "companion volume" to the [[Book of Common Prayer]], to which it alludes frequently, although it had been outlawed under the [[English Commonwealth|Commonwealth]]. The work was also influenced by [[Lancelot Andrewes]]'s ''Preces Privatae'' (1615) and [[John Cosin]]'s ''Collection of Private Devotions'' (1627).<ref>[http://www.poetryfoundation.org/bio/henry-vaughan; ''Oxford Companion to English Literature'', s.v. Henry Vaughan Retrieved 24 November 2018.]{{Dead link|date=July 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> ''Flores Solitudinis'' (1654) contains translations from the Latin of two works by the Spanish Jesuit [[Juan Eusebio Nieremberg]], one by a 5th-century Bishop of Lyon, [[Eucherius of Lyon|Eucherius]], and by [[Paulinus of Nola]], of whom Vaughan wrote a prose life.
+
+Vaughan practised medicine, perhaps as early as the 1640s. He attached to the second volume of ''Silex Scintillans'' (1655) a translation of [[Henry Nollius]]'s ''Hermetical Physick''. He went on to produce a translation of Nollius's ''The Chymists Key'' in 1657.<ref name="ReferenceB"/>
+
+==Poetic influences==
+Vaughan was much indebted to George Herbert, who provided a model for his new-found spiritual life and literary career,<ref name="Bartleby"/> showing a "spiritual quickening and the gift of gracious feeling" derived from Herbert.<ref name=Grosart>{{Cite book |title=Essay on the Life and Writings of Henry Vaughan, Silurist --''in'' The Works in Verse and Prose Complete of Henry Vaughan, Silurist, Vol. II |editor-last=Grosart |editor-first=Rev. Alexander B.  |pages=ix–ci Blackburn, 1871, reprinted in Literature Criticism from 1400 to 1800, Vol. 27, ed. Person J E |publisher=Gale 1995 |location=London UK}}</ref>{{Rp |p2}}
+
+[[Richard Chenevix Trench|Archbishop Trench]] took the view, "As a divine Vaughan may be inferior [to Herbert], but as a poet he is certainly superior."<ref name=Grosart/>{{Rp |p2}} Critics praise Vaughan's use of literary elements. His monosyllables, long-drawn alliterations and ability to compel the reader to rate him as "more than the equal of George Herbert". Yet others say the two are not even comparable, as Herbert is in fact the Master. While these commentators admit that Henry Vaughan's use of words can be superior to Herbert's, they believe his poetry is, in fact, worse. Herbert's superiority is said to rest on his profundity and consistency.<ref name=Grosart/>{{Rp |p4}}
+
+Certainly Vaughan would have never written the way he did without Herbert's posthumous direction. (The latter had died in 1633.) The explicit spiritual influence here is all but proclaimed in the preface to ''Silex Scintillans''.<ref name=Calhoun/>{{Rp|p2}} The prose of Vaughan exemplifies this as well. For instance, Herbert's ''The Temple'' is often seen as the inspiration and model on which Vaughan created his work. ''Silex Scintillans'' is most often classed with this collection of Herbert's, as it borrows the same themes, experience and beliefs. Herbert's influence is evident in the shape and the spirituality of Vaughan's poetry. For example, the opening to Vaughan's poem "Unprofitableness" – "How rich, O Lord! How fresh thy visits are!" – recalls Herbert's 'The Flower':
+
+:How fresh, O Lord, how sweet and clean
+:Are thy returns! ev'n as the flowers in spring
+
+Another work of Vaughan's that parallels Herbert is ''Mount of Olives'', for example in the passage, "Let sensual natures judge as they please, but for my part, I shall hold it no paradoxe to affirme, there are no pleasures in the world. Some coloured griefes of blushing woes there are, which look as clear as if they were true complexions; but it is very sad and tyred truth, that they are but painted." This echoes Herbert's ''Rose'':<ref name=Calhoun/>{{Rp |p2}}
+
+:In this world of sugar's lies,
+:And to use a larger measure
+:Than my strict yet welcome size.
+:First, there is no pleasure here:
+:Coloure'd griefs indeed there are,
+:Blushing woes that look as clear,
+:As if they could beauty spare.
+
+Critics have argued that Vaughan is enslaved to Herbert's works, using similar "little tricks" such as abrupt introductions and whimsical titles as a framework for his work, and "failing to learn" from Herbert. Vaughan was said to be unable to know his limits and focus more on the intensity of the poem, meanwhile losing the attention of his audience.<ref name=Grosart/>{{Rp |pp5-6}}
+
+Yet [[Alexander Grosart]] denies that Vaughan was solely an imitator of Herbert.<ref name=Grosart/>{{Rp |p3}} There are moments when the reader can see Vaughan's true self, where he shows naturalness, immediacy and ability to relate the concrete through poetry.<ref name=Calhoun/>{{Rp |p63}} In some cases he draws observations from Herbert's language that are distinctly his own. It is as if Vaughan takes proprietorship of some of Herbert's work, yet makes it unique to himself.<ref name=Calhoun/>{{Rp |p66}} Vaughan takes another step away from Herbert in his presentation. Herbert in ''The Temple'' – often the source of comparison between the two writers – lays down explicit instructions on its reading. This contrasts with Vaughan's attitude that the experience of reading is the best guide to his meanings, so that he promoted no special reading method.<ref name=Calhoun/>{{Rp |p140}}
+
+At these times Vaughan shows himself different from any other poet. Much of the distinction comes from an apparent lack of sympathy with the world about him. His aloof appeal to his surroundings detaches him and displays his love of nature and mysticism. This in turn influenced later poets such as Wordsworth. His mind thinks in terms of a physical and spiritual world and the obscure relation between the two,<ref name=Calhoun/>{{Rp |p132}} often moved to original, unfamiliar, remote places reflected in his poetry. He was loyal to the themes of the Anglican Church and religious festivals, but found his true voice in the more mystical themes of eternity, communion with the dead, nature, and childhood. He was a "poet of revelation" who used the Bible, Nature and his own experience to illustrate his vision of eternity.<ref>Noel K. Thomas, ''Henry Vaughan, Poet of Revelation'', Churchman Publishing, Worthing, 1985. {{ISBN|1 85093 042 2}}.</ref> This gives Vaughan's poetry a particularly modern sound.
+
+Alliteration, conspicuous in Welsh poetry, is more commonly used by Vaughan than by most of his contemporaries in English, noticeably in the opening to "The Water-fall".<ref name="ReferenceA">F. E. Hutchinson, 1947. ''Henry Vaughan, A life and Interpretation'', Oxford: Clarenden Press.</ref>
+
+Vaughan drew on personal loss in two well-known poems: "The World" and "They Are All Gone into the World of Light". Another, "The Retreat", combines the theme of loss with the corruption of childhood, which is yet another consistent theme of his. Vaughan's new-found personal voice and persona are seen to result of the death of a younger brother.
+
+This is an example of an especially beautiful fragment of one of his poems entitled 'The World':
+
+:I saw Eternity the other night,
+:Like a great ring of pure and endless light,
+::All calm, as it was bright,
+:And round beneath it, Time in hours, days, years
+::Driv'n by the spheres
+:Like a vast shadow mov'd; in which the world
+::And all her train were hurl'd.<ref>[https://tspace.library.utoronto.ca/html/1807/4350/poem2241.html Henry Vaughan, 'The World' – RPO]</ref>
+
+==Death and legacy==
+Henry Vaughan was acclaimed less in his lifetime than after his death, on 23 April 1695 aged 74. He was buried in the churchyard of St Bride's, Llansantffraed, Powys, where he had spent most of his life.<ref>[http://www.jlb2011.co.uk/walespic/churches/llansantffraed1.htm Images of Wales: St Bride's Church, Llansantffraed juxta Usk, Breconshire]. Accessed 19 April 2014.</ref> The grave is visited by enthusiasts and has been the inspiration for other poets, including [[Siegfried Sassoon]],<ref>{{Cite book |author=Edmund Blunden |title=On the Poems of Henry Vaughan: Characteristics and Intimations |url=https://books.google.com/books?id=4UlLAAAAMAAJ |date=1 January 1927 |publisher=R. Cobden-Sanderson |page=8}}</ref> [[Roland Mathias]]<ref>{{Cite book |author=Malcolm Ballin |title=Welsh Periodicals in English: 1882–2012 |url=https://books.google.com/books?id=2VeuBwAAQBAJ&pg=PA79 |date=1 June 2013 |publisher=University of Wales Press |isbn=978-0-7083-2615-2 |pages=79}}</ref> and [[Brian Morris, Baron Morris of Castle Morris|Brian Morris]].<ref>{{Cite book |author=Brian Morris |title=The Collected Poems of Brian Morris |url=https://books.google.com/books?id=QeYZAAAACAAJ |year=2001 |publisher=Rare Books & Berry Limited |isbn=978-0-9539951-0-3}}</ref>
+
+Vaughan is recognised as an "example of a poet who can write both graceful and effective prose".<ref name="ReferenceA"/> He influenced the work of poets such as [[Wordsworth]], [[Alfred Tennyson, 1st Baron Tennyson|Tennyson]] and [[Siegfried Sassoon]]. The American science fiction writer [[Philip K. Dick]] also named Vaughan as a key influence.{{cn|date=August 2026}}
+
+==Musical settings==
+Several poems by Vaughan from ''Silex Scintillans'' have been set to music, including:
+*"The Evening-Watch: Dialogue between Body and Soul" by [[Gustav Holst]] (1924)
+*The [[Eucharistic]] poem "Welcome, sweet and sacred feast" set by [[Gerald Finzi]] as the anthem ''Welcome, sweet and sacred feast'' in ''Three anthems'', Op. 27 (1953)<ref>{{Cite web |url=http://www.boosey.com/cr/music/Gerald-Finzi-Welcome-Sweet-and-Sacred-Feast/6876. |title=Boosey & Hawkes Composers, Classical Music and Jazz Repertoire}}</ref>
+*''Peace'', set as the first of [[Hubert Parry]]'s ''[[Songs of Farewell]]'' (1916–1918): "My soul, there is a country".<ref>{{Cite web |url=http://www.lieder.net/lieder/get_text.html?TextId=16188 |title=My soul, there is a country (Vaughan, set by (Jean Mary Anderson, Gordon Ware Binkerd, George Dyson, Olivier Greif, Charles Hubert Hastings Parry, Sir, Kees Schoonenbeek)) (The LiederNet Archive: Texts and Translations to Lieder, mélodies, canzoni, and other classical vocal music)}}</ref>
+*Several poems set by [[Daniel Jones (composer)|Daniel Jones]] in his cantata ''The Country Beyond the Stars''
+*"Christ's Nativity" and "Peace" set by the American composer Timothy Hoekman in his 1992 sequence of three songs entitled ''The Nativity'' for soprano and orchestra
+*"They Are All Gone into the World of Light" set by the British composer [[Howard Goodall]] in his 2004 choral work "As Angels in some brighter dreams" and first performed by [https://shrewsburychorale.org The Shrewsbury Chorale] on 5 June 2004<ref>{{Cite web |last= |first= |date= |title=As Angels in some brighter dreams... |url=https://shrewsburychorale.org/Past/Howard&Brian.html |access-date=2021-02-15 |website=shrewsburychorale.org}}</ref>
+
+==Works==
+*''Poems, with the Tenth Satire of Juvenal Englished'' (1646), includes a translation of a ''[[Satires (Juvenal)|Satire]]'' by the Latin poet [[Juvenal]].<ref name="ODNB">{{Cite ODNB |doi=10.1093/ref:odnb/28130 |title=Vaughan, Henry |first=Alan |last=Rudrum |date=25 September 2014}}</ref>
+*''Olor Iscanus'' (1647, published 1651)<ref name="ODNB"/>
+*''Silex Scintillans'' (1650 and 1655)
+*''Mount of Olives, or Solitary Devotions'' (1652)
+*''Flores Solitudinis'' (1654)
+*''Hermetical Physics'' (1655), translated from the Latin of Henry Nollius
+*''The Chymists Key'' (1657), translated from the Latin of Henry Nollius
+*Several translations from the Latin contributed to [[Thomas Powell (Rector of Cantref)|Thomas Powell]]'s ''Humane Industry'' (1661)
+*''Thalia Rediviva'' (1678), a joint collection of poetry with his brother [[Thomas Vaughan (philosopher)|Thomas Vaughan]], after Thomas's death<ref>''Oxford Companion to English Literature'', s.v. Henry Vaughan; T. O. Calhoun, ''The achievement of ''Silex Scintillans, East Brunswick, New Jersey, 1981, p. 235.]</ref>
+
+==See also==
+{{portal|Poetry}}
+*[[Physician writer#17th century|Physician writer]]
+
+==Notes==
+{{Reflist|30em}}
+
+==References==
+*{{cite book|first1=Thomas O.|last1= Calhoun |title=Henry Vaughan: The Achievement of the Silex Scintillans| publisher= Associated University Presses, Inc.| year= 1981}}
+*{{cite book| author=[[Harold Fisch]]| title=The Dual Image|publisher=London: World Jewish Library| year= 1971| page=41}} Katz, Philo-Semitism, pp.&nbsp;185–186.
+*Rev. Alexander B. Grosart (ed.): "Essay on the Life and Writings of Henry Vaughan, Silurist", in ''The Works in Verse and Prose Complete of Henry Vaughan, Silurist, Vol. II''. Blackburn, 1871, pp. ix–ci. Reprinted in ''Literature Criticism from 1400 to 1800'', Vol. 27
+*{{cite book|first1=F. E. |last1=Hutchinson |title=The Works of George Herbert| publisher= Oxford: Clarendon Press| year= 1945}}
+*{{cite book| author=Henry Vaughan| title=The Works of Henry Vaughan| editor= L. C. Martin| publisher= Oxford: Clarendon Press| year= 1957}}
+*{{cite journal|first1=Nabil I.|last1= Matar| title=George Herbert, Henry Vaughan, and the Conversion of the Jews| journal=Journal of Studies in English Literature| volume= 30| issue = 1}}
+*{{cite book|first1=Ceri |last1=Sullivan |title=The Rhetoric of the Conscience in Donne, Herbert, and Vaughan| publisher=Oxford University Press| year= 2008}}
+
+==Further reading==	
+*[[Patrick Grant (academic)|Grant, Patrick]]. 1974. ''The Transformation of Sin: Studies in Donne, Herbert, Vaughan, and Traherne''. Montreal:McGill-Queen's University Press. {{ISBN|0870231588}}
+
+==External links==
+{{wikiquote}}
+{{Wikisource|Author:Henry Vaughan}}
+*{{Gutenberg author |id=33296}}
+*{{Internet Archive author |sname=Henry Vaughan}}
+*{{Librivox author |id=542}}
+*[http://www.poetseers.org/the-great-poets/the-metaphysical-poets/henry/index.html Henry Vaughan] (PoetSeers website)
+*[http://theotherpages.org/poems/poem-uv.html#vaughan Index entry for Henry Vaughan at Poets' Corner]
+*[http://www.bartleby.com/217 The Sacred Poets. Ch. 9–13] − The Cambridge History of English and American Literature.
+*{{Find a Grave|23363984}}
+*Examples of Henry Vaughan's varied poetic forms [https://henryvaughan.blogspot.com/]
+
+{{Metaphysical poetry}}
+{{Authority control}}
+
+{{DEFAULTSORT:Vaughan, Henry}}
+[[Category:1621 births]]
+[[Category:1695 deaths]]
+[[Category:17th-century Christian mystics]]
+[[Category:17th-century Welsh male writers]]
+[[Category:17th-century Welsh medical doctors]]
+[[Category:17th-century Welsh poets]]
+[[Category:Alumni of Jesus College, Oxford]]
+[[Category:Anglo-Welsh poets]]
+[[Category:Protestant mystics]]
+[[Category:Welsh male poets]]
+[[Category:Welsh twins]]

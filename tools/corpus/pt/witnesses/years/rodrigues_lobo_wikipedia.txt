@@ -1,0 +1,72 @@
+SOURCE: https://pt.wikipedia.org/wiki/Francisco_Rodrigues_Lobo
+FETCHED: 2026-12-23
+
+{{Info/Biografia
+|nome                 = Francisco Rodrigues Lobo
+|imagem               = Francisco Rodrigues Lobo.jpg
+|imagem_tamanho       = 200px
+|legenda              = 
+|nome_completo        = 
+|data_nascimento      = {{dni|||1580|si}}
+|local_nascimento     = [[Leiria]]
+|data_morte           = {{morte|4|11|1622|||1580}}
+|local_morte          = [[Lisboa]]
+|nacionalidade        = {{PORb}} [[Portugal|Português]]
+|ocupação             = [[Poesia|Poeta]]
+|escola               = [[Barroco]]
+|magnum_opus          =''A Corte na Aldeia'' (1619)
+|influenciou          =
+}}
+'''Francisco Rodrigues Lobo''' ([[Leiria]], entre [[julho]] e [[dezembro]] de [[1580]] — [[Lisboa]], [[1621|4 de novembro]] de [[1622]]) foi um [[Poesia|poeta]] [[Portugal|português]]. Era um Autor regionalista como poucos, apresentava o cognome de "cantor do Lis", e era considerado o iniciador do Barroco na literatura portuguesa<ref>[http://www.cm-leiria.pt/frontoffice/pages/617?news_id=2856 Município de Leiria]</ref>.
+
+== Biografia ==
+Nasceu em [[Leiria]] no seio de uma família de [[cristão-novo|cristãos-novos]], cidade onde a presença judaica remonta a inícios do [[século XIII]]<ref>[http://www.redejudiariasportugal.com/index.php/pt/cidades/leiria Rede Judiarias de Portugal]</ref>.
+
+Estudou na [[Universidade de Coimbra]], onde se formou em [[Cânones]]. Foi precisamente na cidade do [[Mondego]] que iniciou a sua atividade literária, compondo o ''Romanceiro'', tinha pouco mais de 16 anos.
+
+Afirma-se que se dava com a [[nobreza]], entre os quais [[Teodósio II, Duque de Bragança]] e [[Duarte de Bragança, senhor de Vila do Conde]], e que este último lhe dava alojamento. Desconhece-se se terá exercido cargos públicos.
+
+Na sua escrita percebe-se uma certa influência da lírica de [[Luís de Camões]], nomeadamente nos temas do [[bucolismo]] e do desencanto.
+
+Francisco se afogou no [[Rio Tejo]] durante uma viagem entre [[Lisboa]] e [[Santarém]] e acabou morrendo em [[novembro]] de [[1622]]. Depois, foi seu corpo trazido a Lisboa, e sepultado no [[Convento de São Francisco de Lisboa|Convento de São Francisco da mesma Cidade]]<ref>[https://accao-integral.blogspot.com/2022/10/francisco-rodrigues-lobo.html Francisco Rodrigues Lobo, Veratatis, 18 de outubro de 2022, in Pe. Francisco de Santa Maria, «Ano Histórico, Diário Português: Notícia Abreviada de pessoas grandes e coisas notáveis de Portugal», 1744]</ref>.
+
+== Obra ==
+[[Imagem:O pastor peregrino.JPG|thumb|"O Pastor Peregrino" ([[Pedro Anjos Teixeira]], 1957). Instalada no Jardim Luís de Camões em Leiria em 1959, é uma alusão ao poeta Leiriense Rodrigues Lobo.]]
+
+Viveu durante a [[Dinastia Filipina]], o que explica as numerosas obras escritas em [[língua castelhana]], tendo escrito raramente em [[língua portuguesa]]. Foi autor, entre outras, das obras:
+* ''Primavera'' (1601), título geral das três novelas pastoris: "Primavera", "Pastor Pereyrino" e "Desenganado";
+* ''O Pastor Peregrino'' (1608);
+* ''Condestabre'' (1609); e
+* ''A Corte na Aldeia'' (1619).
+
+Dessas, ''Corte na Aldeia'' é considerada como o primeiro sinal literário do [[Barroco]] em [[Portugal]] e um contributo importante no que se refere ao desenvolvimento do Barroco na [[Península Ibérica]]. A obra é dedicada ao descendente da [[Lista de monarcas de Portugal|Coroa Portuguesa]], ou seja D. [[Duarte de Bragança, Marquês de Frechilla|Duarte de Bragança]], irmão do [[Duque de Bragança]] e marquês de [[Frechilha]] e de Malagam. Na dedicatória da obra, Rodrigues Lobo convida D. Duarte a preservar e ter orgulho da "''língua e da nação Portuguesa''" que, no passado, conheceu momentos muito mais gloriosos. "Corte na Aldeia" é composta de dezasseis diálogos didácticos que descrevem a vida cortesã da época, reflectindo a frustração da nobreza portuguesa pelo desaparecimento da corte nacional, sob a dominação filipina.<ref>{{citar web|url=http://www.e-cultura.sapo.pt/artigo/20008|título=A Corte na Aldeia|autor=[[Miguel Real]]|editora=e-Cultura ([[Centro Nacional de Cultura]])|acessodata=2017-10-06}}</ref>
+
+== Homenagens ==
+O seu nome foi atribuído à [[Escola Secundária de Francisco Rodrigues Lobo]], e à [[Praça Rodrigues Lobo]], em [[Leiria]].
+É também nome de rua em [[Lisboa]], freguesia de [[Campolide]].
+
+{{referências}}
+
+{{correlatos
+|wikisource=Autor:Francisco Rodrigues Lobo
+|wikcionário=
+|commonscat=Category:Francisco Rodrigues Lobo
+}}
+
+== Ligações externas ==
+* {{link|1=|2=http://www.imagenseletras.pt/|3=Fotobiografia (im) Possível - Francisco Rodrigues Lobo 1878-1946, autor: Carlos Ascenso André  Ed. Imagens&Letras, 2009|4=www.imagenseletras.pt}}
+* 1º Volume da obra "Côrte na aldeia e noites de inverno {{ebook|37757}}
+*[https://bndigital.bnportugal.gov.pt/records?search=&sort=-PURL_ID,_score&perpage=10&page=1&&refine%5BCreator%5D%5B%5D=Lobo%2C+Francisco+Rodrigues%2C+ca+1580-1622&r&&page=1&refine%5BRights%5D%5B%5D=PUBLIC+DOMAIN Obras de Francisco Rodrigues Lobo na Biblioteca Nacional Digital]
+
+[[Categoria:Poetas de Portugal do século XVI]]
+[[Categoria:Poetas de Portugal do século XVII]]
+[[Categoria:Barroco em Portugal]]
+[[Categoria:Poetas barrocos]]
+[[Categoria:Poetas do Maneirismo]]
+[[Categoria:Sonetistas]]
+[[Categoria:Poetas cristãos]]
+[[Categoria:Cristãos-novos de Portugal]]
+[[Categoria:Alumni da Faculdade de Cânones da Universidade de Coimbra]]
+[[Categoria:Naturais de Leiria]]
+[[Categoria:Mortes por afogamento]]
+[[Categoria:Sonetistas de Portugal]]

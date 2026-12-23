@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Louise_Lab%C3%A9&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+===== Poème ''Je vis, je meurs'' =====
+[[Fichier:Louise Labé je vis je meurs.jpg|vignette|''Je vis, je meurs'' dans l'édition de 1556.|400x400px]] 
+Ce poème figure dans le recueil des ''Euvres'' publié en 1555.
+<center>''Sonnet VIII''</center>
+{{vers|texte=

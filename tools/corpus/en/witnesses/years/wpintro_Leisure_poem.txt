@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Leisure%20%28poem%29
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Leisure" is a poem by Welsh poet W. H. Davies, appearing originally in his Songs of Joy and Others, published in 1911 by A. C. Fifield and then in Davies' first anthology Collected Poems by the same publisher in 1916.
+
+

@@ -1,0 +1,20 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=La_Belle_Dame_sans_Merci&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|Ballad written by the English poet John Keats}}
+{{For|the 15th-century poem by Alain Chartier|La Belle Dame sans Mercy}}
+{{Use dmy dates|date=April 2022}}
+
+[[File:John William Waterhouse - La Belle Dame sans Merci (1893).jpg|thumb|[[John William Waterhouse]] – ''La belle dame sans merci'', 1893]]
+[[File:Henry Meynell Rheam - La Belle Dame sans Merci.jpg|thumb|''La Belle Dame sans Merci'' by [[Henry Meynell Rheam]], 1901]]
+[[File:Arthur Hugues - La belle dame sans merci.jpg|thumb|[[Arthur Hughes (artist)|Arthur Hughes]] – ''La belle dame sans merci'']]
+[[File:Dicksee Frank, La Belle Dame Sans Merci.jpg|thumb|[[Frank Dicksee]] – ''[[La Belle Dame sans Merci (Dicksee)|La Belle Dame sans Merci]]'', 1902]]
+[[File:La Belle Dame sans Merci - Punch cartoon - Project Gutenberg eText 19105.png|thumb|''[[Punch (magazine)|Punch]]'' magazine cartoon, 1920]]
+
+"'''La Belle Dame sans Merci'''" ("The Beautiful Lady without Mercy") is a [[ballad]] produced by the English poet [[John Keats]] in 1819. The title was derived from the title of a 15th-century poem by [[Alain Chartier]] called ''[[La Belle Dame sans Mercy|La Belle Dame sans Merci]]''.<ref name="symons_2004_title" />
+
+Considered an English classic, the poem is an example of Keats' poetic preoccupation with love and death.<ref name="everest_2002_lovedeath" /> The poem is about a [[fairy]] who condemns a knight to an unpleasant fate after she seduces him with her eyes and singing. The fairy inspired several artists to paint images that became early examples of 19th-century ''[[femme fatale]]'' iconography.<ref name="cooper_1986_fatale" /> The poem continues to be referred to in many works of literature, music, art, and film.
+
+==Poem==
+The poem is simple in structure with twelve [[stanza]]s of four lines each in an ABCB [[rhyme scheme]]. Below are both the original and revised<ref>{{Cite web |title=La Belle Dame sans Merci (revised, unsourced) - Wikisource, the free online library |url=https://en.wikisource.org/wiki/La_Belle_Dame_sans_Merci_(revised,_unsourced) |access-date=2026-01-05 |website=en.wikisource.org |language=en}}</ref> version(s) of the poem:<ref name="keats_1905_selincourt" /><ref name="quiller_1927_keats

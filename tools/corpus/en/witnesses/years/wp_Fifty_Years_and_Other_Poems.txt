@@ -1,0 +1,117 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Fifty_Years_and_Other_Poems&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Infobox book
+| name              = Fifty Years and Other Poems
+| image             = Title Page of Fifty Years and Other Poems.png
+| author            = James Weldon Johnson
+| genre             = Poetry Collection
+| publisher         = The Cornhill Company
+| publication_date  = 1917
+}}
+'''''Fifty Years and Other Poems''''' is a 1917 poetry collection by [[James Weldon Johnson]]. The poems date from 1900 to 1917, with many being published in other sources such as [[The Century Magazine|''Century Magazine'']], ''The Independent'', ''[[The Crisis]]'', and ''[[The New York Times]]''.<ref name=":0">{{Cite web |title=African American Poetry: James Weldon Johnson, "Fifty Years and Other Poems" (1917) (Full text) |url=https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/james-weldon-johnson-fifty-years-and-other-poems-1917-full-text |access-date=2026-03-31 |website=African American Poetry: A Digital Anthology |language=en}}</ref>
+
+The poetry collection was published in 1917 by the Cornhill Company in Boston, Massachusetts with an introduction by Professor Brander Matthews of Columbia University.
+
+In the work Johnson writes many poems containing both racial and non-racial themes but the most notable poems are ones containing racial themes.<ref name=":14" />
+
+The work has not been republished in modern times as it was one of his least successful works so it hasn't been reviewed by many people. However, Benjamin Brawley did write a review on it in ''[[The Journal of African American History|The Journal of Negro History]]''.<ref name=":1" />
+
+== Contents ==
+''Fifty Years and Other Poems'' consists of sixty-five poems, with the last sixteen being grouped into a category called "Jingles & Croons".<ref name=":0" />
+
+* Fifty Years
+* To America
+* O Black and Unknown Bards
+* O Southland
+* To Horace Bumstead
+* The Color Sergeant
+* The Black Mammy
+* Father, Father Abraham
+* Brothers
+* Fragment
+* The White Witch
+* Mother Night
+* The Young Warrior
+* The Glory of the Day Was in Her Face
+* From the Spanish of Placido
+* From the Spanish
+* From the German of Uhland
+* Before a Painting
+* I Hear the Stars Still Singing
+* Girl of Fifteen
+* The Suicide
+* Down By the Carib Sea
+** Sunrise in the Tropics
+** Los Cigarillos
+** Teestay
+** The Lottery Girl
+** The Dancing Girl
+** Sunset in the Tropics
+* The Greatest of These is War
+* A Mid-Day Dreamer
+* The Temptress
+* Ghosts of the Civil Old Year
+* The Ghost of Deacon Brown
+* Lazy
+* Omar
+* Deep in the Quiet Wood
+* Voluptas
+* The Word of an Engineer
+* Life
+* Sleep
+* Prayer at Sunrise
+* The Gift to Sing
+* Morning, Noon and Night
+* Her Eyes Twin Pools
+* The Awakening
+* Beauty That is Never Old
+* Venus in a Garden
+* Vashti
+* The Reward
+
+<u>Jingles & Croons</u>
+
+* Sence You Went Away
+* Ma Lady's Lips Am Like de Honey
+* Tunk
+* Nobody's Lookin’ but de Owl an’ de Moon
+* You's Sweet to Yo’ Mammy Jes de Same
+* A Plantation Bacchanal
+* July in Georgy
+* A Banjo Song
+* Answer to Prayer
+* Dat Gal o’ Mine
+* The Seasons
+* ‘Possum Song
+* Brer Rabbit, You’se de Cutes’ of ‘Em All
+* An Explanation
+* De Little Pickaninny’s Gone to Sleep
+* The Rivals
+
+== History ==
+Some of the poems published in ''Fifty Years and Other Poems'' were originally published in other sources, but many were only published in this collection.<ref name=":14">{{Cite journal |last=Müller |first=Timo |date=June 2013 |title=James Weldon Johnson and the Genteel Tradition |url=https://muse.jhu.edu/article/510056 |journal=Arizona Quarterly: A Journal of American Literature, Culture, and Theory |language=en |volume=69 |issue=2 |pages=85–102 |doi=10.1353/arq.2013.0012 |issn=1558-9595 |via=Project MUSE|url-access=subscription }}</ref> After writing ''Fifty Years and Other Poems'', Johnson sent the collection to [[Brander Matthews]] and [[William Stanley Braithwaite]], both men liked the style and the perspective of the poems. They recommended the conventional arrangement of Black poetry collections, with the first poems being of racial and non-racial themes in standard English and the second part being in Black dialect.<ref name=":14" /> Johnson moved to Latin America while he was writing these poems and this allowed him to better observe the US racial scene and spurred some of his more racially themed poems as well as inspiring his poems about the Caribbean.<ref name=":32">{{Cite journal |last=Adelman |first=Lynn |date=1967 |title=A Study of James Weldon Johnson |url=https://www.jstor.org/stable/2716130 |journal=The Journal of Negro History |volume=52 |issue=2 |pages=128–145 |doi=10.2307/2716130 |issn=0022-2992}}</ref>
+
+== Notable poems ==
+The title poem "Fifty Years" was written to commemorate the fiftieth anniversary of the [[Emancipation Proclamation]].<ref name=":0" />  It was originally written as a more racially pointed poem—a work containing 41 quatrains that focused on Black history in America from 1619 to 1913. However, Johnson opted for a final version that was more uplifting and focused on achievements and contributions of the Black population rather than calling for justice and equality. Nevertheless, two of the deleted stanzas from "Fifty Years" were added to the next poem in the collection "To America".<ref name=":14" /><ref>{{Cite book |title=Afro-American writers from the Harlem Renaissance to 1940 |date=1987 |publisher=Gale Research |isbn=978-0-8103-1729-1 |editor-last=Harris |editor-first=Trudier |series=Dictionary of literary biography |location=Detroit, Mich}}</ref>
+
+The first poem published was "Sence You Went Away", which was published by ''Century Magazine'' in dialect in 1900. It was later set to music by Rosamond Johnson, Johnson's brother.<ref name=":1">{{Cite book |last=Clift-Pellow |first=Arlene |url=https://openurl.ebsco.com/contentitem/pwh:38027891?sid=ebsco:plink:crawler&id=ebsco:pwh:38027891 |title=JAMES WELDON JOHNSON. {{!}} EBSCOhost |date=2001-08-01 |isbn=978-1-57859-136-7 |language=en}}</ref>
+
+"Brothers" is a poem of dialogue between a group of lynchers and their Black victim. The victim speaks out and claims his humanity which makes the lynchers feel uncomfortable. This poem's main purpose is to show that racial injustice not only affects Black people but the white oppressors as well, which is a theme Johnson advocated for most of his life.<ref name=":14" />
+
+The poem "Mother Night" is often seen as having a nonracial theme, but in reality it is a racial poem disguised as an unassuming sonnet. It focuses on the safety of darkness and the anxiety that comes from lightness. It says that everything comes from darkness, which can be seen as a racial metaphor.<ref name=":14" />
+
+== Themes ==
+The poems in ''Fifty Years and Other Poems'' have themes of both racial and nonracial contexts. Johnson has poems that focus on the Black insurrection and racial inequalities and cruelties, while also having poems focusing on the beauty of the world. He has poems of mixed themes because he is appealing to both a Black and white audience.<ref name=":14" /> Johnson's poems were written to show a white audience the truth of African American life in a way that felt comfortable to them, while also helping to put the feelings of being an African American into words for his Black audience.<ref name=":32" /><ref name=":14" /> Johnson appealed to his white audience through poems of inspirational uplifts, imitations of [[Fin de siècle|fin-de-siècle]] postures, and European style love poetry, but also had poems with a sharper edge to point out injustices and incorporating a [[Gentry|genteel]] style of writing that masked more revolutionary ideas.<ref name=":14" /> One of the most uncommon parts of ''Fifty Years and Other Poems'' is that some of the poems were protests and calls for social justice which was uncommon in postbellum African American poetry.<ref name=":32" />
+
+== Critical reception ==
+There is not much critical reception for ''Fifty Years and Other Poems'' as its success was largely dwarfed by the success of Johnson's later works.<ref name=":14" /> Also, it has not been republished in recent years so it is hard to come by.<ref>{{Cite journal |last=Fleming |first=Robert E. |last2=Johnson |first2=James Weldon |last3=Wilson |first3=Sondra Kathryn |date=1997 |title=The Selected Writings of James Weldon Johnson, Volume I: The New York Age Editorials (1914-1923). |url=http://www.jstor.org/stable/3042488?origin=crossref |journal=African American Review |volume=31 |issue=2 |pages=351 |doi=10.2307/3042488|url-access=subscription }}</ref> In the introduction, Matthews raves of "Fifty Years" saying it is "one of the noblest commemorative poems yet written by any American".<ref name=":0" /> However, Benjamin Brawley says Johnson's "Mother Night", "O Black and Unknown Bards", "The White Witch", and "The Young Warrior" are of finer poetic quality. He respectively calls them "a sonnet well rounded out",  "strong first and last stanzas", "delicate and difficult theme" with "strong stanzas" and "a poem of rugged strength". Brawley claims Johnson's best poems are the ones that are simple, to the point, and have impactful imagery.<ref>{{Cite journal |last=Brawley |first=Benjamin |date=April 1918 |title=James Weldon Johnson, Fifty Years and Other Poems |url=http://www.journals.uchicago.edu/doi/10.2307/2713491 |journal=The Journal of Negro History |language=en |volume=3 |issue=2 |pages=202–203 |doi=10.2307/2713491 |issn=0022-2992|url-access=subscription }}</ref>
+
+== References ==
+<references />
+[[Category:English-language poetry collections]]
+[[Category:American poetry collections]]
+[[Category:African-American poetry]]
+[[Category:1917 poetry books]]
+[[Category:20th-century English-language poetry books]]

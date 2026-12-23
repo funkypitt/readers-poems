@@ -1,0 +1,125 @@
+SOURCE: https://ru.wikisource.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81_%28%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%29
+FETCHED: 2026-12-23 (copied on this date from the repository cache tools/.cache, where the build chain had stored the page)
+
+[wikitext of the page]
+{{Отексте
+| КАЧЕСТВО = 3
+ | НАЗВАНИЕ = Вальс
+ | АВТОР = [[Денис Васильевич Давыдов]] (1784—1839) 
+ | ИСТОЧНИК = [http://az.lib.ru/d/dawydow_d_w/text_0010.shtml lib.ru]
+ | ПРЕДЫДУЩИЙ = [[NN (Вошла — как Психея — Д. В. Давыдов)|NN (Вошла — как Психея…)]]
+ | СЛЕДУЮЩИЙ = [[25 октября (Д. В. Давыдов)|25 октября]]
+ | СОДЕРЖАНИЕ = [[Денис Васильевич Давыдов#Стихотворения|Стихотворения Давыдова]]
+ | ДАТАСОЗДАНИЯ = 1834
+ | ДАТАПУБЛИКАЦИИ =
+ | ДРУГОЕ = 
+| НЕОДНОЗНАЧНОСТЬ = Вальс
+}}
+{{poem|Вальс|<poem style='margin-left:3ex'><div style='text-align:right'>''Ев. Д. 3<олотарё>вой''<ref>''Золотарёва'' Евгения Дмитриевна — дочь пензенских помещиков, с которой у Давыдова был продолжительный роман. — ''Прим. ред''.</ref></div>
+Кипит поток в дубраве шумной
+И мчится скачущей волной,
+И катит в ярости безумной
+Песок и камень вековой.
+{{№|5}}Но, покорён красой невольно,
+Колышет ласково поток
+Слетевший с берега на волны
+Весенний, розовый листок.
+Так бурей вальса не сокрыта,
+{{№|10}}Так от толпы отличена,
+Летит, воздушна и стройна,
+Моя любовь, моя харита,
+Виновница тоски моей,
+Моих мечтаний, вдохновений,
+{{№|15}}И поэтических волнений,
+И поэтических страстей!
+</poem>|1834}}
+
+
+----
+<references />
+
+[[Категория:Поэзия Дениса Васильевича Давыдова]]
+[[Категория:Русская поэзия]]
+[[Категория:Стихотворения]]
+[[Категория:Поэзия 1834 года]]
+<div class="mw-content-ltr mw-parser-output" lang="ru" dir="ltr"><div class="dablink ws-noexport"><span typeof="mw:File"><span><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Disambig.svg/20px-Disambig.svg.png?utm_source=ru.wikisource.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="16" height="13" class="mw-file-element" srcset="//thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Disambig.svg/40px-Disambig.svg.png?utm_source=ru.wikisource.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="230" data-file-height="183" /></span></span>&#160;См.&#160;также&#160;<a href="/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81" class="mw-disambig" title="Вальс">одноимённые страницы</a>.</div><div class="ws-noexport" style="display:none"><span id="textquality" class="75%"></span></div><div id="headertemplate"><table id="title&#95;line" class="headertemplate notheme ws-noexport" style="clear:both"><tbody><tr><td class="header&#95;backlink searchaux"><span id="headerprevious">← <a href="/wiki/NN_(%D0%92%D0%BE%D1%88%D0%BB%D0%B0_%E2%80%94_%D0%BA%D0%B0%D0%BA_%D0%9F%D1%81%D0%B8%D1%85%D0%B5%D1%8F_%E2%80%94_%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2)" title="NN (Вошла — как Психея — Д. В. Давыдов)">NN (Вошла — как Психея…)</a></span></td><td class="header&#95;title"><span id="header&#95;title&#95;text" style="font-weight:bold"><span id="ws-title">Вальс</span><span id="ws-subtitle"></span></span><br /><span id="header&#95;author&#95;text" style="font-style:italic"><span id="ws-author">автор <a href="/wiki/%D0%90%D0%B2%D1%82%D0%BE%D1%80:%D0%94%D0%B5%D0%BD%D0%B8%D1%81_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2" title="Автор:Денис Васильевич Давыдов">Денис Васильевич Давыдов</a> (1784—1839)</span></span></td><td class="header&#95;forelink searchaux"><span id="headernext"><a href="/wiki/25_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_(%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2)" title="25 октября (Д. В. Давыдов)">25 октября</a> →</span></td></tr></tbody></table><div id="sub&#95;nav"></div><table class="notheme header&#95;notes ws-noexport"><tbody><tr valign="top"><td><i>См. <span id="header&#95;contents"><a href="/wiki/%D0%94%D0%B5%D0%BD%D0%B8%D1%81_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2#Стихотворения" class="mw-redirect" title="Денис Васильевич Давыдов">Стихотворения Давыдова</a></span>.</i> Дата создания: <span id="ws-created">1834</span>. Источник: <span class="ws-source"><a rel="nofollow" class="external text" href="http://az.lib.ru/d/dawydow_d_w/text_0010.shtml">lib.ru</a></span> </td></tr></tbody></table><div class="ws-noexport searchaux" id="extra&#95;nav" style="display:flex"><ul style="display:block"><li id="menu-wiki"><b>Википроекты</b><ul><li class="menu-wiki-wikidata"><span class="about-extlink"><b><span typeof="mw:File"><span><img src="//thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/20px-Wikidata-logo.svg.png?utm_source=ru.wikisource.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="13" height="7" class="mw-file-element" srcset="//thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/40px-Wikidata-logo.svg.png?utm_source=ru.wikisource.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x" data-file-width="1050" data-file-height="590" /></span></span>&#160;<a href="https://www.wikidata.org/wiki/Q19138350" class="extiw" title="d:Q19138350">Данные</a></b></span></li></ul></li></ul></div><div id="ws-footer" class="ws-noexport" style="display:none"><br clear="all" />
+<table class="headertemplate ws-noexport" style="margin-top:-1px"><tbody><tr style="line-height:120%"><td class="header&#95;backlink searchaux" style="overflow:hidden;text-align:left;width:30%">← <a href="/wiki/NN_(%D0%92%D0%BE%D1%88%D0%BB%D0%B0_%E2%80%94_%D0%BA%D0%B0%D0%BA_%D0%9F%D1%81%D0%B8%D1%85%D0%B5%D1%8F_%E2%80%94_%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2)" title="NN (Вошла — как Психея — Д. В. Давыдов)">NN (Вошла — как Психея…)</a></td><td class="header&#95;title" style="font-size:90%;overflow:hidden;text-align:center;width:40%"><a href="/wiki/%D0%94%D0%B5%D0%BD%D0%B8%D1%81_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2#Стихотворения" class="mw-redirect" title="Денис Васильевич Давыдов">Стихотворения Давыдова</a></td><td class="header&#95;forelink searchaux" style="overflow:hidden;text-align:right;width:30%"><a href="/wiki/25_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_(%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2)" title="25 октября (Д. В. Давыдов)">25 октября</a> →</td></tr></tbody></table></div><br clear="all" /></div>
+<table style="margin-left:auto;margin-right:auto;background-color:ghostwhite;">
+
+<tbody><tr>
+<td>
+<table class="poetry" style="background-color:transparent;margin:3ex 10ex 5ex;font-family:Cambria,Constantia,serif;font-size:120%;">
+
+<tbody><tr>
+<td>
+<h4 id="Вальс" style="text-align:left;border-bottom:1px solid #aaa" class="mw-html-heading"><span id=".D0.92.D0.B0.D0.BB.D1.8C.D1.81"></span>Вальс</h4>
+<p><br />
+</p>
+<div style="margin-left:3ex" class="poem">
+<div style="text-align:right"><i>Ев. Д. 3&lt;олотарё&gt;вой</i><sup id="cite&#95;ref-1" class="reference"><a href="#cite_note-1"><span class="cite-bracket">&#91;</span>1<span class="cite-bracket">&#93;</span></a></sup></div><br />
+<p>Кипит поток в дубраве шумной<br />
+И мчится скачущей волной,<br />
+И катит в ярости безумной<br />
+Песок и камень вековой.<br />
+<style data-mw-deduplicate="TemplateStyles:r5057076">.mw-parser-output .linenum{position:absolute;width:15ex;text-align:right;font-style:normal;color:#a0a0f0;white-space:nowrap}.mw-parser-output .text .p3 .n000,.mw-parser-output .text .f18 .n000{margin-left:-21rem}.mw-parser-output .text .p2 .n000,.mw-parser-output .text .f16 .n000,.mw-parser-output .text .p3 .n00,.mw-parser-output .text .f18 .n00{margin-left:-19rem}.mw-parser-output .text .p1 .n000,.mw-parser-output .text .f14 .n000,.mw-parser-output .text .p2 .n00,.mw-parser-output .text .f16 .n00,.mw-parser-output .text .p3 .n0,.mw-parser-output .text .f18 .n0{margin-left:-17rem}.mw-parser-output .text .n000,.mw-parser-output .text .pp .n000,.mw-parser-output .text .f12 .n000,.mw-parser-output .text .p1 .n00,.mw-parser-output .text .f14 .n00,.mw-parser-output .text .p2 .n0,.mw-parser-output .text .f16 .n0,.mw-parser-output .text .p3 .nn,.mw-parser-output .text .f18 .nn{margin-left:-15rem}.mw-parser-output .text .n00,.mw-parser-output .text .p0 .n000,.mw-parser-output .text .f10 .n000,.mw-parser-output .text .pp .n00,.mw-parser-output .text .f12 .n00,.mw-parser-output .text .p1 .n0,.mw-parser-output .text .f14 .n0,.mw-parser-output .text .p2 .nn,.mw-parser-output .text .f16 .nn,.mw-parser-output .text .p3 .n1,.mw-parser-output .text .f18 .n1{margin-left:-13rem}.mw-parser-output .text .n0,.mw-parser-output .text .p00 .n000,.mw-parser-output .text .f8 .n000,.mw-parser-output .text .p0 .n00,.mw-parser-output .text .f10 .n00,.mw-parser-output .text .pp .n0,.mw-parser-output .text .f12 .n0,.mw-parser-output .text .p1 .nn,.mw-parser-output .text .f14 .nn,.mw-parser-output .text .p2 .n1,.mw-parser-output .text .f16 .n1,.mw-parser-output .text .p3 .n2,.mw-parser-output .text .f18 .n2{margin-left:-11rem}.mw-parser-output .text .nn,.mw-parser-output .text .p000 .n000,.mw-parser-output .text .f6 .n000,.mw-parser-output .text .p00 .n00,.mw-parser-output .text .f8 .n00,.mw-parser-output .text .p0 .n0,.mw-parser-output .text .f10 .n0,.mw-parser-output .text .pp .nn,.mw-parser-output .text .f12 .nn,.mw-parser-output .text .p1 .n1,.mw-parser-output .text .f14 .n1,.mw-parser-output .text .p2 .n2,.mw-parser-output .text .f16 .n2,.mw-parser-output .text .p3 .n3,.mw-parser-output .text .f18 .n3{margin-left:-9rem}</style><span id="line5" class="linenum" style="margin-left:-18ex;"><span style="font-size:80%">5&#160;</span></span>Но, покорён красой невольно,<br />
+Колышет ласково поток<br />
+Слетевший с берега на волны<br />
+Весенний, розовый листок.<br />
+Так бурей вальса не сокрыта,<br />
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r5057076" /><span id="line10" class="linenum" style="margin-left:-18ex;"><span style="font-size:80%">10&#160;</span></span>Так от толпы отличена,<br />
+Летит, воздушна и стройна,<br />
+Моя любовь, моя харита,<br />
+Виновница тоски моей,<br />
+Моих мечтаний, вдохновений,<br />
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r5057076" /><span id="line15" class="linenum" style="margin-left:-18ex;"><span style="font-size:80%">15&#160;</span></span>И поэтических волнений,<br />
+И поэтических страстей!
+</p>
+</div>
+<br /><div style="text-align:right"><i>1834</i></div>
+<hr />
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<p><br />
+</p><p><br />
+</p>
+<hr />
+<ol class="references">
+<li id="cite&#95;note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><i>Золотарёва</i> Евгения Дмитриевна — дочь пензенских помещиков, с которой у Давыдова был продолжительный роман. — <i>Прим. ред</i>.</span>
+</li>
+</ol>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐755746b5cf‐fk82h
+Cached time: 20261126094919
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [vary‐revision‐sha1, prevent‐selective‐update, no‐toc]
+CPU time usage: 0.073 seconds
+Real time usage: 0.125 seconds
+Preprocessor visited node count: 186/1000000
+Revision size: 2157/2097152 bytes
+Post‐expand include size: 7799/2097152 bytes
+Template argument size: 239/2097152 bytes
+Highest expansion depth: 8/100
+Expensive parser function count: 1/500
+Unstrip recursion depth: 1/20
+Unstrip post‐expand size: 9435/5000000 bytes
+Lua time usage: 0.035/10.000 seconds
+Lua memory usage: 1556921/52428800 bytes
+Number of Wikibase entities loaded: 1/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  114.570      1 -total
+ 80.29%   91.989      1 Шаблон:Отексте
+ 19.65%   22.509      1 Шаблон:Poem
+ 15.27%   17.498      3 Шаблон:№
+  0.98%    1.119      1 Шаблон:Poem-off
+  0.81%    0.932      1 Шаблон:Poem-on
+-->
+
+<!-- Render ID a646bd7e-e97e-11f1-9105-7108fb58e9e9 -->
+
+<!-- Saved in parser cache with key ruwikisource:pcache:27669:|#|:idhash:canonical and timestamp 20261126094919 and revision id 4790471. Rendering was triggered because: unknown
+ -->
+</div>

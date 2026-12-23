@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=On%20the%20Late%20Massacre%20in%20Piedmont
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"On the Late Massacre in Piedmont" is a sonnet by the English poet John Milton inspired by the Easter massacre of Waldensians in Piedmont by the troops of Charles Emmanuel II, Duke of Savoy in April 1655. Also known as Milton’s “Sonnet 18,” “On the Late Massacre at Piedmont” has been described by the famous essayist William Hazlitt as filled with “prophetic fury.”

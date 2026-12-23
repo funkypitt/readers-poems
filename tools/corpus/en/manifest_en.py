@@ -1070,7 +1070,7 @@ MANIFEST: list[dict] = [
     P("Porphyria’s Lover", "Robert Browning", 1812, 1889, 1836, "Monthly Repository",
       "victorian", "ballad_narrative", "the rain set early in tonight",
       ["obev:720"], (60, 60)),
-    P("My Last Duchess", "Robert Browning", 1812, 1889, None, "Dramatic Romances",
+    P("My Last Duchess", "Robert Browning", 1812, 1889, None, "Dramatic Lyrics",
       "victorian", "blank_dramatic", "thats my last duchess painted on the wall",
       ["pg:4253:That’s my last Duchess painted on the wall:Which Claus of Innsbruck cast in bronze for me"], (56, 56),
       sourceYear=1898,  # PG #4253: "From the edition of Browning's poems published by Thomas Y. Crowell and Company, New York, in 1898."

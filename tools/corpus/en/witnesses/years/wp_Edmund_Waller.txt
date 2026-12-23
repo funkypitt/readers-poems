@@ -1,0 +1,50 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Edmund_Waller&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|English poet and politician (1606–1687)}}
+{{Other people}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox officeholder
+| honorific_prefix    =
+| name                = Edmund Waller
+| honorific_suffix    = [[Justice of the Peace|JP]], [[Fellow of the Royal Society|FRS]]
+| image               = Edmund Waller by John Riley.jpg
+| caption             = Portrait by [[John Riley (painter, born 1646)|John Riley]], {{circa}} 1685
+| constituency_MP     = [[Saltash (UK Parliament constituency)|Saltash]]
+| term_start          = May 1685
+| term_end            = November 1685 (suspended)
+| constituency_MP2    = [[Hastings (UK Parliament constituency)|Hastings]]
+| term_start2         = 1661
+| term_end2           = 1679
+| constituency_MP3    = [[St Ives (UK Parliament constituency)|St Ives]]
+| term_start3         = December 1640
+| term_end3           = July 1643 (expelled)
+| constituency_MP4    = [[Amersham (UK Parliament constituency)|Amersham]]
+| term_start4         = April 1640
+| term_end4           = May 1640
+| prior_term4         = 1628
+| constituency_MP5    = [[Wycombe (UK Parliament constituency)|Wycombe]]
+| term_start5         = December 1625
+| term_end5           = June 1626
+| constituency_MP6    = [[Ilchester (UK Parliament constituency)|Ilchester]]
+| term_start6         = February 1624
+| term_end6           = March 1625
+| birth_name          =
+| birth_date          = {{Birth date|df=y|1606|03|03}}
+| birth_place         = [[Coleshill, Buckinghamshire|Coleshill]],
+
+[...]
+
+ brother James, as well as other members of the Royal family.{{efn|Examples include the pro-Protectorate "Upon the Present War with Spain, and the First Victory Obtained at Sea" (1658–1659); "To the King, upon his Majesties Happy Return" in 1660; "On St James's Park as Lately Improved by his Majesty", "Upon her Majesties New Buildings at Somerset-House", "Of the Lady Mary, Princess of Orange", and "A Presage of the Ruine of the Turkish Empire, Presented to his Majestie on his Birth-Day".{{sfn|Chernaik|2004}}}} His longest and most ambitious work of this type portrayed the inconclusive 1665 [[Battle of Lowestoft]];{{efn|"Instructions to a painter, for the drawing of the posture and progress of his majesties forces at sea, under the command of his highness-royal; together with the battel and victory obtained over the Dutch"}} presenting it as an heroic victory and heaping praise on James, it was widely ridiculed.{{sfn|Chernaik|2004}}
+
+He was strongly influenced by [[Thomas Hobbes]], whose ''[[Leviathan (Hobbes book)|Leviathan]]'' he admired, and whose ''[[De Cive]]'' he at one point proposed to translate. His early work was far more successful than later efforts and during his exile an unlicensed collection of his poems was published in 1645.{{efn|Most are in the traditional classical style then popular, and include; "Of the Lady who can Sleep when she Pleases"; "Of her Passing through a Crowd of People"; "On the Friendship betwixt Sacharissa and Amoret"; "To a Lady from whom he Receiv'd a Silver Pen"; "In Answer of Sir John Suckling's Verses"; "To Flavia"; "Song" (Go, lovely rose); "To a Lady in Retirement"; "On a Girdle"; and "The Story of Phoebus and Daphne Apply'd"{{sfn|Chernaik|2004}}}} Reprinted in 1664, 1668, 1682, and 1686, they were popular in part because they were easily set to music; two volumes of previously uncollected writings, "The Maid's Tragedy Altered" and "The Second Part of Mr Waller's Poems" were published after his death in 1690.{{sfn|Pritchard|1998|p=5}} They included ''Divine Poems'', self-published by Waller in 1686; most critics view them as 'indifferent' and showing his decline as a writer.{{sfn|Hillyer |1999|p=155}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==Sources==
+* {{cite book|last=Allison|first=Alexander|title=Toward An Augustan Poetic: Edmund Waller's 'Reform' of English Poetry|publisher=University Press of Kentucky|year=2014|orig-year=1962|edition=2014|isbn= 978-08131509

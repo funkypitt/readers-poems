@@ -1,0 +1,363 @@
+[
+  {
+    "author": "António Ferreira",
+    "title": "Aos Bons Engenhos («A vós só canto, espritos bem-nascidos»)",
+    "setCollection": "Poemas Lusitanos",
+    "year": 1598,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ferreira_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Ferreira",
+    "evidenceQuote": "publicou postumamente os seus poemas sob o título de ''[[Poemas Lusitanos]]'', espécie de [[coletânea]] de \"[[obra completa]]\", coleção onde está incluída muita da sua obra, em Lisboa, em [[1598]]"
+  },
+  {
+    "author": "António Ferreira",
+    "title": "Aquele claro sol que me mostrava",
+    "setCollection": "Poemas Lusitanos",
+    "year": 1598,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ferreira_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Ferreira",
+    "evidenceQuote": "publicou postumamente os seus poemas sob o título de ''[[Poemas Lusitanos]]'', espécie de [[coletânea]] de \"[[obra completa]]\", coleção onde está incluída muita da sua obra, em Lisboa, em [[1598]]"
+  },
+  {
+    "author": "Almeida Garrett",
+    "title": "Não És Tu («Era assim; tinha esse olhar»)",
+    "setCollection": "Folhas Caídas",
+    "year": 1853,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/garrett_folhas_caidas_wikisource.txt",
+    "evidenceUrl": "https://pt.wikisource.org/wiki/Folhas_Ca%C3%ADdas",
+    "evidenceQuote": "[[Categoria:Obras publicadas em 1853]]"
+  },
+  {
+    "author": "Alexandre Herculano",
+    "title": "A Tempestade",
+    "year": 1838,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/herculano_harpa_do_crente_pg22742.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/22742",
+    "evidenceQuote": "Title: A Harpa do Crente Author: Alexandre Herculano Release date: September 23, 2007 [eBook #22742] Language: Portuguese Original publication: Lisboa: Na Typ. Da Sociedade Propagadora Dos Conhecimentos Uteis. Rua Direita Do Arsenal--N.º 55, 1838"
+  },
+  {
+    "author": "Narcisa Amália",
+    "title": "Fragmentos («Minh’alma é como a rola gemedora»)",
+    "setCollection": "Nebulosas",
+    "year": 1872,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/parnaso_1877_pg70764.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/70764",
+    "evidenceQuote": "NARCISA AMALIA, _Nebulosas_, p. 59. Rio de Janeiro, 1872."
+  },
+  {
+    "author": "José Simões Dias",
+    "title": "Sic Transit…",
+    "year": 1877,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/parnaso_1877_pg70764.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/70764",
+    "evidenceQuote": "Original publication: Portugal: Francisco Arthur da Silva, 1877"
+  },
+  {
+    "author": "Fagundes Varela",
+    "title": "O Canto dos Sabiás",
+    "year": 1869,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/varela_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Fagundes_Varella",
+    "evidenceQuote": "*''Cantos do Ermo e da Cidade'' - 1869"
+  },
+  {
+    "author": "Gil Vicente",
+    "title": "A Barca do Senhor («Remando vão remadores»)",
+    "setCollection": "Auto da Barca do Purgatório",
+    "year": 1518,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gil_vicente_barca_purgatorio_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Auto_da_Barca_do_Purgat%C3%B3rio",
+    "evidenceQuote": "é uma peça [[Teatro|teatral]] de [[Gil Vicente]], escrita em [[1518]]"
+  },
+  {
+    "author": "Gil Vicente",
+    "title": "Cantiga («Um amigo que eu havia»)",
+    "year": 1527,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gil_vicente_serra_estrela_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Tragicom%C3%A9dia_Pastoril_da_Serra_da_Estrela",
+    "evidenceQuote": "é uma peça de teatro de [[Gil Vicente]] apresentada no Verão de [[1527]]"
+  },
+  {
+    "author": "Gil Vicente",
+    "title": "Vilancete de Abel Pastor («Adorai, montanhas»)",
+    "setCollection": "Breve Sumário da História de Deus",
+    "year": 1526,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/gil_vicente_bell_1920_pg28399.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/28399",
+    "evidenceQuote": "1526-8 (Almeirim) _Sumario da Historia de Deos_ (30)."
+  },
+  {
+    "author": "Manuel Maria Barbosa du Bocage",
+    "title": "Importuna Razão, não me persigas",
+    "year": 1791,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bocage_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+    "evidenceQuote": "Em [[1791]], foi publicada a 1ª edição das “Rimas”."
+  },
+  {
+    "author": "Manuel Maria Barbosa du Bocage",
+    "title": "A Camões («Camões, grande Camões, quão semelhante»)",
+    "setCollection": "Rimas",
+    "year": 1791,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bocage_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+    "evidenceQuote": "Em [[1791]], foi publicada a 1ª edição das “Rimas”."
+  },
+  {
+    "author": "Manuel Maria Barbosa du Bocage",
+    "title": "Retrato Próprio («Magro, de olhos azuis, carão moreno»)",
+    "setCollection": "Rimas",
+    "year": 1791,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bocage_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+    "evidenceQuote": "Em [[1791]], foi publicada a 1ª edição das “Rimas”."
+  },
+  {
+    "author": "Manuel Maria Barbosa du Bocage",
+    "title": "A Constância do Sábio («Em sórdida masmorra aferrolhado»)",
+    "year": 1797,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bocage_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+    "evidenceQuote": "em 7 de Agosto de [[1797]] dado ordem de prisão a Bocage"
+  },
+  {
+    "author": "António Nobre",
+    "title": "Ao Cair das Folhas («Pudessem suas mãos cobrir meu rosto»)",
+    "year": 1898,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/nobre_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Nobre",
+    "evidenceQuote": "2.ª edição, revista e aumentada: Guillard, Aillaud e C.ª, Lisboa, 1898"
+  },
+  {
+    "author": "Nicolau Tolentino",
+    "title": "Deitando um Cavalo à Margem («Vai, mísero cavalo lazarento»)",
+    "setCollection": "Obras Poéticas",
+    "year": 1801,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/tolentino_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Nicolau_Tolentino_de_Almeida",
+    "evidenceQuote": "Publicou uma coletânea intitulada ''Obras Poéticas'', em 1801."
+  },
+  {
+    "author": "Nicolau Tolentino",
+    "title": "Sátira aos Toucados Altos («Chaves na mão, melena desgrenhada»)",
+    "setCollection": "Obras Poéticas",
+    "year": 1801,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/tolentino_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Nicolau_Tolentino_de_Almeida",
+    "evidenceQuote": "Publicou uma coletânea intitulada ''Obras Poéticas'', em 1801."
+  },
+  {
+    "author": "Gonçalves Crespo",
+    "title": "Mater Dolorosa",
+    "setCollection": "Noturnos",
+    "year": 1882,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/crespo_nocturnos_pg44211.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/44211",
+    "evidenceQuote": "NOCTURNOS LISBOA _18, Rua Oriental do Passeio_ 1882"
+  },
+  {
+    "author": "Gonçalves Crespo",
+    "title": "Alguém",
+    "year": 1871,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/parnaso_1877_pg70764.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/70764",
+    "evidenceQuote": "A. C. GONÇALVES CRESPO, _Miniaturas_, p. 14. Coimbra, 1871."
+  },
+  {
+    "author": "Raimundo de Bulhão Pato",
+    "title": "Se Coras Não Conto",
+    "setCollection": "Versos",
+    "year": 1847,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/bulhao_pato_versos_pg25840.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/25840",
+    "evidenceQuote": "O sonho innocente do meu coração. Janeiro de 1847."
+  },
+  {
+    "author": "Tobias Barreto",
+    "title": "Leocádia",
+    "year": 1881,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/tobias_barreto_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Tobias_Barreto",
+    "evidenceQuote": "*''Dias e Noites'' (1881)"
+  },
+  {
+    "author": "Francisco de Sá de Miranda",
+    "title": "Voltas («Saudade minha, quando vos veria?»)",
+    "year": 1595,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/sa_de_miranda_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/S%C3%A1_de_Miranda",
+    "evidenceQuote": "A sua obra foi publicada postumamente, em 1595."
+  },
+  {
+    "author": "Francisco de Sá de Miranda",
+    "title": "O sol é grande, caem co’a calma as aves",
+    "year": 1595,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/sa_de_miranda_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/S%C3%A1_de_Miranda",
+    "evidenceQuote": "A sua obra foi publicada postumamente, em 1595."
+  },
+  {
+    "author": "Francisco de Sá de Miranda",
+    "title": "Diálogo de Duas Moças («Naquela serra quero ir a morar»)",
+    "year": 1595,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/sa_de_miranda_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/S%C3%A1_de_Miranda",
+    "evidenceQuote": "A sua obra foi publicada postumamente, em 1595."
+  },
+  {
+    "author": "Diogo Bernardes",
+    "title": "Horas breves de meu contentamento",
+    "year": 1596,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bernardes_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Diogo_Bernardes",
+    "evidenceQuote": "'''''Rimas varias, Flores do Lima'''''. Lisboa, por Manuel de Lyra 1596."
+  },
+  {
+    "author": "Diogo Bernardes",
+    "title": "Já do Mondego as águas aparecem",
+    "year": 1596,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bernardes_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Diogo_Bernardes",
+    "evidenceQuote": "'''''Rimas varias, Flores do Lima'''''. Lisboa, por Manuel de Lyra 1596."
+  },
+  {
+    "author": "D. Francisco Manuel de Melo",
+    "title": "Apólogo da Morte («Vi eu um dia a Morte andar folgando»)",
+    "setCollection": "Obras Métricas",
+    "year": 1665,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/melo_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Francisco_Manuel_de_Melo",
+    "evidenceQuote": "nas suas “Obras Métricas” ([[Lyon]], [[1665]])"
+  },
+  {
+    "author": "D. Francisco Manuel de Melo",
+    "title": "A vida que fazia em sua prisão («Casinha desprezível, mal forrada»)",
+    "setCollection": "Obras Métricas",
+    "year": 1665,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/melo_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Francisco_Manuel_de_Melo",
+    "evidenceQuote": "nas suas “Obras Métricas” ([[Lyon]], [[1665]])"
+  },
+  {
+    "author": "Francisco Rodrigues Lobo",
+    "title": "Formoso Tejo meu, quão diferente",
+    "year": 1601,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/rodrigues_lobo_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Francisco_Rodrigues_Lobo",
+    "evidenceQuote": "* ''Primavera'' (1601)"
+  },
+  {
+    "author": "Francisco Rodrigues Lobo",
+    "title": "Vilancete («Descalça vai para a fonte»)",
+    "year": 1601,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/rodrigues_lobo_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Francisco_Rodrigues_Lobo",
+    "evidenceQuote": "* ''Primavera'' (1601)"
+  },
+  {
+    "author": "Bernardim Ribeiro",
+    "title": "Cantar Romance («Pela ribeira de um rio»)",
+    "year": 1554,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/bernardim_ribeiro_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Bernardim_Ribeiro",
+    "evidenceQuote": "Em [[1554]], na oficina do hebreu exilado [[Abraão Usque]], em [[Ferrara]] ([[Itália]]), são editadas as suas obras."
+  },
+  {
+    "author": "Pedro António Correia Garção",
+    "title": "Cantata de Dido («Já no roxo oriente branqueando»)",
+    "year": 1778,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/garcao_en_wikipedia.txt",
+    "evidenceUrl": "https://en.wikipedia.org/wiki/Pedro_Correia_Gar%C3%A7%C3%A3o",
+    "evidenceQuote": "His works were published posthumously in 1778"
+  },
+  {
+    "author": "Luís de Camões",
+    "title": "Um mover d’olhos, brando e piedoso",
+    "year": 1595,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/camoes_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_de_Cam%C3%B5es",
+    "evidenceQuote": "foi reunida e publicada postumamente em 1595 com o título de ''Rimas''"
+  },
+  {
+    "author": "Dom Dinis",
+    "title": "Quer’eu en maneyra de proençal",
+    "year": 1279,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/dinis_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Dinis_I_de_Portugal",
+    "evidenceQuote": "foi [[Lista de monarcas de Portugal|Rei de Portugal e do Algarve]] de 1279 até sua morte"
+  },
+  {
+    "author": "Dom Dinis",
+    "title": "Ai flores, ai flores do verde pino",
+    "year": 1279,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/dinis_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Dinis_I_de_Portugal",
+    "evidenceQuote": "foi [[Lista de monarcas de Portugal|Rei de Portugal e do Algarve]] de 1279 até sua morte"
+  },
+  {
+    "author": "Airas Nunes",
+    "title": "Bailada («Bailemos nos ja todas, todas, ai amigas»)",
+    "year": 1284,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/airas_nunes_wikipedia.txt",
+    "evidenceUrl": "https://pt.wikipedia.org/wiki/Airas_Nunes",
+    "evidenceQuote": "Sabe-se que entre 1284 e 1289, foi poeta na corte de [[Sancho IV de Castela]]"
+  }
+]

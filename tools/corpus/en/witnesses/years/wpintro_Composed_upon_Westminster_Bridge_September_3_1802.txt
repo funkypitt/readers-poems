@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Composed%20upon%20Westminster%20Bridge%2C%20September%203%2C%201802
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Composed upon Westminster Bridge, September 3, 1802" is a Petrarchan sonnet by William Wordsworth describing London and the River Thames, viewed from Westminster Bridge in the early morning. It was first published in the collection Poems, in Two Volumes in 1807.
+
+

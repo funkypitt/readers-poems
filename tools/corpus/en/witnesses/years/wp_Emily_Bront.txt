@@ -1,0 +1,45 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Emily_Bront%C3%AB&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|English writer and novelist (1818–1848)}}
+{{good article}}
+{{Use British English|date=August 2011}}
+{{Use dmy dates|date=July 2025}}
+{{Infobox writer
+| name          = Emily Brontë
+| image         = Emily Brontë by Patrick Branwell Brontë restored.jpg
+| alt           = A portrait of a young woman with curly brown hair and a pale, expressionless face.
+| caption       = Detail of Emily Brontë, from a painting by her brother, [[Branwell Brontë|Branwell]], {{circa|1834}}
+| pen_name      = Ellis Bell
+| birth_name    = Emily Jane Brontë
+| birth_date    = {{birth date|1818|7|30|df=y}}
+| birth_place   = [[Thornton, West Yorkshire|Thornton]], Yorkshire, England
+| death_date    = {{death date and age|1848|12|19|1818|7|30|df=y}}
+| death_place   = [[Haworth]], Bradford, West Yorkshire, England
+| resting_place = [[St Michael and All Angels' Church, Haworth]], Yorkshire, England
+| occupation    = {{hlist |Poet |novelist |[[governess]]}}
+| education     = [[Cowan Bridge School]]
+| period        = 1846–48
+| genre         = {{hlist |Fiction |poetry}}
+| subject       = 
+| movement      = [[Romantic Period]]
+| notable_works = ''[[Wuthering Heights]]''
+| spouse        = 
+| partner       = 
+| children      = 
+| parents       = [[Patrick Brontë]]<br />[[Maria Branwell]]
+| relatives     = [[Brontë family]]
+| awards        = 
+| signature     = Brontë sisters' signatures as Currer, Ellis and Acton Bell (cropped) (transparent).png
+| website       = 
+| module        = {{Wikisource-i
+
+[...]
+
+/www.biography.com/people/emily-bronte-9227381 |access-date=2 February 2018 |website=Biography |date=2 April 2014 }}</ref> In 1844, on Charlotte's return, the sisters attempted to open a school at the Parsonage, but the venture failed when they proved unable to attract students to the remote area.<ref>{{cite book|title=The Brontës|last=Barker |first=Juliet R.&nbsp;V.|date=1995|publisher=St. Martin's Press|isbn=0312145551|edition= 1st U.S.|location=New York|pages=440|oclc=32701664}}</ref>
+
+=== Poetry publications ===
+In February 1844, Emily began going through all the poems she had written, recopying them into two notebooks.<ref>{{Cite book |last=Barker |first=Juliet |title=The Brontes |publisher=Abacus |year=2010 |isbn=978-0748122189 |pages=732–733}}</ref> One notebook was labelled "Gondal Poems"; the other was unlabelled. Scholars such as [[Fannie Ratchford]] and Derek Roper have attempted to piece together a Gondal storyline and chronology from these poems.<ref>Ratchford, Fannie, ed., ''Gondal's Queen''. University of Texas Press, 1955. {{ISBN|0-292-72711-9}}.</ref><ref>Roper, Derek, ed., ''The Poems of Emily Brontë''. Oxford University Press, 1996. {{ISBN|0-19-812641-7}}.</ref> In the autumn of 1845, Charlotte discovered the notebooks and insisted that the poems be published. Emily, furious at the invasion of her privacy, at first refused but, according to Charlotte, relented when Anne brought out her own manuscripts and revealed that she too had been writing poems in secret. Around this time, Emily wrote one of her most famous poems, "No coward soul is mine". Some literary critics have speculated that it is a poem about Anne Brontë, while others see it as a response to the violation of her privacy.<ref>{{cite book|first=Meredith L. |last=McGill|title=The Traffic in Poems: Nineteenth-century Poetry and Transatlantic Exchange|publisher=Rutgers University Press|year=2008|page=240}}</ref> Charlotte later claimed that it was Emily's final poem, but this is inaccurate.<ref name="GondalPoems">{{cite book|title= Gondal Poems | first = Emily Jane | last = Brontë |year= 1938|publisher= The Shakespeare Head Press| location= Oxford | pages= 5–8|editor-first= Helen |editor-last=Brown |editor2-first= Joan |editor2-last=Mott}}</ref> Although it was the last poem to be transcribed into Emily's fair copy notebook, she continued to write poetry, but channelled most of her creative energy into prose.<ref>{{Cite book |last=Barker |first=Juliet |title=The Brontes |publisher=Abacus |year=2010 |isbn=978-0748122189 |pages=799}}</ref>
+
+In 1846, the sisters' poems were published, at their own expense, by a small London publisher called Aylott & Jones.<ref>{{Cite book |last=Barker |first=Juliet |title=The Brontes |publisher=Abacus |year=2010 |isbn=9780748122189

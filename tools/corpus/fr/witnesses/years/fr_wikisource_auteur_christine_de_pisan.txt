@@ -1,0 +1,73 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3AChristine_de_Pisan&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+ |cle = Pisan, Christine de
+ |contenu=
+
+== Œuvres ==
+
+=== Poésies ===
+* {{L2s|Cent Ballades (Christine de Pisan)|De Pisan - Œuvres poétiques, tome 1.djvu|Cent ballades}} (1394-1399)
+* [[Ballades d’estrange façon]] (1399-1402)
+* [[Autres ballades]] ou [[Ballades de divers propos]] (1402-1407) 
+* [[Encore autres ballades]] (1407-1410) 
+* [[Cent ballades d’amant et de dame]] (1407-1410) 
+
+=== Autres ouvrages ===
+* [[L’Epistre au dieu d’amours]] (1399) 
+* [[Le Debat de deux amans]] (1400) 
+* [[Le Livre des trois jugemens]] (1400) 
+* [[Le Livre du Dit de Poissy]] (1400) 
+* [[L’Epistre Othea]] (1400-1401) 
+* [[Enseignemens moraux]] [Les Enseignemens que Christine donne a son filz] (1401) 
+* [[Proverbes moraulx]] (1401) 
+* [[Les Epistres du Debat sus le Roman de la Rose]] (1401-1402) 
+* [[Le Dit de la Rose (Christine de Pisan)]] (1402) 
+* [[Une oraison Nostre Dame]] (1402-1403) 
+* [[Les XV. Joyes Nostre Dame]] (1402-1403) 
+* [[Une oroison de la vie et passion de Nostre Seigneur]] (1402-1403) 
+* [[Le Livre du Chemin de long estude]] (1402-1403) {{Gallica|bpt6k65781324}}
+* [[Le Livre de la pastoure]] (1403)  
+* [[Le Livre de Mutacion de Fortune]] (1403) <small>([[Collection des meilleurs ouvrages françois composés par des femmes/Le livre de Mutacion de Fortune|extraits]])</small>
+* [[Epistre a Eustace Mourel]] (1404) 
+* [[Le Livre des Fais et bonnes meurs du sage roy Charles V]] (1404) [http://catalogue.bnf.fr/ark:/12148/cb37309084w BNF][http://catalogue.bnf.fr/ark:/12148/cb37268609m BNF], {{L2s|éd. Petitot|Livre:Petitot - Collection complète des mémoires relatifs à l’histoire de France, 1re série, tome 5.djvu}}
+* [[Le Livre du Duc des vrais amans]] (1404-1405) 
+* [[Le Livre de la Cité des dames]] (1404-1405) :
+** manuscrit Français 607 de la Bibliothèque nationale de France (1407-1409) : {{Livre2Scanné|Le Livre de la Cité des dames (Français 607)|The Book of the City of Ladies WDL4391.pdf|Le Livre de la Cité des dames (Français 607)}} {{1/4}} {{export|Le Livre de la Cité des dames}}
+** transcription par Maureen C. Curnow dans ''The'' Livre de la Cité des Dames ''de Christine de Pisan: A Critical Edition'', thèse de doctorat, Université Vanderbilt, 1975 : {{Livre2Scanné|Le Livre de la Cité des dames (1975)|Pizan - Le Livre de la Cité des dames, 1975.pdf|Le Livre de la Cité des dames}} {{1/4}} {{export|Le Livre de la Cité des dames (1975)}}
+* [[Le Livre des trois vertus]] (1405) 
+* [[Epistre a la reine]] (1405) 
+* [[L’Avision Cristine]] (1405) 
+* [[La Descripcion et diffinicion de la Prod’ommie]] ou [[Le Livre de Prudence a l’enseignement de bien vivre]] (1405-1406) 
+* [[Le Livre du corps de policie]] (1406-1407) 
+* [[Les Sept psaumes allegorisées]] (1410) 
+* [[Le Livre des Fais d’armes et de chevallerie]] (1410) 
+* [[La Lamentacion sur les maux de la France]] (1410) 
+* [[Le Livre de la Paix]] (1412-1413) 
+* ''L’Avision du coq'' (1413), ouvrage perdu
+* [[L’Epistre de la Prison de Vie humaine]] (1414-1418) 
+* [[Les Heures de contemplacion sur la Passion de Nostre Seigneur]] (1420) 
+* [[Jeanne d’Arc (de Pizan)|Le Ditié de Jehanne d’Arc]] (1429) – édition Henri Herluison, 1865
+
+''Éditions''
+* ''[[Œuvres poétiques de Christine de Pisan]]'' : [[Livre:De Pisan - Œuvres poétiques, tome 1.djvu|I]] - [[Livre:De Pisan - Œuvres poétiques, tome 2.djvu|II]] - [[Livre:De Pisan - Œuvres poétiques, tome 3.djvu|III]]
+*1787 : {{L2s|Collection des meilleurs ouvrages françois composés par des femmes|Keralio - collection des meilleurs ouvrages francois composes par des femmes tome 3.djvu}}, dirigée par [[Auteur:Louise-Félicité de Keralio|Louise-Félicité de Keralio]] : contient de nombreux ouvrages de Christine Pisan, dont la Cité des Dames.
+
+{{qpd/Les Muses françaises, 1}} : [[Les Muses françaises/Christine de Pisan|Christine de Pisan]]
+{{qpd/Les Muses françaises}} : [[Les Muses françaises (Gérard)/Christine de Pisan|Christine de Pisan]]
+
+=== Voir aussi ===
+{{liste documents début|auteur}}
+{{document|date=1820 |titre=[[Année des dames/2/1 octobre|Année des dames]]|livre=Paban - Année des dames - tome 2.pdf | auteur=	Gabrielle de Paban|avancement=3}}
+{{document|date=1826|titre=[[Page:Répertoire universel des femmes celebres T4 1826.pdf/76|Répertoire universel des femmes célèbres]]|livre=Répertoire universel des femmes celebres T4 1826.pdf|auteur=Par une société de gens de lettres|avancement=3|divers=}}
+{{document|date=1832|titre=La Perle|livre=Jacob - La Perle ou Les Femmes litteraires.djvu|auteur=[[Auteur:Paul_Lacroix|P. L. Jacob]]|avancement=|divers=ou ''les Femmes littéraires'', choix de morceaux en vers et en prose composés par des femmes depuis le quinzième siècle jusqu’à nos jours}}
+{{document|date=1838|titre=Essai sur les écrits politiques de Christine de Pisan|livre=Thomassy - Essai sur les ecrits politiques de Christine de Pisan.djvu|auteur=[[Auteur:Raymond Thomassy|Raymond Thomassy]]}}
+{{document|date=1893 |titre=[[Anthologie féminine/Christine de Pisan|Christine de Pisan]] |export=Anthologie féminine/Christine de Pisan <!--|livre=--> |auteur=Louise Alquié de Rieupeyroux |divers=in {{L2S|Anthologie féminine|Alquie - Anthologie feminine.djvu|Anthologie des femmes écrivains, poètes et prosateurs depuis l’origine de la langue française jusqu’à nos jours}} | avancement=}}
+{{document|date=1912 |titre=Le Livre des trois vertus de Christine de Pisan et son milieu historique et littéraire|livre=Laigle - Le livre des trois vertus de Christine de Pisan et son milieu historique et littéraire, 1912.djvu|auteur=[[Auteur:Mathilde_Laigle|Mathilde Laigle]]|avancement=}}
+{{document|date=1911|titre=Les idées féministes de Christine de Pisan|auteur=[[Auteur:Rose Rigaud|Rose Rigaud]]}}
+{{document|date=1974|titre=Les idées féministes de Christine de Pizan|auteur=[[Auteur:Lise Trudel|Lise Trudel]]|divers=Thèse diponible sur [http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=51945&local_base=GEN01-MCG02 Digitool]}}
+{{liste documents fin}}
+
+}}
+
+[[Catégorie:Féminisme]]

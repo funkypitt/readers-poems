@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=The%20Darkling%20Thrush
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"The Darkling Thrush" is a poem by Thomas Hardy. Originally titled "By the Century's Deathbed", it was first published on 29 December 1900 in The Graphic. It then appeared in The Times on 1 January, 1901. A deleted '1899' on the poem's manuscript suggests that it may have been written in that year. It was later included in a collection entitled Poems of the Past and the Present (1901).
+
+

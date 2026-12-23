@@ -1,0 +1,125 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Charles_Cros&action=raw
+FETCHED: 2026-12-23
+{{Voir homonyme|mef=[[Charles Cros (football)|Charles Cros]], le footballeur français}}
+{{Infobox Biographie2
+ | charte            = poète
+ | légende           = Charles Cros photographié par [[Nadar]]
+ | date de naissance = 1er octobre 1842
+ | lieu de naissance = Fabrezan (Aude)
+}}
+
+'''Charles Cros''' (prononcé /{{APIb|kʁɔs}}/), né le {{date|1 octobre 1842}} à [[Fabrezan]] ([[Aude (département)|Aude]])<ref>Archives de l'Aude, commune de Fabrezan, acte de naissance {{numéro|21}}, année 1842 (consulté le 12 octobre 2014).</ref> et mort le {{date|9 août 1888}} dans le [[6e arrondissement de Paris|{{6e|arrondissement}}]] de [[Paris]]<ref>[http://canadp-archivesenligne.paris.fr/archives_etat_civil/1860_1902_actes/aec_visu_img.php?registre=V4E_05953&type=AEC&&bdd_en_cours=actes_ec_1883_1892&vue_tranche_debut=AD075EC_V4E_05953_0060&vue_tranche_fin=AD075EC_V4E_05953_0060&ref_histo=2616&cote=V4E%205953 Archives de Paris {{6e}}, acte de décès {{numéro|1494}}, année 1888].</ref>, est un [[poète]], un [[photographe]] et un [[inventeur]] [[France|français]]  qui fut, en [[1868 en photographie|1868]], l'un des inventeurs, avec [[Louis Ducos du Hauron]], de la [[photographie couleur|photographie en couleurs]]..
+
+== Biographie ==
+[[Fichier:Buste of Charles Cros by Henry Cros in Fabrezan, France.jpg|vignette|upright|[[Henry Cros]], ''Buste de Charles Cros'' (modelé en 1860, bronze de fonte moderne), [[Fabrezan]].]]
+[[Fichier:Plaque commémorative sur la maison des cinq Cros à Lagrasse.jpg|thumb|Plaque commémorative sur la maison des cinq Cros à Lagrasse.]]
+Originaire d'une famille de [[Lagrasse]] ([[Aude (département)|Aude]]), Charles Cros est le frère cadet d'[[Antoine-Hippolyte Cros|Antoine Cros]] (1833-1903), médecin, et d'[[Henry Cros]] (1840-1907), peintre et verrier : ils participèrent tous les trois aux dîners des [[Vilains Bonshommes]] et aux réunions du [[Cercle des poètes zutiques]] entre 1869 et 1872<ref>[[Claude Jeancolas]], ''Le nouveau dictionnaire Rimbaud'', FVW éditions, 2012.</ref>. Il servit la [[Commune de Paris]] en 1871, comme aide-major au {{249e|bataillon}}<ref>[[Journaux de la Commune de Paris|''Journal officiel'' de la Commune]], 21 avril  1871.</ref>. Il est le père du poète [[Guy-Charles Cros]] (1879-1956).
+
+=== Le scientifique ===
+Passionné de littérature et de sciences, Charles Cros est pendant un temps, de 1860 à 1863, professeur de chimie à l'[[Institut national des jeunes sourds de Paris|Institut parisien des sourds-muets]], avant de se consacrer à la recherche scientifique.
+
+En 1867, il présente à l'[[Exposition universelle de 1867]] un prototype de [[télégraphe]] automatique à la suite de ses travaux portant sur l'amélioration de la technologie de ce système de télécommunication.
+
+En 1869, il présente à la [[Société française de photographie]] un procédé de [[photographie]] en couleurs qui est à l'origine du procédé actuel de [[trichromie]], et dont il partage la paternité avec [[Louis Ducos du Hauron]].
+
+==== Le paléophone, ou l'idée du phonographe ====
+[[Fichier:Plaque Charles cros, 5 rue de Tournon, Paris 6e.jpg|vignette|gauche|Plaque au 5 [[rue de Tournon]] ([[6e arrondissement de Paris|{{6e}} arrondissement de Paris]]), où il meurt.]]
+Le {{Date|30 avril 1877}}, il adresse à l'[[Académie des sciences (France)|Académie des sciences]] un mémoire décrivant le principe d'un appareil de reproduction des sons, qu'il nomme « paléophone »<ref>{{ouvrage|auteur=Charles Cros|titre=Charles Cros|sous-titre=Inventeur et poète|éditeur=Atelier du Gué|date=2010|passage=35|isbn=978-2-9135-8963-6|lire en ligne=}}.</ref>. Son document suggère que les vibrations sonores peuvent être gravées dans du métal à l'aide d'un crayon rattaché à une membrane vibrante, et que, par la suite, en faisant glisser un stylet rattaché à une membrane sur cette gravure on parviendrait à reproduire le son initial. Avant que Charles Cros n'eût la possibilité de suivre son idée, voire de construire un prototype, [[Thomas Edison]], aux [[États-Unis]], mettait au point le premier [[phonographe]]. Cependant, dans un de ses textes à la mémoire de son ami publié dans ''[[Le Chat noir#La revue Le Chat noir|Le Chat noir]]'', l'écrivain [[Alphonse Allais]] prétend avoir vu et entendu les sons restitués par un phonographe construit par Charles Cros bien avant le modèle d'Edison. On pense généralement que les deux hommes ne connaissaient pas leurs travaux respectifs.
+
+En hommage à ses travaux, en 1947 son nom est retenu pour désigner l'[[Académie Charles-Cros]], fondée par des critiques et des spécialistes du disque attribuant chaque année des distinctions très remarquées, les grands prix du disque de l'Académie Charles-Cros.
+
+Dans les années 1980, la [[Bibliothèque nationale de France]] (BnF) a choisi à son tour le nom de Charles Cros pour désigner sa collection d'appareils de lecture et d'enregistrement, consultable aujourd'hui au [[Département Son, vidéo, multimedia de la Bibliothèque nationale de France|département de l'Audiovisuel du site Tolbiac]].
+
+Un musée lui est consacré à [[Fabrezan]]<ref>{{lien web|langue=fr|url=https://www.audetourisme.com/fr/fiche/fabrezan/musee-charles-cros_TFOPCULAR0110000040/|titre=Musée Charles Cros|éditeur=Agence de développement touristique de l'Aude|date=}}.</ref>.
+
+L'Administration postale française a émis un timbre à son effigie en 1977<ref name=":0">Catalogue mondial de cotation Yvert & Tellier. Timbres de France.</ref>.
+
+=== Le poète ===
+Il publie ses premiers poèmes dans ''[[le Parnasse contemporain]]'' et fréquente les cercles et cafés littéraires de la bohème de l'époque (le [[Cercle des poètes zutiques|Cercle des poètes Zutistes]] {{Incise|qu'il a créé}}, les [[Vilains Bonshommes]], [[les Hydropathes]]), ainsi que le salon de [[Nina de Callias|Nina de Villard]] qui sera sa maîtresse jusqu'en [[1877]]. Mais il est davantage connu pour ses monologues, dont le plus connu est ''[[Le Hareng saur]]'', qu'il récite lui-même dans des cabarets parisiens comme [[Le Chat noir]].
+
+L’[[Académie française]] lui décerne le [[prix Mme Marie-Joséphine-Juglar]] en 1879 pour l'ensemble de son œuvre.
+
+Son œuvre de poète, brillant {{Incise|il sera plus tard l'une des sources d'inspiration du [[surréalisme]]}} est cependant ignoré à son époque. Il le résume amèrement dans ce poème caractéristique :
+
+''<poem>
+     Je sais faire des vers perpétuels. Les hommes
+     Sont ravis à ma voix qui dit la vérité.
+     La suprême raison dont j'ai, fier, hérité
+     Ne se payerait pas avec toutes les sommes.
+ 
+     J'ai tout touché : le feu, les femmes, et les pommes ;
+     J'ai tout senti : l'hiver, le printemps et l’été ;
+     J'ai tout trouvé, nul mur ne m'ayant arrêté.
+     Mais Chance, dis-moi donc de quel nom tu te nommes ?
+ 
+     Je me distrais à voir à travers les carreaux
+     Des boutiques, les gants, les truffes et les chèques
+     Où le bonheur est un suivi de six zéros.
+ 
+     Je m'étonne, valant bien les rois, les évêques,
+     Les colonels et les receveurs généraux
+     De n'avoir pas de l’eau, du soleil, des pastèques.
+</poem>''
+
+== Œuvres ==
+[[Fichier:Les Hommes N 335 Charles Cros.jpg|thumb|upright|Charles Cros caricaturé par [[Manuel Luque]] pour ''[[Les Hommes d'aujourd'hui]]'', {{n°|335}}, octobre 1888.]]
+* ''Plainte'', 1873.
+*''[[Le Coffret de santal]]'', 1873, augmenté en 1879.
+* ''Le Fleuve'', 1874.
+* ''La Vision du grand canal royal des deux mers'', 1888.
+* ''Le Collier de griffes'', posthume, 1908.
+* Charles Cros - Tristan Corbière, ''Œuvres complètes'', édition de [[Pierre-Olivier Walzer]] et Louis Forestier, Gallimard, [[Bibliothèque de la Pléiade]], 1970.
+* ''Le Coffret de santal'', avec une préface d'[[Hubert Juin]], [[Éditions Gallimard|Gallimard « collection Poésie »]], 1972.
+* ''Le Coffret de santal - Le Collier de griffes'', édition de Louis Forestier, [[Éditions Garnier Frères|Garnier-Flammarion « GF »]], 1979.
+* ''Inédits et documents'', recueillis par Pierre E. Richard, éditions Jacques Brémond, 1992.
+* ''Vers inédits'', recueillis par Pierre E. Richard, éditions l'Autre Tigre, Nîmes, 1992.
+* ''Derniers textes savants retrouvés'', recueillis par Pierre E. Richard, chez l'auteur à Nîmes, 1999.
+* ''Œuvres complètes'', Éditions du Sandre, 2010.
+* ''Monologues'', Éditions Marguerite Waknine, 2013.
+* « Un Drame interastral » (1872). Réédité dans l'anthologie ''La Tête dans les étoiles…'', Bibliogs, 2017.
+
+== Poèmes mis en musique ==
+* ''L'Orgue'', musique de Gabriel Fabre, 1893, partition illustrée par Paul Signac (seconde édition vers 1900, illustration de Charles Léandre).
+* La ''[[Chanson perpétuelle]]'', [[Numéro d'opus|op.]]37 d'[[Ernest Chausson]], composée en [[1898 en musique classique|1898]] pour chant, quatuor à cordes et piano {{incise|dernière partition achevée de Chausson|stop}}.
+* ''L'Archet,'' de [[Claude Debussy]] (1881)
+* ''L'Orgue'', mis en musique par Louis Loréal, harmonisé par Larrieu, interprété par [[Damia (chanteuse)|Damia]] et par Jean Michel Piton in ''Le Geste d'amour'', 1981.
+* ''Belle, belle, belle'' (''Paroles d’un miroir à une belle dame''), mis en musique par Robert Caby, interprété par [[Jacques Douai]].
+* ''Moi je vis la vie à côté'' mis en musique et interprété par [[Julos Beaucarne]].
+* ''[[Sidonie (chanson)|Sidonie]]'' (''Triolets fantaisistes'' du ''Coffret de santal''), interprété par [[Brigitte Bardot]], mis en musique par [[Jean-Max Rivière]] et [[Yánnis Spanós]] pour le film ''[[Vie privée (film, 1962)|Vie privée]]'' de [[Louis Malle]] en [[1962 en musique|1962]], [[Disque microsillon|super 45 tours]], [[Extended play|EP]], Barclay 70.436 paru le {{date|8|février|1962|en musique}}.
+* ''Berceuse'' (« Endormons-nous, petit chat noir… », du ''Coffret de santal''), interprété par [[Juliette Gréco]], mis en musique par [[Yánnis Spanós]] pour l’album ''Complainte amoureuse'', [[Disque microsillon|33 tours, LP]], Philips 849.457 BY paru en {{date|octobre 1969|en musique}}.
+* ''Le Hareng saur'', ''Romance'', ''Soir'', ''Aux imbéciles'', ''Sonnet astronomique'', ''Vocation'', ''Le but''…, interprété par Jean-Marc Versini, 17 poèmes mis en musique par Jean-Marc Versini pour l’album ''Charles Cros chanté'', CD, LP, Marmottes Productions MAR 445591 paru en [[2006]].
+
+== Voir aussi ==
+=== Bibliographie ===
+* [[Paul Verlaine]], « Charles Cros », ''[[Les Hommes d'aujourd'hui]]'', {{numéro|335}}, {{date|octobre 1888}} ([[s:Charles Cros (Verlaine)|texte sur wikisource]]). {{Commentaire biblio|Une des 27 monographies de personnalités que Paul Verlaine a livrées à cette revue.}}
+* Charles Cros, ''Inédits et Documents'', recueillis et présentés par Pierre E. Richard, Atelier du Gué/Jacques Brémond, 1992
+* Laurence Turetti, ''Ces Audois qui ont fait l'histoire. Charles Cros, un esprit d'avance''. Éditions Le Papillon Rouge, Villevayrac 2024, p.90 à 94 {{ISBN|978-2-490379-64-4}}
+
+=== Articles connexes ===
+* [[Académie Charles-Cros]]
+* [[Famille Cros]]
+
+=== Liens externes ===
+{{Autres projets|wikisource=Auteur:Charles Cros|commons=Category:Charles Cros|wikiquote=Charles Cros}}
+{{Liens}}
+* [http://autourduperetanguy.blogspirit.com/archive/2006/07/12/quelques-cenacles-fantaisistes-cros-sivry-cabaner-nina-de-ca.html « Quelques cénacles fantaisistes : Cros, Sivry, Cabaner, Nina de Callias »], sur ''autourduperetanguy.blogspirit.com'' (autour des parnassiens Fumistes, Zutistes, Vilains Bonshommes et Hydropathes).
+
+== Notes et références ==
+{{Références}}
+
+{{Portail|sciences|technologies|photographie|poésie|humour|littérature française|Aude}}
+
+{{DEFAULTSORT:Cros, Charles}}
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Photographe français du XIXe siècle]]
+[[Catégorie:Photographe coloriste]]
+[[Catégorie:Pionnier français de la photographie]]
+[[Catégorie:Inventeur français du XIXe siècle]]
+[[Catégorie:Auteur publié dans la Bibliothèque de la Pléiade]]
+[[Catégorie:Hydropathe]]
+[[Catégorie:Naissance dans l'Aude]]
+[[Catégorie:Naissance en octobre 1842]]
+[[Catégorie:Décès en août 1888]]
+[[Catégorie:Décès dans le 6e arrondissement de Paris]]
+[[Catégorie:Décès à 45 ans]]
+[[Catégorie:Personnalité inhumée au cimetière du Montparnasse (division 29)]]

@@ -1,0 +1,8 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=A_Thrush_Before_Dawn&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{DEFAULTSORT:Thrush Before Dawn, A}}
+{{versions|title=A Thrush Before Dawn|author=Alice Meynell}}
+* [[Author:Alice Meynell|Meynell, Alice]] (1917), "[[A father of women, and other poems/A Thrush Before Dawn|A Thrush Before Dawn]]" in ''[[A father of women, and other poems]]''.
+* [[Author:Alice Meynell|Meynell, Alice]] (1921), "[[Poems (Meynell, 1921)/A Thrush Before Dawn|A Thrush Before Dawn]]" in ''[[Poems (Meynell, 1921)|Poems]]''.

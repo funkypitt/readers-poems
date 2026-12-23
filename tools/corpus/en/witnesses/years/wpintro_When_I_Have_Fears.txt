@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=When%20I%20Have%20Fears
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"When I Have Fears" is an Elizabethan sonnet by the English Romantic poet John Keats. The 14-line poem is written in iambic pentameter and consists of three quatrains and a couplet. Keats wrote the poem between 22 and 31 January 1818. It was published (posthumously) in 1848 in Life, Letters, and Literary Remains, of John Keats, edited by  Richard Monckton Milnes.

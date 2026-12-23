@@ -1,0 +1,10 @@
+SOURCE: https://pt.wikipedia.org/wiki/Dinis_I_de_Portugal
+FETCHED: 2026-12-23
+
+[Excerpt: only the relevant paragraphs of the page are kept; omissions marked [...]]
+
+'''D. Dinis de Portugal,''' ''o Lavrador''<ref>{{citar livro|autor =Britannica Educational Publishing|título=Portugal and Spain|url=https://books.google.com/books?id=IT2dAAAAQBAJ&pg=PA53|ano=2013|publicado=Britanncia Educational Publishing|isbn=978-1-61530-993-1|página=53}}</ref> e ''o Rei-Trovador'' ([[Lisboa]], {{dtlink|9|10|1261}} – [[Santarém (Portugal)|Santarém]], {{dtlink|7|1|1325}}), foi [[Lista de monarcas de Portugal|Rei de Portugal e do Algarve]] de 1279 até sua morte. Era o filho mais velho do rei D. {{lknb|Afonso|III||de Portugal}} e sua segunda esposa D. [[Beatriz de Castela (1242–1303)|Beatriz de Castela]].
+[...]
+Foi grande amante das artes e letras. Tendo sido um famoso [[trovador]], cultivou [[Cantiga de amigo|cantigas de amigo]], de amor e a [[sátira]], contribuindo para o desenvolvimento da poesia trovadoresca na [[Península Ibérica]]. Pensa-se ter sido o primeiro monarca português verdadeiramente alfabetizado, tendo assinado sempre com o nome completo.<ref>{{citar web |url=http://web.archive.org/web/20040716113450/www.instituto-camoes.pt/cvc/bvc/bibbreve/019/bib19.pdf |publicado=[[Instituto Camões]] |formato=PDF |obra= |autor= |título=Para a história da literatura popular portuguesa |data= |acessodata= }}</ref>
+[...]
+* Correia, Ângela (2022). [https://revistas.udc.es/index.php/rgf/article/view/9141 «Ai flores ai flores do verde pino: edição crítica e interpretação»]. ''Revista Galega de Filoloxía'', vol. 23

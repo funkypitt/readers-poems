@@ -1,0 +1,80 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Miscellaneous_Poems_(Marvell)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|Miscellaneous Poems}}
+{{header
+ | title      = Miscellaneous Poems
+ | author     = Andrew Marvell
+ | year       = 1681
+ | notes      = 
+}}
+<pages index="Miscellaneous Poems - Marvell (1681).djvu"  include=2 />
+{{ppb}}
+<pages index="Miscellaneous Poems - Marvell (1681).djvu"  include=3 />
+{{dhr}}
+{{AuxTOC|title=Contents|
+{{TOC begin}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/To the Reader|To the Reader]]| }}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/A Dialogue, Between the Resolved Soul, and Created Pleasure|A Dialogue, Between the Resolved Soul, and Created Pleasure]]|1}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/On a Drop of Dew|On a Drop of Dew]]|4}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Ros|Ros]]|6}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Coronet|The Coronet]]|7}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Eyes and Tears|Eyes and Tears]]|8}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Bermudas|Bermudas]]|10}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Clorinda and Damon|Clorinda and Damon]]|11}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/A Dialogue between the Soul and Body|A Dialogue between the Soul and Body]]|12}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Nymph complaining for the death of her Faun|The Nymph complaining for the death of her Faun]]|14}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Young Love|Young Love]]|17}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/To his Coy Mistress|To his Coy Mistress]]|19}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Unfortunate Lover|The Unfortunate Lover]]|20}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Gallery|The Gallery]]|22}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Fair Singer|The Fair Singer]]|25}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Mourning|Mourning]]|25}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Daphnis and Chloe|Daphnis and Chloe]]|27}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Definition of Love|The Definition of Love]]|32}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Picture of Little T.C. in a Prospect of Flowers|The Picture of little T.C. in a Prospect of Flowers]]|34}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Tom May's Death|Tom May's Death]]|35}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Match|The Match]]|38}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Mower against Gardens|The Mower against Gardens]]|40}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Damon the Mower|Damon the Mower]]|41}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Mower to the Glo-Worms|The Mower to the Glo-Worms]]|44}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Mower's Song|The Mower's Song]]|45}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Ametas and Thestylis|Ametas and Thestylis]]|46}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Musicks Empire|Musicks Empire]]|47}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Garden|The Garden]]|48}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Hortus|Hortus]]|51}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/To a Gentleman|To a Gentleman]]|53}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Fleckno|Fleckno]]|54}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Dignissimo suo Amico Doctori Wittie|Dignissimo suo Amico Doctori Wittie]]|59}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/To his worthy Friend Doctor Witty upon his Translation of the Popular Errors|To his worthy Friend Doctor Witty upon his Translation of the Popular Errors]]|59}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/On Mr. Milton's Paradise Lost|On Mr. Milton's Paradise Lost]]|61}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Inscribenda Luparae|Inscribenda Luparæ]]|62}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Upon an Eunuch|Upon an Eunuch]]|63}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/In the French translation of Lucan, by Monsieur De Brebeuf are these Verses|In the French translation of Lucan, by Monsieur De Brebeuf are these Verses]]|63}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Senec. Traged. ex Thyeste Chor. 2|Senec. Traged. ex Thyeste Chor. 2]]|64}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Janae Oxenbrigiae Epitaphium|Janae Oxenbrigiae Epitaphium]]|65}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Johannis Trottii Epitaphium|Johannis Trottii Epitaphium]]|66}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/To Sir John Trott|To Sir John Trott]]|67}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Edmundi Trotii Epitaphium|Edmundi Trotii Epitaphium]]|69}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/An Epitaph upon —|An Epitaph upon {{longdash}}]]|70}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/An Epitaph upon — ("Enough: and leave the rest to Fame")|An Epitaph upon {{longdash}}]]|71}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Epigramma in Duos montes Amosclivum Et Bilboreum|Epigramma in Duos montes Amosclivum Et Bilboreum]]|72}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Upon the Hill and Grove at Bill-borow|Upon the Hill and Grove at Bill-borow]]|73}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Upon Appleton House|Upon Appleton House]]|76}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/On a Victory obtained by Blake|On a Victory obtained by Blake]]|104}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/A Dialogue between Thyrsis and Dorinda|A Dialogue between Thyrsis and Dorinda]]|109}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The Character of Holland|The Character of Holland]]|111}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/An Horatian Ode upon Cromwel's Return from Ireland|An Horatian Ode upon Cromwel's Return from Ireland]]|115}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/The First Anniversary of the Government under O. C.|The First Anniversary of the Government under O. C.]]|119}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/In Legationem Domini Oliveri St. John ad Provincias Foederatas|In Legationem Domini Oliveri St. John ad Provincias Fœderatas]]|130}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/A Letter to Doctor Ingelo|A Letter to Doctor Ingelo]]|130}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/In Effigiem Oliveri Cromwell|In Effigiem Oliveri Cromwell]]|134}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/Two Songs at the Marriage of the Lord Fauconberg and the Lady Mary Cromwell|Two Songs at the Marriage of the Lord Fauconberg and the Lady Mary Cromwell]]|135}}
+{{TOC row 2-1|[[Miscellaneous Poems (Marvell)/A Poem upon the Death of O.C.|A Poem upon the Death of O.C.]]|140}}
+{{TOC end}}}}
+
+
+{{PD-old}}
+{{authority control}}
+[[Category:Collections of poetry]][[Category:Early modern poetry]][[Category:English poetry]]

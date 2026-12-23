@@ -1,0 +1,41 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Oxford_Book_of_English_Verse_1250-1900/A_Hymn_to_God_the_Father&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{TextQuality|100%}}{{header
+|author=John Donne
+|title=A Hymn to God the Father
+|next=
+|previous = 
+|year = 1623
+|portal = Hymns
+|notes= This hymn was used as a congregational hymn. Walton tells us that Donne wrote it during his illness of 1623, had it set to music, and was delighted to hear it performed (as it frequently was) by the choir of St. Paul's Cathedral.
+|section=
+}}
+
+<poem>
+Wilt thou forgive that sin where I begun,
+{{gap|1em}}Which is my sin, though it were done before?
+Wilt thou forgive that sin through which I run,
+{{gap|1em}}And do run still, though still I do deplore?
+{{gap|2em}}When thou hast done, thou hast not done,
+{{gap|3em}}For I have more.
+
+Wilt thou forgive that sin by which I have won
+{{gap|1em}}Others to sin? and made my sin their door?
+Wilt thou forgive that sin which I did shun
+{{gap|1em}}A year or two, but wallowed in a score?
+{{gap|2em}}When thou hast done, thou hast not done,
+{{gap|3em}}For I have more.
+
+I have a sin of fear, that when I have spun
+{{gap|1em}}My last thread, I shall perish on the shore;
+Swear by thy self, that at my death thy Son
+{{gap|1em}}Shall shine as he shines now and heretofore;
+{{gap|2em}}And, having done that, thou hast done,
+{{gap|3em}}I fear no more.
+</poem>
+
+{{PD-old}}
+{{DEFAULTSORT:Hymn to God the Father, A}}
+[[Category:Individual Christian hymns]]

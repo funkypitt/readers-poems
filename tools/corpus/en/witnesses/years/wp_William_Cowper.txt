@@ -1,0 +1,53 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=William_Cowper&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|English poet and hymnodist (1731–1800)}}
+{{About|the poet|other people with the same name|William Cowper (disambiguation)}}
+{{More footnotes needed|date=April 2026}}
+{{Use British English|date=July 2013}}
+{{Use dmy dates|date=October 2023}}
+{{Infobox person
+| name               = William Cowper
+| image              = William Cowper by Lemuel Francis Abbott.jpg
+| caption            = Portrait by [[Lemuel Francis Abbott]], 1792
+| birth_date         = {{birth date|df=yes|1731|11|26}}
+| birth_place        = [[Berkhamsted]], [[Hertfordshire]], [[England]]
+| death_date         = {{Death date and age|1800|4|25|1731|11|26|df=yes}}
+| death_place        = [[East Dereham]], [[Norfolk]], England
+| education          = [[Westminster School]]
+| occupation         = Poet
+| parents            = 
+}}
+'''William Cowper'''{{Efn|{{IPAc-en|ˈ|k|uː|p|ər}} {{respell|KOO|pər}}, {{IPAc-en|ˈ|k|aʊ|-}} {{respell|KOW-}}, {{IPAc-en|ˈ|k|ʊ|-}} {{respell|KUU-}}<ref>{{Cite Merriam-Webster|Cowper|access-date=3 March 2026}}</ref><ref>{{Cite American Heritage Dictionary|Cowper}}</ref>}} ({{New Style to Annunciation Style|26 November 1731}}&nbsp;– 25 April 1800<ref name="1911 Encyclopædia Britannica/Calendar">{{Cite encyclopedia |year=1911 |title=Calendar |encyclopedia=[[Encyclopædia Britannica Eleventh Edition|Encyclopædia Britannica]] |publisher=[[Cambridge University Press]] |url=https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Calendar&oldid=11321076 |editor-last
+
+[...]
+
+journal=Connoisseur  |date=April 8, 1756  |issue=115 |url=https://books.google.com/books?id=Oyv09yVQUZAC&pg=PA260 }}</ref>
+
+== Selected works ==
+===Poems===
+{{div col}}
+* [https://poets.org/poem/snail The Snail] (1770)
+* [https://www.poemhunter.com/poem/the-winter-nosegay/ The Winter Nosegay] (1777)
+* ''[[Olney Hymns]]'' (1778–1779; in collaboration with [[John Newton]])
+* ''[[The Diverting History of John Gilpin|John Gilpin]]'' (1782)
+* [https://www.poetryfoundation.org/poems/50599/epitaph-on-a-hare Epitaph on a Hare] (1782)
+* [https://www.poetryfoundation.org/poets/william-cowper ''Poems by William Cowper, of the Inner Temple, Esq.''] (1782; Cowper's First Independent Volume)
+* [http://www.luminarium.org/eightlit/cowper/rose.htm The Rose] (1783)
+* ''[[The Task (poem)|The Task]]'' (1785)
+* [http://www.luminarium.org/eightlit/cowper/morningdream.htm The Morning Dream] (1788)
+* [[Homer]]'s ''[[Iliad]]'' and ''[[Odyssey]]'' (1791; translations from the [[Greek language|Greek]])
+* [http://www.luminarium.org/eightlit/cowper/cat.htm The Retired Cat] (1791)
+* [http://www.luminarium.org/eightlit/cowper/mary2.htm To Mary] (1793)
+* [https://www.poetryfoundation.org/poems/44027/the-castaway The Castaway] (1803)
+* [https://poetryprof.com/the-poplar-field The Poplar-Field] (1785)
+* [https://mypoeticside.com/show-classic-poem-6385 ''Lines Written During a Period of Insanity''] (1816)
+{{end div col}}
+
+=== Translations ===
+{{Further|English translations of Homer#Cowper}}
+William Cowper translated Homer's two epic poems: "The Iliad" and "The Odyssey".<ref>{{cite wikisource|first=William|last=Cowper|title=The Iliad and Odyssey of Homer|wslink=The Iliad and Odyssey of Homer (Cowper)|year=1791|publisher=J. Johnson|publication-place=London}}</ref> His translations of these ancient Greek classics are considered significant contributions to English literature. Cowper's translations of Homer were part of a broader movement in the 18th and 19th centuries to make classical literature more accessible to English-speaking audiences. While his translations may not be as widely read today as some others, they were influential in their time and contributed to the ongoing appreciation of Homer's works in English-speaking countries.
+
+===Hymns===
+Some of Cowper's most famous hymns include:<ref>{{Cite book |last=Hatfield |first=Edwin |title=The Church Hymn Book for the Worship of God |publisher=Ivison, Blakeman,

@@ -1,0 +1,121 @@
+SOURCE: https://pt.wikipedia.org/wiki/Diogo_Bernardes
+FETCHED: 2026-12-23
+
+{{Info/Biografia/Wikidata|opus_magna=''Várias Rimas ao Bom Jesus''|morte_data=? c. 1594}}
+'''Diogo Bernardes''' ([[Ponte da Barca]], {{circa}} [[1530]] − ? {{circa}} [[1594]])<ref>{{citar livro|título=Dicionário de Luís de Camões|ultimo=Aguiar e Silva|primeiro=Vítor|editora=Editorial Caminho|ano=2011|local=Alfragide|páginas=1005|isbn=978-972-21-2146-0}}</ref>{{nota de rodapé| De acordo com a historiadora, Ana Filipa Gomes Ferreira, citada na obra «Dicionário de Luís de Camões», Diogo Bernardes terá morrido entre 1593 e 1597.}} foi um [[poeta]] [[Portugueses|português]].<ref name=":0">{{Citar web|ultimo=|url=https://www.infopedia.pt/apoio/artigos/$diogo-bernardes|titulo=Diogo Bernardes|acessodata=2022-04-27|website=Infopédia - Porto Editora}}</ref>
+
+==Biografia==
+Era filho de Catarina Bernardes Pimenta e de João Rodrigues de Araújo.<ref name=":1">{{citar livro|url=https://bibliografia.bnportugal.gov.pt/bnp/bnp.exe/registo?2024134|título=Antologia poética de  frei Agostinho da Cruz|ultimo=Ventura|primeiro=Ruy|editora=Licorne|ano=2019|local=Évora|páginas=290|isbn=978-989-8789-44-0}}</ref> Segundo [[Diogo Barbosa Machado]], Diogo Bernardes — ao qual o catálogo chamado da Academia acrescenta ''Pimenta'', por serem esses os apelidos da sua mãe<ref name=":1" /> — nasceu em Ponte da Barca. 
+
+Contudo [[Inocêncio Francisco da Silva]], que o dá como cavaleiro da [[Ordem de Cristo]] ("consta de documento existente no arquivo"), dá-lo nascido em [[Ponte de Lima]], fundando-se sobre a "declaração exarada no rosto do seu livro das ''Rimas ao Bom Jesus''".
+
+Sobre a sua data de nascimento, Inocêncio situa-a "entre os anos 1530<ref name=":0" /> e 1540, e com certeza antes deste último, por ser o do nascimento de seu irmão mais novo Fr. [[Agostinho da Cruz]]", nascido Agostinho Pimenta, poeta também.<ref name=":1" />
+
+Parece que, quando era muito novo, Diogo foi viver para Lisboa, tendo regressado a Ponte da Barca, onde foi [[tabelião]]. Além disso exerceu vários cargos nas cortes de [[D. Sebastião]] e de [[Filipe II]], e foi incumbido pelo primeiro de cantar os seus projectados factos heróicos na [[Batalha de Alcácer Quibir|expedição africana]].<ref name=":0" /> 
+
+Por isso, acompanhou-o a [[Alcácer Quibir]], onde ficou prisioneiro<ref name=":0" /> e onde veio então a compor, ao contrário do previsto, lamentações elegíacas em recordação do desastre marroquino. "Temperamento brando, nem mesmo as agruras da derrota e do cativeiro lhe provocaram mais do que um queixume ténue e formular."<ref name=":2">{{citar livro|título=História da literatura portuguesa|ultimo=SARAIVA|primeiro=António José|ultimo2=Lopes|primeiro2=Óscar|editora=Porto Editora|ano=1972|local=Porto|autorlink=António José Saraiva|autorlink2=Óscar Lopes}}</ref> 
+
+== Diogo Bernardes e Luís de Camões==
+Diz Inocêncio: "Os poetas contemporâneos de Bernardes, especialmente [[António Ferreira]] e [[Sá de Miranda]], falam dele com os maiores elogios. O P. António Pereira de Figueiredo dá-lhe o oitavo lugar entre os clássicos da língua, colocando-o imediato a Camões."
+
+Quanto a [[Manuel de Faria e Sousa]] acrescenta o mesmo que: 
+
+{{Quote|«não só deprime o seu carácter moral, acusando-o de ter roubado a Camões não menos de cinco eclogas, o poema a Santa Ursula e outros versos que imprimiu como próprios, mas abertamente o qualifica de poeta medíocre, e falto d'ingenho. Á parte porém o plagiato, de que não serei eu quem ouse absolvel-o, em vista dos fortes argumentos que n'este pleito se tem produzido contra ele, parece-me que há, no que é inegavelmente seu, mérito suficiente para assegurar-lhe um logar distinto entre os poetas da eschola italiana a que pertenceu, e com especialidade entre os bucólicos. Ninguém poderá desconhecer nas suas poesias pureza de linguagem, suavidade de metrificação, e certa natural simplicidade de ideias e conceitos, que lhe conquistam a affeição dos leitores.»}}
+
+Estas conclusões de Inocêncio a propósito do "plagiato", de que não parece têr a menor dúvida, até lhe servem para "provar" falsas edições : falando da edição das ''Várias rimas ao bom Jesus'' diz: "António Ribeiro dos Santos (…) acusa uma edição destas ''Rimas'' anterior a todas as referidas, a qual diz ser feita em Lisboa, por Simão Lopes 1577(…) Nunca a vi, nem creio que exista. Como poderia conter poesias, cuja maior parte Bernardes só escreveu durante o seu cativeiro nos annos de 1578 e seguintes ? Como entrariam ahi as oitavas, ou poema a Sancta Ursula, que se diz roubado a Camões, achando-se aínda vivo, e por conseguinte nos termos de reclamar contra o furto que se lhe fazia?"<ref>{{citar livro|título=Dicionário bibliográfico português. Estudos aplicáveis a Portugal e ao Brasil.|ultimo=FRANCISCO DA SILVA|primeiro=Inocêncio|editora=[[Imprensa Nacional]]|ano=1858–1923|local=Lisboa|autorlink=Inocêncio Francisco da Silva}}</ref>
+
+Hoje portanto, entre as atribuições falsas, notavelmente de Faria e Sousa, para quem todo bom poema era do "seu" poeta, Camões, vários eruditos, a começar por [[Carolina Michaëlis]], e mais recentemente [[Álvaro J. Da Costa Pimpão]], meteram em dúvida essa severidade de julgamento. Falam estes, de poemas "supostamente furtados" por Diogo Bernardes, e denigrem sobretudo o trabalho de Faria.
+
+==A Obra==
+"Os seus temas típicos, diz a "História da Literatura portuguesa", são um enamoramento espiritualizado com todo o recheio de paradoxos [[Petrarca|petraquistas]] ; uma saudade, ou seja, o gosto de uma nostalgia indefinida, na intimidade a sós com a espessura viridente do seu alto [[Minho]] rural, com as penedias e, principalmente, com o derivar das águas nascentes ou fluviais, que tanto evocam as lágrimas como o curso irreversível do tempo [sendo notáveis as suas éclogas inspiradas na beleza serena das margens do [[Rio Lima|Lima]],<ref name=":0" /> sem dúvida o seu rio privilegiado ("águas que de mistura/convosco minhas lágrimas levais")]; e, nos últimos anos, o desengano de todas as esperanças terrenas e um fervor religioso de reconciliação sem notas originais."<ref name=":2" />
+ 
+Muitos investigadores atribuem-lhe hoje (é sempre por outros atribuído a Camões, e mesmo a outros poetas maneirista do século XVI), o muito célebre soneto sobre a mudança, que aparece nas ''Flores do Lima''; é um pouco diferente do atribuído a Camões por Faria e Sousa, dizendo-o furtado por Bernardes:
+
+{| class="wikitable centre" style="text-form:italic;"
+|-
+|<poem>
+
+"'''Diogo Bernardes'''"
+
+''Horas breves de meu contentamento,
+
+''Nunca me pareceu quando vos tinha,
+
+''que vos visse tornadas tão asinha
+
+''em tão compridos dias de tormento.
+
+''Aquelas torres que fundei no vento,
+
+''o vento mas levou, que mas sustinha;
+
+''do mal que me ficou, a culpa é minha,
+
+''pois sobre cousas vás fiz fundamento.
+
+''Amor com brandas mostras aparece,
+
+''tudo possível faz, tudo assegura,
+
+''mas logo no melhor desaparece.
+
+''Ó cegueira tamanha! ó desventura!
+
+''Por um pequeno bem que desfalece
+
+''aventurar um bem que sempre dura!''
+</poem>
+|
+<poem>
+
+"'''Luís de Camões'''"
+
+''Horas breves de meu contentamento,
+
+''Nunca me pareceu quando vos tinha,
+
+''que vos visse'' mudadas ''tão asinha
+
+''em tão compridos'' anos ''de tormento.''
+
+As altas torres, ''que fundei no vento,''
+
+levou, em fim, o vento que as ''sustinha;
+
+''do mal que me ficou, a culpa é minha,
+
+''pois sobre cousas vás fiz fundamento.
+
+''Amor com brandas mostras aparece,
+
+''tudo possível faz, tudo assegura,
+
+''mas logo no melhor desaparece.''
+
+Estranho mal! Estranha ''desventura!
+
+''Por um pequeno bem que desfalece''
+
+Um bem aventurar, ''que sempre dura!''
+</poem>
+|}
+
+==Obras==
+* '''''O Lima''''', em o qual se contém as suas eglogas e cartas. Dirigido por elle ao excellente principe e serenissimo sr. D. Alvaro d'Alemcastro, Duque d'Aveiro, etc. Lisboa, por Simão Lopes, 1596. − ibi, por Antonio Vicente da Silva 1761. - ibi, na Typ. Rollandiana 1820. Ibi, com prefacio e notas de Marques Braga, Lisboa, Sa da Costa, 1946.
+* '''''Varias Rimas ao bom Jesus, e à Virgem gloriosa sua mãe, e a varios Sanctos particulares'''''. Com outras mais de honesta e proveitosa lição. Lisboa por Simão Lopes 1594. - Ibi, por Jorge Rodrigues 1601. − Ibi, 1608. − Ibi, por Pedro Craesbeeck 1616. − Ibi, por Antonio Alvares 1622. − Ibi, por Miguel Rodrigues 1770. Ibi, com prefacio e notas de Marques Braga, Lisboa, Sa da Costa, 1946.
+* '''''Rimas varias, Flores do Lima'''''. Lisboa, por Manuel de Lyra 1596. − Ibi, por Lourenço Craesbeeck 1633. − Ibi, por Miguel Rodrigues 1770. Ibi, com prefacio e notas de Marques Braga, Lisboa, Sa da Costa, 1945.
+
+==Ver também==
+* [[Teatro Diogo Bernardes]]
+* [[Luís Pereira Brandão]]
+
+{{Notas e referências}}
+==Ligações externas==
+*[https://permalinkbnd.bnportugal.gov.pt/records/?refine%5BCreator%5D%5B%5D=Bernardes%2C+Diogo%2C+ca+1530-1596 Obras de Diogo Bernardes na Biblioteca Nacional de Portugal] 
+
+[[Categoria:Poetas de Portugal do século XVI]]
+[[Categoria:Naturais de Ponte da Barca]]
+[[Categoria:Poetas renascentistas]]
+[[Categoria:Poetas cristãos]]
+[[Categoria:Notários]]
+[[Categoria:Portugueses na Batalha de Alcácer-Quibir]]

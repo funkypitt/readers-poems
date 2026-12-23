@@ -1,0 +1,47 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Oxford%20Book%20of%20English%20Verse%201250-1900/Simplex%20Munditiis
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed)
+
+←
+To Celia
+
+Oxford Book of English Verse 1250-1900 (1931)
+edited by Arthur Quiller-CouchSimplex Munditiis by Ben Jonson
+
+The Shadow
+→
+
+sister projects: Wikidata item
+
+Also known in some anthologies as Clerimont's Song, being recited by the character of that name from Jonson's comedy, Epicoene, or the Silent Woman, first performed in 1609.[1] The Latin title derives from one of the odes (Odes I, 5) of Horace (Quintus Horatius Flaccus), and could be rendered in English as "Artless Elegance"; although one scholar has stated that the phrase is "untranslatable".[2]
+
+Ben Jonson6583Oxford Book of English Verse 1250-1900 — Simplex Munditiis1931Arthur Quiller-Couch
+
+​186.
+Simplex Munditiis
+
+STILL to be neat, still to be drest,
+
+As you were going to a feast;
+
+Still to be powder'd, still perfumed:
+
+Lady, it is to be presumed,
+
+Though art's hid causes are not found,
+
+All is not sweet, all is not sound.
+
+Give me a look, give me a face
+
+That makes simplicity a grace;
+
+Robes loosely flowing, hair as free:
+
+Such sweet neglect more taketh me
+
+Than all th' adulteries of art;
+
+They strike mine eyes, but not my heart.
+
+Layout 2

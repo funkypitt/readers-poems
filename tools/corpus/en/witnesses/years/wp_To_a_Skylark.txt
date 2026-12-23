@@ -1,0 +1,134 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=To_a_Skylark&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{short description|1820 poem by Percy Bysshe Shelley}}
+{{EngvarB|date=September 2013}}
+{{Use dmy dates|date=December 2024}}
+[[File:Prometheuscover.jpg|thumb|1820 cover of ''Prometheus Unbound'', C. and J. Ollier, London.]]
+[[File:Toskylark.jpg|thumb|1820 publication in the ''Prometheus Unbound'' collection.]] 
+"'''To a Skylark'''" is a poem completed by [[Percy Bysshe Shelley]] in late June 1820 and published accompanying his lyrical drama ''[[Prometheus Unbound (Shelley)|Prometheus Unbound]]'' by [[Charles Ollier|Charles and James Ollier]] in London.<ref>{{cite encyclopedia
+  | last = Sandy
+  | first = Mark
+  | title = To a Skylark
+  | encyclopedia = The Literary Encyclopedia.
+  | date = 21 March 2002
+  | url = http://www.litencyc.com/php/sworks.php?rec=true&UID=7305
+  | access-date = 2006-01-09}}</ref>
+
+It was inspired by an evening walk in the country near [[Livorno]], Italy, with his wife [[Mary Shelley]], and describes the appearance and song of a [[skylark]].<ref>Sandy 2002. Retrieved 2006-01-09.</ref> Mary Shelley described the event that inspired Shelley to write "To a Skylark": "In the Spring we spent a week or two near Leghorn ([[Livorno]])  ... It was on a beautiful summer evening while wandering among the lanes whose myrtle hedges were the bowers of the fire-flies, that we heard the carolling of the skylark."
+
+Alexander Mackie argued in 1906 that the poem, along with [[John Keats]]' "[[Ode to a Nightingale]]", "are two of the glories of English literature": "The nightingale and the lark for long monopolised poetic idolatry—a privilege they enjoyed solely on account of their pre-eminence as songbirds. Keats's ''Ode to a Nightingale'' and Shelley's ''Ode to a Skylark'' are two of the glories of English literature, but both were written by men who had no claim to a special or exact knowledge of ornithology as such."<ref>
+Mackie, Alexander (1906), ''Nature Knowledge in Modern Poetry''. New York: Longmans-Green & Company, OCLC 494286564. p. 29.</ref>
+
+Shelley invokes the skylark as symbolic of nature and the divine or spiritual by showing that its song is pure, spontaneous, and "unpremeditated". It is compared to a poet, a maiden, a glow-worm, and a rose but surpasses them all. Humanity is burdened by sorrow and the fear of death which prevents such joy as the skylark knows.
+
+==Structure==
+The poem consists of 105 lines in twenty-one stanzas of five lines each. The first four lines are metered in [[trochaic]] trimeter, the fifth, in [[iambic hexameter]], is an [[Alexandrine]]. The rhyme scheme of each stanza is ABABB.
+
+==Summary==
+{{Tone|date=August 2026}}
+The poem begins with a description of the skylark high above in the sky.<ref>[https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t46q36q7d&seq=209 Shelley, Percy Bysshe. "To a Skylark." ''Prometheus Unbound'' by Percy Bysshe Shelley. First edition. London: C. and J. Ollier, 1820. Duke University. HathiTrust, p. 201, line 3, "That from heaven".]</ref> The bird is characterized as a “Spirit”.<ref>Shelley 1820, p. 201, line 1, "blithe spirit".</ref> Its song is described as “unpremeditated art”.<ref>Shelley 1820, p. 201, line 5.</ref> The skylark is able to sing while it ascends overhead. Its flight is compared to a “cloud of fire”.<ref>Shelley 1820, p. 201, line 8.</ref> It soars across the descending sun like an “unbodied joy”.<ref>Shelley 1820, p. 202, line 15.</ref> It flies in the purple evening like “a star of Heaven”.<ref>Shelley 1820, p. 202, line 18.</ref> It cannot be seen but its song can be distinctly heard.<ref>Shelley 1820, p. 202, line 20.</ref>
+
+The skylark's song is compared to other natural phenomena by a series of similes.<ref>Shelley 1820, p. 203, line 32, "What is most like thee?".</ref> The song is compared to moonbeams which spread out from behind a cloud during the silence of the night.<ref>Shelley 1820, p. 202, lines 29-30.</ref> The song of the skylark is compared to rain drops from “rainbow clouds”, but these cannot match it.<ref>Shelley 1820, p. 203, line 5.</ref>
+
+The skylark is then compared to a poet.<ref>Shelley 1820, p. 201, lines 36-37.</ref> This is its underlying theme. How can a poet match the song of the skylark? It is symbolic of the poet and what the poet represents and strives for and ultimately achieves. Shelley relies on [[Personification]].<ref>Shelley 1820, p. 203, lines 39-40, "Till the world is wrought/To sympathy with hopes and fears".</ref> The song of the bird is compared to “hymns” which poets sing.<ref>Shelley 1820, p. 203, line 38.</ref> The song of the bird and the hymn of the poet are “unbidden” but arouse “sympathy” because they strike a chord that evokes the “fears and hopes” of mankind. Both resonate.
+
+The bird's song is compared to a “high-born maiden” in a tower of a palace who likewise uses music to experience and exude love.<ref>Shelley 1820, p. 203, lines 41-42.</ref>
+The skylark is compared to a golden glow-worm which moves “unbeholden” through flowers and grass.<ref>Shelley 1820, p. 203, lines 46-47.</ref>
+
+It is compared to a rose whose petals are blown away by wind gusts which release its unmistakable scent.<ref>Shelley 1820, p. 204, lines 52-57.</ref>
+
+It is compared to rain showers which revive the grass and the flowers.<ref>Shelley 1820, p. 204, lines 58-62. "Sound of vernal showers ... thy music doth surpass".</ref> These are “joyous”, “clear”, and “fresh”. But the music of the skylark surpasses them all.
+
+The bird is compared to a “Sprite” returning to its characterization as a spirit.<ref>Shelley 1820, p. 204, lines 63-64. "Teach us, sprite or bird."</ref>The author seeks to learn what its song can teach us. What are its “thoughts”? It surpasses love and wine. Its “rapture” is “divine”. Even a hymn to marriage or to victory pales by comparison. They are flawed. But the author suggests the song of the skylark is flawless, perfect.<ref>Shelley 1820, p. 204, lines 69-73.</ref>
+
+The text asks about the songs direction and source, The mountains, waves, fields, the shapes of the sky or plain?<ref>Shelley 1820, p. 205, lines 74-78.</ref> Love “of thine own kind” or “ignorance of pain”? The “keen joyance” of the skylark is unburdened with languor or annoyance. The skylark sings of a love that does not show “love’s sad satiety”. And describes a lasting love.<ref>Shelley 1820, p. 205, lines 79-83.</ref>
+[[File:Houghton MS Eng 258.2 - Shelley, To a Skylark 1.jpg|left|thumb|First page of the original manuscript to "To a Skylark"]]
+The skylark is not troubled by death as mankind is.<ref>Shelley 1820, p. 205, lines 84-88.</ref> Its understanding of death is “clear and deep”. Its song flows in a “crystal stream”.
+As Shelley wrote in "[[Mutability (poem)|Mutability]]", from ''[[Alastor, or The Spirit of Solitude]]'' and ''[[Frankenstein]]'', mankind cannot achieve perfect happiness or bliss as human emotions and thoughts are never unalloyed with pain, sorrow, and loss:
+:"We look before and after,
+:And pine for what is not:
+:Our sincerest laughter
+:With some pain is fraught;
+:Our sweetest songs are those that tell of saddest thought."<ref>Shelley 1820, p. 205, lines 89-93.</ref>
+
+Man, by contrast to the skylark, cannot achieve this perfect equanimity, serenity, or solace. Mankind is troubled by thought of the past and future. Man, fears death. Man “pines for what is not”, for phantoms and illusions.<ref>Shelley 1820, p. 205, line 90.</ref> Purity cannot be achieved. Laughter is always mingled with pain. Human songs, in contrast to that of the skylark, are mixed with sadness, are those that “tell of saddest thought”.
+
+Mankind is imbued with “hate”, “pride”, and “fear”.<ref>Shelley 1820, p. 206, lines 94-95.</ref> Even without these limitations, even if we could avoid all pain, we still could not equal the song of the skylark.<ref>Shelley 1820, p. 206, line 98.</ref>
+
+The author seeks to learn from the skylark's song the secret of “gladness”, of happiness.<ref>Shelley 1820, p. 206, lines 104-108. "The world should listen then".</ref> If the author can learn even half of what causes that joy, that “harmonious madness”, then mankind would listen to the author's poem as he does to the skylark's song.
+
+The skylark's song is a [[metaphor]] or [[symbol]] of Nature.<ref>Marjarum, E. Wayne. "The Symbolism of Shelley's 'To a Skylark'." ''Modern Language Association'', Vol. 52, No. 3 (Sep. 1937), pp. 911–913.</ref> As in "[[The Cloud (poem)|The Cloud]]", Shelley seeks to understand nature, to find its meaning. This is his objective. The poem is infused with pathos because he knows that this is an illusive quest.
+
+E. Wayne Marjarum argued that the theme was "an ideal being transcending common experience".<ref>Marjarum 1937 p. 911.</ref> Irving T. Richards maintained that the poem represented "the ideal being's full isolation from mundanity" in which "rhetorical questions concerning the source of his ideal's inspiration" are addressed.<ref>Richards, Irving T. "A Note on Source Influences in Shelley's Cloud and Skylark," ''PMLA'', Vol. 50, No. 2 (June 1935), pp. 562–567.</ref>
+
+==Influence==
+[[File:Alauda arvensis vogelartinfo chris romeiks CHR3563.jpg|thumb|A [[Eurasian skylark]] (''Alauda arvensis'') singing.]]
+[[Thomas Hardy]] wrote the poem "Shelley's Skylark" which referenced the work in 1887 after a trip to Leghorn or [[Livorno]], Italy: "The dust of the lark that Shelley heard."<ref>[https://www.bl.uk/collection-items/shelleys-skylark-a-poem-by-thomas-hardy "'Shelley's Skylark', a poem by Thomas Hardy." British Library.]</ref><ref>[https://allpoetry.com/Shelley's-Skylark. "Shelley's Skylark" by Thomas Hardy. ''All Poetry''. Accessed 18 April 2026.]</ref><ref>Welford, John. "Shelley’s Skylark: a poem by Thomas Hardy." While on a visit to Italy, Hardy mused on the inspiration for Shelley’s famous Ode." ''Medium'', 25 September, 2021.</ref>
+
+The 1941 comic play ''[[Blithe Spirit (play)|Blithe Spirit]]'' by [[Noël Coward]] takes its title from the opening line: "Hail to thee, blithe Spirit! / Bird thou never wert".
+
+In 1894, music by British composer [[Arthur Thomas (composer)|Arthur Thomas]] was set to verses from the work in the composition ''The Swan and the Skylark: Cantata'' orchestrated by [[Sir Charles Villiers Stanford]].<ref>[https://archive.org/stream/swanandskylarkc00stangoog#page/n7/mode/2up ''The Swan and the Skylark: Cantata'' by Arthur Goring Thomas, Felicia Dorothea Browne Hemans, John Keats, Percy Bysshe Shelley, Sir Charles Villiers Stanford.]</ref>
+
+The poem was quoted in the 1979 musical ''Shelley'' which was written and directed by Moma Murphy with music composed by Ralph Martell.<ref>[https://www.nytimes.com/1979/04/15/archives/its-lyrics-by-pb-shelley-koussevitzky-home-to-become-a-retreat-the.html Shepard, Richard F. "It's Lyrics by P.B. Shelley", 15 April, 1979. ''The New York Times''. ''Shelley'' musical.]</ref>
+
+In 2004, Mark Hierholzer set the lyrics to music in a score for chorus with keyboard accompaniment entitled "Ode to a Skylark".<ref>[http://digitalcommons.butler.edu/jca_scores/500/ 2004 ''Ode to a Skylark'' score. Butler University. Music Faculty Scores. Indianapolis, IN. Accessed 18 April 2026.]</ref>
+
+In 2006, American composer Kevin Mixon wrote a score for band with an eponymous title based on the poem. Mixon explained: "I wanted to capture the exuberance in Shelley's ''To a Skylark''."<ref>[https://www.abel.at/shop/prme/142079.pdf 2006 ''To a Skylark'' by Kevin Mixon. Musical score.]</ref>
+
+The UK [[Royal Mail]] issued a postage stamp on 7 April 2020 commemorating Percy Bysshe Shelley's "To a Skylark" as part of a series of ten stamps on The Romantic Poets. The stamp featured these lines from the poem: "Higher still and higher/From the earth thou springest/Like a cloud of fire".
+
+On November 2, 2022, Julie Cooper released a classical crossover song as a single on [[Signum Records]] which set the lyrics of the poem to music which she composed.<ref>[https://juliecoopermusic.com/project/to-a-skylark/ Julie Cooper. Composer. Pianist. Accessed 24 April 2026.]</ref> It was sung by a mother-son duo, featuring soprano Grace Davidson and her treble son, Joshua Davidson, with harpist Camilla Pay and the Oculus Ensemble. It was released on the ''Oculus'' album.
+
+==References==
+{{Reflist}}
+
+==Sources==
+*Baby, Kappalumakkel Thomas. "The Skylark: A Symbol of Poetic Inspiration for Generations with Special Reference to Shelley and Hughes." ''Pertanika Journal of Social Sciences & Humanities'' 30.2 (2022).
+* Behrendt, Stephen C. ''Shelley and His Audiences''. University of Nebraska Press: Lincoln and London, 1989.
+*Bhattacharjee, Tamali. "Re-Looking into the Romantic Skylark: A Study of Wordsworth and Shelley’s Skylark Poems." ''Galaxy: International Multidisciplinary Re-search Journal'' 3 (2024): 208-12.
+* Burt, Mary Elizabrth, ed. ''Poems That Every Child Should Know''. BiblioBazaar, 2009. First published in 1904 in New York by Doubleday, Page & Company.
+* Cervo, Nathan. "Hopkins' 'The Caged Skylark' and Shelley's 'To a Skylark.'" ''Explicator'', 47.1(1988): 16–20.
+* Costa, Fernanda Pintassilgo da. "Shelley e Keats: 'To a Skylark', 'Ode on a Nightingale'." Unpublished BA thesis, Universidade de Coirnbra. Bibliography (1944): 333.
+* Doggett, Frank. "Romanticism's Singing Bird." ''SEL: Studies in English Literature 1500–1900'', Vol. 14, No. 4, Nineteenth Century (Autumn, 1974), pp.&nbsp;547–561.
+*Himu, Rifat Bin Karim, and Sadia Afreen. "Shelley’s Skylark and Wordsworth’s Philosophy: Skylark as a Living Personality, Source of Joy, and Great Teacher." (2025). researchgate.net.
+*Holbrook, Morris B. "Presidential Address: The Role of Lyricism in Research on Consumer Emotions: Skylark, Have You Anything to Say to Me?" in ''NA – Advances in Consumer Research'', Volume 17, eds. Marvin E. Goldberg, Gerald Gorn, and Richard W. Pollay, Provo, UT: Association for Consumer Research, pp.&nbsp;1–18.
+* Hunter, Parks, C. Jr. "Undercurrents of Anacreontics in Shelley's 'To a Skylark' and 'The Cloud'. ''Studies in Philology'', Vol. 65, No. 4 (Jul 1968), pp. 677–692.
+* Lewitt, Philip Jay. "Hidden Voices: Bird-Watching in Shelley, Keats, and Whitman." ''Kyushu American Literature'', 28 (1987): 55–63.
+* MacEachen, Dougald B. ''CliffsNotes on Shelley's Poems''. 18 July 2011. {{cite web|url=http://www.cliffsnotes.com/study_guide/literature/id-245.html|title=Literature Notes – Homework Help – Study Guides – Test Prep – CliffsNotes|access-date=23 September 2014|url-status=dead|archive-url=https://www.cliffsnotes.com/literature/s/shelleys-poems/summary-and-analysis/to-a-skylark|archive-date=5 March 2013}}
+* Mackie, Alexander. ''Nature Knowledge in Modern Poetry''. New York: Longmans-Green & Company, 1906. OCLC 494286564.
+* Mahoney, John L. "Teaching 'To a Sky-Lark' in Relation to Shelley's Defense." Hall, Spencer (ed.). ''Approaches to Teaching Shelley's Poetry''. New York: MLA, 1990. 83–85.
+* McClelland, Fleming. "Shelley's 'To a Sky-Lark.'" ''Explicator'', 47.1 (1988): 15–16.
+* Meihuizen, N. "Birds and Bird-Song in Wordsworth, Shelley and Yeats: The Study of a Relationship between Three Poems." ''English Studies in Africa'', 31.1 (1988): 51–63.
+* Norman, Sylvia. ''Flight of the Skylark: The Development of Shelley's Reputation.'' Norman: University of Oklahoma Press, 1954.
+*O'Leary, Joseph S. "Symbolic Power in Shelley's ‘To a Sky-Lark’." 英文学と英語学 49 (2013): 1-18. sophia.repo.nii.ac.jp
+* O'Neil, Michael. ''Percy Bysshe Shelley: A Literary Life''. The MacMillan Press, Ltd.: London, 1989.
+* Richards, Irving T. "A Note on Source Influences in Shelley's Cloud and Skylark," ''PMLA'', Vol. 50, No. 2 (June 1935), pp.&nbsp;562–567.
+* Runcie, Catherine. (1986) "On Figurative Language: A Reading of Shelley’s, Hardy’s and Hughes’s Skylark Poems," ''Journal of the Australasian Universities Language and Literature Association'', 66:1, 205–217.
+* Shawa, W. A. (2015). "Styistic Analysis of the Poem 'To A Skylark' by P.B. Shelley." ''Journal of Humanities and Social Science'', 20(3), 124–137.
+* SparkNotes Editors. "SparkNote on Shelley’s Poetry". SparkNotes.com. SparkNotes LLC. 2002. Web. 11 July 2011.
+* Stevenson, Lionel. "The 'High-Born Maiden' Symbol in Tennyson." ''PMLA'', Vol. 63, No. 1 (Mar. 1948), pp.&nbsp;234–243.
+* Tillman-Hill, Iris. "Hardy's Skylark and Shelley's," ''VP'', 10 (1972), 79–83.
+* Tomalin, Claire. ''Shelley and His World''. Thames and Hudson, Ltd.: London, 1980.
+* Ulmer, William A. "Some Hidden Want: Aspiration in 'To a Sky-Lark.'" ''Studies in Romanticism'', 23.2 (1984): 245–58.
+*Vunić, Krešimir. "Shelley’s ‘To a Skylark’and Thomas Hardy: Irony and Form." ''Tabula: časopis Filozofskog fakulteta, Sveučilište Jurja Dobrile u Puli'' 19 (2022): 75-88.
+* White, Ivey Newman. ''Portrait of Shelley''. Alfred A. Knopf, Inc.: New York, 1945.
+* Wilcox, Stewart C. "The Sources, Symbolism, and Unity of Shelley's 'Skylark'." ''Studies in Philology'', Vol. 46, No. 4 (Oct. 1949), pp.&nbsp;560–576.
+* Zillman, Lawrence John. ''Shelley's ''Prometheus Unbound''.'' University of Washington Press: Seattle, 1959.
+
+==External links==
+{{Wikisource|To a Skylark}}
+* [https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t46q36q7d&seq=209 "To a Skylark." ''Prometheus Unbound'' by Percy Bysshe Shelley. First edition. London: C. and J. Ollier, 1820, p. 201. Duke University. HathiTrust.]
+* {{librivox book | title=To a Skylark| author=Shelley}}
+* [http://www.bartleby.com/101/608.html 608. To a Skylark. Online version on Bartleby.com.]
+* [https://babel.hathitrust.org/cgi/pt?id=umn.31951001964484a;view=1up;seq=1 ''Shelley's Skylark: A Facsimile of the Original Manuscript.'' Cambridge, MA: Library of Harvard University, 1888.]
+* [https://www.britishlibrary.cn/en/works/to-a-skylark/ Percy Bysshe Shelley's 'To a Skylark'. ''British Library''. Retrieved 18 April 2026.]
+* [https://archive.org/details/prometheusunboun00shelrich/page/200/mode/2up "To a Skylark", ''Prometheus Unbound, A Lyrical Drama in Four Acts, and Other Poems.'' London: Ollier, 1820, page 201.]
+{{Percy Bysshe Shelley}}
+
+[[Category:1820 poems]]
+[[Category:1800s poems]]
+[[Category:British poems]]
+[[Category:Poetry by Percy Bysshe Shelley]]
+[[Category:Poems about birds|sky]]

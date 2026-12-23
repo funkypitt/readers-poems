@@ -62,19 +62,32 @@ data class Poem(
     val collection: String,
     val text: String,
     val prose: Boolean = false,
+    /** True when the year is approximate ("c. 1650"): a range, an uncertain or a "not later than" date. */
+    val yearCirca: Boolean = false,
+    /** Language of the poem ("fr", "ru"…), read from its id; it picks the word for "about". */
+    val lang: String = "",
 ) {
     fun colophon(): String {
         val col = collection.trim().takeUnless {
             it.isEmpty() || it.equals("null", ignoreCase = true) || it.equals("none", ignoreCase = true)
         } ?: ""
-        val y = year?.takeIf { it > 0 }
+        val y = year?.takeIf { it > 0 }?.let { if (yearCirca) "${circaWord(lang)} $it" else it.toString() }
         return when {
             col.isNotEmpty() && y != null -> "$col, $y"
             col.isNotEmpty() -> col
-            y != null -> y.toString()
+            y != null -> y
             else -> ""
         }
     }
+}
+
+/** The abbreviation put before an approximate year, in the language of the poem. */
+fun circaWord(lang: String): String = when (lang) {
+    "fr" -> "v."
+    "de" -> "um"
+    "es" -> "h."
+    "ru" -> "ок."
+    else -> "c."
 }
 
 /**

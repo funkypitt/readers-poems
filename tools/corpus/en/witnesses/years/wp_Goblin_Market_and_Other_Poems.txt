@@ -1,0 +1,29 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Goblin_Market_and_Other_Poems&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|Volume of poetry by Christina Rossetti}}
+{{Use dmy dates|date=April 2022}}
+{{Italic title}}
+{{more citations needed|date=September 2013}}
+[[File:Rossetti goblin market.jpg|thumb|Illustration for the cover of Christina Rossetti's ''Goblin Market and Other Poems'' (1862), by her brother [[Dante Gabriel Rossetti]]]]
+'''''Goblin Market and Other Poems''''' is English writer [[Christina Rossetti]]'s first volume of poetry, published by [[Macmillan Publishers|Macmillan]] in 1862. It contains her famous poem "[[Goblin Market]]" and others such as "Up-hill", "The Convent Threshold", and "Maude Clare." It also includes the poem 'In the Round Tower at Jhansi, 8 June 1857', in which a British army officer takes his wife's life and his own so that they do not have to face death at the hands of the rebelling soldiers, commemorating the Jhokan Bagh massacre at [[Jhansi]].<ref>"The death of Captain Skene and his wife" (4 quatrains long) by C. G. Rossetti is reprinted in an appendix to ''Red Year'', by Michael Edwardes, 1975, as part of an appendix "The Muse and the Mutiny" (pp. 174-183) Alexander Skene was the British political officer stationed at [[Jhansi]].</ref> Christina's brother, founding [[Pre-Raphaelite Brotherhood]] member [[Dante Gabriel Rossetti]], designed the frontispiece and title page illustrations in the first edition, as well as the minimal blue binding. Christina was aware that her brother's "commercial savvy and artistic skill" helped make her first volume of poetry a success.<ref>{{Cite web|url=https://www.bl.uk/romantics-and-victorians/articles/an-introduction-to-goblin-market|title=An introduction to 'Goblin Market'|last=Roe|first=Dinah|date=May 15, 2014|website=British Library|access-date=April 17, 2018|archive-date=25 May 2017|archive-url=https://web.archive.org/web/20170525215234/https://www.bl.uk/romantics-and-victorians/articles/an-introduction-to-goblin-market|url-status=dead}}</ref>
+[[File:Buy from Us with a Golden Curl (frontispiece to "Goblin Market and other Poems" by Christina Rossetti) MET DP835742.jpg|thumb|"Buy from Us a Golden Curl."  Frontispiece to ''Goblin Market and Other Poems'' (1862)]]
+
+==Footnotes==
+{{Reflist}}
+
+==External links==
+*Original 1862 publication of ''[[iarchive:rossettigoblinmarket/page/n5/mode/2up|Goblin Market and Other Poems]]'' at Internet Archive
+*{{wikisource-inline|Goblin Market and Other Poems (1862)|''Goblin Market and Other Poems''|single=true}}
+* {{librivox book | title=Goblin Market and Other Poems | author=Christina ROSSETTI}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Goblin Market And Other Poems}}
+[[Category:British poetry collections]]
+[[Category:Poetry by Christina Rossetti]]
+[[Category:1862 books]]
+
+
+{{Poetry-collection-stub}}

@@ -1,0 +1,77 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=La_Com%C3%A9die_des_fleurs&action=raw
+FETCHED: 2026-12-23
+{{Infobox Livre
+| titre = Comédie des fleurs
+| auteur = [[François L'Hermite|Tristan L'Hermite]]
+| genre = [[Stance]]s
+| pays = {{Royaume de France}}
+| éditeur = Jean-Baptiste Loyson{{-}}et Nicolas Portier
+| dateparution = [[1648 en littérature|1648]]
+| image = Tristan - Comédie des Fleurs.png
+| légende = Page de l'édition originale des ''[[Vers héroïques]]''
+| précédent = [[L'Office de la Sainte Vierge]]
+| suivant = [[La Renommée (Tristan L'Hermite)|La Renommée]]
+}}
+
+La '''''Comédie des fleurs''''', ou le '''''Sujet de la Comédie des fleurs''''', est un poème publié dans le recueil des ''[[Vers héroïques]]'' de [[François L'Hermite|Tristan L'Hermite]], en [[1648 en littérature|1648]]. Repris dans des [[anthologie]]s depuis le {{s-|XVII}}, ce poème annonce entre autres l'art de [[Jean de La Fontaine|La Fontaine]].
+
+== Présentation ==
+=== Texte ===
+La ''Comédie des fleurs'' est composée de onze [[stance]]s en [[sizain]]s : {{vers|texte=Un Lys reconnu pour un Prince
+Arrive dans une Province :
+Mais, comme un prince de son sang,
+Il est beau sur toute autre chose
+Et vient vêtu de satin blanc
+Pour faire l'amour à la Rose.
+
+Pour dire quelle est sa noblesse
+À cette charmante maîtresse
+Qui s'habille de vermillon,
+Le Lys, avec des présents d'ambre,
+Délègue un jeune papillon,
+Son gentilhomme de la chambre.
+
+Ensuite, le Prince s'avance
+Pour lui faire sa révérence ;
+Ils se troublent à leur aspect,
+Le sang leur descend et leur monte ;
+L'un pâlit de trop de respect,
+L'autre rougit d'honnête honte.}}
+
+=== Publication ===
+La ''Comédie des fleurs'' fait partie du recueil des ''[[Vers héroïques]]'', en [[1648 en littérature|1648]]{{sfn|Bernardin|1895|p=270}}.
+
+== Postérité ==
+=== Éditions nouvelles ===
+En [[1909 en littérature|1909]], [[Adolphe van Bever]] retient la ''Comédie des fleurs'' dans la collection « Les plus belles pages » pour le ''[[Mercure de France]]''{{sfn|Van Bever|1909|p=136-136}}. En [[1925 en littérature|1925]], [[Pierre Camo]] publie une réédition intégrale des ''[[Les Amours (Tristan L'Hermite)|Amours]]'' et certains poèmes des ''[[Vers héroïques]]'', dont la ''Comédie des fleurs''{{sfn|Camo|1925|p=272-274}}. En [[1960 en littérature|1960]], [[Amédée Carriat]] reprend le poème dans son ''Choix de pages'' de toute l'œuvre en vers et en prose{{sfn|Carriat|1960|p=104-106}}. En [[1962 en littérature|1962]], Philip Wadsworth le retient également dans son choix de ''Poésies'' de Tristan pour [[Pierre Seghers]]{{sfn|Wadsworth|1962|p=130-132}}. Toutes ces éditions reproduisent la ''Comédie des fleurs'' dans son intégralité.
+
+=== Analyse ===
+{{…}}
+[[Amédée Carriat]] estime que {{citation|[[Jean de La Fontaine|La Fontaine]] doit à Tristan beaucoup plus qu'on ne pense}}, trouvant {{citation|chez l'un et l'autre une même nature accueillante et aimable, propre avant tout à fournir le cadre d'un bonheur naturel, à favoriser la méditation solitaire, à raviver la tendresse amoureuse{{sfn|Carriat|1955|p=100}}}}. Selon lui, par exemple, il ne fait {{citation|aucun doute que La Fontaine s'est souvenu du [[sixain]] suivant dans ''[[Le Lion et le Moucheron]]''{{sfn|Carriat|1955|p=239}}}} : {{vers|texte=On arme pour les deux cabales ;
+On n'entend plus rien que timbales,
+Que trompettes et que clairons :
+Car avec tambour et trompette,
+Les Bourdons et les Moucherons
+Sonnent la charge et la retraite.}}
+
+== Bibliographie ==
+=== Œuvres complètes ===
+*{{Ouvrage|langue=fr|titre=Tristan L'Hermite, Œuvres complètes ''(tome III)''|sous-titre=''Poésie II''|auteur=Jean-Pierre Chauveau ''{{langue|la|et al.}}''|éditeur=Honoré Champion|collection=Sources classiques|numéro dans collection=42|lieu=Paris|année=2002|pages=736|isbn=978-2-745-30607-4}}
+=== Anthologies ===
+* {{Ouvrage|langue=fr|titre=Les Amours et autres poésies choisies|auteur=[[Pierre Camo]] (préface et notes)|éditeur=[[Garnier Frères]]|lieu=Paris|année=1925|pages=XXVII-311|id=Camo1925}}
+* {{Ouvrage|langue=fr|titre=Tristan L'Hermite|sous-titre=Choix de pages|auteur=[[Amédée Carriat]] (présentation et annotations)|éditeur=[[Éditions Rougerie]]|lieu=Limoges|année=1960|pages=264|id=Carriat1960}}
+* {{Ouvrage|langue=fr|titre=Tristan L'Hermite|auteur=[[Adolphe van Bever]] (notice et appendices)|éditeur=[[Mercure de France]]|collection=Les plus belles pages|lieu=Paris|année=1909|pages=320|id=Van Bever1909}}
+*{{Ouvrage|langue=fr|titre=Tristan L'Hermite|sous-titre=Poésies|auteur=Philip Wadsworth (présentation et notes)|éditeur=[[Pierre Seghers]]|lieu=Paris|année=1962|pages=150|id=Wadsworth1962}}
+=== Ouvrages cités ===
+*{{Ouvrage|langue=fr|titre=Un Précurseur de Racine|sous-titre=Tristan L'Hermite, sieur du Solier (1601-1655), sa famille, sa vie, ses œuvres|auteur=[[Napoléon-Maurice Bernardin]]|lieu=Paris|éditeur=Alphonse Picard|année=1895|pages=XI-632|id=Bernardin1895}}
+*{{ouvrage|langue=fr|titre=Tristan, ou L'éloge d'un poète|auteur=[[Amédée Carriat]]|éditeur=[[Éditions Rougerie]]|lieu=Limoges|année=1955|pages=146|id=Carriat1955}}
+
+== Références ==
+{{références|taille=20}}
+
+{{Palette|Œuvres de Tristan L'Hermite}}
+{{Portail|littérature française|baroque|France du Grand Siècle|poésie}}
+{{CLEDETRI:comedie des fleurs, la}}
+[[Catégorie:Œuvre poétique de Tristan L'Hermite]]
+[[Catégorie:Poésie du XVIIe siècle]]
+[[Catégorie:Poème français]]

@@ -1,0 +1,96 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Author:Dante_Gabriel_Rossetti&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{author
+ | firstname    = Dante Gabriel
+ | lastname     = Rossetti
+ | last_initial = Ro
+ | description  = English poet, illustrator, painter, and translator; son of [[Author:Gabriele Rossetti|Gabriele Rossetti]] and brother of [[Author:Christina Rossetti|Christina Rossetti]] and [[Author:William Michael Rossetti|William Michael Rossetti]]
+ }}
+
+==Works==
+===Poems===
+* ''[[Pictures & poems]]'' (1899) including:
+:*[[Pictures & poems/Mary's Girlhood|‎Mary's Girlhood]]
+:*[[Pictures & poems/The Blessed Damozel|The Blessed Damozel]]
+:*[[Pictures & poems/"Found"|"Found"]]
+:*[[Pictures & poems/Venus Verticordia|Venus Verticordia]]
+:*[[Pictures & poems/Lilith|Lilith]]
+:*[[Pictures & poems/La Bella Mano|La Bella Mano]]
+:*[[Pictures & poems/The Portrait|The Portrait]]
+:*[[Pictures & poems/Pandora|Pandora]]
+:*[[Pictures & poems/Mary Magdalene|Mary Magdalene]]
+:*[[Pictures & poems/Proserpina|Proserpina]]
+:*[[Pictures & poems/Cassandra|Cassandra]]
+:*[[Pictures & poems/Astarte Syriaca|Astarte Syriaca]]
+:*[[Pictures & poems/A Sea-Spell|A Sea-Spell]]
+:*[[Pictures & poems/Fiammetta|Fiammetta]]
+:*[[Pictures & poems/The Day-Dream|The Day-Dream]]
+:*[[Pictures & poems/Mnemosyne|Mnemosyne]]
+* [[Johannes Ronge]] (1847)
+* [[Autumn Song (draft)|Autumn Song]], original manuscript. (1848)
+* [[The Blessed Damozel (Dante Gabriel Rossetti)|The Blessed Damozel]] (1850)
+* [[The Woodspurge]] (1856)
+* [[The song of the bower (Dante Gabriel Rossetti)|The song of the bower]] (1860)
+* [[Once a Week (magazine)/Series 1/Volume 2/A border song|A border song]] (1860, disputed)
+* [[Eden bower (Dante Gabriel Rossetti)|Eden bower]] (1868)
+* [[Death of A Wombat]] (1869)
+* [[Troy Town (Dante Gabriel Rossetti)|Troy Town]] (1869)
+* Poems (1870) [https://archive.org/details/poems09rossgoog]
+* {{Littell's link|Pride of Youth|151|1948|year=1881}}
+* [[The White Ship (Dante Gabriel Rossetti)|The White Ship]] (1881)
+* {{Littell's link|To Philip Bourke Marston|173|2233|year=1887}}
+
+===Translations===
+* ''The Early Italian Poets'' (1861)
+* [[Lenore (Rossetti)|Lenore]], by Gottfried Bürger 
+* ''{{scan|Dante and His Circle, with the Italian Poets Preceding Him|Dante and His Circle, with the Italian Poets Preceding Him.djvu|end=yes}}'' (New edition, 1892)
+* [[New Life (Rossetti 1899)|''The New Life'' (''La Vita Nuova'')]] ''of [[Author:Dante Alighieri|Dante Alighieri]]'' (Siddall edition, 1899)
+* "[[Masterpieces of Greek Literature (1902)/Sappho#One girl|One Girl]]", by [[Author:Sappho|Sappho]], in ''[[Masterpieces of Greek Literature (1902)|Masterpieces of Greek Literature]]'' (1902)
+
+===Collected works===
+* ''The Works of Dante Gabriel Rossetti'' (1911), enlarged edition, edited by [[Author:William Michael Rossetti|William Michael Rossetti]] {{ext scan link|https://archive.org/details/worksofdantegabr00ross/page/n9}}
+
+===as Editor===
+*Gilchrist, ''Life of William Blake'', London: Macmillan.
+**[[Life of William Blake (1880), Volume 2]], Selections.
+
+===Other===
+* ''The House of Life'' (1902) {{esl|https://archive.org/details/houseoflife00ross}} a series of sonnets and poems by Rossetti, sometimes published separately
+ 
+==Works about Rossetti==
+===Biographies===
+* ''Recollections of Dante Gabriel Rossetti'' (1882), by [[Author:Thomas Henry Hall Caine|Hall Caine]] {{ext scan link|https://archive.org/details/cu31924105428357/page/n9}}
+* ''Life of Dante Gabriel Rossetti'' (1887), by [[Author:John Joseph Knight|Joseph Knight]] {{ext scan link|https://archive.org/details/lifeofdantegabri00kniguoft/page/n6}}
+* ''Dante Gabriel Rossetti'' (1900), by [[Author:Ernest William Radford|Ernest William Radford]] {{ext scan link|https://archive.org/details/dantegabrielross00rossuoft/page/n8}}
+
+===Encyclopedic articles===
+* {{DNB link|Rossetti, Dante Gabriel}}
+* {{SBDEL link|Rossetti, Dante Gabriel}}
+* {{EB1911 link|Rossetti, Dante Gabriel}}
+
+===About his works===
+* ''A shadow of Dante: being an essay towards studying himself, his world and his pilgrimage'' (1871), by [[Author:Maria Francesca Rossetti|Maria Francesca Rossetti]] {{ext scan link|https://archive.org/details/shadowofdantebei00ross/page/n6}} 
+* ''[[The Poetry of Dante Rossetti]]'' (1879), by [[Author:Thomas Henry Hall Caine|Hall Caine]]
+* ''Rossetti'' (1904), by [[Author:Arthur Christopher Benson|Arthur Christopher Benson]] {{ext scan link|[https://archive.org/details/rossetti00bensgoog/page/n8}}
+* "[[Four Victorian Poets: a Study of Clough, Arnold, Rossetti and Morris/Dante Gabriel Rossetti|Dante Gabriel Rossetti]]", in ''Four Victorian poets; a study of Clough, Arnold, Rossetti and Morris'' (1908), by [[Author:Stopford Augustus Brooke|Stopford Augustus Brooke]]
+* ''[[William Blake in his relation to Dante Gabriel Rossetti]]'', by [[Author:Johanna Christina Emerentia Bassalik-de Vries|J. C. E. Bassalik-de Vries]] (1911)
+
+===Memorials===
+* ''[[Recollections of Dante Gabriel Rossetti and his Circle]]'' (1904), by [[Author:Henry Treffry Dunn|Henry Treffry Dunn]], edited by [[Author:Gale Pedrick|Gale Pedrick]], with a prefatory note by [[Author:William Michael Rossetti|William Michael Rossetti]]
+* ''Dante Gabriel Rossetti: an illustrated memorial of his art and life'' (1904), by [[Author:Henry Currie Marillier|Henry Currie Marillier]]
+* "[[The House of Falling Leaves/To Dante Gabriel Rossetti|To Dante Gabriel Rossetti]]", a poem by [[Author:William Stanley Beaumont Braithwaite|William Stanley Braithwaite]] (1908)
+* "[[Sunset Gun/A Pig's Eye View of Literature#Rossetti|D. G. Rossetti]]", a poem by [[Author:Dorothy Parker|Dorothy Parker]] (1928)
+
+{{PD-old}}
+{{authority control}}
+[[Category:English authors]]
+[[Category:United Kingdom authors]]
+[[Category:Early modern poets]]
+[[Category:Victorian poets]]
+[[Category:English poets]]
+[[Category:Painters as authors]]
+[[Category:Illustrators as authors]]
+[[Category:Italian-English as translator]]
+[[Category:Anglican authors]]

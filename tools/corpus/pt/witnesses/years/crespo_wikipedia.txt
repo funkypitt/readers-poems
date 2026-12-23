@@ -1,0 +1,73 @@
+SOURCE: https://pt.wikipedia.org/wiki/Gon%C3%A7alves_Crespo
+FETCHED: 2026-12-23
+
+{{Info/Biografia
+ |imagem                = Gonçalves Crespo.jpg
+ |legenda               = 
+ |nome_completo         = António Cândido Gonçalves Crespo
+ |data_nascimento       = {{dni|11|3|1846|SI}}
+ |local_nascimento      = [[Rio de Janeiro (estado)|Rio de Janeiro]], [[Império do Brasil]]
+ |data_morte            = {{morte|11|6|1883|11|3|1846}}
+ |local_morte           = [[Santa Catarina (Lisboa)|Santa Catarina, Lisboa]], [[Portugal]]
+ |pseudonimo            = 
+ |ocupação              = [[Poesia|Poeta]]
+ |nacionalidade         = {{PRT1830}} [[Portugal|Português]]
+ |grupo_etnico          = 
+ |cidadania             = 
+ |instrucao             = 
+ |alma_mater            = 
+ |periodo               = 
+ |genero                = 
+ |temas                 = 
+ |movimento             = 
+ |magnum_opus           = ''Nocturnos''
+ |prémios               = 
+ |cônjuge               = [[Maria Amália Vaz de Carvalho]]
+ |uniao_estavel         = 
+ |filhos                = 
+ |parentes              = 
+ |influencias           = 
+ |influenciou           = 
+ |assinatura            = 
+ |website               = 
+}}
+'''António Cândido Gonçalves Crespo''' ([[Rio de Janeiro (estado)|Rio de Janeiro]], [[11 de Março]] de [[1846]] — [[Lisboa]], [[11 de Junho]] de [[1883]]) foi um [[jurista]] e [[poeta]] [[Portugal|português]] de influência [[parnasiana]], membro das tertúlias intelectuais portuguesas do último quartel do [[século XIX]]. Nascido nos arredores da cidade do Rio de Janeiro, filho de mãe escrava, fixou-se em Lisboa aos 14 anos de idade e estudou Direito na [[Universidade de Coimbra]]. Dedicou-se essencialmente à poesia<ref>''Library of the World's Best Literature, Ancient and Modern''. Vol. XLII, p. 124.</ref> e ao jornalismo.
+
+== Biografia ==
+Nasceu nos arredores da cidade do [[Rio de Janeiro (cidade)|Rio de Janeiro]], no [[Brasil]], filho de um comerciante português, António José Gonçalves Crespo, que era à data casado com Teodora Maria Ferreira, e de Francisca Rosa da Conceição, uma mestiça e escrava. Aos 14 anos de idade mudou-se para Portugal.
+
+Depois de estudos preparatórios em [[Lisboa]], matriculou-se em [[Direito]] na [[Universidade de Coimbra]], onde se formou em [[1877]].
+
+Fixou-se em Lisboa, onde apesar de ter adquirido a nacionalidade portuguesa, ao tempo requisito para o exercício da advocacia, pouco exerceu aquela profissão, optando antes pelo [[jornalismo]]. Foi colaborador de diversos periódicos, entre os quais ''[[O Occidente: Revista Illustrada de Portugal e do Extrangeiro|O Occidente]]'' (1878-1915) e a ''Folha'', o jornal de [[Coimbra]] em que era director [[João Penha]], o poeta que introduziu o [[parnasianismo]] em [[Portugal]], tendo colaborado igualmente na revista literária  ''[[República das Letras (periódico)|República das Letras]]'' <ref>{{Citar web |autor=Helena Roldão |data=22-01-2015 |título=Ficha histórica:A republica das letras : periodico mensal de litteratura  (1875) |url=http://hemerotecadigital.cm-lisboa.pt/FichasHistoricas/ARepublicadasLetras.pdf |publicado=[[Hemeroteca Municipal de Lisboa]] |acessodata=7 de março de 2015}}</ref> (1875), dirigida pelo mesmo, de que saíram três números. Colaborou também nas revistas ''[[Renascença (1878)|Renascença]]'' <ref>{{Citar web |autor=Helena Roldão |data=3 de outubro de 2013 |título=Ficha histórica: A renascença : orgão dos trabalhos da geração moderna  |url= http://hemerotecadigital.cm-lisboa.pt/FichasHistoricas/ARenascenca.pdf|publicado=[[Hemeroteca Municipal de Lisboa]] |acessodata=31 de março de 2015}}</ref> (1878-1879?), ''[[A Mulher (1879)|A Mulher]]'' <ref>{{Citar web |autor=Helena Roldão |data=06-03-2013 |título=Ficha histórica: A Mulher (1879). |url= http://hemerotecadigital.cm-lisboa.pt/FichasHistoricas/AMulher.pdf|publicado=[[Hemeroteca Municipal de Lisboa]] |acessodata=12 de Janeiro de 2015}}</ref>  (1879), ''Jornal do domingo''<ref>[http://hemerotecadigital.cm-lisboa.pt/OBRAS/JornalDomingo/JornalDomingo.htm Jornal do domingo : revista universal (1881-1888)  [cópia digital, Hemeroteca Digital<nowiki>]</nowiki>]</ref> (1881-1888), ''A Leitura''<ref>[http://hemerotecadigital.cm-lisboa.pt/Periodicos/ALeitura/ALeitura.htm A Leitura: magazine litterario (1894-1896)  [cópia digital, Hemeroteca Digital<nowiki>]</nowiki>]</ref> ((1894-1896), ''Branco e Negro''<ref>[http://hemerotecadigital.cm-lisboa.pt/Periodicos/BrancoeNegro/BrancoeNegro.htm Branco e Negro : semanario illustrado (1896-1898)  [cópia digital, Hemeroteca Digital<nowiki>]</nowiki>]</ref> (1896-1898),   ''[[Serões (revista)|Serões]]''<ref>{{Citar web |autor=Rita Correia |título=Ficha histórica: Serões, Revista Mensal Ilustrada (1901-1911). |url= http://hemerotecadigital.cm-lisboa.pt/FichasHistoricas/Seroes.pdf |publicado=[[Hemeroteca Municipal de Lisboa]] |data=24 de Abril de 2012  |acessodata=23 de Setembro de 2014}}</ref> (1901-1911) e na ''[[Revista de Turismo (1916)|Revista de turismo]]'' <ref>{{Citar web |autor=Jorge Mangorrinha |data=16 de janeiro de 2012 |título=Ficha histórica:Revista de Turismo: publicação quinzenal de turismo, propaganda, viagens, navegação, arte e literatura (1916-1924) |url=http://hemerotecadigital.cm-lisboa.pt/FichasHistoricas/RevistadeTurismo.pdf |publicado=[[Hemeroteca Municipal de Lisboa]]  |acessodata=13 de Maio de 2015}}</ref> iniciada em 1916. Como poeta estreou-se com a colectânea ''Miniaturas'', publicada em 1870.<ref>[http://purl.pt/6278/4/l-29669-p_PDF/l-29669-p_PDF_01-B-R0150/l-29669-p_0000_capa-capa_t01-B-R0150.pdf Maria Amália Vaz de Carvalho, ''Alguns homens do meu tempo'', p. 4. Lisboa, 1888].</ref> Também se dedicou à tradução, publicando versões em português de poemas de [[Heinrich Heine]].
+
+Em 12 de Março de 1874, ainda estudante, casou com a poetisa e escritora [[Maria Amália Vaz de Carvalho]], ingressando, graças a ela e ao seu círculo de amigos, no mundo das tertúlias intelectuais de Lisboa. Nesses círculos a avançou na sua carreira como poeta e publicista, ganhando grande nomeada. Influenciado pela escola parnasiana, nas suas obras poéticas abandonou a [[Romantismo|estética romântica]], afirmando-se como poeta de grande qualidade,<ref>{{Citar web |url=http://alfarrabio.di.uminho.pt/vercial/bulhao07.htm |titulo=António Crespo, por Bulhão Pato. |acessodata=2010-01-10 |arquivourl=https://web.archive.org/web/20070821165223/http://alfarrabio.di.uminho.pt/vercial/bulhao07.htm |arquivodata=2007-08-21 |urlmorta=yes }}</ref> particularmente após a publicação póstuma da sua obra completa (1887). A sua colectânea ''Nocturnos'' conheceu várias edições (1882, 1888, 1897, 1923, 1942). Em colaboração com a esposa publicou o livro ''Contos para os Nossos Filhos'' (1886).
+
+Foi também atraído para o mundo da política e em [[1879]] foi eleito deputado às [[Cortes]] pelo círculo do [[Estado da Índia]]. Faleceu em Lisboa, vítima da [[tuberculose]], com apenas 37 anos de idade, na Travessa de Santa Catarina, número 11, pelas 18 horas e 30 minutos de 11 de Junho de 1883. Foi sepultado no [[Cemitério dos Prazeres]], em jazigo, deixando dois filhos menores, Luís e Maria Cristina. O terceiro filho, nascido em 17 de Julho do mesmo ano, morreu à nascença e foi-lhe dado o nome do pai.
+
+A sua afirmação como poeta foi reforçada em [[1887]], quando foram publicadas as suas ''Obras Completas'', com [[prefácio]] de [[Teixeira de Queirós]] e de [[Maria Amália Vaz de Carvalho]].
+
+== Referências ==
+{{Referências|Notas}}
+
+== Obras publicadas ==
+* ''Miniaturas'' (1870)
+* ''Nocturnos'' (1882)
+* ''Contos para os Nossos Filhos'' (1886, com Maria Amália Vaz de Carvalho)
+* ''Obras Completas'' (1887)
+
+== Ligações externas ==
+* [https://web.archive.org/web/20070515114549/http://www.sonetos.com.br/biografia.php?a=33 Sonetos de Gonçalves Crespo]
+* [http://books.google.com/books?id=UB0BAAAAMAAJ&pg=PA1#PPP11,M1 ''Nocturnos'']
+* [https://web.archive.org/web/20141222210241/http://auladeliteraturaportuguesa.blogspot.com/2009/05/goncalves-crespo-antonio-feijo-e-outros.html Gonçalves Crespo, António Feijó e outros]
+
+
+{{Controle de autoridade}}
+
+[[Categoria:Advogados de Portugal do século XIX]]
+[[Categoria:Jornalistas de Portugal do século XIX]]
+[[Categoria:Escritores de Portugal do século XIX]]
+[[Categoria:Alumni da Faculdade de Direito da Universidade de Coimbra]]
+[[Categoria:Portugueses nascidos no estrangeiro]]
+[[Categoria:Portugueses de ascendência africana]]
+[[Categoria:Naturais da cidade do Rio de Janeiro]]
+[[Categoria:Sepultados no Cemitério dos Prazeres]]

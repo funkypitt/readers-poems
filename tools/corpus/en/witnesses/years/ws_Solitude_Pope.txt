@@ -1,0 +1,13 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Solitude_(Pope)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|Solitude}}
+{{versions
+ | title      = Solitude
+ | author     = Alexander Pope
+ | portal     = 
+ | notes      = First published in 1726, in ''Miscellaneous Poems, Translation and Imitations by Several Hands'' (5th edition). [Based on ''Alexander Pope: A Bibliography Volume 1, Part 1'' (1922), by [[Author:Reginald Harvey Griffith|Reginald Harvey Griffith]], p. 129.]{{pbr}}The work is referred to as 'Solitude' or 'Ode on Solitude'.
+}}
+* "[[Poems That Every Child Should Know/Solitude|Solitude]]", in ''[[Poems That Every Child Should Know]]'' (1904), edited by [[Author:Mary Elizabeth Burt|Mary Elizabeth Burt]]
+* "[[Poems and Extracts/Ode on Solitude|Ode on Solitude]]", in ''[[Poems and Extracts]]'' (1905), edited by [[Author:William Wordsworth|William Wordsworth]]

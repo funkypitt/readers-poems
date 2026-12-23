@@ -1,0 +1,70 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Laboureur_et_ses_enfants&action=raw
+FETCHED: 2026-12-23
+{{Ébauche|littérature française}}
+{{Infobox Livre
+ | titre              = Le Laboureur et ses enfants
+ | auteur             = [[Jean de La Fontaine]]
+ | genre              = [[Fable]], Apologue
+ | pays               = {{France}}
+ | lieuparution       = [[Paris]]
+ | éditeur            = Claude Barbin
+ | dateparution       = [[1668 en littérature|1668]]
+ | image              = Grandville - Fables de La Fontaine - 05-09 . Le Laboureur et ses enfants.jpg
+ | légende            = Dessin de [[Grandville]]
+ | dessinateur        = 
+ | artiste_couverture = 
+ | série              = 
+ | collection         = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[Le Cheval et le Loup]]
+ | suivant            = [[La Montagne qui accouche]]
+ | langue             = 
+}}
+
+'''''Le Laboureur et ses enfants''''' est la neuvième [[fable]] du livre {{V}} de [[Jean de La Fontaine]], situé dans le premier recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1668]].
+
+Cette fable fait l'éloge du travail. À un niveau plus subtil, on peut y voir une analogie entre le laboureur et l'écrivain : La Fontaine prône le respect de l'héritage littéraire des Anciens<ref>{{Lien web|langue=fr-FR|nom1=Vioux|prénom1=Par Amélie|titre=Le laboureur et ses enfants, La Fontaine : analyse|url=http://commentairecompose.fr/le-laboureur-et-ses-enfants/|site=commentaire composé|périodique=|date=|consulté le=}}.</ref>.
+
+La source de cette fable est un apologue d'[[Ésope]] du même titre<ref>{{Lien web|langue=français grec|auteur1=Ésope|traducteur=Émile Chambry|titre=LE LABOUREUR ET SES ENFANTS|url=https://archive.org/details/EsopeFablesEmileChambry/page/n127/mode/2up|site=archive.org|périodique=|date=1927|consulté le=}}.</ref>.
+
+On peut rapprocher ce texte à une autre fable de La Fontaine, ''[[Le Vieillard et ses enfants]]'', où les recommandations du mourant n'empêchent pas la discorde desle 
+[[Fichier:Rabier - Fables de La Fontaine - Le Laboureur et ses Enfants.jpg|gauche|vignette|Illustration de [[Benjamin Rabier]] (1906)]]
+[[Fichier:PL Jean de La Fontaine Bajki 1876 297.png|vignette|Illustration de [[Gustave Doré]] (1876)]]
+le laboureur et ses enfants<br />{{Vers|texte=Travaillez, prenez de la peine :
+C’est le fonds qui manque le moins<ref>« fonds » : le capital. Ce terme désigne ici le travail, qui au sens figuré, représente le capital le plus sûr.</ref>.
+Un riche Laboureur, sentant sa mort prochaine,
+Fit venir ses enfants, leur parla sans témoins.
+Gardez-vous, leur dit-il, de vendre l’héritage
+Que nous ont laissé nos parents.
+Un trésor est caché dedans.
+Je ne sais pas l’endroit ; mais un peu de courage
+Vous le fera trouver, vous en viendrez à bout.
+Remuez votre champ dès qu’on aura fait l’Aout<ref>« Dès qu’on aura fait l’août » : dès qu'on aura fait la moisson qui déroule durant le mois d'[[août]].</ref>.
+Creusez, fouillez, bêchez ; ne laissez nulle place
+Où la main ne passe et repasse.
+Le père mort, les fils vous retournent le champ
+Deçà, delà, partout ; si bien qu’au bout de l’an<ref>« au bout de l’an » : au terme d'une année de travail jusqu'à la moisson suivante.</ref>
+Il en rapporta davantage.
+D’argent, point de caché. Mais le père fut sage
+De leur montrer avant sa mort
+Que le travail est un trésor.|langue=fr|auteur = [[Jean de La Fontaine]]|ouvrage = [[Fables de La Fontaine]]|précision = Le Laboureur et ses enfants}}
+
+== Notes et références ==
+<references />
+
+== Liens externes ==
+{{Autres projets|commons = Category:Le Laboureur et ses enfants |wikisource = Le Laboureur et ses Enfants}}
+* [http://www.la-fontaine-ch-thierry.net/laboureur.htm  ''Le Laboureur et ses enfants''], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* {{Lien web|langue=|auteur1=Béatrice Bretty|auteur2=Louis Seigner|auteur3=Denis d'Inès|titre=Le laboureur et ses enfants (La Fontaine)|url=https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375124/0017B|site=Bibliothèques spécialisées de la Ville de Paris|périodique=|date=|consulté le=2020-05-11}}.
+* {{Lien web|langue=|auteur1=Dessarnaux|titre=Le laboureur et ses enfants (imitation)|url=https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373709/0002B|site=Bibliothèques spécialisées de la Ville de Paris|périodique=|date=|consulté le=2020-05-11}}.
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}} 
+
+{{DEFAULTSORT:Laboureur et ses enfants, Le}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Travail dans l'art et la culture]]

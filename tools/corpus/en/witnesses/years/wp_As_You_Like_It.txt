@@ -1,0 +1,68 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=As_You_Like_It&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|Pastoral comedy by William Shakespeare}}
+{{about|Shakespeare's play}}
+{{use British English|date=November 2016}}
+{{Use dmy dates|date=December 2020}}
+{{italic title}}
+{{Infobox play
+| name = As You Like It
+| image = First Folio, Shakespeare - 0203.jpg
+| alt = A 16th century book page
+| caption = First page of ''As You Like It'' from the [[First Folio]] of Shakespeare's plays, published in 1623
+| writer = [[William Shakespeare]]
+| characters = {{plainlist|
+* [[Characters_in_As_You_Like_It#Duke_Senior|Duke Senior]] (exiled duke)
+* [[Characters_in_As_You_Like_It#Duke_Frederick|Duke Frederick]] (usurping duke)
+* [[Rosalind (As You Like It)|Rosalind]] (female romantic lead)
+* [[Orlando (As You Like It)|Orlando]] (male romantic lead)
+* [[Jaques (As You Like It)|Jaques]]
+* [[Celia (As You Like It)|Celia]]
+* [[Touchstone (As You Like It)|Touchstone]]
+* [[Characters_in_As_You_Like_It#Corin|Corin]]
+* [[Characters_in_As_You_Like_It#Oliver_de_Boys|Oliver]]
+* Adam (a servant of Old Sir Rowland's)
+* [[Characters_in_As_You_Like_It#Audrey|Audrey]]
+* [[Characters_in_As_You_Like_It#William|William]]
+* [[Characters_in_As_You_Like_It#Silvius|Silvius]]
+* [[Characters_in_As_You_Like_It#Phoebe|Phoebe]]
+* Monsieur Le Beau
+* Lord Amiens
+* Charles the Wrestler
+* [[Hymen (god)|Hymen]] (a god)
+* [[Characters_in_As_You_Like_It#Sir_Oliver_Martext|Sir Oliver Martext]]
+* Lords and ladies in Duke Frederick's court
+* Exiled Lords, Pages, Foresters and Attendants
+}}
+| mute = <!-- List of characters that do not speak (encloses lists with {{plainlist}}) -->
+| setting = The Court of the usurping Duke Frederick; [[Arden, Warwickshire|The Forest of Arden]]
+| premiere_date = ? 1599
+| premiere_place = ? [[Wilton House]]
+| original_language = English
+| series = [[First Folio]]
+| subject = [[Romance (love)|Love]]
+| genre = [[Shakespearean comedy]]
+}}
+{{Listen
+  |filename=Tales from Shakespeare 05 lamb.ogg
+  |title=As You Like It from Tales from Shakespeare, by Charles and Mary Lamb
+  |description=An account of the plot of the play.}}
+
+'''''As You Like It''''' is a [[pastoral]] [[Shakespearean comedy|comedy]] by [[William Shakespeare]] believed to have been written in 1599 and first published in the [[First Folio]] in 1623. 
+
+''As You Like It'' follows its heroine [[Rosalind (As You Like It)|Rosalind]] as she flees persecution in her uncle's court, accompanied by her cousin [[Celia (As You Like It)|Celia]] to find safety and, eventually, love, in the Forest of Arden. In the forest, they encounter a variety of memorable characters, notably the melancholy traveller [[Jaques (As You Like It)|Jaques]], who speaks one of Shakespeare's most famous speeches ("[[All the world's a stage]]") and provides a sharp contrast to the other characters in the play, always observing and disputing the hardships of life in the country.
+
+Historically, critical response has varied, with some critics finding the play a work of great merit and some finding it to be of lesser quality than other Shakespearean works.
+
+The play has been adapted for radio, film, and musical theatre.
+
+==Characters==
+[[File:As You Like It 2017.jpg|thumb|''As You Like It'', closing scene: the eight characters who marry with the god Hymen restoring harmony before they are commanded to dance. (Performance in Pop Up Globe, 2017)]]
+
+{{Main|Characters in As You Like It{{!}}Characters in ''As You Like It''}}
+{{div col|colwidth=30em}}
+Main characters:
+
+''

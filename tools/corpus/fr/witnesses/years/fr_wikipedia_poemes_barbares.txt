@@ -1,0 +1,217 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Po%C3%A8mes_barbares&action=raw
+FETCHED: 2026-12-23
+{{Titre en italique}}
+{{Infobox Livre
+| titre = Poèmes barbares
+| auteur = [[Leconte de Lisle]]
+| genre = Parnassien
+| pays={{France}}
+| éditeur = Poulet-Malassis puis réédité par Lemerre
+| dateparution = [[1862]]
+| image = 
+| légende = 
+| dessinateur = 
+| artiste_couverture = 
+| série = 
+| collection = 
+| type_média = 
+| pages = 
+| isbn = 
+| précédent = 
+| suivant = 
+}}
+'''''Poèmes barbares''''' est un [[recueil de poèmes]] de [[Leconte de Lisle]] paru en [[1862]] pour regrouper des poèmes parus précédemment dans diverses revues littéraires. Le recueil a été réédité et augmenté plusieurs fois dans les années suivantes<ref>Leconte de Lisle, ''Poèmes barbares'', édition présentée et annotée par Claudine Gothot-Mersch, Paris, Gallimard, collection "Poésie", 1985. Chronologie de la parution des poèmes en revues {{p.}}300 et liste des éditions en recueils {{p.}}302-303.</ref>. Rattaché principalement au courant poétique du [[Parnasse (poésie)|Parnasse]], le recueil des ''Poèmes barbares'' regroupe des poèmes à sujets [[mythologie|mythologiques]] ou historiques qui s'inspirent principalement de civilisations autres que les civilisations grecque et romaine dont Leconte de Lisle s'était inspiré pour ses ''[[Poèmes antiques]]''. Le recueil ''Poèmes barbares'' contient certains des [[poème]]s les plus connus de l'auteur, par exemple ''[[Le Manchy]]''.
+
+== Liste des poèmes ==
+{{Boîte déroulante|titre=''Poèmes barbares''|contenu=
+* ''Qaïn''
+
+* ''La Vigne de Naboth'' 
+
+* ''L’Ecclésiaste'' 
+
+* ''Néférou-Ra'' 
+
+* ''Ekhidna'' 
+
+* ''Le Combat homérique'' 
+
+* ''La Genèse polynésienne'' 
+
+* ''La Légende des Nornes'' 
+
+* ''La Vision de Snorr'' 
+
+* ''Le Barde de Temrah'' 
+
+* ''L’Épée d’Angantyr''
+
+* ''Le Cœur de Hialmar'' 
+
+* Les Larmes de l’Ours 
+
+* Le Runoïa 
+
+* La Mort de Sigurd 
+
+* Les Elfes 
+
+* Christine 
+
+* Le Jugement de Komor 
+
+* Le Massacre de Mona 
+
+* La Vérandah 
+
+* Nurmahal 
+
+* Le Désert 
+
+* Djihan-Ara 
+
+* La Fille de l’Émyr 
+
+* Le Conseil du Fakir 
+
+* Le Sommeil de Leïlah 
+
+* L’Oasis 
+
+* La Fontaine aux Lianes 
+
+* Les Hurleurs 
+
+* La Ravine Saint-Gilles 
+
+* Les Clairs de lune 
+
+* Les Éléphants 
+
+* La Forêt vierge 
+
+* Le Manchy 
+
+* Le Sommeil du Condor 
+
+* Un Coucher de soleil 
+
+* La Panthère noire 
+
+* L’Aurore 
+
+* Les Jungles 
+
+* Le Bernica 
+
+* Le Jaguar 
+
+* Effet de lune 
+
+* Les Taureaux 
+
+* Le Rêve du jaguar 
+
+* Ultra cœlos 
+
+* Le Colibri 
+
+* Les Montreurs 
+
+* La Chute des Étoiles 
+
+* La Mort d’un lion 
+
+* Mille ans après 
+
+* Le Vœu suprême 
+
+* Le Soir d’une bataille 
+
+* Aux Morts 
+
+* Le dernier Souvenir 
+
+* Les Damnés 
+
+* Fiat Nox 
+
+* In excelsis 
+
+* La Mort du Soleil 
+
+* Les Spectres 
+
+* Le Vent froid de la nuit 
+
+* La dernière Vision 
+
+* Les Rêves morts 
+
+* La Vipère 
+
+* À l’Italie 
+
+* Requies 
+
+* Paysage polaire
+
+* Le Corbeau 
+
+* Un Acte de charité 
+
+* La Tête du Comte 
+
+* L’Accident de Don Iñigo 
+
+* La Ximena 
+
+* La Tristesse du Diable 
+
+* Les Ascètes 
+
+* Le Nazaréen 
+
+* Les Deux Glaives (xi<sup>e</sup> et xii<sup>e</sup> siècles) 
+
+* L’Agonie d’un saint 
+
+* Les Paraboles de dom Guy 
+
+* L’Anathème 
+
+* Aux modernes 
+
+* La Fin de l’Homme 
+
+* Solvet seclum}}
+
+== Conception du recueil ==
+Le recueil des ''Poèmes barbares'' forme avec les ''[[Poèmes antiques]]'' et les ''[[Poèmes tragiques]]'' une trilogie partageant la même esthétique. Leconte de Lisle y exprime indirectement ses idées républicaines ainsi que son athéisme, qui transparaît par exemple dans le poème « La paix des dieux », vision d'un charnier où reposent les divinités du passé, y compris Jésus<ref>Lalouette (2007), §16-17.</ref> : {{citation|Et tu sais désormais / Éveillé brusquement en face de toi-même, / Que ces spectres d’un jour, c’est toi qui les créais}}.
+
+== Notes et références ==
+{{Références}}
+
+== Bibliographie ==
+=== Édition du recueil ===
+* Leconte de Lisle, ''Poèmes barbares'', édition présentée et annotée par [[Claudine Gothot-Mersch]], Paris, [[Éditions Gallimard|Gallimard]], collection « Poésie », 1985.
+* {{Ouvrage|id=PB1882|langue=fr|auteur1=Leconte de Lisle|titre=Poèmes barbares|lieu=Paris|éditeur=Alphonse Lemerre Éditeur|année=1882|pages totales=367|bnf=FRBNF12487165|lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k39270g|consulté le=24 décembre 2021}}
+
+=== Article savant ===
+* [[Jacqueline Lalouette]], « De quelques aspects de l’athéisme en France au XIXe siècle », ''Cahiers d’histoire : revue d’histoire critique'', n° 87, 2002, mis en ligne le {{date-|01 avril 2005}}, consulté le {{date-|01 juillet 2019}}. {{lire en ligne|url=https://journals.openedition.org/chrhc/1661}}
+
+== Sources bibliographiques ==
+*{{Ouvrage|id=DP1929|langue=fr|auteur1=Leconte de Lisle|titre=Derniers poèmes|lieu=Paris|éditeur=Alphonse Lemerre Éditeur|année=1929|pages totales=256|bnf=FRBNF32362506|lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k61824n|consulté le=26 décembre 2021}}
+
+== Liens externes == 
+{{Liens}}
+{{Autres projets|wikisource = Poèmes barbares}}
+
+{{Portail|poésie|littérature française|années 1860}}
+
+[[Catégorie:Œuvre de Leconte de Lisle]]
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Livre paru en 1862]]
+[[Catégorie:Poème se déroulant en Grèce antique]]
+[[Catégorie:Œuvre littéraire se déroulant dans l'Antiquité]]
+[[Catégorie:Œuvre littéraire se déroulant au Moyen Âge]]

@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=So%2C%20we%27ll%20go%20no%20more%20a%20roving
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"So, we'll go no more a roving" is a poem, written by (George Gordon) Lord Byron (1788–1824), and included in a letter to Thomas Moore on 28 February 1817.  Moore published the poem in 1830 as part of Letters and Journals of Lord Byron.
+
+

@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Sonnets%20from%20the%20Portuguese
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+Sonnets from the Portuguese, written c. 1845–1846 and published first in 1850, is a collection of 44 love sonnets written by Elizabeth Barrett Browning. The collection was acclaimed and popular during the poet's lifetime and it remains so today. Despite what the title implies, the sonnets are entirely Browning's own, and not translated from Portuguese.
+The first line of Sonnet 43 has become one of the most famous in English poetry: "How do I love thee? Let me count the ways."

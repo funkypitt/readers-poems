@@ -1,0 +1,15 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Marceline_Desbordes-Valmore&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+* {{Gallica|id=bpt6k65665687|t=À mes jeunes amis. Album du jeune âge}}, Boulland, 1830
+* ''Poésies'', Paris, Boulland, 1830 : {{Gallica|t=édition in-12 en trois volumes|id=bpt6k3072142t}} et {{Gallica|t=édition in-8 en deux volumes|id=bpt6k1045530p}}
+* {{Gallica|id=bpt6k1067280q|t=Les Pleurs}}, Paris, Charpentier, 1833 et Bruxelles, E. Laurent, 1833 ; {{Wikisource|fr|epub=Les Pleurs|éditeur=Madame Goullet|lieu=Paris|date=1834|titre=deuxième édition|lien=Les Pleurs|livre=Desbordes-Valmore - Les Pleurs, 1834.djvu}}; réédition : Bruxelles, Éditions E. Laurent, 1837
+* {{Wikisource|fr|titre=Une raillerie de l’amour|lien=Une raillerie de l’amour|livre=Desbordes-Valmore - Une raillerie de l’amour, 1833.pdf|epub=Une raillerie de l’amour|éditeur=Charpentier|lieu=Paris|date=1833}}
+* {{Wikisource|titre=Le Nain de Beauvoisine (inclus dans le recueil Le Conteur, recueil de contes et nouvelles)|livre=Collectif - Le Conteur, 1833.pdf|éditeur=Dumont|lieu=Paris|date=1833|epub=Le Conteur, recueil de contes et nouvelles/Le Nain de Beauvoisine|lien=Le Conteur, recueil de contes et nouvelles/Le Nain de Beauvoisine}}
+[...]
+* {{Gallica|t=Les Anges de la famille|id=bpt6k65781235}}, Paris, Alph. Desesserts, 1849
+* {{Gallica|t=Jeunes têtes et jeunes cœurs. Contes pour les enfants|id=bpt6k54714685}}, Paris, L. Bonneville, 1855
+* {{Wikisource|fr|livre=Desbordes-Valmore - Poésies inédites, 1860.djvu|lien=Poésies inédites (Marceline Desbordes-Valmore)|epub=Poésies inédites (Marceline Desbordes-Valmore)|titre=Poésies inédites|éditeur=Jules Fick|lieu=Genève|date=1860}}<ref>{{Lien web |titre=''Poésies inédites (posthumes)'' |url=https://gallica.bnf.fr/ark:/12148/bpt6k9613518w.r=&rk=85837;2 |site=[[Gallica]] |périodique=[[Gallica]], 1860 |date=1860 |consulté le=}}.</ref> ; {{Gallica|t=deuxième édition (Poésies de Mme Desbordes-Valmore publiées par Gustave Revilliod)|id=bpt6k54476647}}, Genève, Jules Fick, 1873
+* ''Œuvres poétiques de Marceline Desbordes-Valmore'' (édition complète établie et commentée par M. Bertrand), Presses Universitaires de Grenoble, 2 vol., 1973
+* ''Vingt-deux lettres'' (correspondance), préface de [[Jean Le Mauve]], L'Arbre, 1986

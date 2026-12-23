@@ -1,0 +1,10 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Emile_Verhaeren&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+* ''Les Campagnes hallucinées'', [[1893 en littérature|1893]].
+* ''Les Bords de la route'', [[1895 en littérature|1895]].
+* ''[[Les Villes tentaculaires]]'', [[1895 en littérature|1895]].
+* ''Les Villages illusoires'', [[1895 en littérature|1895]].
+* ''Les Heures claires'', [[1896 en littérature|1896]].
+* ''Les Visages de la vie'', [[1899 en littérature|1899]].

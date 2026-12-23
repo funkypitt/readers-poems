@@ -1,0 +1,46 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Author:Henry_Vaughan&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{author
+ | firstname    = Henry
+ | lastname     = Vaughan
+ | last_initial = Va
+ | description  = Welsh Metaphysical poet and doctor.
+ }}
+
+==Works==
+===Poems===
+* [[Peace (Vaughan)|Peace]]
+* ''The Match''
+* ''The World''
+* ''Poems, with the Tenth Satire of Juvenal Englished'' (1646)
+* ''Olor Iscanus (the Swan of Usk)'' (1651)
+* ''Silex Scintillans: or Sacred Poems and Pious Ejaculations'' (1650)
+** [[The Retreat (Vaughan)|The Retreat]]
+** [[Beyond the Veil]]
+* ''Thalia Rediviva: the Pastimes and Diversions of a Country Muse'' (1678), co-authored with [[Author:Thomas Vaughan (1621-1666)|Thomas Vaughan]]
+
+===Prose===
+* ''The Mount of Olives: or Solitary Devotions''
+
+===Translations===
+* ''Flores Solitudinis'' (1654), consisting of two prose translations from Nierembergius, one from St Eucherius, and a life of Paulinus, bishop of Nola
+* ''Hermetical Physick'' translated from "Naturae Sanctuarium" by [[Author:Henricus Nollius|Henricus Nollius]]
+
+===Collected works===
+* ''The Works of Henry Vaughan'' (1914) edited by [[Author:Leonard Cyril Martin|Leonard Cyril Martin]]
+
+==Works about Vaughan==
+* {{DNB link|Vaughan, Henry (1622-1695)}}
+* {{SBDEL link|Vaughan, Henry}}
+* {{EB1911 link|Vaughan, Henry}}
+
+{{PD-old}}
+{{authority control}}
+
+[[Category:Welsh authors]]
+[[Category:Cavalier poets]]
+[[Category:Early modern poets]]
+[[Category:Metaphysical poets]]
+[[Category:Physicians as authors]]

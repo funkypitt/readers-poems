@@ -1,0 +1,26 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3AVincent_Voiture&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+|contenu =
+
+== Œuvres ==
+* [[Épitaphe (Voiture)|Épitaphe]]
+* {{L2s|Lettre sur la prise de Corbie|Voiture - Lettres, t. 1, éd. Uzanne, 1880.djvu}} (1636)
+* [[Lettre de la carpe au brochet]] (1643)
+* [[Épître à Monseigneur le Prince sur son retour d'Allemagne]] (1645 - 1648)
+* {{L2s|Sonnet d'Uranie|Voiture - Œuvres, t. 2, éd. Ubicini, 1855.djvu}} (1649)
+* {{L2s|Les Demoiselles de ce temps|Voiture - Œuvres, t. 2, éd. Ubicini, 1855.djvu}} (1649)
+* [[Poésies de M. de Voiture]] (posthume, 1650)
+* {{l2s|Le Triomphe dv cvl|Voiture - Le Triomphe dv cvl, 1650.djvu}} {{4/4}} {{export|Le Triomphe dv cvl}}(1650)
+* [[Lettres de Voiture]] (posthume, 1729)
+* Lettres (édition posthume établie par Ubicini, 1855)
+* Poésies (2 volumes, édition posthume établie par H. Lafay{{cop}}, 1971)
+
+{{qpd/Crépet2}}
+
+}}
+
+[[Catégorie:Auteurs-Baroque]]
+[[Catégorie:Précieux]]
+[[Catégorie:Membres de l’Académie française]]
+[[Catégorie:Auteurs de littérature érotique]]

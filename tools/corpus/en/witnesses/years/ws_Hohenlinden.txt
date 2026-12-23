@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Hohenlinden&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+| title = Hohenlinden
+| author = Thomas Campbell (1777-1844)
+| notes = 'This poem was composed in the year 1802, and printed anonymously with "[[Lochiel]]," being dedicated to the Rev. A. Alison. It has been described as "the only representation of a modern battle which possesses either interest or sublimity."'&mdash;[[Author:William Alfred Hill|William Alfred Hill]], ''[[The Poetical Works of Thomas Campbell]]'' (1856)
+}}
+* "[[The poetical works of Thomas Campbell/Hohenlinden|Hohenlinden]]" in ''[[The poetical works of Thomas Campbell|The Poetical Works of Thomas Campbell]]'' (1837) by [[Author:Thomas Campbell (1777-1844)|Thomas Campbell]]
+* "[[The Elocutionist (1815-1830)/The Battle of Hohenlinden|The Battle of Hohenlinden]]" in ''[[The Elocutionist (1815-1830)|The Elocutionist]]'' (n.d.), a chapbook printed in Falkirk
+* "[[The Elocutionist (1840-1850)/The Battle of Hohenlinden|The Battle of Hohenlinden]]" in ''[[The Elocutionist (1840-1850)|The Elocutionist]]'' (n.d.), a chapbook printed in Glasgow
+* "[[Spouter's companion/Hohenlinden|Hohenlinden]]" in ''[[Spouter's companion]]'' (n.d.), a chapbook printed in Glasgow
+* "[[The Reciter/Hohenlinden|Hohenlinden]]" in ''[[The Reciter]]'' (n.d.), a chapbook printed in Glasgow
+* "[[Poems That Every Child Should Know/Hohenlinden|Hohenlinden]]" in ''[[Poems That Every Child Should Know]]'' (1904), edited by [[Author:Mary Elizabeth Burt|Mary Elizabeth Burt]]

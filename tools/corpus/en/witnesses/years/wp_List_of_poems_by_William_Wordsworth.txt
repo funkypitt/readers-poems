@@ -1,0 +1,106 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=List_of_poems_by_William_Wordsworth&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|None}}
+{{Use mdy dates |date=June 2020}}
+This article lists the complete poetic bibliography of [[William Wordsworth]],<ref>{{Cite web|last=|first=|date=|title=The Project Gutenberg eBook of The Poetical Works of William Wordsworth, Volume (1 of 8), by William Wordsworth.|url=http://www.gutenberg.org/files/10219/10219-h/10219-h.htm|access-date=2020-06-27|website=www.gutenberg.org}}</ref><ref>{{Cite web|title=Wordsworth's Poetical Works, Volume 2|url=http://www.gutenberg.org/files/12145/12145-h/12145-h.htm|access-date=2020-06-27|website=www.gutenberg.org}}</ref><ref>{{Cite web|title=Wordsworth's Poetical Works, Volume 3|url=http://www.gutenberg.org/files/12383/12383-h/12383-h.htm|access-date=2020-06-27|website=www.gutenberg.org}}</ref><ref>{{Cite web|title=The Project Gutenberg eBook of The Poetical Works of William Wordsworth, Volume IV (of 8), by William Wordsworth|url=http://www.gutenberg.org/files/32459/32459-h/32459-h.htm|access-date=2020-06-27|website=www.gutenberg.org}}</ref><ref>{{Cite web|title=The Project Gutenberg eBook of The Poetical Works of William Wordsworth, by William Wordsworth; editor William Knight.|url=http://www.gutenberg.org/files/56361/56361-h/56361-h.htm|access-date=2020-06-27|website=www.gutenberg.org}}</ref><ref>{{Cite web|title=The Project Gutenberg eBook of The Poetical Works Of William Wordsworth Vol. VI, by William Wordsworth and Ed William Knight.|url=http://www.gutenberg.org/files/47651/47651-h/47651-h.htm|access-date=2020-
+
+[...]
+
+Weak is the will of Man, his judgment blind;"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Hail, Twilight, sovereign of one peaceful hour!
+|Unknown
+|
+|"Hail Twilight, sovereign of one peaceful hour!"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|The Shepherd, looking eastward, softly said
+|Unknown
+|
+|"The Shepherd, looking eastward, softly said,"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Even as a dragon's eye that feels the stress
+|Unknown
+|
+|"Even as a dragon's eye that feels the stress"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Mark the concentred hazels that enclose
+|Unknown
+|
+|"Mark the concentred hazels that enclose"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|To the Poet, John Dyer
+|1811
+|Former title: Bore the title of: "To the Poet, Dyer"
+|"Bard of the Fleece, whose skilful genius made"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Brook! whose society the Poet seeks
+|1806
+|
+|"Brook! whose society the Poet seeks,"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Surprised by joy — impatient as the Wind
+|Unknown
+|
+|"Surprised by joy — impatient as the Wind"
+|{{ font color | white | brown | Miscellaneous Sonnets }}
+|1815
+|-
+|Ode.--The Morning of the Day appointed for a General Thanksgiving, January 18, 1816
+|1816
+|
+|"Hail, orient Conqueror of gloomy Night"
+|Sequel to {{ font color | yellow | purple | Sonnets dedicated to Liberty }}
+|1816
+|-
+|Ode
+|1816
+|
+|"Imagination--ne'er before content,"
+|<span style="color:purple;">Poems of the Imagination</span>
+|1816
+|-
+|Invocation to the Earth, February 1816
+|1816
+|Composed immediately after the Thanksgiving Ode, to which it may be considered as a second part.
+|"'Rest, rest, perturbed Earth!"
+|{{ font color | white | blue | Epitaphs and Elegiac Pieces }}.
+|1816
+|-
+|Ode
+|1816, January
+|
+|"When the soft hand of sleep had closed the latch"
+|<span style="color:purple;">Poems of the Imagination</span> (1820); {{ font color | yellow | purple | Sonnets dedicated to Liberty }} (1827)
+|1816
+|-
+|Ode
+|1816
+|
+|"Who rises on the banks of Seine,"
+|<span style="color:purple;">Poems of the Imagination</span> (1820); {{ font color | yellow | purple | Sonnets dedicated to Liberty }}
+|1816
+|-
+|The French Army in Russia, 1812–13
+|1816
+|
+|"Humanity, delighting to behold"
+|{{ font color | yellow | purple | Sonnets dedicated to Liberty }}
+|1816
+|-
+|On the same occasion [Of the Fr

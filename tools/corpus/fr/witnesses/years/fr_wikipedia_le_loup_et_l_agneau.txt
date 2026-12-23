@@ -1,0 +1,146 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Loup_et_l%27Agneau&action=raw
+FETCHED: 2026-12-23
+{{Trop de liens|date=décembre 2024}}
+{{Infobox Livre
+ | titre              = Le Loup et l'Agneau
+ | auteur             = [[Jean de La Fontaine]]
+ | genre              = [[Fable]]
+ | pays               = {{France}}
+ | lieuparution       = [[Paris]]
+ | éditeur            = [[Hachette Livre|L. Hachette]]
+ | dateparution       = [[1668 en littérature|1668]]
+ | image              = PL Jean de La Fontaine Bajki 1876 page107.png
+ | légende            = ''Le Loup et l'Agneau'' par [[Gustave Doré]].
+ | dessinateur        = [[Gustave Doré]]
+ | artiste_couverture = 
+ | série              = 
+ | collection         = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[Le Rat de ville et le Rat des champs]]
+ | suivant            = [[L'Homme et son image]]
+}}
+
+'''''Le Loup et l'Agneau''''' est la dixième [[fable]] du [[Livre I des Fables de La Fontaine|livre {{I}}]] de [[Jean de La Fontaine]] situé dans le premier recueil des [[Fables de La Fontaine|''Fables'' de La Fontaine]] édité pour la première fois en 1668.
+
+Cette fable est inspirée de celles d'[[Ésope]] et de [[Phèdre (fabuliste)|Phèdre]]. Cette œuvre se situe dans le règne de {{nobr|[[Louis XIV]]}} et l'absolutisme royal en France<ref>{{Lien web |langue=fr |titre=Contexte Historique {{!}} PDF {{!}} Fables de La Fontaine {{!}} Fable |url=https://fr.scribd.com/document/492855473/contexte-historique |site=Scribd |consulté le=2024-12-15}}.</ref>.
+
+== Texte intégral ==
+[[Fichier:Fables de La Fontaine - Epinal - Le Loup et l'agneau.jpg|vignette|gauche|[[Image d'Épinal|Image d’Épinal]], estampe de Phosti (1895).]]
+{{vers | texte =
+La raison du plus fort est toujours la meilleure :
+            Nous l'allons montrer tout à l'heure.
+            Un Agneau se désaltérait
+            Dans le courant d'une onde pure.
+Un Loup survient à jeun, qui cherchait aventure,
+       Et que la faim en ces lieux attirait.
+Qui te rend si hardi de troubler mon breuvage ?
+            Dit cet animal plein de rage :
+Tu seras châtié de ta témérité.
+Sire, répond l'Agneau, que Votre Majesté
+            Ne se mette pas en colère ;
+            Mais plutôt qu'elle considère
+            Que je me vas désaltérant
+                         Dans le courant,
+            Plus de vingt pas au-dessous d'Elle ;
+Et que par conséquent, en aucune façon,
+            Je ne puis troubler sa boisson.
+Tu la troubles, reprit cette bête cruelle,
+Et je sais que de moi tu médis l'an passé.
+Comment l'aurais-je fait si je n'étais pas né ?
+       Reprit l'Agneau ; je tette encor ma mère
+            Si ce n'est toi, c'est donc ton frère.
+       Je n'en ai point. C'est donc quelqu'un des tiens :
+            Car vous ne m'épargnez guère,
+            Vous, vos Bergers et vos Chiens.
+On me l'a dit : il faut que je me venge.
+           Là-dessus, au fond des forêts
+            Le loup l'emporte et puis le mange,
+            Sans autre forme de procès.
+|auteur=Jean de La Fontaine}}
+
+== Résumé ==
+Un agneau boit tranquillement l’eau d’un ruisseau. Un loup, voyant là une proie facile, l’accuse d’avoir troublé l’eau qu’il boit, bien que l’agneau se trouve en aval. L’agneau, plein de bon sens, répond poliment et démontre qu’il ne peut pas troubler l’eau en amont.
+
+Le loup, vexé, invente alors d’autres accusations : il prétend que l’agneau l’a insulté l’année précédente, ce que l’agneau nie, car il n’était pas encore né. Il poursuit en prétextant qu’il s’agissait alors de son frere, ce que n’a pas l’agneau. Le loup, n’ayant plus de raison légitime, conclut qu’il doit manger l’agneau « car il faut que je me venge  [des tiens]».
+
+Et le loup dévore l’agneau.
+
+== Analyse ==
+=== Nature et culture ===
+L’agneau pourrait incarner la culture, représentant la domestication, la société et la raison : son discours est structuré, logique et respectueux des normes sociales. Le loup pourrait être le symbole de la nature brute, associée à la sauvagerie, à l’instinct et à la domination : son comportement est dicté par la loi du plus fort et l’impératif biologique. La confrontation entre les deux personnages mettrait donc en scène la lutte entre ces deux forces opposées, où la nature finit par triompher de la culture<ref name=":0">{{Article|prénom1=Ralph|nom1=Albanese|titre=Réflexions sur la dialectique nature/culture dans «Le Loup et l’Agneau »|périodique=Le Fablier. Revue des Amis de Jean de La Fontaine|volume=12|numéro=1|pages=65–71|date=2000|doi=10.3406/lefab.2000.1050|lire en ligne=https://www.persee.fr/doc/lefab_0996-6560_2000_num_12_1_1050|consulté le=2024-12-15}}</ref>.
+
+=== Symbolique spatiale ===
+Le ruisseau peut être analysé comme une frontière entre deux mondes, celui de la nature (le loup) et celui de la culture (l’agneau). Il serait un espace mixte où les deux univers se rencontrent, mais où les règles de la nature s'imposent. L’agneau, en quittant son espace domestiqué, se retrouve vulnérable dans le domaine naturel du loup<ref name=":0" />.
+
+=== Motivation des personnages ===
+Le loup agit sous l’influence de trois forces : son instinct biologique de survie (la faim) ; une justification culturelle pour imposer son autorité (il accuse l’agneau de troubler son eau, puis d’avoir insulté sa famille) ; une rage symbolique, liée à son rôle de prédateur<ref name=":0" />.
+
+L’agneau, bien qu’innocent, est présenté comme une victime logique dans un système où la justice est dictée par la force.
+
+=== La Rhétorique et la Justice ===
+La fable illustrerait une parodie de justice où le loup se place en juge, procureur et bourreau, utilisant des arguments de mauvaise foi pour légitimer ses actions.
+
+L’agneau, malgré la justesse de son raisonnement, ne peut échapper à son sort : dans l’univers naturel, la raison est impuissante contre la force brute<ref name=":0" />.
+
+== Morale ==
+La morale est explicite : « La raison du plus fort est toujours la meilleure. » Dans un monde où la force domine, les arguments logiques ou justes n’ont pas d’importance. La fable illustre l’abus de pouvoir : le fort (le loup) utilise de fausses justifications pour exploiter ou détruire le faible (l’agneau)<ref name=":0" />. 
+
+== Adaptations cinématographiques ==
+
+* ''Le Loup et l'Agneau'', Sévan Maurin, 2017 - Unifrance<ref>{{Lien web |titre=Le Loup et l'Agneau de Sévan Maurin (2017) - Unifrance |url=https://www.unifrance.org/film/45496/le-loup-et-l-agneau |site=www.unifrance.org |consulté le=2024-12-15}}</ref>
+
+* ''Le Loup et l'Agneau'', Jean Image, 1939 - Unifrance<ref>{{Lien web |titre=Le Loup et l'agneau de Jean Image (1939) - Unifrance |url=https://www.unifrance.org/film/45536/le-loup-et-l-agneau |site=www.unifrance.org |consulté le=2025-12-24}}</ref>
+
+== Mise en musique ==
+* [[Louis-Nicolas Clérambault]] (1676-1749)<ref>{{YouTube|WisvId7JKKM|Les Fables de la La Fontaine : Le loup & l'agneau|fr|chaine=skopas69|date=2011-10-25|consulté le=2026-09-28}}.</ref>
+* [[Charles Lecocq (compositeur)|Charles Lecocq]], 1885
+* [[André Caplet]], 1919
+* [[Vladimir Cosma]], 2021
+* [[Isabelle Aboulker]], [[Paul Bonneau]], [[Alexandre Bruneau]], [[André Caplet]], [[Marie Duruflé]], [[Charles Gounod]], [[Julien Joubert]], [[Guy Miaille]], [[Wulfran Moreau]], [[Claude Torrent]]<ref name="mfat">{{lien web |url=https://melodiesfrancaisesthemes.fr/2023/12/23/le-loup-et-lagneau-de-la-fontaine/ |titre=Le Loup et l’Agneau de La Fontaine |site=Mélodies Françaises à Thèmes |date=2023-12-23|consulté le=2026-09-28}}.</ref>
+
+== Illustrations ==
+
+<gallery>
+Fichier:BayeuxTapestryScene04.jpg|<center>Sur la bordure inférieure de la [[tapisserie de Bayeux]] (scène 4) apparaissent deux fables : ''[[Le Corbeau et le Renard]]'' et ''Le Loup et l’Agneau''. La tapisserie de Bayeux est antérieure à Jean de la Fontaine.</center>
+Fichier:Hotel Noirmoutier Paris boiseries salle à manger (9).jpg|<center>''Le Loup et l'Agneau'' sur des boiseries de l'[[hôtel de Noirmoutier]].</center>
+Fichier:Jean-Baptiste Oudry - Le loup et l'agneau.jpg|<center>''Le Loup et l'Agneau'', par [[Jean-Baptiste Oudry]].</center>
+Fichier:Le Loup et l’Agneau par Gustave Moreau.png|<center>''Le Loup et l'Agneau'' de [[Gustave Moreau]] (1880).</center>
+</gallery>
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+ | commons     = Category:Le Loup et l'Agneau
+ | wikisource  = Le Loup et l'Agneau
+}}
+=== Bibliographie ===
+* {{Article |langue=fr |auteur=Élisabeth Bizouard |titre=Le loup, l'agneau et le sens de l'histoire |périodique=Pardès |numéro=32-33 |titre numéro=La Bible et l'Autre |date=2002 |pages=217-234 |issn=0295-5652 |e-issn=2271-1880 |doi=10.3917/parde.032.0217}}.
+* {{Article |langue=fr |auteur1=Nathalie Drouin |auteur2=Jean-François Massol |titre=Écouter, voir, apprécier et comprendre des fables sur le net : ''Le Loup et l'Agneau'' de La Fontaine en cycle 3 |périodique=Revue de recherches en littératie médiatique multimodale |volume=8 |titre volume=Dispositifs numériques pour l'enseignement de la littérature |date=août 2008 |e-issn=2368-9242 |doi=10.7202/1050944ar}}.
+
+=== Liens externes ===
+* [http://www.la-fontaine-ch-thierry.net/louagneau.htm  Le Loup et l'Agneau], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* ''[[s:Fables d’Ésope (trad. Chambry, 1927)/Le Loup et l’Agneau|Le Loup et l'Agneau]]'' d'[[Ésope]], sur [[Wikisource]]
+* [[iarchive:EsopeFablesEmileChambry/page/n245/mode/2up|LE LOUP ET L'AGNEAU]], fable d'Ésope en version bilingue français et grec ancien, traduction d'[[Émile Chambry]] (1927) sur le site archive.org
+* [https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f72.item LUPUS ET AGNUS], fable de Phèdre en latin (1834) sur Gallica
+* ''[https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f73.item Le Loup et l'Agneau]'' fable de [[Phèdre (fabuliste)|Phèdre]] traduite en français par [[Ernest Panckoucke]] (1834) sur [[Gallica]]
+* Contexte historique - Éditions Ellipses (https://www.editions-ellipses.fr/PDF/9782340034723_extrait.pdf)
+
+=== Liens audio ===
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375051/0001A Le loup et l'agneau - La cigale et la fourmi (fables en argot à la manière de Boby Forest)] contées par [[Yves Deniaud (acteur)|Yves Deniaud]] (78 tours numérisé / audio : 2 minutes 12 secondes) sur le site de la Médiathèque Musicale de Paris
+* ''[https://gallica.bnf.fr/ark:/12148/bpt6k129255c.r=La%20Fontaine?rk=364808;4 La besace ; La cigale et la fourmi et Le loup et l'Agneau]'' (audio : 2 minutes 45 secondes ; 3 minutes 11 secondes), fables lues par [[Paul Œttly]] sur le site de la [[Bibliothèque nationale de France]]
+* [https://gallica.bnf.fr/ark:/12148/bpt6k129680r?rk=1437775;2 La cigale et la fourmi et Le corbeau et le renard ; Le loup et l'agneau et La mort et le bûcheron] (audio : 2 minutes 13 secondes ; 3 minutes 06 secondes), lues par [[Andrée de Chauveron]] et M. Delbost sur le site de la Bibliothèque Nationale de France
+* [http://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0009A?highlight=*&posInPage=64&bookmark=9b40fd9e-2df1-4ebe-8ecc-1fb053ad918a&queryid=7dba811c-0835-40b9-9925-9ba1414979c4&searchType=num ''Le Loup et l’Agneau'' (78 tours numérisé)] sur le site de la [[Médiathèque musicale de Paris]]
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française|canidés|bovidés}}
+
+{{CLEDETRI:Loup et l'Agneau}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Loup dans la littérature]]
+[[Catégorie:Ovin dans la culture]]

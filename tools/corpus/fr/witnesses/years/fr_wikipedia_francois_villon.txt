@@ -1,0 +1,15 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Fran%C3%A7ois_Villon&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+ | œuvres principales = *''[[Le Lais]]'' (1457)
+*''[[Le Testament]]'' (1461)
+*''[[Ballade des pendus]]'' (1462)
+ | complément         = 
+ | signature          = 
+[...]
+En tout état de cause, il n’est plus connu, à partir de 1456, que comme François Villon dans les documents officiels le concernant : dépositions dans l’enquête du vol au collège de Navarre en 1458, incarcération au Châtelet en {{date|novembre 1462}}, puis en {{date|décembre 1462}} pour l’affaire Ferrebouc, notaire pontifical blessé d’un coup de dague rue Saint-Jacques.
+
+Son année de naissance est 1431 si l’on en croit le début du ''Testament'', écrit en 1461 : « En l’an de mon trentïesme aage ». [[Auguste Longnon]] remarque que d'après la première lettre de rémission datée de {{date|janvier 1456}}, l'âge de Villon est de « 26 ans et environ » et qu’il est donc possible que François Villon soit né en 1429 ou 1430, et non en 1431.
+
+La généalogie de Villon est inconnue. Il naît dans une famille pauvre, et est bientôt orphelin d’un père dont il n'écrit nulle part le nom et dont on ne sait rien : 

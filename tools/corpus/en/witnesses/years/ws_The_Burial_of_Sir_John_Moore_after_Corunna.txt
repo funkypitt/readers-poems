@@ -1,0 +1,17 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=The_Burial_of_Sir_John_Moore_after_Corunna&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+| title = The Burial of Sir John Moore after Corunna
+| author = Charles Wolfe
+| notes = This poem commemorates the funeral of Sir [[Author:John Moore (1761-1809)|John Moore]] following the [[:w:Battle of Corunna|Battle of Corunna]] in 1809.
+
+"Charles Wolfe is best remembered for his poem, '<nowiki />'''The Burial of Sir John Moore after Corunna'''<nowiki />', written in 1816 and much collected in 19th and 20th century anthologies. The poem first appeared anonymously in the ''[[Newry Telegraph]]'' of 19 April 1817, and was re-printed in many other periodicals. But it was forgotten until after his death when [[Author:Lord Byron|Lord Byron]] drew the attention of the public to it. Wolfe's only volume of verse, ''[[Poetical Remains]]'', appeared in 1825 with 'The Burial of Sir John Moore' and fourteen other verses of an equally high standard." {{WP link|Charles Wolfe}}
+}}
+* "[[The Elocutionist (1815-1830)/The Death of Sir John Moore|The Death of Sir John Moore]]" in ''[[The Elocutionist (1815-1830)|The Elocutionist]]'' (1815-1830)
+* "[[Modern reciter/The Death of Sir John Moore|The Death of Sir John Moore]]" in ''[[Modern reciter|The Modern Reciter]]'' (1829)
+* "[[The Elocutionist (1840-1850)/The Death of Sir John Moore|The Death of Sir John Moore]]" in ''[[The Elocutionist (1840-1850)|The Elocutionist]]'' (1840s)
+* "[[The Reciter/The burial of Sir John Moore|The burial of Sir John Moore]]" in ''[[The Reciter]]'' (1840s)
+* "[[Poems That Every Child Should Know/The Burial of Sir John Moore at Corunna|The Burial of Sir John Moore at Corunna]]" in ''[[Poems That Every Child Should Know]]'' (1904)
+{{DEFAULTSORT:Burial of Sir John Moore after Corunna, The}}

@@ -1,0 +1,156 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Gaspard_de_la_nuit&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Gaspard de la nuit (homonymie)}}
+{{Infobox Ouvrage
+|image=Gaspard de la Nuit1842.JPG
+|légende=Couverture de la première édition (1842).
+}}
+
+'''''Gaspard de la nuit''''', sous-titré ''Fantaisies à la manière de [[Rembrandt]] et de [[Jacques Callot|Callot]]'', est un recueil de courts [[poème en prose|poèmes en prose]] écrits par [[Aloysius Bertrand]], considéré comme le créateur de cette nouvelle forme de poésie, et qui y consacra toute sa vie. Ce recueil de soixante-six poèmes fut publié à titre posthume en [[1842 en littérature|1842]] par l'ami du poète, [[Pierre-Jean David d'Angers|David d'Angers]].
+
+== Genèse ==
+C'est lors d'un premier séjour à Paris en 1829 que les compositions du jeune poète attirent l'attention des cercles littéraires, notamment ceux d'[[Émile Deschamps]], de [[Victor Hugo|Hugo]] et de [[Charles Nodier]]. Il y rencontre [[Charles-Augustin Sainte-Beuve|Sainte-Beuve]] à qui il soumet son manuscrit après un premier échec auprès de l'éditeur Sautelet, dont la faillite entraîne le séquestre temporaire des cahiers<ref>Jean Bonnerot, ''Bibliographie de l'œuvre de Sainte-Beuve'', L. Giraud-Badin, 1952, {{p.}}303.</ref>, puis repart pour Dijon.
+
+De retour à Paris en [[1833]], il contracte avec l'éditeur [[Eugène Renduel]], qui annonce en octobre une publication prochaine{{Note|groupe=N|texte= Dans une lettre à sa mère en avril 1833, Bertrand annonce avoir vendu son ''Gaspard'' à Renduel. En réponse à cette lettre, {{Mme}} Bertrand lui écrit le [[14 avril]] pour le féliciter, considérant que ce n'était que justice<ref>Fernand Rude, ''Aloysius Bertrand'', Seghers, 1971, {{p.}}31.</ref>.}} mais sans y donner suite. En [[1836]], Renduel lui verse {{nobr|150 francs}} pour le premier tirage, mais le manuscrit reste à nouveau dans les tiroirs<ref>''Gaspard de la nuit'', présentation de Bertrand Guégan, Payot, 1925, {{p.}}227.</ref>. En {{date||octobre|1839}}, un éditeur d'[[Angers]], [[Victor Pavie]], imprime un prospectus pour annoncer sa sortie prochaine, mais le manuscrit est toujours entre les mains de Renduel<ref>Felizitas Ringham, « Bertrand, Aloysius (Louis) » ''in'' Christopher John Murray (dir.), ''Encyclopedia of the Romantic Era, 1760-1850'', {{pp.}}83-85.</ref>. En [[1840]], Bertrand, atteint de [[tuberculose]], tente une dernière démarche auprès de Renduel pour faire éditer son manuscrit, mais l'éditeur s'est entre-temps retiré des affaires<ref>Chronologie de ''Gaspard de la nuit'', présentation de Max Milner, Gallimard, coll. « Poésie », 1980, {{pp.}}303-308.</ref>. Bertrand meurt le {{date|29|avril|1841}}, à l'[[hôpital Necker-Enfants malades|hôpital Necker]] de [[Paris]].
+
+Le statuaire [[Pierre-Jean David d'Angers|David d'Angers]], avec lequel il était lié d'amitié depuis leur rencontre en {{date||mai|1836}}, institué légataire universel du poète, parvient enfin à faire publier le manuscrit en {{date||novembre|1842}} avec l'aide de [[Charles-Augustin Sainte-Beuve|Sainte-Beuve]]. Une nouvelle édition de Bertrand Guégan publiée en 1925 aux éditions Payot, d'après le manuscrit, corrige les nombreuses erreurs de l'édition originale.
+
+Aloysius Bertrand prévoit de faire illustrer ''Gaspard de la Nuit''. Il laisse une page ''d’Instructions à monsieur le metteur en page'' pour expliquer l’usage des dessins qu'il a réalisés pour servir d'exemples à l'éditeur. Ce premier recueil de poèmes en prose aurait ainsi dû être le premier recueil illustré de plus qu’un simple frontispice. Plusieurs de ces dessins subsistent : 17 à la bibliothèque municipale d’Angers, 7 à la bibliothèque municipale de Dijon, quelques autres au ''Getty Research Institute'' et en collections privées<ref>{{Ouvrage |langue=fr |auteur1=Marc-Édouard Gautier |auteur2=Jacques Bony |titre=Gaspard de la nuit : guide de l'exposition de la Bibliothèque municipale d'Angers, du 11 septembre au 20 octobre 2007 |éditeur= |lieu=Angers |année=2007 |pages totales=45 p. |passage=p. 18 |isbn= |lire en ligne=http://fr.calameo.com/read/00002052175c7d87410ba}}.</ref>.
+
+==Analyse==
+Cette suite de tableaux d'inspiration à la fois romantique, gothique et picturale préfigure le symbolisme et offre une vision pittoresque du [[Moyen Âge]], revisité à l'aune de la magie des visions intérieures du poète. Reconnaissant pour maîtres [[Victor Hugo|Hugo]], [[Théophile Gautier|Gautier]], [[George Gordon Byron|Byron]] et [[Charles Nodier|Nodier]], Bertrand convoque tout un arsenal romantique (châteaux, clochers gothiques, monastères, [[Sylphe (créature)|sylphides]], [[Gnome|gnomes]], [[Fée|fées]], démons, [[Alchimie|alchimistes]], aventuriers, brigands, vagabonds, [[Sabbat (sorcellerie)|sabbats]], gibets, etc.) dont il donne une vision personnelle, à la fois fantasque et ironique. Souvent étranges ou fantastiques, ces tableaux pleins de magie et d'[[ésotérisme]] sont aussi influencés par le [[clair-obscur]] de la peinture, comme l'indique le sous-titre.
+
+Le nain [[Scarbo (poème)|Scarbo]], effrayant et agressif, est un personnage récurrent de Gaspard de la nuit. Il apparait dans quatre poèmes. Il est décrit comme « blême », et porte un bonnet pointu.
+
+Bien que vivement apprécié par quelques connaisseurs et honoré d'une notice de [[Charles-Augustin Sainte-Beuve|Sainte-Beuve]], ce texte demeura méconnu jusqu'à ce qu'il soit salué par [[Charles Baudelaire]] dans sa préface au ''[[Petits poèmes en prose|Spleen de Paris]]'', où il écrit : {{Citation|J'ai une petite confession à vous faire. C'est en feuilletant, pour la vingtième fois au moins, le fameux ''Gaspard de la Nuit'' d'Aloysius Bertrand (un livre connu de vous, de moi et de quelques-uns de nos amis, n'a-t-il pas tous les droits à être appelé ''fameux'' ?) que l'idée m'est venue de tenter quelque chose d'analogue, et d'appliquer à la description de la vie moderne, ou plutôt d'une vie moderne et plus abstraite, le procédé qu'il avait appliqué à la peinture de la vie ancienne, si étrangement pittoresque.}}<ref> Charles Baudelaire, « Lettre à [[Arsène Houssaye]], Noël 1861 », ''Correspondance'', tome II, éd Cl. Pichois, Gallimard, [[Bibliothèque de la Pléiade]], 1973, {{p.}}208.</ref>. 
+
+C'est Baudelaire qui contribua également à attribuer la paternité du poème en prose à Bertrand (que d'autres auteurs attribuent plutôt à [[Maurice de Guérin]]<ref>Henri Lemaître, Thérèse van der Elst, Roger Pagosse, ''La Littérature française : Les Évolutions du {{s-|XIX}}'', Bordas, 1970, vol. 3, {{p.}}539.</ref>) et décida [[Charles Asselineau]] à réimprimer, avec [[Auguste Poulet-Malassis|Poulet-Malassis]], ''Gaspard de la Nuit'' en [[1868]]<ref>Charles Baudelaire, ''Petits poèmes en prose'', avec une présentation de Robert Kopp, Librairie J. Corti, 1969, 432 pages, {{p.}}178.</ref>. Mais c'est la troisième édition, celle du [[Mercure de France (maison d'édition)|Mercure de France]] parue en 1895, qui va populariser l’œuvre. Ainsi d'autres poètes  [[Symbolisme (art)|symbolistes]] et [[Surréalisme|surréalistes]], tels [[Stéphane Mallarmé]], [[Pierre Reverdy]], [[Max Jacob]] ou [[André Breton]], reconnaitront par la suite Bertrand comme un inspirateur.    
+
+Le musicien [[Maurice Ravel]] s'est inspiré de trois poèmes du recueil (''Ondine, Le Gibet'' et ''Scarbo'') pour composer en 1908 un [[triptyque]] pour piano du même titre : ''[[Gaspard de la nuit (Ravel)|Gaspard de la nuit]]''. 
+
+Le peintre [[René Magritte]] a intitulé l'une de ses toiles, inspirée du poème ''Le Maçon'', ''Gaspard de la nuit''  (1965).
+
+En 2022, l'auteur Mathieu Dusart a publié le roman ''La dernière nuit d'Aloysius Bertrand''<ref>Mathieu Dusart, ''La dernière nuit d'Aloysius Bertrand'', Ella Editions, 2022.</ref>, dont la trame principale reprend, sous une forme fictionnelle, la vie du poète. ll en propose également une version théâtrale - d'abord à deux acteurs puis seul<ref>{{Article |langue=fr|titre= Médavy. Quand le théâtre s’invite au château|date= 13 juillet 2022 |périodique=[[Ouest-France]]|lire en ligne= https://www.ouest-france.fr/normandie/medavy-61570/quand-le-theatre-sinvite-au-chateau-bbe537f2-767b-4a91-be47-dda54150bf3d}}.</ref>.
+
+== Sommaire ==
+{{début de colonnes|taille=20}}
+; ''Préface''
+; ''À M. [[Victor Hugo]]''
+
+; ''Les Fantaisies de Gaspard de la Nuit'' 
+*Premier Livre : ''École flamande''
+** ''Harlem''
+** ''Le Maçon''
+** ''Le Capitaine Lazare''
+** ''La Barbe pointue''
+** ''Le Marchand de tulipes''
+** ''Les Cinq Doigts de la main''
+** ''La Viole de Gamba''
+** ''L'Alchimiste''
+** ''Départ pour le sabbat''
+*Second Livre : ''Le Vieux Paris''
+** ''Les Deux Juifs''
+** ''Les Gueux de nuit''
+** ''Le Falot''
+** ''La Tour de Nesle''
+** ''Le Raffiné''
+** ''L'Office du soir''
+** ''La Sérénade''
+** ''Messire Jean''
+** ''La Messe de minuit''
+** ''Le Bibliophile''
+*Troisième Livre : ''La Nuit et ses prestiges'' 
+** ''La Chambre gothique''
+** ''Scarbo''
+** ''Le Fou''
+** ''Le Nain''
+** ''Le Clair de lune''
+** ''La Ronde sous la cloche''
+** ''Un rêve''
+** ''Mon bisaïeul''
+** ''Ondine''
+** ''La Salamandre''
+** ''L'Heure du sabbat''
+*Quatrième Livre : ''Les Chroniques''
+** ''Maître Ogier'' (1407)
+** ''La Poterne du Louvre''
+** ''Les Flamands''
+**'' La Chasse'' (1412)
+** ''Les Reîtres''
+** ''Les Grandes Compagnies'' (1364)
+** ''Les Lépreux''
+** ''À un bibliophile''
+*Cinquième Livre : ''Espagne et Italie''
+** ''La Cellule''
+** ''Les Muletiers''
+** ''Le Marquis d'Aroca''
+** ''Henriquez''
+** ''L'Alerte''
+** ''Padre Pugnaccio''
+** ''La Chanson du masque''
+*Sixième Livre : ''Silves''
+** ''Ma chaumière''
+** ''Jean de Tilles''
+** ''Octobre''
+** ''Sur les rochers de Chèvremorte''
+** ''Encore un printemps''
+** ''Le Deuxième Homme''
+
+; ''À M. [[Charles Nodier]]''
+
+*Pièces détachées
+** ''Le Bel Alcade''
+** ''L'Ange et la Fée''
+**'' La Pluie''
+**'' Les Deux Anges''
+**'' Le Soir sur l'eau''
+** ''Madame de Montbazon''
+** ''L'Air magique de Jehan de Vitteaux''
+** ''La Nuit d'après une bataille''
+** ''La Citadelle de Wolgast''
+** ''Le Cheval mort''
+** ''Le Gibet''
+**'' Scarbo''
+** ''À [[Pierre-Jean David d'Angers|M. David]], statuaire''
+{{fin de colonnes}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=N}}
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+ | wikisource = Gaspard de la nuit
+ | wikisource titre = Gaspard de la nuit
+}}
+
+=== Bibliographie ===
+;Éditions de ''Gaspard de la nuit''
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'', avec une notice de [[Charles-Augustin Sainte-Beuve|Sainte-Beuve]] ([[1842 en littérature|1842]], posthume).
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'' (nouvelle édition augmentée de pièces en prose et en vers et précédée d'une introduction par [[Charles Asselineau]]), Paris: R. Pincebourde ; Bruxelles: C. Muquardt, [[1868 en littérature|1868]], XXVIII + 276 pages.
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'', Paris, [[Mercure de France]], [[1895 en littérature|1895]], 250 pages + tables. Réédité par la même maison plusieurs fois, notamment en 1902 et 1920.
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'' (édité par Bertrand Guégan avec une recension de Sainte-Beuve), Payot, [[1925 en littérature|1925]]
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'' (introduction et présentation par Jean Richer), Paris, Flammarion, [[1972 en littérature|1972]], 254 pages (complétée par les « Scènes et chroniques et Variétés historiques », textes signés Louis Bertrand ou Ludovic Bertrand et extraits pour la plupart du ''Provincial'', 1828-1833).
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'' (édition présentée, établie et annotée par [[Max Milner]]), Paris, Gallimard, coll. « Poésie », [[1980 en littérature|1980]].
+* ''Gaspard de la nuit : Fantaisies à la manière de Rembrandt et de Callot'', (édition établie sur le manuscrit original, publiée selon les vœux de l'auteur, présentée et annotée par Jacques Bony), Paris, Flammarion, [[2005 en littérature|2005]].
+
+;Études
+* {{Ouvrage |langue=fr|titre= Aloysius Bertrand : épopée de son grand oeuvre, ''Gaspard de la nuit'' |auteur= Roger Aïm|lieu= Tusson |éditeur= Lérot éditeur|date= 2014|pages totales=94 | ISBN= 978-2-35548-087-4}}.
+* {{Article |langue=en |auteur=Richard Sieburth|titre=''Gaspard de la nuit'': Prefacing Genre|périodique= Studies in romanticism |date=été 1985|volume=24 |numéro= 2|pages =239-255 |lire en ligne = https://www.jstor.org/stable/25600534|accès url = limité}}.
+* {{Ouvrage |langue=fr|titre= ''Gaspard de la nuit'' : le grand oeuvre d'un petit romantique|auteur1=Nicolas Wanlin |responsabilité1= dir. |lieu= Paris |éditeur=Presses de l'Université Paris-Sorbonne|date= 2010|pages totales =246 |collection =Colloques de la Sorbonne|nature ouvrage= actes du colloque organisé à l'occasion du bicentenaire de la naissance d'Aloysius Bertrand, École normale supérieure et Sorbonne, 23-24 novembre 2007|ISBN=978-2-84050-718-5}}.
+
+=== Articles connexes ===
+* ''[[Gaspard de la nuit (Ravel)|Gaspard de la nuit]]'' de [[Maurice Ravel]]
+
+=== Liens externes ===
+{{Liens}}
+* [https://gallica.bnf.fr/Search?idArk=&n=15&p=1&lang=fr&adva=1&adv=1&reset=&urlReferer=%2Fadvancedsearch%3Flang%3Dfr&enreg=&ope1=MUST&catsel1=f_creator&cat1=Aloysius+Bertrand&catpar1=tou&ope2=MUST&catsel2=f_title&cat2=&catpar2=tou&ope3=MUST&catsel3=f_content&cat3=&catpar3=tou&ope4=MUST&catsel4=f_tdm&cat4=&catpar4=tou&ope5=MUST&catsel5=f_metadata&cat5=&catpar5=tou&date=daEx&daFr=&toutesLangues=toutes&tousTypes=tous&toutTheme=Tous&allAccessType=Tous&allProvenances=Tous&sel_provenance_Part=toutPartenaires&sel_provenance_Edist=toutSNE&firstIndexationDateDebut=&firstIndexationDateFin=&tri= ''Gaspard de la nuit'' d'Aloysius Bertrand] {{Gallica}}
+* [https://commulysse.angers.fr/ark:/54380/a011506952106drdCsZ Notice et numérisation des dessins d'Aloysius Bertrand pour ''Gaspard de la nuit''] disponibles sur ''Commulysse''
+
+{{Portail|littérature française|poésie}}
+
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Poème en prose]]
+[[Catégorie:Œuvre littéraire posthume]]

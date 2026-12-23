@@ -1,0 +1,136 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Rat_de_ville_et_le_Rat_des_champs&action=raw
+FETCHED: 2026-12-23
+{{Infobox Livre
+| titre =Le Rat de ville et le Rat des champs
+| auteur =[[Jean de La Fontaine]]
+| genre = [[Fable]]
+| pays= {{France}}
+| lieuparution =[[Paris]]
+| éditeur = [[Claude Barbin (libraire)|Claude Barbin]]
+| dateparution = [[1668 en littérature|1668]]
+| image = Rat-ville-champs-2.jpg
+| légende = Gravure par [[Gustave Doré]], 1880.
+| dessinateur =
+| artiste_couverture =
+| série =
+| collection =
+| type_média =
+| pages =
+| isbn =
+| précédent =[[L'Hirondelle et les Petits Oiseaux]]
+| suivant =[[Le Loup et l'Agneau]]
+}}
+
+'''''Le Rat de ville et le Rat des champs''''' est la neuvième [[fable]] du livre {{I}} de [[Jean de La Fontaine]] situé dans le premier recueil des ''[[Fables de La Fontaine]]'', dédié au dauphin, fils de Louis {{XIV}}, et édité pour la première fois en [[1668]]<ref>{{Lien web|titre=Le rat de ville et le rat des champs (La Fontaine) Béatrice Bretty|url=https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375124/0002A|site=Bibliothèques spécialisées de la Ville de Paris|consulté le=2018-01-30}}</ref>.
+
+== Historique ==
+La première version de cette fable apparaît chez [[Ésope]] vers le {{s-|VII}} avant J.C. sous le titre [http://fr.wikisource.org/wiki/Fables_d%E2%80%99%C3%89sope/Le_Rat_des_Champs_et_le_Rat_de_Maison « Le rat des champs et le rat de maison »]<ref>La fable est intitulée {{lang|grc|Μῦς ἀρουραῖος καὶ μῦς ἀστικός}} ([http://mythfolklore.net/aesopica/chambry/243.htm Texte grec])</ref>. 
+
+Quelques siècles plus tard, à Rome, [[Horace]] en fait une adaptation qu'il développe en près de 40 vers<ref>''[[Satires (Horace)|Satires]]'', {{II}}, 6, v. 79-117, [http://fr.wikisource.org/wiki/Livre_2_Satire_6_(Horace,_Raoul)]</ref>. À la différence de la fable de La Fontaine, l'histoire commence par l'arrivée chez le rat des champs (''{{langue|la|rusticus mus}}'') de son parent le rat des villes (''{{langue|la|urbanus mus}}''), qui se moque de la médiocrité de la vie à la campagne et l'invite à savourer chez lui les plaisirs de la ville<ref>{{Lien web |titre=Version juxtalinéaire latin-français |url=https://agoraclass.fltr.ucl.ac.be/concordances/horace_SatiresII/lecture/6.htm |site=ucl.ac.be |consulté le=}}.</ref>.
+
+Cette fable sera également reprise par [[Babrius]] qui la développe en grec<ref>''Fables de Babrius'', trad. A.L. Boyer, Paris, Firmin Didot, 1844, {{p.}}85 [https://books.google.ca/books?hl=fr&id=qRPjiEzza5MC&q= (fable 107)]. Texte grec : ''Die babrianischen Fabeln'', par P.Knöll, Vienne, 1876, {{p.}}59, [https://archive.org/stream/babriifabulae00babruoft#page/58/mode/2up fable 108].</ref>.
+
+== Texte ==
+LE RAT DE VILLE ET LE RAT DES CHAMPS
+
+[(Ésope<ref>{{Lien web |langue=français grec |traducteur=Emile Chambry |titre=LE RAT DES CHAMPS ET LE RAT DE VILLE (fin - moralité) |url=https://archive.org/details/EsopeFablesEmileChambry/page/n265/mode/2up |site=archive.org}}</ref> + Babrius +) Horace]<ref>{{Lien web |langue=français grec |traducteur=Emile Chambry |titre=LE RAT DES CHAMPS ET LE RAT DE VILLE (début) |url=https://archive.org/details/EsopeFablesEmileChambry/page/n263/mode/2up |site=archive.org}}</ref>
+
+{{vers | texte =
+Autrefois le rat de ville
+Invita le rat des champs,
+D'une façon fort civile,
+À des reliefs d'ortolans.
+
+Sur un tapis de Turquie
+Le couvert se trouva mis.
+Je laisse à penser la vie
+Que firent ces deux amis.
+
+Le régal fut fort honnête,
+Rien ne manquait au festin ;
+Mais quelqu'un troubla la fête
+Pendant qu'ils étaient en train.
+
+À la porte de la salle
+Ils entendirent du bruit.
+Le rat de ville détale, 
+Son camarade le suit.
+
+Le bruit cesse, on se retire :
+Rats en campagne aussitôt ;
+Et le citadin de dire :
+« Achevons tout notre rôt.
+
+— C'est assez, dit le rustique ;
+Demain vous viendrez chez moi :
+Ce n'est pas que je me pique
+De tous vos festins de roi ;
+
+Mais rien ne vient m'interrompre :
+Je mange tout à loisir.
+Adieu donc, fi du plaisir
+Que la crainte peut corrompre ! »
+|langue=fr
+|auteur = [[Jean de La Fontaine]] | ouvrage = [[Fables de La Fontaine]] | précision = Le Rat de ville et le Rat des champs}}
+[[Fichier:De stadsrat en de veldrat (titel op object) Fabel van La Fontaine (serietitel op object) Imagerie Artistique Série 6 (serietitel op object), RP-P-OB-205.860.jpg|vignette|Le Rat de ville et le Rat des champs traduit en néerlandais, illustré par [[Gaston Gélibert]] (1850-1931).]]
+
+== Vocabulaire ==
+Reliefs : reste de nourriture « dont les pauvres gens s'accommodent fort bien » (dictionnaire de Furetière).
+
+Ortolans : petits oiseaux très recherchés pour leur goût.
+
+Honnête : honorable.
+
+Rats en campagne : en termes militaires, mettre en campagne consiste à « faire sortir les troupes des garnisons pour les mettre en corps d'armée » (dictionnaire de Furetière).
+
+Rôt : repas.
+
+Piquer : « se dit des choses qui nous flattent ou qui nous choquent » (dictionnaire de Furetière).
+
+Fi : interjection marquant le mépris. « Ce terme est bas » (dictionnaire de Furetière).
+
+== Moralité ==
+
+La fable peut être comprise comme une comparaison entre la vie tumultueuse du « monde » et la tranquille solitude<ref name = delaulne/>, ce qui peut être pris par un [[gentilhomme]], dans le contexte de l'époque et l'esprit des fables de La Fontaine, comme une comparaison de la vie mondaine à la Cour et la vie retirée sur ses terres de province.
+
+== Rat ou souris ==
+Le langage courant a confondu longtemps [[rat]]s et [[souris]]<ref name="delaulne">''Dictionnaire universel françois et latin, contenant la signification''… volume 4. Éditeur Fl. Delaulne, 1721, {{p.}}1029. [https://books.google.fr/books?id=loU-AAAAcAAJ&pg=PT506&lpg=PT506&dq=%22Mus+aquaticus%22&source=bl&ots=zU6VF9VX-e&sig=Jky_WkaAQCELq_Dfm-_Sg6xrh9Q&hl=fr&sa=X&ei=_QcbT4XsHtDR8QP2ktSeCw&ved=0CFgQ6AEwCA#v=onepage&q=%22Mus%20aquaticus%22&f=false Lire le document numérisé]</ref>. Ainsi, à l'époque de La Fontaine, cette fable pouvait décrire aussi bien les aventures d'une [[souris]] domestique et d'un [[campagnol]] ou d'un [[mulot]]<ref name=cnrtl>{{CNRTL|Rat}}</ref> que celles de rats du genre ''[[Rattus]]''. En effet, dans l'''[[Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers]]'' de [[Denis Diderot|Diderot]] et [[Jean le Rond D'Alembert|d’Alembert]], qui lui est postérieur, le « rat » tout court est encore désigné par ''[[mus domesticus]]'' (ancien nom scientifique de ''Mus musculus'', la souris commune<ref>{{UICN|13972|''Mus musculus''  Linnaeus, 1758 }}</ref>) et que le [[rat des champs]] est nommé ''{{langue|la|mus agrestis minor}}''<ref name=diderot>Voir la définition du rat et du rat des champs dans Diderot et d’Alembert, l’''Encyclopédie, ou Dictionnaire Raisonné des Sciences, des Arts et des Métiers'' éditée de 1751 à 1772. [https://portail.atilf.fr/cgi-bin/getobject_?a.102:408./var/artfla/encyclopedie/textdata/IMAGE/ Lire en ligne]</ref>, un [[nom scientifique]] dont [[Georges-Louis Leclerc de Buffon|Buffon]] fait l'équivalent du genre ''{{langue|la|[[Microtus]]}}''<ref>Buffon et La Cépède, ''Histoire naturelle'', Quadrupèdes. volume 2, partie 2. Éditeurs P. Didot l'aîné et Firmin Didot, 1799. ''[https://books.google.fr/books?id=qLugW1VDJUcC&pg=SL1-PA66-IA2&lpg=SL1-PA66-IA2&dq=%22mus+agrestis%22&source=bl&ots=bUtGZQus_T&sig=iE2Z3PwKcwUzjgZ4sf6WexVDDDQ&hl=fr&sa=X&ei=HUYbT9iwEZD8sgaljZm8DA&sqi=2&ved=0CD0Q6AEwBQ#v=onepage&q=%22mus%20agrestis%22&f=false mus agrestis minor]'', {{p.}}266</ref>.
+
+Cette confusion peut aussi expliquer que le titre de la [[Fables d'Ésope|fable d'Ésope]] soit traduit en anglais par ''{{langue|en|[[:en:The Town Mouse and the Country Mouse|The Town Mouse and the Country Mouse]]}}'' (« La souris des villes et la souris des champs »)<ref>Le terme anglais ''{{langue|en|mouse}}'', tout comme son équivalent allemand ''{{langue|de|Maus}}'', dérivent de la même racine *mus- que le mot latin (voir [http://en.wiktionary.org/wiki/mouse Wiktionary]).</ref>.
+
+{{clr|left}}
+
+== Mise en musique ==
+* [[Benjamin Godard]] (1872)
+
+== Images ==
+<gallery>
+Avelot - Fables de La Fontaine - Le Rat de ville et le Rat des champs 1.jpg|Dessin en silhouettes de Henri Avelot (1) (1932).
+Avelot - Fables de La Fontaine - Le Rat de ville et le Rat des champs 2.jpg|Dessin en silhouettes de Henri Avelot (2) (1932).
+1-9-Le-rat-de-ville.jpg|left|Dessin de [[Grandville]] (1838-1840).
+Rackham town mouse and country mouse.jpg|center|Illustration d'après la [[Fables d'Ésope|fable d'Ésope]] par [[Arthur Rackham]] en 1912.
+PL Jean de La Fontaine Bajki 1876 029.png|centré|Illustration par Gustave Doré 1876.
+</gallery>
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Autres projets|commons= Category:Le Rat de ville et le Rat des champs|wikisource = Le Rat de ville et le Rat des champs}}
+* {{Bases}}    
+* {{Autorité}}    
+* {{Dictionnaires}}
+* [http://www.la-fontaine-ch-thierry.net/radeville.htm  Le Rat de ville et le Rat des champs], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]]
+* [http://mythfolklore.net/aesopica/walter/12.htm Version en latin] par Boldrini, Sandro. ''{{langue|la|Uomini e bestie: le favole dell Aesopus latinus}}''. Lecce: Argo, 1994
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375124/0002A Le rat de ville et le rat des champs] (audio : 1 minute 17 secondes), texte lu par [[Louis Seigner]] sur le site de la [[Médiathèque musicale de Paris]]
+* [https://www.franceculture.fr/emissions/ecoutez-revisez/avec-la-fontaine-le-rat-philosophe Le Rat de ville et le Rat des champs], texte lu par [[Micha Lescot]] (avec [[Le Lion et le Rat]], [[Le Rat et l'Éléphant]], [[Le Combat des Rats et des Belettes]],[[Conseil tenu par les rats]], [[La Ligue des rats]], [[La Grenouille et le Rat]], [[Le Rat et l'Huître]], [[Le Rat qui s'est retiré du monde]]) dans l'émission ''Avec La Fontaine, le rat philosophe'' diffusée sur [[France Culture]] le {{Date|28 avril 2020}}
+* [https://gallica.bnf.fr/ark:/12148/bpt6k1297179/f2.media Le coche et la mouche et Le rat des villes et le rat des champs] (audio : face b : 3 minutes 10 secondes) sur le site de la [[Bibliothèque nationale de France]]
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{CLEDETRI:Rat de ville et le Rat des champs}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Souris dans la littérature]]

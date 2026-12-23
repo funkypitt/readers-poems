@@ -1,0 +1,57 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=1746_in_poetry&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|none}} <!-- "none" is preferred when the title is sufficiently descriptive; see [[WP:SDNONE]] -->
+{{Year nav topic5|1746|poetry|literature}}
+Nationality words link to articles with information on the nation's poetry or literature (for instance, [[Irish poetry|Irish]] or [[French poetry]]).
+
+==Events==
+* [[Lucy Terry]] writes the first known poem by an African American, "Bars Fight, August 28, 1746", about an Indian massacre of two white families in [[Deerfield, Massachusetts]]; the ballad was related orally for a century and first printed in [[1855 in poetry|1855]]; [[English poetry|English]] Colonial [[American poetry|America]]<ref name=dbcal>Burt, Daniel S., [https://books.google.com/books?id=VQ0fgo5v6e0C ''The Chronology of American Literature: : America's literary achievements from the colonial era to modern times''], Houghton Mifflin Harcourt, 2004, {{ISBN|978-0-618-16821-7}}, retrieved via Google Books</ref>
+* May 9 - [[Voltaire]], on being admitted into the [[French Academy]], gives a ''discours de réception'' in which he criticizes [[Nicolas Boileau-Despréaux|Boileau]]'s poetry. In England, Voltaire's speech is quoted in ''The Gentleman's Magazine'' in July and the full text is translated into English in ''Dodsley's Museum'' for December 20.<ref name=fbacbf>Clark, Alexander Frederick Bruce, [https://books.google.com/books?id=9385ZgRwSy4C ''Boileau and the French Classical Critics in England (1660-1830)''], pp 40, 43, Franklin, Burt, 1971, {{ISBN|978-0-8337-4046-5}}, retrieved via Google Books on February 13, 2010</ref>
+
+==Works published==
+* [[Thomas Blacklock]], ''Poems on Several Occasions''<ref name=cocel>Cox, Michael, editor, ''The Concise Oxford Chronology of English Literature'', Oxford University Press, 2004, {{ISBN|0-19-860634-6}}</ref>
+* [[William Collins (poet)|William Collins]], ''Odes on Several Descriptive and Allegoric Subjects'', including "To Simplicity", "To Liberty", "Ode Written in the beginning of the Year 1746" and "The Passions, and Ode for Music";<ref>University of Oregon website, "Renascence Editions" Web page titled [http://www.uoregon.edu/~rbear/collins/collins1.html "Odes on Several Descriptive and Allegoric Subjects. (1746, dated 1747) William Collins."], retrieved July 26, 2009. [https://web.archive.org/web/20080514043447/http://uoregon.edu/%7Erbear/collins/collins1.html Archived] 2009-07-29.</ref> published this year, although the book states "1747"<ref name=cocel/>
+* [[Soame Jenyns]], ''The Modern Fine Gentleman'', published anonymously (see also ''The Modern Fine Lady'' [[1751 in poetry|1751]])<ref name=cocel/>
+* [[Tobias George Smollett]], ''Advice'', published anonymously<ref name=cocel/>
+* [[Horace Walpole]], ''The Beauties'', published anonymously<ref name=cocel/>
+* [[Joseph Warton]], ''Odes on Various Subjects''<ref name=cocel/>
+
+===Akenside's "Balance of Poets"===
+In ''[[Robert Dodsley|Dodsley's]] Museum'' of September 13, a literary periodical, [[Mark Akenside]] publishes two lists of personages: One, "The Temple of Modern Fame, A Vision", a list of the 24 most famous men of modern times, ranked in order of fame and including monarchs, scientists, priests, philosophers and men of letters. French poet and critic [[Nicolas Boileau-Despréaux|Boileau]] is ranked 20th, beneath [[Torquato Tasso|Tasso]] and [[Ariosto]] but above [[Francis Bacon]], [[John Milton]] [[Miguel de Cervantes]] and [[Molière]]. ([[William Shakespeare]], [[Dante]], Cornielle and [[Jean Racine|Racine]] aren't on the list at all).)<ref name=fbacbf/> In some accompanying prose, Akenside wrote:
+
+:At the next trumpet, the tutelary of France went out with the assured air that was natural to her, and brought in a tall, slender man in a large wig, with a very fine sneer upon his face. She said his name was Boileau and that nobody could pretend to dispute that place with him. However, the stately genius of England opposed her; her remonstrances prevailed, and [[Alexander Pope|Pope]] took the place which Boileau thought belonged to him.
+
+The second list, "The Balance of Poets", is a table, giving 20 modern and 20 ancient poets marks of up to 20 points in each of the following categories: Critical Ordonnance, Pathetic Ordonnance, Dramatic Ordonnance, Incidental Expression, Taste, Colouring, Versification, Moral, and Final Estimate. Boileau's "Final Estimate" rating is 12, the same as [[Euripides]] and Tasso, better than [[Lucretius]] and [[Terence]] (who both get 10), Ariosto, Dante, [[Horace]], [[Pindar]], [[Alexander Pope]], Racine and [[Sophocles]] each get 13. "Perhaps neither of these curiosities of criticism is to be taken very seriously", wrote Alexander Clark, an early 20th-century literary historian.<ref name=fbacbf/> (See also, [[Oliver Goldsmith]]'s "poetical scale" of [[1758 in poetry|1758]].)
+
+==Births==
+Death years link to the corresponding "[year] in poetry" article:
+* February 16 &ndash; [[Wilhelm Heinse]] (died [[1803 in poetry|1803]]), [[German poetry|German]] author and poet
+* March 27 &ndash; [[Michael Bruce (poet)|Michael Bruce]] (died [[1767 in poetry|1767]]), [[Scottish poetry|Scottish]] poet and hymnist
+* June 5 ''(bapt.)'' &ndash; [[Elizabeth Hands]] (died [[1815 in poetry|1815]]), [[English poetry|English]] servingmaid poet
+* September 3 &ndash; [[Friedrich Wilhelm Gotter]] (died [[1797 in poetry|1797]]), [[German poetry|German]] poet and dramatist
+* September 13 &ndash; [[Ernst Theodor Johann Brückner]] (died [[1805 in poetry|1805]]), [[German poetry|German]] theologian and writer
+* Undated &ndash; [[:de:Isachar Falkensohn Behr|Isachar Falkensohn Behr]] (died [[1817 in poetry|1817]]), Lithuanian-born [[German poetry|German]]-Jewish poet and physician
+
+==Deaths==
+Birth years link to the corresponding "[year] in poetry" article:
+* January 2 &ndash; [[Edward Chicken]] (born [[1698 in poetry|1698]]), [[English poetry|English]] [[Geordie]] poet and teacher
+* February 4 &ndash; [[Robert Blair (poet)|Robert Blair]] (born [[1699 in poetry|1699]]), [[Scottish poetry|Scottish]] member of the "[[Graveyard poets]]"
+* November 12 &ndash; [[Mary Leapor]] (born [[1722 in poetry|1722]]), [[English poetry|English]] kitchenmaid poet, from measles
+* December 6 &ndash; Lady [[Grizel Baillie]] (born [[1665 in poetry|1665]]), [[Scottish poetry|Scottish]] poet
+
+==See also==
+{{portal|Poetry}}
+*[[Poetry]]
+*[[List of years in poetry]]
+*[[List of years in literature]]
+
+==Notes==
+{{reflist}}
+
+{{Poetry of different cultures and languages}}
+{{Lists of poets}}
+
+[[Category:18th-century poetry]]
+[[Category:1746|Poetry]]

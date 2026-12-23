@@ -154,16 +154,39 @@ struct Poem: Codable, Identifiable {
     let collection: String?
     let text: String
     let prose: Bool?
+    /// True when the year is approximate ("c. 1650"): a range, an uncertain or a "not later than" date.
+    let yearCirca: Bool?
+    /// The poem's id in the corpus ("fr-001"); its prefix is the language of the poem.
+    let pid: String?
+
+    enum CodingKeys: String, CodingKey {
+        case day, month, dayOfMonth, title, author, year, collection, text, prose, yearCirca
+        case pid = "id"
+    }
 
     var id: Int { day }
+    /// The abbreviation put before an approximate year, in the language of the poem.
+    var circaWord: String {
+        switch (pid ?? "").split(separator: "-").first.map(String.init) ?? "" {
+        case "fr": return "v."
+        case "de": return "um"
+        case "es": return "h."
+        case "ru": return "ок."
+        default: return "c."
+        }
+    }
+    var yearLabel: String? {
+        guard let y = year, y > 0 else { return nil }
+        return (yearCirca ?? false) ? "\(circaWord) \(y)" : String(y)
+    }
     var isProse: Bool { prose ?? false }
 
     var colophon: String {
         let raw = (collection ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         let col = (raw.lowercased() == "none" || raw.lowercased() == "null") ? "" : raw
-        if !col.isEmpty, let y = year, y > 0 { return "\(col), \(y)" }
+        if !col.isEmpty, let y = yearLabel { return "\(col), \(y)" }
         if !col.isEmpty { return col }
-        if let y = year, y > 0 { return String(y) }
+        if let y = yearLabel { return y }
         return ""
     }
 }

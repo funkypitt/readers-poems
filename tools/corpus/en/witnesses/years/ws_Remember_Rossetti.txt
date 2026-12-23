@@ -1,0 +1,20 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Remember_(Rossetti)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|Remember}}
+{{versions
+ | title      = Remember
+ | author     = Christina Georgina Rossetti
+ | portal     = Poetry
+ | notes      = 
+}}
+* "[[Goblin Market and Other Poems (1862)/Remember|Remember]]" in ''Goblin Market and Other Poems'' (1862)
+* "[[The Hundred Best Poems (lyrical) in the English language - second series/Remember|Remember]]" in ''[[The Hundred Best Poems (lyrical) in the English language - second series|The Hundred Best Poems (lyrical) in the English language]]'' (1904), edited by [[Author: Adam Luke Gowans| Adam Luke Gowans]]
+* "[[Oxford Book of English Verse 1250-1900/Remember|Remember]]" in the ''[[Oxford Book of English Verse 1250-1900]]'' (1931), edited by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]]
+* "[[Oxford Book of English Verse 1250-1918/Remember|Remember]]" in the ''[[Oxford Book of English Verse 1250-1918]]'' (1940), edited by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]]
+
+
+
+
+[[Category:Poems]]

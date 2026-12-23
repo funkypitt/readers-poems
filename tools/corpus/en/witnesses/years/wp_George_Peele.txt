@@ -1,0 +1,134 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=George_Peele&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{short description|English translator, poet, and playwright (1556-1596)}}
+{{distinguish|George Peel}}
+{{Use dmy dates|date=February 2020}}
+'''George Peele''' (baptised 25 July 1556 – buried 9 November 1596) was an [[England|English]] translator, poet, and [[dramatist]], who is most noted for his supposed, but not universally accepted, collaboration with [[William Shakespeare]] on the play ''[[Titus Andronicus]]''. Many anonymous Elizabethan plays have been attributed to him, but his reputation rests mainly on ''[[The Famous Chronicle of King Edward the First|Edward I]]'', ''[[The Old Wives' Tale (play)|The Old Wives' Tale]]'', ''[[The Battle of Alcazar]]'', ''The Arraignment of Paris'', and ''[[David and Bethsabe]]''.  ''[[The Troublesome Reign of King John|The Troublesome Reign of John, King of England]]'', the immediate source for Shakespeare's ''[[King John (play)|King John]]'', has been published under his name.
+
+==Life==
+Peele was christened on 25 July 1556 at [[St James Garlickhythe]] in the [[City of London]]. His father, [[James Peele]] (died 30 December 1585), who appears to have belonged to a [[Devon]]shire family, was clerk of [[Christ's Hospital]], a school which was then situated in central London. He wrote two treatises on [[bookkeeping]],{{sfn|Chisholm|1911}} ''The Maner and Fourme How to Kepe a Perfecte Reconyng'' (1553) and ''The Pathe Waye to Perfectnes'' (1569).<ref>David H. Horne. ''The Life and Dramatic Works of George Peele, Volume I: The Life and Minor Works of George Peele''. Charles Tyler Prouty, general editor. New Haven: Yale University Press, 1952, 7–8</ref> The latter depicts James Peele in a woodcut on the title page.<ref>Horne, 8</ref> No contemporary likeness of George is known, although he was said to be short-legged, dark complected, red haired, and squinting, although not necessarily from reliable sources.<ref>Horne, 45–46, citing William Gager and the ''Jests''.</ref> George's mother, Anne, died on 1 July 1580, and his father married Christian Widers (d. 1597 in [[St Christopher le Stocks]], a church since demolished) on 3 November 1580. She became a nurse on the Hospital payroll, where she remained five years after James Peele's death, when she married Ralph Boswell.<ref>Horne, 20</ref> His siblings included Anne (died 10 January 1568/9),  Isabel, Judith (died 16 April 1582) and James (born 3 January 1563/4). Anne married John Alford on 14 May 1565 and had one son, Robert (9 October 1567 – c.&nbsp;12 March 1654/5). Judith married John Jackman on 19 June 1575 and had three children, Susan (born 3 June 1576), William (30 April 1577 – 1 July 1577) and Sarah (died 25 May 1578).<ref>Horne, 21</ref> On 5 February 1568/9 Isabel married Mathew Shakespeare, with whom she had eight children.<ref>Horne, 21</ref> Duncan Salkeld, a university lecturer at [[University of Chichester]], has suggested that while Matthew Shakespeare "may have been unrelated" to William Shakespeare, the listing of Matthew's marriage to Isabel Peele suggests a possible link, because Isabels' playwriting brother is thought by some to have collaborated on Shakespeare's ''Titus Andronicus''.<ref>{{Cite web |date=2012-08-26 |title=New evidence supports claim that William Shakespeare's 'Dark Lady' may |url=https://www.independent.co.uk/arts-entertainment/theatre-dance/news/new-evidence-supports-claim-that-william-shakespeare-s-dark-lady-may-have-been-a-clerkenwell-prostitute-8082166.html |access-date=2023-06-28 |website=The Independent |language=en}}</ref> James Peele also wrote the Ironmongers' Pageants of 1566 and 1569, which may have led to George's writing of two Lord Mayor's pageants.
+
+George Peele was educated at Christ's Hospital, and entered [[Pembroke College, Oxford|Broadgates Hall]], [[University of Oxford|Oxford]], in 1571. In 1574 he removed to [[Christ Church, Oxford|Christ Church]], taking his [[Bachelor of Arts|B.A.]] degree in 1577, and proceeding [[Master of Arts (Oxbridge)|M.A.]] in 1579. In that year, the governors of Christ's Hospital requested their clerk to "discharge his house of his son, George Peele."{{sfn|Chisholm|1911}} He went up to [[London]] about 1580, the year he married his first wife, 16-year-old heiress Ann Cooke, the only child of Hugh Christian, who was also known by the surnames Cooke, Alettor, Elector, and Nelettor (his brother, Daniel, used Alettor).<ref>Horne, 49, 51.</ref><ref name=PF>{{cite web |url=https://www.poetryfoundation.org/poets/george-peele |title=George Peele |publisher=[[Poetry Foundation]]}}</ref><ref>"[http://www.theatrehistory.com/british/peele001.html George Peele:  A biographical sketch]"</ref> Christian had died a few months before the marriage, and lawsuits over his estate were not settled for years, draining the inheritance.<ref name=PF/>
+
+In 1583, when Albertus Alasco ([[Albert Laski]]), a [[Poland|Polish]] nobleman, was entertained at Christ Church, Peele was entrusted with the arrangement of two [[Latin language|Latin]] plays by [[William Gager]] ([[floruit|fl.]] 1580–1619) presented on the occasion. He was also complimented by Gager for an English verse translation of one of the ''Iphigenias'' of [[Euripides]]. In 1585 he was employed to write the ''Device of the Pageant borne before [[Wolstan Dixie|Woolston Dixie]]'', and in 1591 he devised the pageant in honour of another [[Lord Mayor]], Sir [[William Webbe (mayor)|William Webbe]]. This was the ''Descensus Astraeae'' (printed in the ''[[Harleian Miscellany]]'', 1808), in which [[Elizabeth I of England|Queen Elizabeth]] is honoured as ''Astraea''.{{sfn|Chisholm|1911}}
+
+[[Robert Greene (16th century)|Robert Greene]], at the end of his pamphlet ''[[Greene's Groats-Worth of Wit]]'', exhorts Peele to repentance, saying that Peele, like Greene himself, has "been driven to extreme shifts for a living." Anecdotes of his reckless life were emphasized by the use of his name in connection with the apocryphal ''Merrie conceited Jests of George Peele'' (printed in 1607). Many of the stories had circulated before in other [[Jest book|jestbooks]], unattached to Peele's name, but there are personal touches that may be biographical.{{sfn|Chisholm|1911}} The book provided source material for the play ''[[The Puritan]],''  one of the works of the [[Shakespeare Apocrypha]]. This is largely dismissed by Peele biographer David H. Horne.<ref>David H. Horne. '' The Life and Minor Works of George Peele''. New Haven: Yale University Press, 1952.</ref> "In the minds of at least some of those who have voiced such views a process of [[circular reasoning]] must have unconsciously taken place: Meres' statement that Peele died by the pox means that Peele was dissipated, since the hero of the ''Jests'' is dissipated. His acquaintanceship with Greene, who was dissipated, bears this out. therefore, because he was acquainted with Greene and died of the pox, the evidence of the ''Jests'' to the effect that he was dissipated may be accepted as authentic."<ref>Horne, 113.</ref> He notes that jest books on famous subjects were common, including [[William Shakespeare]], [[Ben Jonson]], [[Colley Cibber]], [[Thomas Killigrew]], [[James Quin]], [[David Garrick]], [[Laurence Sterne]], [[William Congreve]], [[Lord Sandwich]], [[Lord Chesterfield]], [[Samuel Johnson]], [[Falstaff]], [[Tristram Shandy]], and [[Polly Peachum]].<ref>Horne, 115</ref> He shows that most were derived from ''Merry Tales and Quick Answers'',<ref>Horne, 117</ref> while the few jests unique to the volume follow similar patterns to traditional jests with merely the details changed.<ref>Horne, 118–126</ref> "Peele was a product of the middle London," Horne writes, "but his recurrent courtly themes of war and pastoralism show that in his work he aspired to the highest. It is ironical that his present reputation should have dropped him to the lowest<ref>Horne, 127</ref> ... But why is it that although Ben Jonson killed a man and was in prison many times, his reputation does not seem to have suffered? Let us not single out Peele for opprobrium unless we are prepared to maintain that all of Greene's acquaintances, and men like Jonson, were immersed in sin."<ref>Horne, 129</ref> Horne then attacks W.M. Creizenach's view that ''David and Bethsabe'' is the "product of a crapulous morality dating from the last years of the poet's dissolute life" as having a questionable basis – "Peele was in most respects like his fellow Elizabethans, morally neither better or worse, aesthetically more perceptive; in technical skill equal to his fellow poets; in the sweetness of his piping superior to all but Marlowe, Spenser, and Shakespeare."<ref>Horne, 131</ref>
+
+Peele may have married a second time, to Mary Gates or Yates.  It is not possible to state definitively that the George Peele who married Mary Gates is the dramatist, as another George Peele, a boxmaker who died in 1604, was living in London at the time.  There is not enough information in the record to determine for certain to which George Peele she was actually married.  Frank S. Hook, who edited a 1961 edition of ''Edward I'',<ref>George Peele. ''The Life and Dramatic Works of George Peele, Volume II: Edward I'' edited by Frank S. Hook/''The Battle of Alcazar'' edited by John Yoklavich.  General Editor Charles Tyler Prouty. New Haven and London: Yale University Press, 1961, 5</ref> suggests that David H. Horne's speculation in the first volume of the same edition is correct in believing this is the same George Peele based on a fictitious incident in the play's first scene:
+
+<blockquote>Peele may be more interested in what should be done than in what actually has been done. The emphasis on generosity to soldiers and veterans is in ironic contrast to the way the fighting forces in the Netherlands were actually treated.  Leicester's reports, summarized in the ''Calendar of State Papers (Foreign)'' show amply the suffering of soldiers; they were not paid on time, and their living conditions were deplorable.   Likewise, the Acts of Privy Council for the period after 1590, when soldiers began returning from Willoughby's expedition to France, demonstrate the care of wounded veterans was becoming an increasingly embarrassing problem for Elizabeth's government.  Read in light of these contemporary documents, this scene takes on a bitterly ironic note.</blockquote>
+
+In the scene, Edward I establishes a "colledge<!--sic-->" for wounded soldiers, something he did not do in real life, nor was this something Elizabeth did, although in 1587, the Earl of Leicester had done so in Elizabeth's name, at the Galthius.<ref>Hook, 4</ref>  While it must be said that Hook and Horne are writing for the same edition with Charles Tyler Prouty as general editor, this ties directly with Horne's supposition <ref>Horne, 99ff.</ref> that this is the same George Peele, for the George Peele who married Mary Gates, who was the widow of the former Master-Gunner of Berghen-op-Zoom, Lawrence Gates, and Mary and George Peele entered a lengthy legal battle to collect Mary's war widow salary.  One wonders why Peele would have added such a fictitious moment to ''Edward I'' were he not the George Peele trying to collect these funds.  This involved a three-year litigation against Thomas Gurlyn, who was a buyer of soldiers' uncollected wages, who countersued Mary on allegations that she had forged Lawrence Gates's will.<ref>Horne, 103.</ref>  The record does not show whether Gurlyn, who stalled payment, ever actually paid what he owed to the Peeles, despite Peele obtaining a verdict against him.<ref>Horne, 104</ref>  Horne speculates that evidence of Peele's sickness in a letter to Lord Burghley indicates that he was probably unable to work and thus pay legal fees.<ref>Horne, 104</ref>  Horne also speculates that Peele himself may have been a soldier.<ref>Horne, 100</ref>
+
+==Death==
+
+Peele died "of the pox," according to [[Francis Meres]], aged 40, and was buried on 9 November 1596 in [[St James's Church, Clerkenwell]]. One of the eight boarding houses at the modern [[Horsham]] campus of [[Christ's Hospital]] is now named Peele after George Peele, and as a commemoration to the work of the Peele family with the ancient foundation of the Christ's Hospital school.{{cn|date=March 2025}}
+
+==Plays==
+* ''[[Sir Clyomon and Sir Clamydes]]'' (1577) (attributed)
+* ''The Arraignment of [[Paris (mythology)|Paris]]'' (1581)
+* ''[[The Troublesome Reign of King John]]'' (1589)
+* ''[[Mucedorus]]'' (1590) (attributed)
+* ''[[The Battle of Alcazar]]'' (1591)
+* ''[[Titus Andronicus]]'' (1592) (attributed; co-written with [[Shakespeare]])
+* ''[[The Famous Chronicle of King Edward the First]]'' (1593)
+* ''[[David and Bethsabe|The Love of King David and Fair Bethsabe]]'' (1599)
+* ''[[The Old Wives' Tale (play)|The Old Wives' Tale]]'' (1595)
+
+His pastoral comedy ''The Arraignment of [[Paris (mythology)|Paris]]'' was presented by the [[Children of the Chapel]] Royal before Queen Elizabeth<ref>"[http://www.englishverse.com/poets/peele_george George Peele (1558?–1597)]"</ref> perhaps as early as 1581, and was printed anonymously in 1584.{{sfn|Chisholm|1911}} In the play, Paris is asked by [[Zeus|Jupiter]] to decide which goddesses, Juno, Pallas or Venus should be awarded the golden apple. He awards this to [[Venus (mythology)|Venus]] who carries Paris away, leaving his wife Oenone disconsolate. Juno and Pallas arraign Paris before the gods of partiality in his judgement. The case is then referred to [[Diana (goddess)|Diana]], with whom the final decision rests. She gives the apple to none of the competitors but to a [[nymph]] called Eliza, 'our Zabeta fayre', a reference to Queen Elizabeth I.<ref>Montrose, Louis Adrian. "Gifts and Reasons: The Contexts of Peele's ''Araygnement of Paris''." ''ELH'', Vol. 47, No. 3 (Autumn, 1980) 433–61.</ref><ref>The Oxford Companion to English Literature, 6th Edition. Edited by Margaret Drabble, Oxford University Press, 2000 p. 36</ref>
+
+His play ''[[Famous Chronicle of King Edward the First]]'' was printed in 1593. This chronicle history is an advance on the old chronicle plays, and marks a step towards the [[Shakespeare]]an historical drama.{{sfn|Chisholm|1911}} Peele may have written or contributed to the bloody tragedy ''[[Titus Andronicus]]'', which was published as the work of Shakespeare. [[Titus Andronicus (authorship question)|This theory]] is in part due to Peele's predilection for gore, as evidenced in ''[[The Battle of Alcazar]]'' (acted 1588–1589, printed 1594), published anonymously, which is attributed with much probability to him.{{Citation needed|date=January 2023}} ''[[The Old Wives Tale (play)|The Old Wives' Tale]]'' (printed 1595) was followed by ''The Love of King David and fair Bethsabe'' (written ca. 1588, printed 1599), which is notable as an example of [[Elizabethan drama]] drawn entirely from [[Scriptural]] sources. [[Frederick Gard Fleay|F. G. Fleay]] sees in it a political [[satire]], and identifies Elizabeth and [[Robert Dudley, Earl of Leicester|Leicester]] as [[David]] and [[Bathsheba]], [[Mary, Queen of Scots]] as [[Absalom]].{{sfn|Chisholm|1911}}
+
+''[[Sir Clyomon and Sir Clamydes]]'' (printed 1599) has been attributed to Peele, but on insufficient grounds.{{sfn|Chisholm|1911}} Other plays attributed to Peele include ''[[The Life and Death of Jack Straw|Jack Straw]]'' (ca. 1587), ''[[The Wisdom of Doctor Dodypoll]]'' (printed 1600), ''[[The Maid's Metamorphosis]]'' (printed 1600), and ''Wily Beguiled'' (printed 1606) – though the scholarly consensus has judged these attributions to be insufficiently supported by evidence. Indeed, individual scholars have repeatedly resorted to Peele in their attempts to grapple with Elizabethan plays of uncertain authorship. Plays that have been assigned to (or blamed on) Peele include ''[[Locrine]]'', ''[[The Troublesome Reign of King John]],'' and Parts 1 and 2 of Shakespeare's ''Henry VI'' trilogy, in addition to ''[[Titus Andronicus]]''.  ''[[Edward III (play)|Edward III]]'' was attributed to Peele by Tucker Brooke in 1908. [[Brian Vickers (literary scholar)|Sir Brian Vickers]] used metrical and other analysis to argue that Peele wrote the first act and the first two scenes of Act II of ''Titus Andronicus'', with Shakespeare responsible for the rest of the play.<ref>Vickers, Brian. ''Shakespeare, Co-Author.'' (2004) Oxford UP, p. 154 {{ISBN|9780199269167}}.</ref>
+
+==Minor works==
+[[File:Henry Percy, 9th Earl of Northumberland (3773672044).jpg|thumbnail|right|Peele wrote a poem ''The Honour of the Garter'', dedicated to [[Henry Percy, 9th Earl of Northumberland|Henry Percy]] and for the occasion of his admission to the [[Order of the Garter]], on 26 June 1593.]]
+Among his [[occasional poems]] are ''The Honour of the Garter'', which has a prologue containing Peele's judgments on his contemporaries, and ''Polyhymnia'' (1590), a [[blank verse]] description of the ceremonies attending the retirement of the queen's champion, Sir [[Henry Lee of Ditchley|Henry Lee]]. This is concluded by the lyric poem, ''A Farewell to Arms''.{{sfn|Chisholm|1911}} This was written for the retirement ceremony in 1590 of Queen Elizabeth I's champion knight in which he pledges undying loyalty to the queen, addressed as "Goddess". It was quoted by [[William Makepeace Thackeray|Thackeray]] in the seventy-sixth chapter of ''The Newcomes'' and notably served as the title of [[Ernest Hemingway]]'s novel of the same name. To ''[[The Phoenix Nest]]'' in 1593 he contributed ''The Praise of Chastity''.
+
+==Reputation==
+Peele belonged to the group of university scholars who, in Greene's phrase, "spent their wits in making playes." Greene went on to say that he was "in some things rarer, in nothing inferior," to [[Christopher Marlowe]] and [[Thomas Nashe]].{{sfn|Loughlin|Bell|Brace|2011|p=1037}} This praise was not unfounded. The credit given to Greene and Marlowe for the increased dignity of English dramatic diction, and for the new smoothness infused into blank verse, must certainly be shared by Peele.{{sfn|Chisholm|1911}} The most familiar parts of Peele's work are, however, the songs in his plays{{snd}}from ''The Old Wives' Tale'' and ''The Arraignment of Paris,'' and the song "A Farewell to Arms"{{snd}}which are regularly anthologized.
+
+{{quote
+  |author = George Peele
+  |title = "A Farewell to armes"
+  |source = ''Polhymnia'',<ref>[[Alexander Dyce|A. Dyce]], ''The Works of George Peele'', vol. II, {{p.|195}}, [[William Pickering (publisher)|Pickering]], [[London]], 1829.</ref> 17 November 1590.
+  |text = <poem>
+My golden locks Time hath to silver turnd.
+O Time too swift, O swiftness never ceasing!
+My youth 'gainst time and age hath ever spurnd,
+But spurnd in vain. Youth waneith by increasing.
+Beauty, strength, youth, are flowers but fading seen,
+Duty, faith, love, are roots, and ever green.
+
+My Helmet now shall make a hive for bees
+And lovers' sonnets turne to holy Psalms.
+A man at Armes must now serve on his knees,
+And feed on pray'rs, that are Age his alms.
+But though from Court to Cottage I depart,
+My Saint is sure of mine unspotted heart.
+
+And when I saddest sits in homely cell,
+I'll teach my Swaines this Carrol for a song.
+Blest be the hearts that wish my Sovereigne well,
+Curs'd be the souls that thinke her any wrong.
+Goddess, vouchsafe this aged man his right
+To be your Beadsman now that was your knight.
+</poem>
+}}
+
+Professor [[Francis Barton Gummere]], in a critical essay prefixed to his edition of ''The Old Wives Tale'', puts in another claim for Peele. In the contrast between the romantic story and the realistic dialogue he sees the first instance of humour quite foreign to the comic business of earlier comedy. ''The Old Wives Tale'' is a play within a play, slight enough to be perhaps better described as an [[Entr'acte|interlude]]. Its background of rustic folklore gives it additional interest, and there is much fun poked at [[Gabriel Harvey]] and [[Richard Stanyhurst]]. Perhaps Huanebango, who parodies Harvey's [[hexameters]], and actually quotes him on one occasion, may be regarded as representing that arch-enemy of Greene and his friends.{{sfn|Chisholm|1911}}
+
+Peele's ''Works'' were edited by [[Alexander Dyce]] (1828, 1829–1839 and 1861), [[A. H. Bullen]] (2 vols., 1888), and by Charles Tyler Prouty (3 vols., 1952–1970).  An examination of the metrical peculiarities of his work is to be found in Richard Lämmerhirt's ''Georg Peele, Untersuchungen über sein Leben und seine Werke'' (Rostock, 1882). See also Professor F.B. Gummere, in ''Representative English Comedies'' (1903); and an edition of ''The Battell of Alcazar'', printed for the [[Malone Society]] in 1907.{{sfn|Chisholm|1911}}
+
+==References==
+{{reflist}}
+
+== Bibliography ==
+{{refbegin|30em}}
+*{{EB1911|wstitle=Peele, George |volume=21|pages=44–45}}
+*{{DNB|wstitle=Peele, George}}
+*{{cite web| url=https://www.poetryfoundation.org/poems-and-poets/poets/detail/george-peele| title=George Peele: Poetry Foundation}}
+* Logan, Terence P.; Denzell S. Smith (1973). ''The Predecessors of Shakespeare: A Survey and Bibliography of Recent Studies in English Renaissance Drama''. University of Nebraska Press, Lincoln, NE.
+*{{cite book
+  |title = The Broadview Anthology of Sixteenth-Century Poetry and Prose
+  |editor1-last = Loughlin
+  |editor1-first = Marie
+  |editor2-last = Bell
+  |editor2-first = Sandra
+  |editor3-last = Brace
+  |editor3-first = Patricia
+  |series = Broadview anthologies of English literature
+  |publisher = [[Broadview Press]]
+  |year = 2011
+  |isbn = 9781551111629
+  }}
+{{refend}}
+
+== Further reading ==
+
+* Bevington, David, ed. (2017). [https://books.google.com/books/about/George_Peele.html?id=L7dBDgAAQBAJ&source=kp_book_description George Peele]. Routledge. {{ISBN|9781351933919}}
+
+== External links ==
+{{Sister project links | display=George Peele | author=yes | wikt=no | commons=no | n=no | q=George Peele | s=George Peele | b=no | voy=no | v=no | d=Q704626 | species=no | species_author=no | m=no | mw=no }}
+* {{DNB|no-icon=|prescript=|wstitle=Peele, George}}
+* {{cite EB9 |wstitle = Peele, George |volume= XVIII |last= |first= |author-link= | pages=457-458 |short=1}}
+* {{Internet Archive author |sname=George Peele}}
+* {{Librivox author |id=3564}}
+
+{{Titus Andronicus}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Peele, George}}
+[[Category:1556 births]]<!-- 1558??? -->
+[[Category:1596 deaths]]
+[[Category:English Renaissance dramatists]]
+[[Category:Alumni of Broadgates Hall, Oxford]]
+[[Category:People educated at Christ's Hospital]]
+[[Category:16th-century English dramatists and playwrights]]
+[[Category:English male dramatists and playwrights]]
+[[Category:University Wits]]
+[[Category:16th-century English male writers]]
+[[Category:Occasional poets]]

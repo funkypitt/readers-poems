@@ -1,0 +1,43 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Rodrigo_Caro&action=raw
+FETCHED: 2026-12-23
+NOTE: passages of the article (wikitext)
+
+vista de Prehistoria y de Arqueología|issn=0213-2818|número=16|año=2007|páginas=101-110}}</ref> Ejerció de abogado y dedicó su tiempo libre a escribir y a coleccionar antigüedades.<ref name=carobellido/>
+
+En 1604 terminó su obra ''Memorial de Utrera'', que reelaboró en 1608.<ref name=pascualbarea/> En 1604 y en 1608 incluyó en su memorial las dos primeras versiones de su ''Canción a las ruinas de Itálica''.<ref name=pascualbarea01/> También incluye poemas en latín sobre un milagro en el Santuario de la Virgen de la Consolación, sobre las mártires Úrsula y Eufrósine y sobre dos soldados muertos en la [[Guerra de Granada]].<ref name=pascualbarea/>
+
+Existen un total de cinco versiones de su ''Canción a las ruinas de Itálica'', escritas aproximadamente entre 1595 y 1628.<ref name=":0"/>
+
+En 1610 participó con una canción en las justas poéticas que tuvieron lugar en Sevilla con motivo de la beatificación de [[Ignacio de Loyola]], coincidiendo en el evento con [[Luis de Góngora]]. Esta canción de Caro fue publicada 
+[...]
+su ''Romance al Sacramento'' y su ''Canción de amor a Cristo''.<ref name=pascualbarea01/>
+
+Desde 1615 fue patrono de una capellanía en la Iglesia de San Miguel de Sevilla, fundada por su tío Francisco Caro y por fray Baltasar de Mesa, pero renunció a ella en 1622 para dejársela a su hermano, el también sacerdote Bernabé.<ref name=":0"/><ref name=beltranfortes/>{{sfn|Gómez Canseco|1986|pp=18-19}}
+
+En 1618 compuso una tercera versión de su canción a Itálica, la más conocida, y un pequeño tratado sobre el apellido Caro.<ref name=pascualbarea/> Este mismo año escribió una ''Silva a la villa de Carmona''.<ref name=pascualbarea01/>
+
+En 1619 fue censor de libros.<ref name=beltranfortes>{{cita publicación|autor=José Beltrán Fortes|título=El III Duque de Alcalá y sus intereses epigráficos. Notas sobre su colección lapidaria en Sevilla (Siglo XVII)|url=https://institucional.us.es/revistas/spal/29_2/spal_2020_i29
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Canción_a_las_ruinas_de_Itálica&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the Wikisource page: the text of the corpus is this "tercera versión"
+
+{{Encabezado
+|título={{PAGENAME}}
+|autor=[[Rodrigo Caro]] (tercera versión)
+}}
+<div style='text-align:justify'>
+
+{{bc|<poem>
+Estos, Fabio, ¡ay dolor!, que ves ahora
+campos de soledad, mustio collado,
+fueron un tiempo Itálica famosa.
+Aquí de Cipión la vencedora
+colonia fue; por tierra derribado
+yace el temido honor de la espantosa
+muralla, y lastimosa
+reliquia es solamente
+de su invencible gente.
+Sólo quedan memorias 

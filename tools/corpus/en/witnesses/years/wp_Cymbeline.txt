@@ -1,0 +1,24 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Cymbeline&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|Play by William Shakespeare}}
+{{about|Shakespeare's play}}
+{{italic title}}
+{{Use British English|date=August 2011}}
+{{Use dmy dates|date=November 2019}}
+[[File:Souchon1872ImogenCymbeline.jpg|thumb|right|upright=1.6|[[Imogen (Cymbeline)|Imogen]] in her bedchamber in Act II, scene ii, when Iachimo witnesses the mole under her breast. Painting by [[Wilhelm Ferdinand Souchon]], 1872]]
+'''''Cymbeline''''' ({{IPAc-en|ˈ|s|ɪ|m|b|ᵻ|l|iː|n}}), also known as '''''The Tragedie of Cymbeline''''' or '''''Cymbeline, King of Britain''''', is a play by [[William Shakespeare]] set in [[British Iron Age|Ancient Britain]] ({{circa|10–14 AD}}){{efn|name=fn1|The reign of [[Cunobeline]] is dated from {{circa|10–40}}, while the reign of [[Augustus]] (mentioned five times in the play) ended in AD 14.}} and based on legends that formed part of the [[Matter of Britain]] concerning the early historical Celtic British King [[Cunobeline]]. Although it is listed as a tragedy in the [[First Folio]], modern critics often classify ''Cymbeline'' as a [[Shakespeare's late romances|romance]] or even a [[Shakespearean comedy|comedy]]. Like ''[[Othello]]'' and ''[[The Winter's Tale]]'', it deals with the themes of innocence and jealousy. While the precise date of composition remains unknown, the play was certainly produced as early as 1611.{{sfn|Dobson|Wells|2001|p=101}}
+
+== Characters ==
+'''In Britain'''
+* Cymbeline – Modelled on the historical King of Britain, [[Cunobeline]], and father to I
+
+[...]
+
+on and set the poetry flowing from his pen.}}</ref> and Pisanio's reluctance to kill Imogen and his use of her bloody clothes to convince Posthumus of her death derive from ''Frederyke of Jennen.'' In both sources, the equivalent to Posthumus's bracelet is stolen jewellery that the wife later recognises while cross-dressed.{{sfn|Decameron Web Texts}}{{sfn|Here begynneth a propre treatyse of a marchauntes wyfe, that afterwarde wente lyke a man and became a grete lorde, and was called Frederyke of Iennen|1560}} Shakespeare also drew inspiration for ''Cymbeline'' from a play called ''The Rare Triumphs of Love and Fortune,'' first performed in 1582.{{sfn|Nosworthy|1955|pp=xxv–xxvi}} There are many parallels between the characters of the two plays, including a king's daughter who falls for a man of unknown birth who grew up in the king's court. The subplot of Belarius and the lost princes was inspired by the story of Bomelio, an exiled nobleman in ''The Rare Triumphs'' who is later revealed to be the protagonist's father.{{sfn|Wayne|2017}}
+
+== Date and text ==
+The first recorded production of ''Cymbeline'', as noted by [[Simon Forman]], was in April 1611.{{sfn|Dobson|Wells|2001|p=101}} It was first published in the ''[[First Folio]]'' in 1623. When ''Cymbeline'' was actually written cannot be precisely dated.
+
+The Yale edition suggests a collaborator had a hand in the authorship, and some scenes (e.g., Act III scene 7 and Act V scene 2) may strike the reader as particularly un-Shakespearean when compared with others. The play shares notable similarities in language, situation, and plot with [[Beaumont and Fletcher]]'s tragicomedy ''[[Philaster (play)|Philaster, or Love Lies a-Bleeding]]'' ({{circa|1609–10}}). Both plays concern themselves with a princess who, after disobeying her father in order to marry a lowly lover, is wrongly accused of infidelity and thus ordered to be murdered, before escaping and having her faithfulness proven. Furthermore, both were written for the same theatre company and audience.{{sfn|Collier|1998|p=39}} Some scholars believe this supports a dating of approximately 1609, though it is not clear which play preceded the other.{{sfn|Halliday|1969|p=366}}[[File:First Folio, Shakespeare - 0876.jpg|upright|right|thumb|The first page of ''Cymbeline'' from the [[First Folio]] of Shakespeare's plays, published in 1623.]]The editors of the Oxford and Norton Shakespeare believe the name of Imogen is a mi

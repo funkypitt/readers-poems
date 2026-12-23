@@ -1,0 +1,31 @@
+SOURCE: https://d-nb.info/453424503/04
+FETCHED: 2026-12-23
+NOTE: Deutsche Nationalbibliothek, table of contents of an edition of Mörike (PDF, text by pdftotext -raw): head of the table, which says that the year added to a title is the date of composition, then the lines around the poem. NB de.wikisource (Citronenfalter im April) gives ENTSTEHUNGSJAHR=1860: the references disagree, the dated one (day and month) is followed
+
+INHALTSVERZEICHNIS
+DER TEXTANORDNUNG FOLGEND
+Die beigefügte Jahreszahl bezeichnet die Entstehungszeit. Jahreszahlen,
+denen gedi. vorangesetzt ist, bezeichnen den Erstdrude.
+EIN LIEDERHEFT
+Bacchanal (in abweichender Fas-
+5tmg »Dos Bacchusfest« 183$ er-
+erschienen).. 8
+Josephine (ersch, 1828).. 11
+Heimweh (in abweichender Fas¬
+sung zuerst gedi. 1838) .... 13
+Verzweifelte Liebe
+[...]
+Der Frau Generalin v. Varnbüler
+(1853) . ...206
+An Fräulein Elise von Grävcnitz
+(1854; 207
+An Eduard Weigelin (1863) ... 207
+An Lottchen Krehl (1839) ..... 208
+Wanderlied (1838) ......... 208
+Zitronenfalter im April
+(9. IV. 1846).209
+Auf einem Kirchturm (1843) . . . 209
+Zum Neujahr (1843).209
+An meinen Vetter (1837).210
+An Denselben (1840).211
+Der Petiefaktensammler (1843) . . 212

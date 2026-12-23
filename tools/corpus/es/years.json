@@ -1,0 +1,655 @@
+[
+  {
+    "author": "Lope de Vega",
+    "title": "Soneto CXXVI («Desmayarse, atreverse, estar furioso»)",
+    "year": 1602,
+    "kind": "published",
+    "setCollection": "Rimas",
+    "evidenceFile": "witnesses/years/lope_rimas_1602.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw",
+    "evidenceQuote": "En noviembre de 1602, emparedada entre ''La hermosura de Angélica'' y ''La Dragontea'', aparecía en la madrileña imprenta de Pedro Madrigal una colección de sonetos"
+  },
+  {
+    "author": "Lope de Vega",
+    "title": "Soneto CLXXXVIII («Suelta mi manso, mayoral extraño»)",
+    "year": 1602,
+    "kind": "published",
+    "setCollection": "Rimas",
+    "evidenceFile": "witnesses/years/lope_rimas_1602.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw",
+    "evidenceQuote": "En noviembre de 1602, emparedada entre ''La hermosura de Angélica'' y ''La Dragontea'', aparecía en la madrileña imprenta de Pedro Madrigal una colección de sonetos"
+  },
+  {
+    "author": "Lope de Vega",
+    "title": "Soneto XIV («Pastor que con tus silbos amorosos»)",
+    "year": 1614,
+    "kind": "published",
+    "setCollection": "Rimas sacras",
+    "evidenceFile": "witnesses/years/lope_rimas_sacras_1614.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw",
+    "evidenceQuote": "son las ''Rimas sacras'', publicadas en 1614"
+  },
+  {
+    "author": "Lope de Vega",
+    "title": "Soneto XVIII («¿Qué tengo yo, que mi amistad procuras?»)",
+    "year": 1614,
+    "kind": "published",
+    "setCollection": "Rimas sacras",
+    "evidenceFile": "witnesses/years/lope_rimas_sacras_1614.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw",
+    "evidenceQuote": "son las ''Rimas sacras'', publicadas en 1614"
+  },
+  {
+    "author": "Anónimo",
+    "title": "Soneto a Cristo crucificado («No me mueve, mi Dios, para quererte»)",
+    "year": 1628,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/soneto_cristo_crucificado.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Soneto_a_Cristo_crucificado&action=raw",
+    "evidenceQuote": "publicada por primera vez en 1628"
+  },
+  {
+    "author": "Esteban Manuel de Villegas",
+    "title": "Oda sáfica al Céfiro («Dulce vecino de la verde selva»)",
+    "year": 1618,
+    "kind": "published",
+    "setCollection": "Eróticas o amatorias",
+    "evidenceFile": "witnesses/years/villegas_eroticas.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Esteban_Manuel_de_Villegas&action=raw",
+    "evidenceQuote": "las ''Eróticas o amatorias'' (Nájera, 1618"
+  },
+  {
+    "author": "Rodrigo Caro",
+    "title": "Canción a las ruinas de Itálica («Estos, Fabio, ¡ay dolor!, que ves ahora»)",
+    "year": 1618,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/caro_italica.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Rodrigo_Caro&action=raw",
+    "evidenceQuote": "En 1618 compuso una tercera versión de su canción a Itálica, la más conocida"
+  },
+  {
+    "author": "José Zorrilla",
+    "title": "A la memoria desgraciada del joven literato don Mariano José de Larra",
+    "year": 1837,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/zorrilla.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=José_Zorrilla&action=raw",
+    "evidenceQuote": "a la muerte de [[Mariano José de Larra]] en 1837, a instancias de Massard, José Zorrilla compuso y declamó en su memoria un poema"
+  },
+  {
+    "author": "José Zorrilla",
+    "title": "Introducción a los «Cantos del Trovador»",
+    "year": 1840,
+    "kind": "published",
+    "setCollection": "Cantos del trovador",
+    "evidenceFile": "witnesses/years/zorrilla.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=José_Zorrilla&action=raw",
+    "evidenceQuote": "En 1840 publicó sus famosísimos ''Cantos del trovador''"
+  },
+  {
+    "author": "Francisco de Quevedo",
+    "title": "Memoria inmortal de don Pedro Girón, duque de Osuna («Faltar pudo su patria al grande Osuna»)",
+    "year": 1648,
+    "kind": "published",
+    "setCollection": "El Parnaso español",
+    "evidenceFile": "witnesses/years/quevedo_parnaso_1648.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Francisco_de_Quevedo&action=raw",
+    "evidenceQuote": "cuya primera parte salió en Madrid en 1648 con el título de ''El Parnaso español"
+  },
+  {
+    "author": "Francisco de Quevedo",
+    "title": "A una nariz («Érase un hombre a una nariz pegado»)",
+    "year": 1648,
+    "kind": "published",
+    "setCollection": "El Parnaso español",
+    "evidenceFile": "witnesses/years/quevedo_parnaso_1648.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Francisco_de_Quevedo&action=raw",
+    "evidenceQuote": "cuya primera parte salió en Madrid en 1648 con el título de ''El Parnaso español"
+  },
+  {
+    "author": "Francisco de Quevedo",
+    "title": "Salmo XVII («Miré los muros de la patria mía»)",
+    "year": 1613,
+    "kind": "written",
+    "setCollection": "Heráclito cristiano",
+    "evidenceFile": "witnesses/years/quevedo_heraclito_1613.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Francisco_de_Quevedo&action=raw",
+    "evidenceQuote": "En 1613 terminó, pero no publicó su ''Heráclito cristiano''"
+  },
+  {
+    "author": "José María Heredia",
+    "title": "Niágara",
+    "year": 1824,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/heredia_niagara.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Oda_al_Niágara&action=raw",
+    "evidenceQuote": "canto al \"Niágara\" (1824)"
+  },
+  {
+    "author": "Comendador Escrivá",
+    "title": "Canción («Ven, muerte, tan escondida»)",
+    "year": 1511,
+    "kind": "published",
+    "circa": true,
+    "setCollection": "Cancionero general",
+    "evidenceFile": "witnesses/years/escriva_cancionero_general.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Cancionero_general&action=raw",
+    "evidenceQuote": "impresa por primera vez en 1511, con el nombre de ''Cancionero general de muchos y diversos autores''"
+  },
+  {
+    "author": "Gaspar Núñez de Arce",
+    "title": "¡Excelsior!",
+    "year": 1872,
+    "kind": "written",
+    "setCollection": "Gritos del combate",
+    "evidenceFile": "witnesses/years/nunez_de_arce_excelsior.txt",
+    "evidenceUrl": "https://archive.org/download/gritosdelcombate00n/gritosdelcombate00n_djvu.txt",
+    "evidenceQuote": "inmutable y eterna. 1872."
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "Oda a la vida retirada («¡Qué descansada vida!»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "Oda a Francisco Salinas («El aire se serena»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "Soneto («Agora con la aurora se levanta»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "En la Ascensión («¡Y dejas, Pastor santo!»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "Morada del cielo («Alma región luciente»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "A Felipe Ruiz («¿Cuándo será que pueda?»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Fray Luis de León",
+    "title": "Noche serena («Cuando contemplo el cielo»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/luis_de_leon_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Luis_de_León&action=raw",
+    "evidenceQuote": "permanecieron inéditas para la imprenta hasta 1631, año en que [[Francisco de Quevedo|Quevedo]] las imprimió por primera vez"
+  },
+  {
+    "author": "Francisco de la Torre",
+    "title": "La cierva («Doliente cierva, que el herido lado»)",
+    "year": 1631,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/francisco_de_la_torre_1631.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Francisco_de_la_Torre_(poeta)&action=raw",
+    "evidenceQuote": "In 1631 Quevedo published a small volume of poems, declaring them to be the work of a Bachiller Francisco de la Torre"
+  },
+  {
+    "author": "Hernando de Acuña",
+    "title": "Soneto («Cuando era nuevo el mundo y producía»)",
+    "year": 1591,
+    "kind": "published",
+    "setCollection": "Varias poesías",
+    "evidenceFile": "witnesses/years/hernando_de_acuna_1591.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Hernando_de_Acuña&action=raw",
+    "evidenceQuote": "Su viuda publicó en Madrid a su muerte sus ''Varias poesías'' en 1591"
+  },
+  {
+    "author": "Pedro Calderón de la Barca",
+    "title": "A las flores («Estas que fueron pompa y alegría»)",
+    "year": 1636,
+    "kind": "published",
+    "setCollection": "El príncipe constante",
+    "evidenceFile": "witnesses/years/calderon_principe_constante.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=El_príncipe_constante&action=raw",
+    "evidenceQuote": "escrita en 1629 y editada por primera vez en 1636"
+  },
+  {
+    "author": "Manuel del Palacio",
+    "title": "Amor oculto",
+    "year": 1870,
+    "kind": "published",
+    "setCollection": "Cien sonetos",
+    "evidenceFile": "witnesses/years/palacio_cien_sonetos.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Manuel_del_Palacio&action=raw",
+    "evidenceQuote": "(1870), el año en que publicó uno de sus libros más leídos: ''Cien sonetos políticos, filosóficos, biográficos, amorosos, tristes y alegres''"
+  },
+  {
+    "author": "Pablo Piferrer",
+    "title": "Canción de la primavera",
+    "year": 1851,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/piferrer_1851.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Pablo_Piferrer&action=raw",
+    "evidenceQuote": "Milá publicó sus poesías después de su muerte en ''Composiciones poéticas de don Pablo Piferrer, don [[Juan Bautista Carbó]] y don José Semís y Mensá'' (1851)"
+  },
+  {
+    "author": "Conde de Villamediana",
+    "title": "Soneto («El que fuere dichoso será amado»)",
+    "year": 1629,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/villamediana_1629.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Conde_de_Villamediana&action=raw",
+    "evidenceQuote": "Una primera colección de sus ''Obras'' apareció en Zaragoza en 1629"
+  },
+  {
+    "author": "Jorge Manrique",
+    "title": "Coplas a la muerte de su padre",
+    "year": 1476,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/manrique_coplas.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Coplas_por_la_muerte_de_su_padre&action=raw",
+    "evidenceQuote": "con posterioridad al 11 de noviembre de 1476, fecha de la muerte de Rodrigo Manrique"
+  },
+  {
+    "author": "Gabriel de la Concepción Valdés (Plácido)",
+    "title": "Plegaria a Dios («¡Ser de inmensa bondad! ¡Dios poderoso!»)",
+    "year": 1844,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/placido_plegaria.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Gabriel_de_la_Concepción_Valdés&action=raw",
+    "evidenceQuote": "fue fusilado el 28 de junio de 1844"
+  },
+  {
+    "author": "Luis de Góngora",
+    "title": "Romancillo («La más bella niña»)",
+    "year": 1580,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gongora_fechas.txt",
+    "evidenceUrl": "https://www.uv.es/ivorra/Gongora/Gongora.htm",
+    "evidenceQuote": "La más bella niña (1580)"
+  },
+  {
+    "author": "Luis de Góngora",
+    "title": "Letrilla («Ande yo caliente, y ríase la gente»)",
+    "year": 1581,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gongora_fechas.txt",
+    "evidenceUrl": "https://www.uv.es/ivorra/Gongora/Gongora.htm",
+    "evidenceQuote": "Ándeme yo caliente (1581)"
+  },
+  {
+    "author": "Luis de Góngora",
+    "title": "Romance («Servía en Orán al rey»)",
+    "year": 1587,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gongora_fechas.txt",
+    "evidenceUrl": "https://www.uv.es/ivorra/Gongora/Gongora.htm",
+    "evidenceQuote": "Servía en Orán al rey (1587)"
+  },
+  {
+    "author": "Luis de Góngora",
+    "title": "Al sueño («Varia imaginación que, en mil intentos»)",
+    "year": 1584,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/gongora_fechas.txt",
+    "evidenceUrl": "https://www.uv.es/ivorra/Gongora/Gongora.htm",
+    "evidenceQuote": "[[A un sueño]] (1584)"
+  },
+  {
+    "author": "Duque de Rivas",
+    "title": "Al faro de Malta",
+    "year": 1828,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/rivas_faro_de_malta.txt",
+    "evidenceUrl": "https://www.uned.es/universidad/inicio/dam/jcr:31c88606-6029-4daf-857a-0dc237c1b093/angel%20maria%20de%20saavedra.pdf",
+    "evidenceQuote": "El faro de Malta (1828)"
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de la hija del rey de Francia",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_hija_rey_francia.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom, 1550. fol. 274."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de doña Alda",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_dona_alda.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom. 1550. fol. 102."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de Gerineldo",
+    "year": 1537,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_gerineldo.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Desesperaciones de amor, Pliego suelto s. 1. 1537."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de las almenas de Toro",
+    "year": 1573,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_almenas_de_toro.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde01wolf/primaverayflorde01wolf_djvu.txt",
+    "evidenceQuote": "publicó una ''Rosa de romances'' (Valencia, 1573)"
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de la mañana de San Juan",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_manana_san_juan.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde01wolf/primaverayflorde01wolf_djvu.txt",
+    "evidenceQuote": "Silva de 1550. t. n. f. 76."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance del conde Arnaldos",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_conde_arnaldos.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom. s. a. fol. 192, y ed. de 1550. fol. 203."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "La jura de Santa Gadea («En Santa Águeda de Burgos»)",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_jura_santa_gadea.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde01wolf/primaverayflorde01wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom. 1550. f. 156."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de Abenámar",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_abenamar.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde01wolf/primaverayflorde01wolf_djvu.txt",
+    "evidenceQuote": "de Rom, 1550. f. 191."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de Blanca-niña",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_blanca_nina.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom. de 1550. fol. 2S8."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de Rosa fresca",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_rosa_fresca.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "Canc. de Rom. 1550, fol. 244."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance del rey moro que perdió Alhama",
+    "year": 1595,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_alhama.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde01wolf/primaverayflorde01wolf_djvu.txt",
+    "evidenceQuote": "Apareció la primera parte, la más interesante, en 1595, en Zaragoza"
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance de Fontefrida",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_fontefrida.txt",
+    "evidenceUrl": "https://archive.org/download/primaverayflorde02wolf/primaverayflorde02wolf_djvu.txt",
+    "evidenceQuote": "de Rom. 1550. f. 245."
+  },
+  {
+    "author": "Anónimo (Romancero viejo)",
+    "title": "Romance del prisionero («Por el mes era de mayo»)",
+    "year": 1550,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/romance_prisionero.txt",
+    "evidenceUrl": "https://es.wikisource.org/w/index.php?title=Romance_del_prisionero&action=raw",
+    "evidenceQuote": "Canc. de Rom. 1550. f. 265."
+  },
+  {
+    "author": "Francisco de Quevedo",
+    "title": "Letrilla satírica («Poderoso caballero es don Dinero»)",
+    "year": 1605,
+    "kind": "published",
+    "setCollection": "Flores de poetas ilustres",
+    "evidenceFile": "witnesses/years/quevedo_poderoso_caballero_1605.txt",
+    "evidenceUrl": "https://cvc.cervantes.es/literatura/aih/pdf/05/aih_05_2_029.pdf",
+    "evidenceQuote": "La incluye Pedro de Espinosa en la Primera parte de las flores de poetas ilustres de España (Valladolid, Luys Sánchez, 1605)"
+  },
+  {
+    "author": "Marqués de Santillana",
+    "title": "Serranilla de la Finojosa («Moça tan fermosa»)",
+    "year": 1431,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/santillana_finojosa.txt",
+    "evidenceUrl": "https://www.cervantesvirtual.com/portales/marques_de_santillana/autor_vida/",
+    "evidenceQuote": "donde se ambienta La vaquera de la Finojosa ( VII ), aunque también puede corresponder a su convalecencia cordobesa en 1431"
+  },
+  {
+    "author": "Luis de Góngora",
+    "title": "Villancico al Nacimiento («Caído se le ha un clavel»)",
+    "year": 1617,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/gongora_clavel.txt",
+    "evidenceUrl": "https://www.uco.es/catedragongora/?page_id=3184",
+    "evidenceQuote": "real en 1617. Para desempeñar tal cargo, se trasladó a Madrid y vivió en la Corte hasta 1626"
+  },
+  {
+    "author": "Santa Teresa de Jesús",
+    "title": "Nada te turbe",
+    "year": 1582,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/teresa_nada_te_turbe.txt",
+    "evidenceUrl": "https://teresavila.com/poema/9-nada-te-turbe/",
+    "evidenceQuote": "Letrilla que llevaba consigo la Santa en su breviario, al morir en Alba de Tormes (1582)"
+  },
+  {
+    "author": "Manuel Acuña",
+    "title": "Nocturno a Rosario",
+    "year": 1873,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/acuna_nocturno.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Manuel_Acuña&action=raw",
+    "evidenceQuote": "Acuña murió en su habitación de la Escuela de Medicina el 6 de diciembre de 1873"
+  },
+  {
+    "author": "Fernando de Herrera",
+    "title": "Por la victoria de Lepanto («Hondo Ponto, que bramas atronado»)",
+    "year": 1582,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/herrera_algunas_obras_1582.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Fernando_de_Herrera&action=raw",
+    "evidenceQuote": "En 1582 imprimió en la imprenta de Andrea Pescioni el poemario ''Algunas obras de Fernando de Herrera''"
+  },
+  {
+    "author": "Fernando de Herrera",
+    "title": "A Sevilla («Reina del grande Océano dichosa»)",
+    "year": 1582,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/herrera_algunas_obras_1582.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Fernando_de_Herrera&action=raw",
+    "evidenceQuote": "En 1582 imprimió en la imprenta de Andrea Pescioni el poemario ''Algunas obras de Fernando de Herrera''"
+  },
+  {
+    "author": "Gertrudis Gómez de Avellaneda",
+    "title": "A Washington",
+    "year": 1841,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/avellaneda_poesias_1841.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Gertrudis_Gómez_de_Avellaneda&action=raw",
+    "evidenceQuote": "''Poesías de la señorita Da. Gertrudis Gómez de Avellaneda'', Est. Tip. Calle del Sordo No. 11, Madrid, 1841"
+  },
+  {
+    "author": "Juan Arolas",
+    "title": "Sé más feliz que yo",
+    "year": 1840,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/arolas_1840.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Juan_Arolas_Bonet&action=raw",
+    "evidenceQuote": "Sus colecciones más importantes de versos son Poesías caballerescas y orientales (Valencia, Cabrerizo, 1840)"
+  },
+  {
+    "author": "José Selgas",
+    "title": "La modestia",
+    "year": 1850,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/selgas_primavera_1850.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=José_Selgas&action=raw",
+    "evidenceQuote": "Sus libros ''La primavera'' (1850)"
+  },
+  {
+    "author": "Adela Zamudio",
+    "title": "¡Poeta! («En la ruidosa fiesta del trabajo»)",
+    "year": 1887,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/zamudio_1887.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Adela_Zamudio&action=raw",
+    "evidenceQuote": "''Ensayos poéticos'', imprenta Jacobo Peuser, [[Buenos Aires]], 1887"
+  },
+  {
+    "author": "Ramón de Campoamor",
+    "title": "Las dos grandezas",
+    "year": 1846,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/campoamor_doloras_1846.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Doloras&action=raw",
+    "evidenceQuote": "que comenzó a publicar [[Ramón de Campoamor]] en 1846"
+  },
+  {
+    "author": "Ramón de Campoamor",
+    "title": "¡Quién supiera escribir!",
+    "year": 1846,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/campoamor_doloras_1846.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Doloras&action=raw",
+    "evidenceQuote": "que comenzó a publicar [[Ramón de Campoamor]] en 1846"
+  },
+  {
+    "author": "Enrique Gil y Carrasco",
+    "title": "La violeta",
+    "year": 1838,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/gil_y_carrasco_1838.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Enrique_Gil_y_Carrasco&action=raw",
+    "evidenceQuote": "para él escribió nueve poesías y un cuento fantástico en 1838"
+  },
+  {
+    "author": "Leandro Fernández de Moratín",
+    "title": "Elegía a las Musas",
+    "year": 1825,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/moratin_1825.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Leandro_Fernández_de_Moratín&action=raw",
+    "evidenceQuote": "En 1825 se habían editado en París sus ''Obras dramáticas y líricas''"
+  },
+  {
+    "author": "José Zorrilla",
+    "title": "La fuente",
+    "year": 1837,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/zorrilla_poesias_1837.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=José_Zorrilla&action=raw",
+    "evidenceQuote": "En 1837 apareció su primer libro, ''Poesías''"
+  },
+  {
+    "author": "Duque de Rivas",
+    "title": "El álamo derribado",
+    "year": 1814,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/rivas_poesias_1814.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Duque_de_Rivas&action=raw",
+    "evidenceQuote": "''Poesías'' (1814)"
+  },
+  {
+    "author": "Lope de Vega",
+    "title": "Judit («Cuelga sangriento de la cama al suelo»)",
+    "year": 1602,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/lope_rimas_1602.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw",
+    "evidenceQuote": "En noviembre de 1602, emparedada entre ''La hermosura de Angélica'' y ''La Dragontea'', aparecía en la madrileña imprenta de Pedro Madrigal una colección de sonetos"
+  },
+  {
+    "author": "Francisco de Quevedo",
+    "title": "Soneto («Ya formidable y espantoso suena»)",
+    "year": 1648,
+    "kind": "published",
+    "circa": true,
+    "evidenceFile": "witnesses/years/quevedo_parnaso_1648.txt",
+    "evidenceUrl": "https://es.wikipedia.org/w/index.php?title=Francisco_de_Quevedo&action=raw",
+    "evidenceQuote": "cuya primera parte salió en Madrid en 1648 con el título de ''El Parnaso español"
+  }
+]

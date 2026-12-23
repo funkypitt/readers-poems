@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Cl%C3%A9ment_Marot&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+ | distinctions       = 
+ | adjectifs dérivés  = marotique
+ | œuvres principales = *''L’Adolescence clémentine'' (1532)
+*''La Suite de l'Adolescence clémentine'' (1533)
+*''Les Œuvres'' (1538)

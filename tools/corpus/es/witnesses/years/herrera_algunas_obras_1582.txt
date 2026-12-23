@@ -1,0 +1,42 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Fernando_de_Herrera&action=raw
+FETCHED: 2026-12-23
+NOTE: passages of the article (wikitext)
+
+llas; fue modesto y cortés con todos, pero enemigo de lisonjas; ni las admitió ni las dijo a nadie; vivió sin hacer mal a alguno y sin dar mal ejemplo<ref>Francisco Pacheco, citado por Luis G. Mazorriaga, ''Síntesis de literatura española'', Barcelona: Editorial Amaltea S. A, 1947, p. 184.</ref>}}
+
+En 1582 imprimió en la imprenta de Andrea Pescioni el poemario ''Algunas obras de Fernando de Herrera''.{{sfn|García Aguilar|2022|p=267}} En la portada figura que la obra está dedicada a Fernando Enríquez de Ribera y Cortés, IV marqués de Tarifa.{{sfn|García Aguilar|2022|p=271}} Por esta publicación, no pagó la tasa obligatoria, razón por la cual el hispanista [[Adolphe Coster]] pensó que el libro no fue puesto a la venta. Se trata de un volumen muy raro y, según el filólogo [[José Manuel Blecua Perdices]], no lo conocía ni el propio Pacheco.{{sfn|Herrera|1998|pp=120-121}} En esta obra, Herrera realiza su propia reforma ortográfica, en la cual para la académica [[Begoña López Bueno]] los puntos más importantes son los siguientes:{{sfn|Herre
+[...]
+blicados por el autor ==
+
+* ''Relación de la guerra de Chipre y suceso de la batalla naval de Lepanto'' (Sevilla, 1572){{sfn|García Aguilar|2022|p=165}}
+* ''Obras de Garci Lasso de la Vega con anotaciones de Fernando de Herrera'' (Sevilla, 1580){{sfn|García Aguilar|2022|p=247}}
+** Hay un [[facsímil]] editado por el CSIC en Madrid en 1973 y una reedición del mismo lugar editada por Cátedra en 2001
+* ''Algunas obras de Fernando de Herrera'' (Sevilla, 1582){{sfn|García Aguilar|2022|p=267}}
+* ''Tomás Moro'' (Sevilla, 1592){{sfn|García Aguilar|2022|p=327}}
+** Reeditado por [[Francisco López Estrada]] con la Universidad de Sevilla en 2001
+
+== Libros sobre el autor == 
+
+En 1959 el hispanista italiano [[Oreste Macrì]] publicó un extenso análisis de la obra
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Autor:Fernando_de_Herrera&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the author page on Wikisource
+
+{{Biocitas
+|Ordenar = Herrera
+|Foto=Fernando de Herrera el Divino.jpg
+|Texto='''Fernando de Herrera'''<br />"el Divino"<br />(1534-1597)<br />Escritor y poeta [[portal:España|español]] del Siglo de Oro  
+}}
+== Obras ==
+
+=== Sonetos ===
+(''Por orden alfabético'')
+* [[A Alfonso Ramírez de Arellano]]
+* [[¿Dó vas? ¿dó vas cruel, dó vas? Refrena]]
+* [[A Carlos V]] ''(Temiendo tu valor, tu ardiente espada)''
+* [[A do tienes la luz, Héspero mío]]
+* [[A la derrota de Castelnovo]] ''(Esta desnuda playa, esta llanura)''
+* [[A la derrota del duque de Sajonia por Carlos V]] ''(Do el suelo horrido el Albis

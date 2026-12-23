@@ -1,0 +1,16 @@
+SOURCE: https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%29
+FETCHED: 2026-12-23 (copied on this date from the repository cache tools/.cache, where the build chain had stored the page)
+
+[excerpt of the rendered page: the poem and the date printed under it]
+Вы рождены меня терзать -
+ И речью ласково-холодной, 
+ И принужденностью свободой, 
+ И тем, что трудно вас понять, 
+ И тем, что жребий проклинать
+ Я поневоле должен с вами, 
+ Затем, что глупо мне молчать
+ И тяжело играть словами.
+ Вы рождены меня терзать, 
+ Зане друг другу мы чужие.
+ И ничего, чего другие
+ Не скажут вам, мне не сказать.'' (Июнь 1843)''

@@ -1,0 +1,340 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Henri_de_R%C3%A9gnier&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Régnier}}
+{{Infobox Biographie2
+ | charte            = poète
+ | image             = Henri de Régnier-1917.jpg
+ | lieu de décès     = {{16e arrondissement de Paris}}
+}}
+'''Henri de Régnier''', né le {{date de naissance|28 décembre 1864}} à [[Honfleur]] et mort le {{date de décès|23 mai 1936}} à [[Paris]], est un [[écrivain]] et [[poète]] [[France|français]], proche du [[Symbolisme (art)|symbolisme]].
+
+== Biographie ==
+Issu d'une famille noble de Normandie, Henri de Régnier commence ses études au [[Collège Stanislas de Paris|collège Stanislas]]. Après avoir fait son droit dans la perspective d’entrer dans la diplomatie, il se consacre rapidement aux lettres. À partir de 1885, il commence à publier des vers dans des revues symbolistes de France et de Belgique. Le {{Date|15|juin|1885}}, il publie ses premiers vers, dans la revue ''[[Lutèce (revue)|Lutèce]]''<ref name="HRMD"/>{{rp|35}}, puis dans ''le Scapin''<ref name="BQMS"/>{{rp|21}}.
+
+Admirateur de [[Stéphane Mallarmé|Mallarmé]], aux « mardis » duquel il assiste régulièrement dans sa jeunesse<ref name="BQMS"/>{{rp|18}}, il est d’abord influencé par [[Leconte de Lisle]]<ref name="HRMD"/>{{rp|56}} et surtout par [[José-Maria de Heredia]] dont il épouse, en 1895<ref>[http://archives.paris.fr/a/1/accueil/ Archives de Paris].</ref>, l’une des filles, [[Marie de Hérédia|Marie]], poète elle-même sous le pseudonyme de Gérard d'Houville. Ce mariage n'est pas heureux, et à partir de la fin de l'année 1897, Marie entretient une relation presque stable avec un de ses meilleurs amis, le poète et romancier [[Pierre Louÿs]]. [[Pierre de Régnier]] (dit Tigre), né le {{date-|8 septembre 1898}}, serait le fils de Pierre Louÿs, d’après son biographe [[Jean-Paul Goujon]]<ref name="JPGD">{{Ouvrage|langue=fr|auteur1=[[Jean-Paul Goujon]]|titre=Dossier secret Pierre Louÿs-Marie de Régnier|lieu=Paris|éditeur=[[Christian Bourgois éditeur|Christian Bourgois]]|année=2002|pages totales=188|passage=113|isbn=978-2-267-01631-4|lire en ligne={{Google Livres|page=PA113|K75cAAAAMAAJ}}}}.</ref>.
+
+Dès son premier recueil, ''Poèmes anciens et romanesques'' (1889), il acquiert la notoriété. Ses nombreux volumes de poésie {{incise|''Tel qu’en songe'' (1892), ''Aréthuse'' (1895), ''Les Jeux rustiques et divins'' (1897), ''Les Médailles d’argile'' (1900), ''La Cité des eaux'' (1902), ''La Sandale ailée'' (1905), ''Le Miroir des heures'' (1910)}} demeurent fidèles à l'idéal classique avec toujours plus de liberté dans la forme, entre [[Paul Verlaine|Verlaine]] et [[Paul Valéry|Valéry]], à la rencontre entre le [[Parnasse (poésie)|Parnasse]] et le [[Symbolisme (art)|symbolisme]]. Sa poésie révèle l'influence de [[Jean Moréas]], [[Gustave Kahn]] et [[Stéphane Mallarmé]], et surtout celle de son beau-père, [[José-Maria de Heredia]].
+
+Il écrit également des contes (''Contes à soi-même'' (1893)) et des romans : son œuvre la plus connue, ''La Double maîtresse'' (1900), est un roman [[freud]]ien avant l’heure ; il faut citer aussi ''Le Bon plaisir'' (1902), ''Le Mariage de minuit'' (1903), ''Les Vacances d’un jeune homme sage'' (1903), ''Les Rencontres de M. de Bréot'' (1904), ''Le Passé vivant'' (1905), ''La Peur de l’amour'' (1907), ''La Flambée'' (1909), ''La Pécheresse'' (1920), ''L’Escapade'' (1925), etc. Henri de Régnier a une prédilection pour le {{s-|XVIII|e}} où il puise volontiers ses sujets, parfois scabreux, et dont il pastiche même le style<ref name="HRMD"/>{{rp|257}}.
+
+L’[[Académie française]] lui décerne le [[prix Vitet]] en 1899.
+
+Également [[critique littéraire]], il fait ses débuts de chroniqueur, en 1908, au ''[[Journal des débats]]''<ref name="BQMS">{{Ouvrage|langue=fr|auteur1=[[Bernard Quiriny]]|titre=Monsieur Spleen|sous-titre=notes sur Henri de Régnier|lieu=Paris|éditeur=|année=2013|pages totales=274|passage=101|isbn=978-2-02-110740-1|lire en ligne={{Google Livres|page=PT101|pZ8rDb9JXMMC}}}}.</ref>{{rp|101}}, avant de tenir le feuilleton littéraire du ''[[Le Figaro|Figaro]]'' de 1919<ref name="BQMS"/>{{rp|101}} à 1936<ref name="MDOF">{{Ouvrage|langue=fr|auteur1=Maud Dubois|titre=L’Œuvre sans fin|sous-titre=réception des romans de Monique Saint-Hélier par la critique française (1932-1955)|lieu=Genève|éditeur=Droz|année=2013|pages totales=494|passage=220|isbn=978-2-600-31762-7|lire en ligne={{Google Livres|page=PT220|Q2NmDwAAQBAJ}}}}.</ref>. Il est un grand ami du peintre [[Henri Farge]]<ref name="CPFC">{{Ouvrage|langue=fr|auteur1=Catherine Pozzi|titre=La Flamme et la Cendre|sous-titre=correspondance|lieu=Paris|éditeur=Gallimard|année=2006|pages totales=707|passage=494|isbn=978-2-07-077254-4|lire en ligne={{Google Livres|page=494|TjllAAAAMAAJ}}}}.</ref> et d'[[Antonio de La Gandara]], qu’il qualifie d’{{Citation|aimable dessinateur whistlérien}}, dans son journal<ref name="CGHR">{{Ouvrage|langue=fr|titre=Correspondance générale|lieu=Paris|éditeur=L’Âge d’homme|année=|passage=595, note 3|isbn=|lire en ligne={{Google Livres|page=PA595|JAa2IN5NUEC}}}}.</ref>.
+
+Ayant vécu un temps [[rue de Magdebourg]]<ref>{{Lien web|langue=fr|titre=Discours de réception de Jacques de Lacretelle {{!}} Académie française|url=http://www.academie-francaise.fr/discours-de-reception-de-jacques-de-lacretelle#|site=www.academie-francaise.fr|consulté le=2018-05-31}}</ref>, il fréquente les salons de la haute société parisienne, notamment celui de la [[Rosalie de Fitz-James|comtesse de Fitz-James]]<ref name="BAPM">{{Ouvrage|langue=fr|auteur1=Bernard Auffray|titre=Pierre de Margerie (1861-1942) et la vie diplomatique de son temps|lieu=Paris|éditeur=Klincksiek|année=1976|pages totales=528|passage=116|isbn=978-2-252-01827-9|lire en ligne={{Google Livres|page=116|i-sAAAAAMAAJ}}}}.</ref>, des [[Robert de Bonnières|Bonnières]], de la [[Isabelle Crombez|comtesse de La Baume-Pluvinel]] au [[palais Dario]], ou de [[Madeleine Lemaire]]<ref name="HRMD">{{Ouvrage|langue=fr|auteur1=[[Patrick Besnier]]|titre=Henri de Régnier|sous-titre=de Mallarmé à l’Art Déco|lieu=Paris|éditeur=Fayard|année=2015|pages totales=532|passage=91|isbn=978-2-213-68921-0|lire en ligne={{Google Livres|page=PT91|q5DCBwAAQBAJ}}}}.</ref>{{rp|91}}.
+[[Fichier:Tombe de Henri de Regnier (division 86).jpg|vignette|Tombe d´Henri de Regnier (cimetière du père Lachaise, div 86).]]
+Il est inhumé au [[cimetière du Père-Lachaise]]<ref>{{86e}} division. Voir {{Ouvrage|langue=fr|auteur1=Michel Dansel|titre=Au Père-Lachaise|sous-titre=son histoire, ses secrets, ses promenades|lieu=Paris|éditeur=Fayard|année=1973|pages totales=269|passage=109|isbn=978-2-213-63233-9|lire en ligne={{Google Livres|page=109|KUcKAQAAIAAJ}}}}.</ref>.
+
+=== Élection à l’Académie française ===
+[[Fichier:Henri de Régnier by Vallotton.jpg|vignette|Portrait d'Henri de Régnier par [[Félix Vallotton]] paru dans ''Le Livre des masques'' de [[Remy de Gourmont]] (1898).]]
+
+En {{date-|mars 1908}}, il se présente une première fois à l’[[Académie française]], au fauteuil d’[[André Theuriet]]<ref name="CGLA">{{Ouvrage|langue=fr|auteur1=[[Christian Gury]]|titre=Les Académiciennes|lieu=Paris|éditeur=Kimé|année=1996|pages totales=255|passage=92|isbn=978-2-84174-038-3|lire en ligne={{Google Livres|page=92|AbuRAAAAIAAJ}}}}.</ref>, mais c’est [[Jean Richepin]] qui enlève le siège. Rentré chez lui, Henri de Régnier se serait laissé tomber dans un fauteuil en murmurant {{citation|José Maria !}}<ref name="PNAS">{{Ouvrage|langue=fr|auteur1=Jean-Charles Cozic|auteur2=Daniel Garnier|titre=La Presse à Nantes|sous-titre=les années Schwob|lieu=Paris|éditeur=Atalante|année=2008|pages totales=399|passage=113|isbn=978-2-84172-396-6|lire en ligne={{Google Livres|page=113|f9wqAQAAIAAJ}}}}.</ref>. Enfin élu, par dix-huit voix, le {{date-|9 février 1911}}, contre [[Pierre de Nolhac]], au fauteuil d’[[Eugène-Melchior de Vogüé]], c’est le comte [[Albert de Mun]] qui le reçoit, le {{Date|18|janvier|1912}}. Le discours par lequel il s’acquitte de cette tâche, et qu’il prononce, contre tous les usages, debout, prend les apparences d’un éreintement. Parlant des romans de Régnier, il déclare : {{Citation bloc|Je les ai lus, ces romans, je les ai tous lus et jusqu’au bout, car j’ai été capitaine de cuirassiers. Mais pour parler davantage, entre les graves images qui gardent notre Coupole, des aventures de vos Amants singuliers, des Rencontres de M. de Bréot et des Tentations de M. Nicolas de Galandot, convenez monsieur que je ne suis plus assez cuirassier…<ref name="VLBE">{{Ouvrage|langue=fr|auteur1=Géraldi Leroy|auteur2=Julie Bertrand-Sabiani|titre=La Vie littéraire à la Belle Époque|lieu=Paris|éditeur=FeniXX|année=1998|pages totales=392|passage=147|isbn=978-2-13-068314-8|lire en ligne={{Google Livres|page=PT147|L7N2DwAAQBAJ}}}}.</ref>}} Si les pointes à l’endroit du récipiendaire sont de coutume dans les réceptions académiques, on n’avait pas entendu de critique aussi ferme d’un nouvel élu depuis l’entrée d’[[Alfred de Vigny]]. Henri de Régnier reçoit à son tour [[Pierre de La Gorce]] en 1917, [[René Boylesve]] en 1919, [[Henry Bordeaux]] en 1920 et [[Pierre Benoit]] en 1932.
+
+De 1908 à 1911, il fait partie du [[club des Longues moustaches]] qui se réunit au [[caffè Florian]]<ref name="LCLM">{{Ouvrage|langue=fr|auteur1=Michel Bulteau|titre=Le Club des longues moustaches|lieu=Paris|éditeur=La Table Ronde|année=2018|pages totales=208|isbn=978-2-7103-8720-6|lire en ligne={{Google Livres|page=|o0BMDwAAQBAJ}}}}.</ref>.
+
+== Distinctions ==
+* {{décoration|GOLH}}
+
+== Œuvres ==
+[[Fichier:Lettre Régnier.jpg|vignette|Lettre d'Henri de Régnier.]]
+[[Fichier:Plaque Henri de Régnier- Gérard d'Houville, 24 rue Boissière, Paris 16.jpg|vignette|Plaque commémorative apposée au domicile parisien d'Henri de Régnier et de [[Marie de Heredia]] au {{numéro|24}} de la [[rue Boissière]].]]
+
+=== Poésies ===
+* ''Lendemains'', poésie, Paris, [[Léon Vanier|Vanier]], 1885.
+* ''Apaisement'', poésie, Paris, Vanier, 1886, in-12.
+* ''Sites'', poèmes, Paris, Vanier, 1887, in-8°.
+* ''Épisodes'', poèmes, Paris, Vanier, 1888.
+* ''Poèmes anciens et romanesques'', 1887-1889, Paris, [[Librairie de l'art indépendant]], 1890.
+* ''Épisodes, Sites et Sonnets'', poèmes, Paris, Vanier, 1891, in-12.
+* ''Tel qu'en songe'', poèmes, Paris, Librairie de l'Art Indépendant, 1892.
+* ''Aréthuse'', poèmes, Paris, Librairie de l'Art Indépendant, 1895, in-8°, {{Gallica|id=bpt6k54540151}}.
+* ''Poèmes, 1887-1892'' (''Poèmes anciens et romanesques. Tel qu'en songe''), Paris, Soc. du Mercure de France, 1895, {{Gallica|id=bpt6k825683}}.
+* ''Les'' ''Jeux rustiques et divins ''(''Aréthuse. Les Roseaux de la flûte. Inscriptions pour les Treize Portes de la Ville. La Corbeille des Heures. Poèmes divers''), Paris, Soc. du Mercure de France, 1897, in-12, {{Gallica|id=bpt6k82569f}}.
+* ''Premiers poèmes ''(''Les Lendemains. Apaisement. Sites. Episodes. Sonnets. Poésies diverses''), Paris, Soc. du Mercure de France, 1899, {{Gallica|id=bpt6k82567r}}.
+* ''Les Médailles d'Argile'', poèmes, Paris, Soc. du Mercure de France, 1900, {{Gallica|id=bpt6k82588q}}.
+* ''La Cité des eaux'' (poésie), 1902, {{Gallica|id=bpt6k825710}}.
+* ''La Sandale ailée, 1903-1905'' (poésie), 1906. [https://gallica.bnf.fr/ark:/12148/bpt6k97347371.texteImage Disponible sur Gallica] 
+* ''Le Miroir des heures'' (poésie), 1910.
+* ''1914-1916, poésies'', 1918.
+* ''Vestigia flammae'' (poésie), 1921.
+* ''Le Miracle du fil'' (sonnets), 1927, {{Gallica|id=bpt6k54758644}}.
+* ''Flamma tenax, 1922-1928'', poèmes, 1928.
+* ''Choix de poèmes'', 1931.
+* ''Airs pour l'écho'' (poésie), 1933.
+
+=== Romans, contes et nouvelles ===
+* ''Contes à soi-même'', prose, Paris, Librairie de l'Art Indépendant, 1894.
+* ''Le Bosquet de Psyché'', prose. Bruxelles, Lacomblez, 1894, petit in-12 (250 ex. numérotés) {{Gallica|id=bpt6k825892}}.
+* ''Le Trèfle noir'', prose, Paris, Soc. du Mercure de France, 1895, in-18.
+* ''La Canne de Jaspe ''(''M. d'Amercœur. Le Trèfle noir. Contes à soi-même''), contes, Paris, Soc. du Mercure de France, 1897.
+* ''Le Trèfle blanc'', prose, Paris, Soc. du Mercure de France, 1899, {{Gallica|id=bpt6k82566d}}.
+* ''La Double Maîtresse'', roman, Paris, Soc. du Mercure de France, 1900, {{Gallica|id=bpt6k810701}}.
+* ''Les Amants singuliers'', 1901.
+* ''Figures et caractères'', 1901, {{Gallica|id=bpt6k82572b}}.
+* ''Le Bon Plaisir'', 1902.
+* ''Les Vacances d'un jeune homme sage'' (roman), 1903, {{Gallica|id=bpt6k66213j}}.
+* ''Le Mariage de minuit'', 1903, {{Gallica|id=bpt6k3410382q}}.
+* ''Les Rencontres de M. de Bréot'', 1904.
+* ''Le Passé vivant'' (roman), 1905, {{Gallica|id=bpt6k811035}}.
+* ''Moi, Elle et Lui'' ([[Mercure de France]], {{date-|janvier 1906}}).
+* ''L'Amour et le Plaisir'', 1906.
+* ''Esquisses vénitiennes'', 1906.
+* ''Sujets et paysages'', 1906.
+* ''La Peur de l'amour'', 1907.
+* {{Article
+ | auteur1                = 
+ | illustrateur           = [[Pierre Vignal]]
+ | titre                  = L'encrier rouge
+ | périodique             = L'Illustration
+ | date                   = décembre 1907
+ | pages                  = 11-17
+ | lire en ligne          = https://commons.wikimedia.org/wiki/Category:L%27Illustration_-_No%C3%ABl_1907 
+}}.
+* ''Couleur du temps'', 1909.
+* ''La Flambée'', 1909.
+* ''Contes de France et d'Italie'', 1912.
+* ''L'Amphisbène'' (roman), 1912, {{Gallica|id=bpt6k411310k}}.
+* ''Portraits et souvenirs'', 1913.
+* ''Le Plateau de laque'', 1913, {{Gallica|id=bpt6k82570n}}.
+* ''Romaine Mirmault'' (roman), 1914, {{Gallica|id=bpt6k4113143}}.
+* ''L'Illusion héroïque de Tito Bassi'' (roman), 1916, {{Gallica|id=bpt6k411311z}}.
+* ''Histoires incertaines'', 1919.
+* ''La Pécheresse'' (histoire d'amour), 1920.
+* ''Les Bonheurs perdus'', 1924, {{Gallica|id=bpt6k805976}}.
+* ''Le Divertissement provincial'' (roman), 1925, {{Gallica|id=bpt6k411312b}}.
+* ''L'entrevue'', 1925.
+* ''Proses datées'', 1925, {{Gallica|id=bpt6k9622523}}.
+* ''Baudelaire et les Fleurs du mal'', 1925.
+* ''Paray-le-Monial'', 1926.
+* ''Contes pour chacun de nous'', 1926.
+* ''L'Escapade'', 1926.
+* ''Monsieur d'Armercœur'', 1927.
+* ''Le Pavillon fermé'', 1927.
+* ''Contes vénitiens'', 1927.
+* ''L'Altana ou la vie vénitienne (1899-1924)'', 2 vol., 1928, {{Gallica|id=bpt6k4113088}}, {{Gallica|id=bpt6k411309n}}.
+* ''Lui, ou les Femmes et l'Amour'', 1928, {{Gallica|id=bpt6k411313q}}.
+* ''Le Vrai Bonheur ou les amants de Stresa'', 1929.
+* ''Le Voyage d'amour ou l'initiation vénitienne'', 1930.
+* {{Wikisource|titre= Nos Rencontres. Escales en Méditerranée|lien=Escales en Méditerranée|éditeur=|lieu=|date=1930|livre=|epub=)}}.
+* ''Lettres diverses et curieuses, écrites par plusieurs à l'un d'entre eux'', 1933.
+* ''De mon temps'', 1933.
+* ''Histoire des décorations françaises'', publié sous la direction et avec une préface d'Henri de Régnier, par A. Anchel et P.-F. Caillé, Paris, Javal et Bourdeaux, frontispice de [[Auguste Leroux]], 1933.
+* ''Le Paradis retrouvé, contes choisis'' (posthume), 1937.
+* ''Images vénitiennes'' (s. d.) {{Gallica|id=bpt6k1187787}}.
+* ''Réveil d'été''.
+* {{Ouvrage|langue=fr|auteur1=Bernard Quiriny|directeur1=oui|titre=L’égoïste est celui qui ne pense pas à moi|lieu=Paris|éditeur=Garnier-Flammarion|année=2015|pages totales=180|format livre=18 cm|isbn=978-2-08-137675-5|oclc=945357425|lire en ligne=https://books.google.com/books?id=r6_ZCgAAQBAJ&printsec=frontcover}}.
+* Henri de Régnier " La pécheresse " illustrations de Brunelleschi, Éditions du Nord Albert Parmentier, Bruxelles, 1944
+
+=== Journal ===
+* ''Les Cahiers inédits 1887-1936'', Pygmalion, 2002
+
+== Poèmes mis en musique ==
+* [[Albert Roussel]], ''Le Départ, Vœu, Le Jardin mouillé, Madrigal lyrique'' (1903)'', Adieux, Invocation, Nuit d'automne, Odelette'' (1907), ''La Menace'' (1908) :
+* [[Ethel Smyth]], ''[[Quatre Songs|Quatre mélodies]]'' pour voix et orchestre de chambre (1907) sur des poèmes de Régnier (Odelette, La Danse, Chrysilla),  tirés de ''Les Médailles d'argile'', et "Ode anacréontique" traduite par Leconte de Lisle ;
+* [[Reynaldo Hahn]], ''Les Fontaines'' (1910) ;
+* [[André Caplet]], ''Nuit d’automne'' (1915)
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+
+=== Bibliographie ===
+* {{Ouvrage|langue=fr|auteur1=[[Patrick Besnier]]|titre=Henri de Régnier|sous-titre=de Mallarmé à l’Art Déco|lieu=Paris|éditeur=Fayard|année=2015|pages totales=526|format livre=24 cm|isbn=978-2-213-68921-0|oclc=938255663|lire en ligne={{Google Livres|q5DCBwAAQBAJ}}}}.
+* {{Ouvrage|langue=fr|auteur1=[[Jean-Paul Goujon]]|titre=Dossier secret Pierre Louÿs-Marie de Régnier|lieu=Paris|éditeur=[[Christian Bourgois éditeur|Christian Bourgois]]|année=2002|pages totales=188|isbn=978-2-267-01631-4|lire en ligne={{Google Livres|K75cAAAAMAAJ}}}}.
+* [[Ernest Raynaud]], "Henri de Régnier", ''En marge de La Mêlée Symboliste'', Mercure de France, 1936, p.&nbsp;221-234.
+* Louis Lévy, « Henri de Régnier », en couverture un portrait d'Henri de Régnier par [[Bécan (dessinateur)|Bernard Bécan]], ''[[Les Hommes du jour]]'' {{Numéro|68}}, Éditions Henri Fabre, 1933.
+* {{Ouvrage|langue=fr|auteur1=[[Bernard Quiriny]]|titre=Monsieur Spleen|sous-titre=notes sur Henri de Régnier, suivi d’un Dictionnaire des maniaques|lieu=Paris|éditeur=|année=2013|pages totales=274|format livre=21 cm|isbn=978-2-02-110740-1|oclc=883530982|lire en ligne={{Google Livres|page=PT101|pZ8rDb9JXMMC}}}}.
+*[[Paul Léautaud]], [https://leautaud.com/telech-notice-regnier/ Henri de Régnier <sub>(lire en ligne</sub>]<sub>)</sub>, Edward Sansot 1904, 51 pages.
+
+=== Filmographie ===
+* ''[[Curiosa]]'', [[Drame (cinéma)|drame]] [[film historique|historique]] [[Cinéma français|français]] réalisé par [[Lou Jeunet]], sorti en [[2019 au cinéma|2019]].
+
+=== Liens externes ===
+{{Liens}}
+* [https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/316133 Base Léonore]
+
+{{Palette
+|{{Palette Succession/Académie française|avant=[[Eugène-Melchior de Vogüé]]|Numéro=39|Période=1911-1936|après=[[Jacques de Lacretelle]]
+}}
+|{{Palette Composition Académie française
+|jour=election
+|date=9 février 1911
+|précédent=Hippolyte Langlois#election
+|suivant=Henry Roujon#election
+|fauteuil1=Charles de Freycinet
+|fauteuil2=Jean Richepin
+|fauteuil3=Émile Faguet
+|fauteuil4=Maurice Barrès
+|fauteuil5=Pierre de Ségur
+|fauteuil6=Ernest Lavisse
+|fauteuil7=Émile Ollivier (homme politique)|nom_fauteuil7=Émile Ollivier
+|fauteuil8=Albert de Mun
+|fauteuil9=Marcel Prévost
+|fauteuil10=Jean Aicard
+|fauteuil12=Paul Hervieu
+|fauteuil13=Pierre Loti
+|fauteuil14=Henry Houssaye
+|fauteuil15=Henri Lavedan
+|fauteuil16=Alexandre Ribot
+|fauteuil17=Frédéric Masson
+|fauteuil18=Melchior de Vogüé (archéologue)|nom_fauteuil18=Melchior de Vogüé
+|fauteuil19=Paul Deschanel
+|fauteuil20=Jules Lemaître
+|fauteuil21=Étienne Lamy
+|fauteuil22=Eugène Brieux
+|fauteuil23=Alfred Mézières
+|fauteuil24=Henri Poincaré
+|fauteuil25=Maurice Donnay
+|fauteuil26=René Doumic
+|fauteuil27=Paul-Gabriel d’Haussonville|nom_fauteuil27=P. G. d’Haussonville
+|fauteuil29=Gabriel Hanotaux
+|fauteuil30=René Bazin
+|fauteuil31=Edmond Rostand
+|fauteuil32=Hippolyte Langlois
+|fauteuil33=Paul Bourget
+|fauteuil34=Raymond Poincaré
+|fauteuil35=Jules Claretie
+|fauteuil36=Louis Duchesne
+|fauteuil37=Paul Thureau-Dangin
+|fauteuil38=Anatole France
+|fauteuil39=Henri de Régnier
+|fauteuil40=Francis Charmes
+|date1=1870|membre1=Émile Ollivier (homme politique)|nom_membre1=Émile Ollivier
+|date2=1874|membre2=Alfred Mézières
+|date3=1888|membre3=Paul-Gabriel d’Haussonville
+|date4=1888|membre4=Jules Claretie
+|date5=1890|membre5=Charles de Freycinet
+|date6=1891|membre6=Pierre Loti
+|date7=1892|membre7=Ernest Lavisse
+|date8=1893|membre8=Paul Thureau-Dangin
+|date9=1894|membre9=Paul Bourget
+|date10=1894|membre10=Henry Houssaye
+|date11=1895|membre11=Jules Lemaître
+|date12=1896|membre12=Anatole France
+|date13=1897|membre13=Albert de Mun
+|date14=1897|membre14=Gabriel Hanotaux
+|date15=1898|membre15=Henri Lavedan
+|date16=1899|membre16=Paul Deschanel
+|date17=1900|membre17=Paul Hervieu
+|date18=1900|membre18=Émile Faguet
+|date19=1901|membre19=Melchior de Vogüé (archéologue)|nom_membre19=Melchior de Vogüé
+|date20=1901|membre20=Edmond Rostand
+|date21=1903|membre21=Frédéric Masson
+|date22=1903|membre22=René Bazin
+|date23=1905|membre23=Étienne Lamy
+|date24=1906|membre24=Alexandre Ribot
+|date25=1906|membre25=Maurice Barrès
+|date26=1907|membre26=Maurice Donnay
+|date27=1907|membre27=Pierre de Ségur
+|date28=1908|membre28=Francis Charmes
+|date29=1908|membre29=Jean Richepin
+|date30=1908|membre30=Henri Poincaré
+|date31=1909|membre31=Raymond Poincaré
+|date32=1909|membre32=Eugène Brieux
+|date33=1909|membre33=Jean Aicard
+|date34=1909|membre34=René Doumic
+|date35=1909|membre35=Marcel Prévost
+|date36=1910|membre36=Louis Duchesne
+|date37=1911|membre37=Hippolyte Langlois
+|date38=1911|membre38=Henri de Régnier
+}}
+|{{Palette Composition Académie française
+|jour=deces
+|date=23 mai 1936
+|précédent=Henri-Robert#deces
+|suivant=Edmond Jaloux#election
+|fauteuil1=Émile Picard
+|fauteuil2=Émile Mâle
+|fauteuil3=André Chaumeix
+|fauteuil4=Louis Bertrand (écrivain)|nom_fauteuil4=Louis Bertrand
+|fauteuil5=Louis Madelin
+|fauteuil6=Pierre Benoit
+|fauteuil7=Henri Bergson
+|fauteuil8=Alfred Baudrillart
+|fauteuil9=Marcel Prévost
+|fauteuil10=Léon Bérard (homme politique)|nom_fauteuil10=Léon Bérard
+|fauteuil11=Georges Goyau
+|fauteuil12=Abel Bonnard
+|fauteuil13=Louis Gillet
+|fauteuil14=Louis Franchet d'Espèrey|nom_fauteuil14=L. Franchet d'Espèrey
+|fauteuil15=Henri Lavedan
+|fauteuil17=Georges Lecomte
+|fauteuil18=Philippe Pétain
+|fauteuil19=Maurice Paléologue
+|fauteuil20=Henry Bordeaux
+|fauteuil21=André Chevrillon
+|fauteuil22=François Mauriac
+|fauteuil23=Abel Hermant
+|fauteuil24=Édouard Estaunié
+|fauteuil25=Maurice Donnay
+|fauteuil26=René Doumic
+|fauteuil27=Auguste de La Force
+|fauteuil28=Claude Farrère
+|fauteuil29=Gabriel Hanotaux
+|fauteuil30=Georges Duhamel
+|fauteuil31=Joseph Bédier
+|fauteuil35=Maxime Weygand
+|fauteuil36=André Bellessort
+|fauteuil37=Maurice de Broglie (physicien)|nom_fauteuil37=Maurice de Broglie
+|fauteuil38=Paul Valéry
+|fauteuil39=Henri de Régnier
+|date1=1897|membre1=Gabriel Hanotaux
+|date2=1898|membre2=Henri Lavedan
+|date3=1907|membre3=Maurice Donnay
+|date4=1909|membre4=René Doumic
+|date5=1909|membre5=Marcel Prévost
+|date6=1911|membre6=Henri de Régnier
+|date7=1914|membre7=Henri Bergson
+|date8=1918|membre8=Alfred Baudrillart
+|date9=1919|membre9=Henry Bordeaux
+|date10=1920|membre10=Joseph Bédier
+|date11=1920|membre11=André Chevrillon
+|date12=1922|membre12=Georges Goyau
+|date13=1923|membre13=Édouard Estaunié
+|date14=1924|membre14=Georges Lecomte
+|date15=1924|membre15=Émile Picard
+|date16=1925|membre16=Louis Bertrand (écrivain)|nom_membre16=Louis Bertrand
+|date17=1925|membre17=Auguste de La Force
+|date18=1925|membre18=Paul Valéry
+|date19=1927|membre19=Abel Hermant
+|date20=1927|membre20=Émile Mâle
+|date21=1927|membre21=Louis Madelin
+|date22=1928|membre22=Maurice Paléologue
+|date23=1929|membre23=Philippe Pétain
+|date24=1930|membre24=André Chaumeix
+|date25=1931|membre25=Pierre Benoit
+|date26=1931|membre26=Maxime Weygand
+|date27=1932|membre27=Abel Bonnard
+|date28=1933|membre28=François Mauriac
+|date29=1934|membre29=Maurice de Broglie (physicien)|nom_membre29=Maurice de Broglie
+|date30=1934|membre30=Léon Bérard (homme politique)|nom_membre30=Léon Bérard
+|date31=1934|membre31=Louis Franchet d'Espèrey
+|date32=1935|membre32=André Bellessort
+|date33=1935|membre33=Claude Farrère
+|date34=1935|membre34=Louis Gillet
+|date35=1935|membre35=Georges Duhamel
+}}
+}}
+{{Palette Irène Némirovsky}}
+{{Portail|littérature française|poésie|Académie française}}
+
+{{CLEDETRI:Regnier, Henri de}}
+[[Catégorie:Grand officier de la Légion d'honneur]]
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Poète français du XXe siècle]]
+[[Catégorie:Romancier français du XXe siècle]]
+[[Catégorie:Poète symboliste français]]
+[[Catégorie:Librettiste de ballet]]
+[[Catégorie:Noble français du XIXe siècle]]
+[[Catégorie:Noble français du XXe siècle]]
+[[Catégorie:Écrivain normand]]
+[[Catégorie:Membre de la commission du Dictionnaire de l'Académie française]]
+[[Catégorie:Membre d'honneur de l'Académie d'Aix]]
+[[Catégorie:Élève du collège Stanislas de Paris]]
+[[Catégorie:Naissance en décembre 1864]]
+[[Catégorie:Naissance à Honfleur]]
+[[Catégorie:Décès en mai 1936]]
+[[Catégorie:Décès dans le 16e arrondissement de Paris]]
+[[Catégorie:Décès à 71 ans]]
+[[Catégorie:Personnalité inhumée au cimetière du Père-Lachaise (division 86)]]

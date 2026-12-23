@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Home%20Thoughts%20from%20Abroad
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Home Thoughts, from Abroad" is a poem by Robert Browning. It was written in 1845 while Browning was on a visit to northern Italy, and was first published in his Dramatic Romances and Lyrics. It is considered an exemplary work of Romantic literature for its evocation of a sense of longing and sentimental references to natural beauty.
+
+

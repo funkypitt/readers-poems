@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=On%20My%20First%20Sonne
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"On My First Sonne" is a poem by Ben Jonson, written after the death of his seven-year-old son (Benjamin) in the 1603 London plague. It was first published in 1616. The poem, a reflection on a father's pain in his young son's death, is rendered more acutely moving when compared with Jonson's other, usually more cynical or mocking, poetry. It is clearly different from the poem written about his daughter's death, which does not show the loss on such an intense level.

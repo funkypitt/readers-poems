@@ -1,0 +1,66 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Author:Alice_Christiana_Gertrude_Thompson_Meynell&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{author
+ | firstname    = Alice Christiana Gertrude Thompson
+ | lastname     = Meynell
+ | last_initial = Me
+ | description  = English writer, poet, editor, critic, and suffragist {{EB1911 contributor|{{sc|A. Me.}}}}{{CE contributor complete}}
+ }}
+
+==Works==
+* ''[[The poor Sisters of Nazareth]]'' (1889)
+* ''[[The children]]'' (1896) {{external scan link|http://www.gutenberg.org/files/2012/2012-h/2012-h.htm}}
+* ''London impressions'': etchings and pictures in photogravure (1898) {{external scan link|http://archive.org/details/londonimpression00meynuoft}}
+* ''John Ruskin'' (1900) {{external scan link|http://archive.org/details/johnruskin00mey}}
+* ''Children of the old masters'', Italian school (1903) {{external scan link|http://archive.org/details/childrenofoldmas00meynrich}}
+* ''[[Samuel Johnson (Meynell & Chesterton)|Samuel Johnson]]'' (1911, with [[Author:G. K. Chesterton|G. K. Chesterton]])
+* ''Mary, the Mother of Jesus: an Essay'' (1912) {{external scan link|http://archive.org/details/marymotherofjes00meynuoft}}
+* ''Childhood'' (1913)
+* ''Hearts of Controversy'' (1917)
+* ''The School of Poetry'' (1923)
+* {{EB1911 Link|Browning, Elizabeth Barrett}}
+
+===Poetry===
+* [[Author:Alice Meynell/Index of poem titles|'''Index of Titles''']]
+* ''[[Preludes (Meynell)|Preludes]]'' (1875)
+* ''Poems'' (1893, 10th ed. 1911) {{external scan link|http://archive.org/details/poemsmeyne00meyn}}
+* "Unto us a Son is born", a poem (c. 1895)
+* ''Other poems'' (1896, ten poems, privately printed)
+* ''Later poems'' (1901 or 1902) (contains all of ''The Shepherdess, etc.'' (1914), plus two more poems) {{external scan link|http://archive.org/details/laterpoems00meyniala}}
+* ''The Shepherdess, and other poems'' (1914) (all poems contained in ''Later poems'', 1902)
+* ''[[Poems (Meynell, 1921)|Poems]]'', collected edition (April 1913; 8th impr. Jan 1919; 9th impr. May 1921, enlarged ed.)
+* ''Ten poems by Alice Meynell (1913-1915)'' (1915; all poems contained in ''A father of women, etc.'', 1917)
+* ''Poems of the war'' (1915, privately printed by Clement Shorter)
+* "[[The Book of the Homeless/In Sleep|In Sleep]]", from ''[[The Book of the Homeless]]'' (1916)
+* ''[[A father of women, and other poems]]'' (1917, incorp. into above 1919 collected edition)
+* ''Last Poems'' (1923)
+* ''The poems of Alice Meynell'', complete edition (1923)
+;Anthologized:
+*'[[The Year's at the Spring: An Anthology of Recent Poetry/Meynell, Alice|Meynell, Alice]]', ''The Year's at the Spring'', 1920. Illustrated by Harry Clarke.
+**A Dead Harvest [[The Year's at the Spring: An Anthology of Recent Poetry/Meynell, Alice#57|p. 57]]; November Blue [[The Year's at the Spring: An Anthology of Recent Poetry/Meynell, Alice#58|p. 58]]; The Shepherdess [[The Year's at the Spring: An Anthology of Recent Poetry/Meynell, Alice#59|p. 59]].
+
+===Essays===
+* ''[[The rhythm of life, and other essays]]'' (1893) {{external scan link|http://www.gutenberg.org/files/1276/1276-h/1276-h.htm}}
+* ''[[The colour of life, and other essays on things seen and heard]]'' (1896) {{external scan link|http://www.gutenberg.org/files/1205/1205-h/1205-h.htm}}
+* ''[[The spirit of place, and other essays]]'' (1899)
+* ''Ceres' runaway, and other essays'' (1910) {{external scan link|http://www.gutenberg.org/files/1295/1295-h/1295-h.htm}}
+* ''Essays'' (1914, not exhaustive)
+* ''The second person singular, and other essays'' (1921)
+
+===As editor===
+* ''The Flower of the Mind: A Choice among the best Poems'' (1898) an anthology of poems, with introduction and notes by Meynell {{Commons link|The flower of the mind; a choice among the best poems (IA flowerofmind00meyn).pdf}} <!-- See talk page for a cross-referenced list of included authors and texts. As of this writing, many of these aren't listed on their matching author's pages; this is ongoing WIP (including wrt. other poetry anthologies that may share much of the same content) --> 
+
+==Works about Meynell==
+* {{SBDEL link|Meynell, Mrs. Alice (Thompson)|app}}
+* "[[The Poets' Chantry/Alice Meynell|Alice Meynell]]", a biographical sketch from ''[[The Poets' Chantry]]'' (1912) by [[Author:Katherine Brégy|Katherine Brégy]].
+* "[[To Alice Meynell]]", a poem by [[Author:Florence Earle Coates|Florence Earle Coates]] (1912)
+* Mentioned in a [[Letter from Florence Earle Coates to Miss Katherine Brégy (24 September 1912)|letter from Florence Earle Coates to Katherine Brégy]] (24 September 1912).
+
+
+{{PD-old}}
+{{authority control}}
+
+[[Category:English authors]]
+[[Category:English poets]]

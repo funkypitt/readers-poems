@@ -1,0 +1,96 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=La_Mort_et_le_B%C3%BBcheron&action=raw
+FETCHED: 2026-12-23
+{{Ébauche|littérature française}}
+{{Infobox Livre
+ | titre              = La Mort et le bûcheron
+ | auteur             = [[Jean de La Fontaine]]
+ | genre              = [[Fable]]
+ | pays               = {{France}}
+ | lieuparution       = [[Paris]]
+ | éditeur            = [[Claude Barbin (libraire)|Claude Barbin]]
+ | dateparution       = [[1668 en littérature|1668]]
+ | image              = PL Jean de La Fontaine Bajki 1876 page125.png
+ | légende            = Illustration de [[Gustave Doré]].
+ | dessinateur        = 
+ | artiste_couverture = 
+ | série              = 
+ | collection         = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[La Mort et le Malheureux]]
+ | suivant            = [[L'Homme entre deux âges et ses deux maîtresses]]
+ | langue             = 
+}}
+
+'''''La Mort et le Bûcheron''''' est la seizième [[fable]] du livre {{I}} de [[Jean de La Fontaine]] situé dans le premier recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1668]]. La fable a été illustrée en musique par [[Francis Poulenc]] dans ''Les Animaux modèles'' en 1942.
+
+La fable La mort et le Bûcheron est liée à la fable [[La Mort et le Malheureux]]. C'est une fable double comme [[Le Lion et le Rat]] / [[La Colombe et la Fourmi]], [[Le Loup, la Chèvre et le Chevreau]] / [[Le Loup, la Mère et l'Enfant]], [[Le Pâtre et le Lion]] / [[Le Lion et le Chasseur]] et [[Le Héron (La Fontaine)|Le Héron]] / [[La Fille]].
+[[Fichier:PL Jean de La Fontaine Bajki 1876 051.png|centré|vignette|Illustration de Gustave Doré (1876)]]
+
+== Texte ==
+LA MORT ET LE BÛCHERON
+
+[Ésope<ref>{{Lien web|langue=français grec|auteur1=Ésope|traducteur=Émile Chambry|titre=LE VIEILLARD ET LA MORT|url=https://archive.org/details/EsopeFablesEmileChambry/page/n123/mode/2up|site=archive.org|périodique=|date=1927|consulté le=}}</ref>]
+
+<br />
+[[Fichier:Rabier - Fables de La Fontaine - La Mort et le bûcheron.jpg|gauche|vignette|Illustration de [[Benjamin Rabier]] (1906)]]
+[[Fichier:Alphonse Legros - La Mort et le Bûcheron (5th Plate) - 1921.1425 - Cleveland Museum of Art.tif|vignette|Estampe de Alphonse Legros (1880)]]
+
+{{vers|texte=Un pauvre Bûcheron, tout couvert de ramée,
+Sous le faix du fagot aussi bien que des ans
+Gémissant et courbé, marchait à pas pesants,
+Et tâchait de gagner sa chaumine enfumée.
+Enfin, n'en pouvant plus d'effort et de douleur,
+Il met bas son fagot, il songe à son malheur.
+Quel plaisir a-t-il eu depuis qu'il est au monde ?
+En est-il un plus pauvre en la machine ronde ?
+Point de pain quelquefois, et jamais de repos.
+Sa femme, ses enfants, les soldats, les impôts,
+       Le créancier, et la corvée
+Lui font d'un malheureux la peinture achevée.
+Il appelle la Mort. Elle vient sans tarder,
+       Lui demande ce qu'il faut faire
+       "C'est, dit-il, afin de m'aider
+À recharger ce bois ; tu ne tarderas guère."
+       Le trépas vient tout guérir ;
+       Mais ne bougeons d'où nous sommes.
+       Plutôt souffrir que mourir,
+       C'est la devise des hommes.
+|langue=fr
+|auteur = [[Jean de La Fontaine]] | ouvrage = [[Fables de La Fontaine]] | précision = La Mort et le Bûcheron}}
+[[Fichier:Léon Lhermitte 08408.JPG|vignette|Tableau de [[Léon Lhermitte]] (1844-1925)]]
+Vocabulaire
+
+ramée : branches avec les feuilles
+
+faix : faisceau puis fardeau
+
+chaumine : cabane couverte de chaume, chaumière
+
+machine ronde : la Terre
+
+soldats : les soldats étaient logés chez l'habitant et les armées profitaient souvent de leurs déplacements pour piller les villages. La construction des premières casernes date de 1692 seulement et le casernement des troupes ne fut achevé que vers la fin du {{s-|XVIII}}
+
+corvée : travail gratuit que l'on devait au seigneur. La corvée fut abolie la nuit du {{date|4 août 1789}}
+
+tu ne tarderas guère : tu ne te mettras pas beaucoup en retard, cela ne te retardera guère
+
+== Notes et références ==
+<references />
+
+== Liens externes ==
+{{Liens}}
+{{Autres projets|commons = Category:La Mort et le Bûcheron|wikisource=La Mort et le Bûcheron}}
+* [http://www.la-fontaine-ch-thierry.net/morbuch.htm  La Mort et le Bûcheron], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375124/0006B La mort et le bûcheron] (78 tours numérisé / audio : 1 minute 28 secondes), lu par [[Denis d'Inès]] sur le site de la [[Médiathèque musicale de Paris|Médiathèque Musicale de Paris]]
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373885/0003B La mort et le bûcheron] (78 tours numérise / audio : 1 minute 30 secondes), lu par [[Jules-Louis-Auguste Leitner|Jules Leitner]] sur le site de la Médiathèque Musicale de Paris
+*[https://gallica.bnf.fr/ark:/12148/bpt6k129680r?rk=1437775;2 La cigale et la fourmi et Le corbeau et le renard ; Le loup et l'agneau et La mort et le bûcheron] (audio : 2 minutes 13 secondes ; 3 minutes 06 seconde), fables lues par [[Andrée de Chauveron]] et M. Delbost sur le site de la [[Bibliothèque nationale de France|Bibliothèque Nationale de France]]
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{CLEDETRI:Mort et le Bucheron}}
+[[Catégorie:Fable de La Fontaine]]

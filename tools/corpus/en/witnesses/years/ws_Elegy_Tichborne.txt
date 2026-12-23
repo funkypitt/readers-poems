@@ -1,0 +1,12 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Elegy_(Tichborne)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|Elegy}}
+{{versions
+ | title      = Elegy
+ | author     = Chidiock Tichborne
+ | notes      = First printed in ''Verses of Prayse and Joye'' (1586).
+}}
+* "[[Tichborne's Elegy (1585)|Tichborne's Elegy]]" in ''[[Verses of Prayse and Joye]]'' (1586).
+* "[[The Complete Poems of Richard Barnfield/The Isham MS./My prime of youth is but a froste of cares|My prime of youth is but a froste of cares]]", with an answer by [[Author:Richard Barnfield|Richard Barnfield]], in ''[[The Complete Poems of Richard Barnfield]]'', (ed.) by [[Author:Alexander B. Grosart|Alexander B. Grosart]] (1876).

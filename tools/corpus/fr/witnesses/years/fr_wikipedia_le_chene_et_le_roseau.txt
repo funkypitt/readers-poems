@@ -1,0 +1,104 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Ch%C3%AAne_et_le_Roseau&action=raw
+FETCHED: 2026-12-23
+{{Autre|le téléfilm|Les Roseaux sauvages#Genèse et scénario}}
+{{Infobox Livre
+| titre = Le Chêne et le Roseau
+| auteur =[[Jean de La Fontaine]]
+| genre = [[Fable]]
+| pays= {{France}}
+| lieuparution =[[Paris]]
+| éditeur = [[Claude Barbin (libraire)|Claude Barbin]]
+| dateparution = [[1668 en littérature|1668]]
+| image = 1-22-Le-chene-et-le-roseau.jpg
+| légende = Illustration de [[Grandville]].
+| dessinateur = 
+| artiste_couverture = 
+| série = 
+| collection = 
+| type_média = 
+| pages = 
+| isbn = 
+| précédent = [[Les Frelons et les Mouches à miel]]
+| suivant = [[Contre ceux qui ont le goût difficile]]
+}}
+'''''Le Chêne et le Roseau''''' est la vingt-deuxième et dernière [[fable]] du livre {{I}} de [[Jean de La Fontaine]] situé dans le premier recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1668]].
+
+== Texte ==
+<center>'''LE CHÊNE ET LE ROSEAU'''</center>
+
+[Ésope<ref>{{Lien web|langue=Français Grec|auteur1=Ésope|traducteur=Émile Chambry|titre=LE ROSEAU ET L'OLIVIER|url=https://archive.org/details/EsopeFablesEmileChambry/page/n177/mode/2up|site=archive.org|date=1927}}</ref>]{{vers | texte =
+Le chêne un jour dit au roseau :
+{{cita|Vous avez bien sujet d'accuser la nature ;
+Un [[Regulidae|roitelet]]<ref>Petit passereau.</ref> pour vous est un pesant fardeau.
+Le moindre vent qui d'aventure
+Fait rider la face<ref>Surface.</ref> de l'eau
+Vous oblige à baisser la tête :
+Cependant<ref>Tandis que.</ref> que mon front, au [[Caucase]]<ref>Chaîne de montagne, limite entre l'Europe et l'Asie dont le plus haut sommet, l'Elbrous, culmine à {{unité|5642|mètres}}.</ref> pareil,
+Non content d'arrêter les rayons du soleil,
+Brave l'effort de la tempête.
+Tout vous est [[Aquilon (mythologie)|Aquilon]]<ref>Vent du nord impétueux, violent et froid.</ref>, tout me semble [[Zéphyr]]<ref>Vent léger et agréable.</ref>.
+Encor si vous naissiez à l'abri du feuillage
+Dont je couvre le voisinage,
+Vous n'auriez pas tant à souffrir :
+Je vous défendrais de l'orage.
+Mais vous naissez le plus souvent
+Sur les humides bords des royaumes du vent<ref>Sur les marécages (expression empruntée à [[Virgile]] dans [[Géorgiques]].</ref>.
+La nature envers vous me semble bien injuste.
+{{incise|Votre compassion, lui répondit l'arbuste,|fin}}
+Part d'un bon naturel ; mais quittez ce souci.
+Les vents me sont moins qu'à vous redoutables.
+Je plie, et ne romps pas. Vous avez jusqu'ici
+Contre leurs coups épouvantables
+Résisté sans courber le dos ;
+Mais attendons la fin.}} Comme il disait ces mots,
+Du bout de l'horizon accourt avec furie
+Le plus terrible des enfants
+Que le Nord eût portés jusque-là dans ses flancs.
+L'arbre tient bon ; le roseau plie.
+Le vent redouble ses efforts,
+Et fait si bien qu'il déracine
+Celui de qui la tête au ciel était voisine<ref>Voir Virgile, Géorgiques, II, vers 291-292.</ref>,
+Et dont les pieds touchaient à l'[[Champs Élysées (mythologie)|empire des morts]].
+|langue=fr
+|auteur = [[Jean de La Fontaine]] | ouvrage = [[Fables de La Fontaine]] | précision = Le Chêne et le Roseau}}
+
+== Mise en musique ==
+* ''Le Chêne et le Roseau'' de [[Pauline Viardot]] (1843)
+* ''Le Chêne et le Roseau'', poème symphonique de [[Camille Chevillard]] (1890)
+* ''Le Chêne et le Roseau'' de [[Serge Reggiani]]
+*''Chêne et Roseau'' de [[Les Cowboys fringants]] (2008)
+
+== Illustrations ==
+<gallery>
+Chauveau - Fables de La Fontaine - 01-22.png|Illustration du {{s-|XVII|e}} représentant le [[chêne]] déraciné par le vent contrairement au [[roseau]] qui « plie et ne rompt pas ».
+Coignet oak and reed.jpg|Peinture, huile sur toile de [[Jules Coignet]] (1831).
+Vimar - Fables de La Fontaine - 01-21. Le Chêne et le Roseau.jpg|Illustration d'Auguste Vimar (1897).
+Rabier - Fables de La Fontaine - Le Chêne et le roseau.jpg|Illustration de [[Benjamin Rabier]] (1906).
+Hellé - Fables de La Fontaine -Le Chêne et le Roseau.jpg|Illustration de [[André Hellé]] (1946).
+</gallery>  
+
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Autres projets|commons = Category:Le Chêne et le Roseau
+|wikisource = Le Chêne et le Roseau}}
+* [http://www.la-fontaine-ch-thierry.net/chenroso.htm  Le Chêne et le Roseau], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+{{Liens}}
+* [http://www.bacdefrancais.net/chene-roseau-fontaine.php Fiche de présentation pour collégiens et lycéens]
+*[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0004B Le chêne et le roseau] (78 tours numérisé / audio : 1 minute 38 secondes) lu par [[Jacques Charon]] sur le site de la [[Médiathèque musicale de Paris|Médiathèque Musicale de Paris]]
+*[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373033/0001A Le chêne et le roseau] (78 tours numérisé / audio : 1 minute 51 secondes) lu par [[Pierre Asso]] sur le site de la Médiathèque Musicale de Paris
+*[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373754/0002B?highlight=*&posInPage=8&bookmark=7924691f-14f9-40e8-a9aa-5c218b5d7888&queryid=e3e157bc-ee89-441b-a841-77de8ac5fa1f&searchType=all Le chêne et le roseau] (78 tours numérisé / audio : 1 minute 53 secondes) lu par [[Georges Berr]] sur le site de la Médiathèque Musicale de Paris 
+*[https://gallica.bnf.fr/ark:/12148/bpt6k129708b/f2.media Le chêne et le roseau ; Le loup et le chien] (audio : 2 minutes 23 secondes ; 2 minutes 46 secondes) sur le site de la [[Bibliothèque nationale de France|Bibliothèque Nationale de France]] 
+*[https://gallica.bnf.fr/ark:/12148/bpt6k10813459/f2.media Le héron ; Le chêne et le roseau] (audio : 2 minutes 30 secondes ; 2 minutes 16 secondes), voix parlée d'[[Eugène Silvain]] sur le site de la Bibliothèque Nationale de France 
+
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{CLEDETRI:Chêne et le roseau}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Chêne]]

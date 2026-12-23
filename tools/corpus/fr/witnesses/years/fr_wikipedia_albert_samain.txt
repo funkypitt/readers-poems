@@ -1,0 +1,150 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Albert_Samain&action=raw
+FETCHED: 2026-12-23
+[[Fichier:Albert Samain, portrait.jpg|vignette|Portrait d'Albert Victor Samain]]
+{{Voir homonymes|Samain}}
+{{Infobox Biographie2 
+ | charte             = poète
+ | nom                = Albert Samain
+ | image              = PORTRAIT_DE_SAMAIN_PAR_GANDON.jpg
+ | légende            = Albert Samain par [[Pierre Gandon]].
+ | nom de naissance   = 
+ | surnom             = 
+ | activités          = [[Poésie|Poète]]
+ | date de naissance  = {{date de naissance|3|avril|1858|en littérature}}
+ | lieu de naissance  = [[Lille]], [[Nord (département français)|Nord]], {{France (1852-1870)}}
+ | date de décès      = {{date de décès|18|août|1900|3|avril|1858|en littérature}}
+ | lieu de décès      = [[Magny-les-Hameaux]], [[Seine-et-Oise]],<br /> {{France}}
+ | langue             = 
+ | mouvement          = [[Symbolisme (art)|symbolisme]]
+ | genre              = 
+ | distinctions       = [[Prix Archon-Despérouses]] (1898)
+ | adjectifs dérivés  = 
+ | œuvres principales = 
+ | complément         = 
+ | signature          = 
+}}
+
+'''Albert Victor Samain''', né le {{date de naissance|3|avril|1858|en littérature}} à [[Lille]] et mort le {{date de décès|18|août|1900|en littérature}} à [[Magny-les-Hameaux]], est un [[poète]] [[Symbolisme (art)|symboliste]] [[France|français]].
+
+== Biographie ==
+Fils de commerçants lillois — son père et sa mère tiennent un commerce de vins et spiritueux — '''Albert Victor Samain''' naît en face de l'[[église Saint-Maurice de Lille|église Saint-Maurice]], au 75 de la [[Rue de Paris (Lille)|rue de Paris]]. Son père décède en 1868 alors qu'il n'a que 10 ans et il doit interrompre ses études pour gagner sa vie et subvenir aux besoins de sa famille. Il est d'abord coursier chez un agent de change, puis employé dans une maison de courtage en sucre. Vers [[1880]], il est envoyé à [[Paris]], où il décide de rester. Après plusieurs emplois, il devient expéditionnaire à la préfecture de la Seine en 1883 et est bientôt rejoint par sa famille<ref>Pierre Pierrard, ''Lille, dix siècles d'histoire'', Stock, 1972, {{p.|163}}.</ref>.
+
+Depuis son enfance il est attiré par la poésie et [[l'écriture]] de roman, il fréquente les cercles à la mode, tels que [[les Hirsutes]] et [[les Hydropathes]], et commence à réciter ses premiers poèmes aux soirées du [[Le Chat noir|Chat noir]]. Il participe à un cercle littéraire qui réunit quelques amis, dont [[Antony Mars]], [[Alfred Vallette]] et [[Victor Forbin]], dans une arrière-boutique de la [[rue Monsieur-le-Prince]]. En 1889, il participe à la création du ''[[Mercure de France]]'', avec [[Alfred Vallette]], [[Ernest Raynaud]], [[Jules Renard]], [[Édouard Dubus]] et [[Louis Dumur]]<ref>[http://www.archivesdefrance.culture.gouv.fr/action-culturelle/celebrations-nationales/2008/litterature-et-sciences-humaines/albert-samain ''Albert Samain''] sur le site des Archives de France.</ref>.
+Au début des [[années 1890]], il est fortement influencé par [[Charles Baudelaire|Baudelaire]], donc il évolue vers la poésie. En [[1893]], la publication du recueil ''Au jardin de l’infante'' lui vaut un succès immédiat après que [[François Coppée]] lui a consacré un article très élogieux dans ''[[Le Journal]]''. La perfection de la forme, alliée à une veine mélancolique et recueillie, caractérise un art d'une extrême sensibilité. Il collabore notamment au ''[[Mercure de France]]'' et à la ''[[Revue des deux Mondes]]''. L'édition augmentée du ''Jardin de l'Infante'' qui parait en 1897 obtient un énorme succès et reçoit le prix Archon-Despérouses en 1898. Le volume sera réimprimé à des dizaines de milliers d'exemplaires sans discontinuer jusque dans les années 1930. Samain est alors l'un des poètes les plus estimés du moment et noue des amitiés littéraires et humaines avec ses pairs, aînés ou cadets : [[Georges Rodenbach]], [[Charles Guérin (poète)|Charles Guérin]], [[Francis Jammes]], [[Pierre Louÿs]], [[Henri de Régnier]]. Sa correspondance et ses carnets attestent de sa clairvoyance critique et de l'extrême subtilité de sa pensée comme de son expression.
+Sa mère meurt en {{date|janvier 1899}}<ref>''Des lettres'', {{p.|171}}</ref>.
+À partir de {{date|novembre 1899}} la santé de Samain se détériore<ref>''Des lettres'', {{p.|200-202}}, 214</ref>.
+Au printemps l'Administration de la préfecture de la Seine lui accorde un congé pour ce qui se révélera une [[tuberculose]]. Il va alors à Lille chez sa sœur, puis il est accueilli par son ami [[Raymond Bonheur (musicien)|Raymond Bonheur]] à [[Magny-les-Hameaux]], dans la [[vallée de Chevreuse]]<ref>[http://www.magny-les-hameaux.fr/content/raymond-bonheur ''Raymond Bonheur''] sur le site de Magny-les-Hameaux.</ref>. C'est là qu'il meurt quelques mois plus tard, à quarante-deux ans. Mais il a eu le temps d'y écrire ''Polyphème'', un drame lyrique pour lequel Raymond Bonheur compose des chœurs, souvent considéré comme son chef-d'œuvre, qui ne sera mis en scène que quatre ans après sa mort. Rapatrié à Lille, il est enterré le {{date|21 août 1900}} au [[Cimetière de l'Est (Lille)|cimetière de l'Est]], emplacement O4/FO5-3.
+[[Fichier:PLAQUE COMMEMORATIVE ALBERT SAMAIN 2017.jpg|thumb|Plaque commémorative, 16, [[rue Saint-Martin (Paris)|rue Saint-Martin]] ([[4e arrondissement de Paris|4{{e}} arrondissement de Paris]]), inaugurée en juin 2017.]]
+Du point de vue des formes poétiques, une des originalités de Samain est l'utilisation du [[sonnet]] à vingt vers. Après sa mort, ses poésies sont réimprimées un nombre considérable de fois. De nombreux musiciens composent des mélodies sur ses textes, parmi lesquelles plusieurs chefs-d'œuvre, comme ''Ilda'' de [[Nadia Boulanger]], ''Arpège'' de [[Gabriel Fauré]], l'opéra ''Polyphème'' de [[Jean Cras]] ou ''La Maison du matin'' d'[[Adrien Rougier]]. Son œuvre a également inspiré le sculpteur [[Émile Joseph Nestor Carlier]] (1849-1927) qui réalise à partir de celle-ci ''La Danseuse au voile'' et ''Pannyre aux talons d'or'', en [[1914]].
+
+== Œuvres ==
+[[Fichier:Médaille commémorative d’Albert Samain.jpg|thumb|right]]
+[[Fichier:Médaille commémorative d’Albert Samain 2.jpg |thumb|right]]
+=== Poésie ===
+
+==== éditions originales et en partie originales (y compris posthumes) ====
+* ''Au Jardin de l’Infante'', Paris, Mercure de France, 1893. {{gallica|n=bpt6k5460334f?rk=21459;2}}
+* ''Au Jardin de l'Infante. Augmentée de plusieurs poèmes'', Paris, Mercure de France, 1897.
+* ''Aux flancs du vase'', Paris, Mercure de France, 1898.
+* ''Le Chariot d'or. Symphonie héroïque'', Paris, Mercure de France, 1901.
+* ''[[Contes d'Albert Samain|Contes]]. Xanthis. Divine Bontemps. Hyalis. Rovère et Angisèle'', Paris, Mercure de France, 1902 (réédition illustrée par [[Louis Édouard Fournier|Louis-Édouard Fournier]] et [[Abel Jamas]], imprimée à 160 exemplaires "aux frais du Docteur Goubert"). <small>[http://www.miscellanees.com/sommaire.htm Texte en ligne]</small>
+* ''Aux flancs du vase, suivi de Polyphème et de Poèmes inachevés'', Paris, Mercure de France, 1902. {{gallica|n=bpt6k201006x}}
+
+==== autres éditions ====
+* Poème dans l'ouvrage collectif ''Le Monument de [[Marceline Desbordes-Valmore]]''<ref>{{Lien web |titre=Le Monument de Marceline Desbordes-Valmore/15 |url=https://fr.wikisource.org/wiki/Le_Monument_de_Marceline_Desbordes-Valmore/15 |site=Wikisource |consulté le=29-11-2022}}</ref> (1896)
+* ''Polyphème, comédie en 2 actes'', Paris, Mercure de France, 1906; représentée pour la première fois au Théâtre de l'Œuvre le {{date|10 mai 1904}}.
+* ''Au Jardin de l'infante'', édition illustrée par Carlos Schwabe, Paris, Le Livre contemporain, 1908.
+* ''Hyalis, le petit faune aux yeux bleus'' (1909)
+* ''Œuvres d'Albert Samain. I. Au jardin de l'infante. Augmenté de plusieurs poèmes'' (1924) <small>[https://gallica.bnf.fr/ark:/12148/bpt6k2010045 Texte en ligne]</small>
+* ''Œuvres d'Albert Samain. II. Le Chariot d'or ; Symphonie héroïque ; Aux flancs du vase '' (1924) <small>[https://gallica.bnf.fr/ark:/12148/bpt6k201005j Texte en ligne]</small>
+* ''Œuvres d'Albert Samain. III. Contes ; Polyphème ; Poèmes inachevés'' (1924) <small>[https://gallica.bnf.fr/ark:/12148/bpt6k201006x Texte en ligne]</small>
+* ''Œuvres choisies. Préface de [[Francis Jammes]]. Portrait d'Albert Samain sur son lit de mort, par [[Eugène Carrière]], deux autres portraits en phototypie. En appendice : Lettre de [[Stéphane Mallarmé]] reproduite en fac-similé. Poésies de [[Louis Le Cardonnel]], [[Charles Guérin (poète)|Charles Guérin]]. Textes de [[Remy de Gourmont]], [[Louis Denise]], [[Adolphe Van Bever]] et [[Paul Léautaud]]. Bibliographie complète. Édition du manuscrit'' (1928)
+* ''Poèmes pour la grande amie'', introduction et notes par [[Jules Mouquet]]'' (1942)''
+* ''Œuvres poétiques complètes'', édition de Christophe Carrère, Classiques Garnier, coll. « Bibliothèque du {{s-|XIX}} », {{Numéro|40}}, 2015 ; rééd. coll. "Classiques Jaunes" 2026.
+* Christophe Carrère, « Un poème inédit d’Albert Samain », ''Revue d’histoire littéraire de la France'', n° 2, avril-juin 2023, p. 451-455.
+
+=== Correspondance et carnets ===
+* ''Lettres inédites du poète Albert Samain, 1896-1900'' (s.d.)
+* ''Des lettres, 1887-1900. À [[François Coppée]], [[Anatole France]], [[Henri de Régnier]], [[Charles Guérin (poète)|Charles Guérin]], [[Paul Morisse]], [[Georges Rodenbach]], [[Odilon Redon]], [[André Gide]], [[Raymond Bonheur (musicien)|Raymond Bonheur]], [[Jules Renard]], [[Paul Fort]], [[Marcel Schwob]], [[Pierre Louÿs]], etc.'' (1933)
+* ''Carnets intimes. Carnets I à VII. Notes. Sensations. Portraits littéraires. Notes diverses. Évolution de la poésie au {{s-|XIX}}'' (1939)
+* ''Lettres à Tante Jules. Introduction et notes par Jules Mouquet'' (1943)
+* ''Une amitié lyrique : Albert Samain et Francis Jammes. Correspondance inédite. Introduction et notes par Jules Mouquet'' (1945)
+* ''Œuvres en prose'', Christophe Carrère (dir.), édition de Marc Béghin, Christophe Carrère et Bertrand Vibert, Classiques Garnier, coll. « Bibliothèque du {{s-|XIX}} », {{Numéro|76}}, 2020 ; rééd. coll. "Classiques Jaunes", 2025.
+* ''Correspondance (1876-1900)'', édition de Christophe Carrère, Classiques Garnier, coll. « Correspondances et Mémoires », {{Numéro|50}}, 2021. 2 vol.
+* ''Lettres retrouvées (1888-1900)'', édition critique par Christophe Carrère, introduction inédite par Jules Mouquet, Tusson, Du Lérot, 2026.
+
+=== Biographie ===
+* [[Alfred Jarry]], ''Albert Victor Samain (Souvenirs)'', Paris, Éditions Victor Lemasle, 1907.
+* ''Albert Victor Samain, sa vie, son oeuvre'', par [[Léon Bocquet]] avec photographie et autographe. Préface de [[Francis Jammes]], Paris, éditions Mercure de France, 1905 <ref>{{Ouvrage|prénom1=Leon|nom1=Bocquet|titre=Albert Samain, sa vie, son oeuvre; avec un portrait et un autographe|éditeur=Paris, Mercure de France|date=1900|lire en ligne=https://archive.org/details/albertsamainsavi00bocq|consulté le=2018-03-06}}</ref>
+
+== Prix ==
+* [[Prix Archon-Despérouses]] 1898 de l'[[Académie française]] pour ''Au jardin de l’infante''<ref>{{Lien web|titre=Prix Archon-Despérouses 1898|url=https://www.academie-francaise.fr/node/16316|site=Académie française|consulté le=10-11-2021}}</ref>
+
+== Hommages ==
+
+=== Hommages ===
+
+* Un [[commons:File:Lille_—_Jardin_Vauban_-_Monument_à_Albert_Samain.jpg|monument]], réalisé par [[Yvonne Serruys|Yvonne Mille-Serruys]] (épouse de [[Pierre Mille]]) et dédié à Albert Samain, est inaugurée le {{date|4 octobre 1931}} dans le jardin Vauban à Lille<ref>{{Article|titre=Chronique|périodique=Revue du Nord|volume=17|numéro=68|pages=344–345|date=1931|lire en ligne=https://www.persee.fr/doc/rnord_0035-2624_1931_num_17_68_1567}}</ref>.
+* Les textes des discours prononcés lors de l'inauguration du monument sont regroupés dans le recueil ''Florilège pour Albert Samain'' publié par [[Philippe Kah]]<ref>{{Ouvrage|auteur1=[[Philippe Kah]]|titre=Florilège pour Albert Samain, avec collaborateurs|date=1931|lire en ligne=https://catalogue.bnf.fr/ark:/12148/cb32296644k}}</ref>.
+
+=== Odonymie ===
+
+==== Rues ====
+* Rue Albert Samain, 03100 Montluçon
+* Rue Albert Samain, 13200 Arles
+* Rue Albert-Samain, 34070 Montpellier
+* Rue Albert Samain, 46000 Cahors 
+* Rue Albert Samain, 59160 Lille
+* Rue Albert Samain, 59240 Dunkerque
+* Rue Albert Samain, 59242 Templeuve
+* Rue Albert Samain, 59491 Villeneuve-d'Ascq
+* Rue Albert Samain, 59554 Neuville-Saint-Rémy
+* Rue Albert Samain, 66000 Perpignan
+* Rue Albert Samain, 69330 Meyzieu
+* Rue Albert Samain, 72100 Le Mans
+* Rue Albert Samain, 74000 Annecy
+* [[Rue Albert-Samain|Rue Albert Samain]], 75017 Paris
+* Rue Albert Samain, 76620 Le Havre
+* Rue Albert Samain, 78000 Versailles 
+* Rue Albert Samain, 84000 Avignon
+* Rue Albert Samain, 87085 Limoges
+* Rue Albert Samain, 92240 Malakoff
+* Avenue Albert Samain,  44800 Saint-Herblain 
+
+==== Établissements scolaires ====
+* École primaire Samain-Trulin, 59000 Lille
+* École maternelle publique Albert Samain, 59100 Roubaix
+* École primaire Albert Samain, 28 place de la République 59130 Lambersart
+* École primaire Albert Samain, 59240 Dunkerque 
+* École primaire Albert Samain, Rue Balzac 59790 Ronchin 
+* École primaire Albert Samain, 24 rue des écoles Jean Baudin 78114 Magny-les-Hameaux
+* École élémentaire publique Albert Samain, 78180 Montigny-le-Bretonneux
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets|wikisource=Albert Samain|commons=Category:Albert Samain |wikiquote=Albert Samain}}
+
+=== Articles connexes ===
+* [[Symbolisme (art)]]
+
+=== Liens externes ===
+{{Liens}}
+* [http://www.unjourunpoeme.fr/auteurs/samain-albert Choix de poèmes d'Albert Samain sur unjourunpoeme.fr]
+* [http://www.poesie.webnet.fr/lesgrandsclassiques/recherche.php?nbRechercheDunAuteur=1&Auteur=SAMAIN%20Albert&Pays=&Age=&Vers=&Titre=&mots_entiers= 113 poèmes en ligne]
+* [http://genealogie.samain.name Généalogie SAMAIN]
+
+{{Portail|littérature française|poésie|France au XIXe siècle|Lille Métropole}}
+
+{{DEFAULTSORT:Samain, Albert}}
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Poète symboliste français]]
+[[Catégorie:Lauréat du prix Archon-Despérouses]]
+[[Catégorie:Naissance à Lille]]
+[[Catégorie:Naissance en avril 1858]]
+[[Catégorie:Décès en août 1900]]
+[[Catégorie:Décès en Seine-et-Oise]]
+[[Catégorie:Décès à 42 ans]]
+[[Catégorie:Mort de la tuberculose]]
+[[Catégorie:Personnalité inhumée au cimetière de l'Est (Lille)]]

@@ -1,0 +1,83 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Amours_de_Cassandre&action=raw
+FETCHED: 2026-12-23
+{{Titre en italique}}
+
+{{Voir homonymes|Cassandre (homonymie)}}
+
+{{Infobox Poème}}
+
+'''''Les Amours de Cassandre''''' est un [[recueil de poèmes]] en [[décasyllabe]]s de [[Pierre de Ronsard]], paru en [[1552]]. 
+
+== Genèse et publication ==
+
+[[Fichier:Cassandre Salviati à 20 ans.jpg|vignette|redresse|Portrait de [[Cassandre Salviati]] à 20 ans, en frontispice des ''Amours''.]]
+
+C'est dans ''[[Les Amours (Pierre de Ronsard)|Les Amours]]''  que Ronsard ajoute des règles au [[sonnet]] : deux [[quatrain]]s où alternent [[Rime en français#Distinction entre rimes féminines et masculines |rimes masculines]] et [[Rime en français#Distinction entre rimes féminines et masculines |rimes féminines]]. Il fait l’éloge de la beauté physique et de la perfection morale de quelques personnages féminins, devenus célèbres grâce à la puissance évocatrice de ses images : Cassandre, Marie, Hélène. 
+
+''Les Amours de Cassandre'' auraient pour objet [[Cassandre Salviati]] (v. 1530-1607), fille de [[Bernardo Salviati]], un des banquiers de [[François Ier de France|François I{{er}}]]. Cassandre est une jeune fille italienne rencontrée par le poète le {{date|21|avril|1545}} à [[Blois]] à un bal de la cour. Elle a environ quatorze ans<ref>{{Ouvrage|prénom1=Paul|nom1=Laumonier|titre=Ronsard, poète lyrique| sous-titre=Étude historique et littéraire|éditeur=Hachette|date=1932|lire en ligne=https://books.google.fr/books?id=4UwMd_wf3Z8C&pg=PA42|consulté le=2019-06-08|passage=42}}</ref> et lui vingt-et-un. Ronsard ne pouvait épouser la jeune fille, car il était [[clercs réguliers|clerc]] tonsuré<ref>{{Lien web|titre=Madeleine Lazard, Les Amours de Cassandre, avec supplément musical|url=https://francearchives.fr/commemo/recueil-2002/39250|date=}}</ref>. Cassandre épousa Jean Peigné, seigneur de [[Pray]] l'année suivante. Or, il ne faut voir ni ses ''Amours'' ni ses ''Odes'' comme lui étant assurément dédiées, car Ronsard ne l’a jamais confirmé lui-même. La Cassandre des ''Amours'' est surtout un nom<ref>{{Ouvrage|prénom1=Yvonne|nom1=Bellenger|titre=Lisez la Cassandre de Ronsard: étude sur Les amors (1553)|éditeur=Champion [u.a.]|collection=Collection Unichamp|date=1997|isbn=978-2-85203-775-5|consulté le=2025-12-11}}</ref> qui sert de matière pour le travail poétique, et si leur rencontre a bien eu lieu, il n'est pas garanti que le recueil lui soit consacré. Dans un poème adressé à [[Pierre de Paschal]] en 1554, Ronsard écrit : <blockquote> « L’an d’apres en avril, Amour me fit surprendre,
+
+Suivant la court à Blois, des beaus yeus de Cassandre :
+
+Soit le nom faus ou vray, jamais le tans, vainqueur
+
+Des amours, n’oustera ce beau nom de mon cœur »<ref>{{Ouvrage|prénom1=Pierre de|nom1=Ronsard|prénom2=Paul|nom2=Laumonier|titre=Oeuvres complètes|éditeur=Société des textes français modernes|collection=Société des textes français modernes|date=2015|isbn=978-2-86503-293-8|consulté le=2025-12-11}}</ref>   </blockquote>
+
+
+À l'imitation de [[Pétrarque]], qui chantait son amoureuse Laure, il fait de Cassandre son égérie, célébrant un amour tout imaginaire dans un style précieux avec comparaisons mythologiques et mignardises<ref>{{Lien web|titre=Michael Mustanarr, "Le Programme des Amours de Cassandre"|url=https://www.meta.narr.de/9783823367567/Hausarbeit-Ronsard_Amours_de_Cassandre.pdf|date=}}</ref>. Il adopte la forme du ''[[Canzoniere]]'' pour retracer le récit d’une histoire d’amour impossible entre le poète et la femme aimée. Comme le veut la tradition, le poète-amant souffre de cet amour voué à l’échec et retranscrit les émois du sentiments amoureux à travers le recueil. 
+
+Néanmoins, il faut voir chez Ronsard davantage une position de poète que d’amoureux, et les ''Amours'' sont moins une déclaration qu’un exercice rigoureux. Cela s’observe, entre autres, par le trouble du personnage de Cassandre qui se voit tantôt brune puis blonde, mais aussi dans son nom qui se confond avec celui de la [[Cassandre]] troyenne dès le quatrième sonnet<ref name=":0" />. Le recueil de 1553 s’ouvre sur le premier sonnet « Vœu » et se place sous le patronage des [[Muses]], plutôt que sous celui de d'[[Aphrodite]]. Ronsard adopte alors le rôle d’un intellectuel dont l’œuvre vise la postérité.
+
+C’est grâce à cette posture d'érudit que ce Premier Livre au style élevé s'inscrit dans la lignée d'un courant artistique très en vogue au XVIᵉ siècle : le [[maniérisme]]. Une sophistication extrême, un travail minutieux et des références abondantes qui lui ont valu des reproches, déjà de son temps, comme l'indique [[Marc Antoine Muret]] dans ses Commentaires<ref>{{Ouvrage|prénom1=Pierre de|nom1=Ronsard|prénom2=Marc-Antoine|nom2=Muret|prénom3=Christine de|nom3=Buzon|prénom4=Pierre|nom4=Martin|titre=Les amours, leurs Commentaires: texte de 1553|éditeur=Didier érudition|collection=Classiques Didier érudition|date=1999|isbn=978-2-86460-354-2|consulté le=2025-12-11}}</ref>.
+
+Le recueil sera repris et complété une première fois en 1553<ref name=":0">{{Lien web|langue=fr|titre=Les Amours (1553) - Wikisource|url=https://fr.wikisource.org/wiki/Les_Amours_(1553)|site=fr.wikisource.org|consulté le=2018-09-28}}</ref>, puis  en 1560 sous le titre ''Premier Livre des amours''.
+
+Le ''[[Second Livre des amours]]'', qui lui succède, est en partie dédié à Cassandre et en partie à Marie<ref>{{Lien web|langue=fr|nom1=Universalis|prénom1=Encyclopædia|titre=LES AMOURS|url=https://www.universalis.fr/encyclopedie/les-amours/|site=Encyclopædia Universalis|consulté le=2018-09-27}}</ref>.
+
+== Accueil ==
+
+En 1556 la parution du recueil ''Les Amours'', dit ''Amours de Cassandre'', à la suite du succès des ''Odes'' ([[1550 en littérature|1550]]-[[1552 en littérature|1552]]), confirme les talents du jeune poète, même si la cour reste encore réticente<ref name="harvsp|Villey|1914|p=88">{{harvsp|Villey|1914|p=88}}.</ref> et si certains lui reprochent son abandon du style de [[Pindare]] pour celui de [[Pétrarque]]<ref name="harvsp|Simonin|1990|p=140">{{harvsp|Simonin|1990|p=140}}.</ref>. Lui succéderont ''Continuation des Amours'' en 1555<ref>[https://fr.wikisource.org/wiki/Continuation_des_Amours_(1555) La Continuation des Amours sur Wikisource]</ref> appelé aussi ''Les Amours de Marie'' ([[1555 en littérature|1555]]), ainsi que ''[[Sonnets pour Hélène]]'' ([[1578 en littérature|1578]]).
+
+== Éditions ==
+=== Collectives ===
+D’après François Rouget :
+* 1560 : in-16, comprend 24 pièces nouvelles.
+* 1567 : in-4.
+* 1571 : in-16 comprend 29 pièces nouvelles.
+* 1572-1573 : in-16 comprend 1 pièce nouvelle.
+* 1578 : in-16, comprend 238 pièces nouvelles.
+* 1584 : la dernière publiée du vivant de l’auteur, comprend 32 pièces nouvelles.
+* 1586 : édition posthume, comprend 30 pièces nouvelles
+
+=== Contemporaines ===
+* Paul Laumonier (puis R. Lebègue et I. Silver), ''Ronsard, œuvres complètes'', [[Paris]], STFM, 1914-1975.
+* Jean Céard, [[Daniel Ménager]], Michel Simonin, ''Ronsard, œuvres complètes'', Paris, [[Gallimard]], [[Bibliothèque de la Pléiade]], t. I, 1993- t. II, 1994.
+* François Roudaut, ''Ronsard. Les Amours et autres poèmes'', Paris, Le livre de poche, « Classiques », 2021, n° 36026,
+
+== Références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets|wikisource=Les Amours (Ronsard)}}
+
+=== Bibliographie ===
+{{Conventions bibliographiques|date=juillet 2026}}
+* Yvonne Bellenger, ''Lisez la Cassandre de Ronsard'', Paris, Champion, Unichamp, 1997.
+* Oliviert Pot, ''Inspiration et mélancolie dans les Amours de Ronsard'', Genève, Droz, 1990.
+* André Gendre, ''Ronsard, poète de la conquête amoureuse'', 1970 {{Lire en ligne|lien=https://books.google.fr/books?id=tZApMzNLzd0C&printsec=frontcover&hl=fr&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false|consulté le=3/7/2026}}.
+* {{Ouvrage|prénom1=Michel|nom1=Simonin|titre=Pierre de Ronsard|éditeur=[[Librairie Arthème Fayard|Fayard]]|année=1990|isbn=}}
+<!-- * Jean-Claude Moisan, "L'Organisation des Amours de Cassandre, Orientations de la pensée au XVIe siècle, Volume 4, numéro 2, {{date-|août 1971}} -->
+* {{PDF}} {{article  | titre = L'Organisation des ''Amours de Cassandre''    | titre numéro           =  Orientations de la pensée au {{s-|XVI|e}}    | périodique   = ''[[Études littéraires (revue)  |Études littéraires]]''  |volume = 4 | numéro =  2  | lire en ligne = <!--oui  |url = -->  https://www.erudit.org/fr/revues/etudlitt/1971-v4-n2-etudlitt2188/500181ar.pdf |date= août 1971 | pages = 175–186  }}.
+* {{ouvrage|prénom1=Pierre|nom1=Villey|lien auteur1= Pierre Villey |titre=Pierre de Ronsard|sous-titre=textes choisis et commentés |lieu=Paris|éditeur=Plon|année=1914}}
+
+=== Articles connexes ===
+* [[Cassandre Salviati]]
+* ''[[Mignonne, allons voir si la rose]]''
+* [[Sonnets pour Hélène]]
+
+{{Portail|littérature française|Renaissance|poésie}}
+
+{{DEFAULTSORT:Amours de Cassandre}}
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Œuvre de Pierre de Ronsard]]
+[[Catégorie:Ode]]
+[[Catégorie:Poésie du XVIe siècle]]

@@ -1,0 +1,17 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=The_Burning_Babe&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title    = The Burning Babe
+ | author   = Robert Southwell
+ | section  = 
+ | previous = 
+ | next     = 
+ | notes    = ''The Burning Babe'' was taken from a collection called ''St. Peter's Complaint'', printed privately and circulated shortly after the poet's execution in 1595. Ben Johnson said that he would have been content to destroy many of his own poems to have written ''The Burning Babe''. 
+}}
+* "[[The Complete Poems of Robert Southwell/The Burning Babe|The Burning Babe]]," in ''[[The Complete Poems of Robert Southwell]]'', (ed.) by [[Author:Alexander B. Grosart|Alexander B. Grosart]] (1876).
+* "[[Oxford Book of English Verse 1250-1918/The Burning Babe|The Burning Babe]]," in ''[[Oxford Book of English Verse 1250-1918]]'', (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1940).
+
+[[Category:Renaissance poetry]]
+{{DEFAULTSORT:Burning Babe, The}}

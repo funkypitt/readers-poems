@@ -1,0 +1,66 @@
+[
+  {
+    "author": "Friedrich Nietzsche",
+    "title": "Vereinsamt",
+    "year": 1894,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/nietzsche_vereinsamt.txt",
+    "evidenceUrl": "https://de.wikipedia.org/w/index.php?title=Der_Freigeist/Vereinsamt&action=raw",
+    "evidenceQuote": "''Vereinsamt'', unter der es in gekürzter Form 1894 erstmals in ''Das Magazin für Literatur'' veröffentlicht wurde"
+  },
+  {
+    "author": "Eduard Mörike",
+    "title": "Um Mitternacht",
+    "year": 1828,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/moerike_um_mitternacht.txt",
+    "evidenceUrl": "https://de.wikipedia.org/w/index.php?title=Um_Mitternacht_(Mörike)&action=raw",
+    "evidenceQuote": "das am 23. Mai 1828 im [[Morgenblatt für gebildete Stände]] veröffentlicht wurde"
+  },
+  {
+    "author": "Eduard Mörike",
+    "title": "Zitronenfalter im April",
+    "year": 1846,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/moerike_zitronenfalter.txt",
+    "evidenceUrl": "https://d-nb.info/453424503/04",
+    "evidenceQuote": "Zitronenfalter im April (9. IV. 1846)"
+  },
+  {
+    "author": "Detlev von Liliencron",
+    "title": "Die Musik kommt",
+    "year": 1883,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/liliencron_die_musik_kommt.txt",
+    "evidenceUrl": "https://de.wikipedia.org/w/index.php?title=Detlev_von_Liliencron&action=raw",
+    "evidenceQuote": "''Die Musik kommt'', 1883"
+  },
+  {
+    "author": "Johann Wolfgang von Goethe",
+    "title": "Der König in Thule",
+    "year": 1774,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/goethe_koenig_in_thule.txt",
+    "evidenceUrl": "https://de.wikipedia.org/w/index.php?title=Der_König_in_Thule&action=raw",
+    "evidenceQuote": "aus dem Jahr 1774"
+  },
+  {
+    "author": "Friedrich Hebbel",
+    "title": "Nachtlied",
+    "year": 1836,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/hebbel_nachtlied.txt",
+    "evidenceUrl": "https://www.gutenberg.org/ebooks/8565",
+    "evidenceQuote": "90. In the spring of 1836 Hebbel went to Heidelberg."
+  },
+  {
+    "author": "Simon Dach",
+    "title": "Lied der Freundschaft",
+    "year": 1640,
+    "kind": "written",
+    "circa": true,
+    "evidenceFile": "witnesses/years/dach_lied_der_freundschaft.txt",
+    "evidenceUrl": "http://www.zeno.org/Literatur/M/Dach,+Simon/Gedichte/Weltliche+Lieder.+Hochzeitsgedichte/Perstet+amicitiae+semper+venerabile+Faedus!",
+    "evidenceQuote": "Vor 1640. 1. Der Mensch hat nichts so eigen"
+  }
+]

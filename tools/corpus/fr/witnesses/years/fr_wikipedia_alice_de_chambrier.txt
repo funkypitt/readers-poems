@@ -1,0 +1,59 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Alice_de_Chambrier&action=raw
+FETCHED: 2026-12-23
+{{Infobox Biographie2
+|image=Alice de Chambrier 2.jpg
+|légende=Alice de Chambrier
+}}
+
+'''Alice de Chambrier''', née le {{date|28 septembre 1861}} à [[Neuchâtel]] et morte le {{date|20 décembre 1882}}, est une [[poète|poétesse]] [[suisse romande]]<ref>{{lien web |titre=Alice de Chambrier, écrivain et poétesse neuchâteloise<!-- Vérifiez ce titre --> |url=http://www.bevaix.com/de_chambrier.htm |site=bevaix.com |consulté le=30-04-2023}}.</ref>.
+
+== Biographie ==
+Alice de Chambrier est née le {{date|28 septembre 1861}} à [[Neuchâtel]]. Son père, Alfred de Chambrier, est né le {{date-|17 février 1825}} à Neuchâtel et mort le {{date-|3 mai 1909}} et sa mère Sophie de Sandol-Roy.
+
+Alice de Chambrier écrivit, très tôt, de très nombreuses poésies, jusqu'à sa mort à vingt-et-un ans après un [[coma]] [[diabète (syndrome)|diabétique]]. Un choix en fut publié par [[Philippe Godet]] sous le titre d'''Au-delà'', expression qui revient fréquemment dans ses vers.
+
+Elle a vécu une grande partie de sa vie à [[Bevaix]], dans la rue du Temple 19, la résidence de ses parents.
+
+Elle meurt le {{date-|20 décembre 1882}} à Neuchâtel, à la rue de la Promenade-Noire 6 à l'âge de 21 ans. Elle est enterrée au cimetière du Mail. Un buste est érigé devant l'ancien conservatoire de musique, vers le Jardin Anglais de [[Neuchâtel]].
+
+== Publications ==
+* ''Atlantide'', {{1re|publication}} dans la revue ''Jeunesse'', {{date-|mai 1880}}
+* ''Belladonna'', in ''Trois Nouvelles : Verena, Belladonna, Cendrillon'', par M. S. Framel, Alice de Chambrier et F. Guillemet, Lausanne, Arthur Imer, 1882. [http://www.ebooks-bnr.com/alice-de-chambrier-belladonna-et-autres-contes/ Version numérique]
+* ''Au-delà'', {{1re|publication}} par Ph. Godet, 1883. Rééditions : Lausanne, Arthur Imer ; Paris, Fischbacher ; Lausanne, [[éditions de la Baconnière]], 1884, 1885, 1886, 1891, 1899 et 1934
+* ''Le Chatelard de Bevaix dans le Musée neuchâtelois'', 1884. Rééditions sous le titre de ''Sybille ou le Chatelard de Bevaix'', Lausanne, [[éditions Spies]], 1934 et 1947
+* ''Œuvres poétiques'', préface de [[Marc Eigeldinger]], postface de [[Guy de Chambrier]], Neuchâtel, éditions de la Baconnière, 1972
+* ''Sibylle ou le Chatelard de Bevaix'', préface de Guy de Chambrier, Genève, [[Éditions Slatkine]], 1983
+* ''Légendes et récits, Liminaire'', Genève, [[Éditions Slatkine]], 1990
+* ''Poèmes choisis'', Lausanne, [[éditions L'Âge d'Homme]], 1998
+* ''Oh ! Laissez-moi chanter…'', Rencontre avec [[Hans Erni]], Genève, [[Éditions Slatkine]], 2004
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* Henry Barbier, ''Alice de Chambrier et son œuvre littéraire'', éd. Cahors, 1937, 24 p. (In-8°)
+* Service pour la promotion de l'égalité entre homme et femme, ''Pionnières et créatrices en Suisse romande'', {{s2-|XIX|XX}}, Genève, [[Éditions Slatkine]], 2004
+
+=== Liens externes ===
+{{Autres projets|wikisource = Alice de Chambrier}}
+{{liens}}
+* [https://fr.wikisource.org/wiki/Alice_de_Chambrier_(Philippe_Godet) Notice, par Philippe Godet] sur Wikisource
+* [[Fichier:Alice de Chambrier.jpg|vignette|Alice de Chambrier]][http://www.poesies.net/alicedechambrier.html Poésies D'Alice De Chambrier Sur Poesies.net en mode texte.]
+
+{{Portail|littérature|poésie|XIXe siècle|Neuchâtel}}
+
+{{CLEDETRI:Chambrier, Alice de}}
+[[Catégorie:Naissance à Neuchâtel]]
+[[Catégorie:Poète suisse du XIXe siècle]]
+[[Catégorie:Poète suisse romand]]
+[[Catégorie:Poétesse suisse]]
+[[Catégorie:Écrivain neuchâtelois]]
+[[Catégorie:Auteur publié par les éditions Slatkine]]
+[[Catégorie:Auteur publié par les éditions L'Âge d'Homme]]
+[[Catégorie:Noblesse suisse]]
+[[Catégorie:Mort du diabète]]
+[[Catégorie:Naissance en septembre 1861]]
+[[Catégorie:Décès en décembre 1882]]
+[[Catégorie:Décès à Neuchâtel]]
+[[Catégorie:Décès à 21 ans]]

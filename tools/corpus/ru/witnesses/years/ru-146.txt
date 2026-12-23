@@ -1,0 +1,12 @@
+SOURCE: https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%28%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%29
+FETCHED: 2026-12-23 (copied on this date from the repository cache tools/.cache, where the build chain had stored the page)
+
+[two excerpts of the notes of the rendered page: the note on the poem, then the key of the abbreviation it uses]
+«Вперед! без страха и сомненья…". Впервые - С. 46, стр. 18, с
+цензурными искажениями. Печ. по С. 46 с учетом правки в экземпляре Геннади;
+во всех прижизненных изданиях ст. 20: "Простив озлобленным врагам". Вошло в
+С. 61, С. 87.
+
+[...]
+
+С. 46 - "Стихотворения А. Плещеева. 1845-1846". СПб., 1846.

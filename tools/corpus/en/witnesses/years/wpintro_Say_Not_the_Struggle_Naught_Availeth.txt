@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Say%20Not%20the%20Struggle%20Naught%20Availeth
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Say Not the Struggle Naught Availeth" is an English poem by Arthur Hugh Clough. It was written in 1849, and first published in The Crayon, an American art journal, in August 1855, under the title "The Struggle". Clough published the poem without a title in 1862. In The Poems and Prose Remains of Arthur Hugh Clough, 1869, the poem was titled "Say Not the Struggle Nought Availeth". 
+There was probably no specific event in the poet's mind, although the failed revolutions of 1848 and 1849 may have been an inspiration.
+The last two stanzas were quoted by Winston Churchill in his "Report on the War" speech of April 27th 1941. Describing the lines as "appropriate to our fortunes tonight" he said "I believe they will be so judged wherever the English language is spoken or the flag of freedom flies."

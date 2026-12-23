@@ -1,0 +1,97 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=The_Old_Familiar_Faces&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1798 poem by Charles Lamb}}
+{{Use British English|date=May 2024}}
+{{Use dmy dates|date=May 2024}}
+[[File:Charles Lamb.jpg|thumb|upright=0.9|[[Charles Lamb]] in 1798, the year he wrote and published "The Old Familiar Faces".  Drawn and engraved by [[Robert Hancock (engraver)|Robert Hancock]].]]
+"'''The Old Familiar Faces'''" (1798) is a lyric poem by the English man of letters [[Charles Lamb]].  Written in the aftermath of his mother's death and of rifts with old friends, it is a lament for the relationships he had lost.  It has long been Lamb's most popular poem, and was included in both ''[[The Oxford Book of English Verse]]''<ref>{{cite book |editor-last=Quiller-Couch |editor-first=Arthur |editor-link=Arthur Quiller-Couch |date=1918 |orig-date=1900 |title=The Oxford Book of English Verse |url=https://djm.cc/library/The_Oxford_Book_of_English_Verse_1250-1900_Quiller-Couch.pdf |location=Oxford |publisher=Clarendon Press |page=668 |archive-url=https://web.archive.org/web/20160303171817/http://djm.cc/library/The_Oxford_Book_of_English_Verse_1250-1900_Quiller-Couch.pdf |archive-date=3 March 2016 }}</ref> and [[Palgrave's Golden Treasury|Palgrave's ''Golden Treasury'']].<ref>{{cite book |editor-last=Palgrave |editor-first=Francis Turner |editor-link=Francis Turner Palgrave |date=1862 |title=The Golden Treasury of the Best Songs and Lyrical Poems in the English Language |url=https://books.google.com/books?id=dStYAAAAcAAJ&pg=PA216 |location=Cambridge |publisher=Macmillan |page=216 |access-date=28 May 2024 }}</ref>
+
+== Text ==
+
+<blockquote><poem>
+Where are they gone, the old familiar faces?
+
+I had a mother, but she died, and left me,
+Died prematurely in a day of horrors—
+All, all are gone, the old familiar faces.
+
+I have had playmates, I have had companions,
+In my days of childhood, in my joyful school-days,
+All, all are gone, the old familiar faces.
+
+I have been laughing, I have been carousing,
+Drinking late, sitting late, with my bosom cronies,
+All, all are gone, the old familiar faces.
+
+I loved a love once, fairest among women;
+Closed are her doors on me, I must not see her—
+All, all are gone, the old familiar faces.
+
+I have a friend, a kinder friend has no man;
+Like an ingrate, I left my friend abruptly;
+Left him, to muse on the old familiar faces.
+
+Ghost-like, I paced round the haunts of my childhood.
+Earth seemed a desart I was bound to traverse,
+Seeking to find the old familiar faces.
+
+Friend of my bosom, thou more than a brother,
+Why wert not thou born in my father's dwelling?
+So might we talk of the old familiar faces—
+
+How some they have died, and some they have left me,
+And some are taken from me; all are departed;
+All, all are gone, the old familiar faces.
+</poem></blockquote>
+
+== Interpretation ==
+
+Lamb's biographer [[E. V. Lucas]] identified the friend in the fifth stanza as the poet [[Charles Lloyd (poet)|Charles Lloyd]], and that in the seventh as [[Samuel Taylor Coleridge]], Lamb's old schoolfellow.  The phrase ''some are taken from me'' he interpreted as a reference to Lamb's sister [[Mary Lamb|Mary]], who had recently been confined in a lunatic asylum during one of her periodic fits of madness, in the first of which she had killed her mother.  The "fairest among women" of the fourth stanza was, he thought, a Hertfordshire girl called Ann Simmons whom Lamb loved in his earliest youth and whom he elsewhere wrote about under the names "Anna" and "Alice W—".{{sfn|Lucas|1910|pp=75–76, 80, 129}}  A later biographer, Winifred F. Courtney, largely concurred with Lucas's identifications, but suggested that the plural form of the phrase ''some are taken from me'' indicated that Lamb was referring to Ann Simmons as well as Mary Lamb.{{sfn|Courtney|1982|pp=76, 164}}
+
+== Composition ==
+
+"The Old Familiar Faces" was written in January 1798 in circumstances Lamb himself described in a note to his friend Marmaduke Thompson.{{sfn|Lucas|1935|pp=120–121}}
+
+{{blockquote|I spent an evening about a week ago with Lloyd.  [[James White (1775–1820)|White]], and a miscellaneous company was there.  Lloyd had been playing on a pianoforte till my feelings were wrought too high not to require Vent.  I left em suddenly & rushed into y<sup>e</sup> [[Temple, London|Temple]], where I was born, you know – & in y<sup>e</sup> state of mind that followed [I composed these] stanzas.  They pretend to little like Metre, but they will pourtray y<sup>e</sup> Disorder I was in.{{sfn|Lucas|1935|p=121}}}}
+
+The disorder Lamb mentions may have been caused by Mary's recent mental health crisis and confinement, or perhaps by their father's decline in physical health.{{sfn|Marrs|1975|p=125}}  The loose metre he apologises for can be interpreted as a reminiscence of the dactylic metre he and Coleridge had studied in Latin verse at school,{{sfn|Blunden|1933|p=56}} though he may also have been influenced by the unstressed final syllables which characterise the Jacobean playwright [[Philip Massinger]]'s works.{{sfn|James|2020|p=194}}
+
+== Publication ==
+
+Lamb published "The Old Familiar Faces", along with six others of his own poems and more by his friend Charles Lloyd, in their ''Blank Verse'' (1798).{{sfn|Marrs|1975|p=55}}  He reprinted it in ''The Works of Charles Lamb'' (1818),<ref>{{cite book |editor-last=Hutchinson |editor-first=Thomas |date=1908 |title=The Works in Prose and Verse of Charles and Mary Lamb. Vol. II: Tales for Children, Poetry for Children, Poems, Dramatic Works |url=https://books.google.com/books?id=dpFAAQAAMAAJ&q=%221798+Printed+in+Blank%22 |location=London |publisher=Oxford University Press |page=547 |access-date=28 May 2024 }}</ref> but without the opening four lines referring to Mary's killing of their mother, doubtless having come to the conclusion that those events were no business of the reading public.{{sfn|Courtney|1982|p=164}}  Later anthologies have often printed the poem in this curtailed form.<ref>{{cite book |last=Graves |first=Robert |author-link=Robert Graves |contributor-last1=Graves |contributor-first1=Robert |contributor-link1=Robert Graves |contributor-last2=Riding |contributor-first2=Laura |contributor-link2=Laura Riding |date=1970 |title=The Common Asphodel: Collected Essays on Poetry 1922–1949 |contribution=Anthologies |url=https://books.google.com/books?id=dDw7sdhIdlEC&pg=PA180 |location=New York |publisher=Haskell House |page=180 |isbn=0838310230 |access-date=28 May 2024 }}</ref>
+
+== Criticism ==
+
+Lamb is not now principally known as a poet, "The Old Familiar Faces" and "Hester" being the only two of his poems that are still read and valued.{{sfn|Courtney|1982|pp=63, 233}}  Popular as it is, there is no critical consensus as to whether "The Old Familiar Faces" is an artistic success.  Lamb himself confessed that he had no skill in the handling of metre, but A. C. Ward argued that this is no handicap in a poem that depends instead on rhythm.<ref>{{cite book |last=Ward |first=C. W. |date=1934 |title=The Frolic and the Gentle: A Centenary Study of Charles Lamb |url=https://books.google.com/books?id=_vEzAAAAMAAJ&q=%22rhythm+and+not%22 |location=London |publisher=Methuen |page=143 |isbn=978-0-8046-0852-7 |access-date=28 May 2024 }}</ref>  [[Robert Graves]] complained of the "rambling incompetence of the argument"; he suggested improvements, but claimed that even they could make the poem no more than "a macabre account of what would now be called 'a regressive infantile fixation'."<ref>{{cite book |last=Graves |first=Robert |author-link=Robert Graves |date=1967 |title=Poetic Craft and Principle: Lectures and Talks |url=https://books.google.com/books?id=I_oIAQAAIAAJ |location=London |publisher=Cassell |pages=54–57 |access-date=28 May 2024 }}</ref>  Others have called it Lamb's most successful poem,{{sfn|James|2020|p=195}} a work which shows him "at his bleakest and most powerful",<ref>{{cite journal |last=Fairer |first=David |date=July 2005 |title=Happy Returns? Lamb, Gray, and Wordsworth's ''Ruined Cottage'' |url=https://www.charleslambsociety.com/CLSBulletin(1973-today)/Issue%20131%20(July%202005).pdf |journal=The Charles Lamb Bulletin |series=New |volume=131 |page=63 |access-date=28 May 2024 }}</ref> "transcend[ing] the particulars of his situation to express his feelings about it in universal terms".{{sfn|Courtney|1982|p=163}}  The poet [[Edmund Blunden]] was struck by the poem's dreamlike, almost [[Alice in Wonderland]] treatment of the universal, everyday experience of loss. "The very cadence of the household word is heard as a peculiar intimation.  Objects a few doors off are seen as from beyond the grave."{{sfn|Blunden|1933|p=57}}  E. V. Lucas thought it "unsurpassed in the language" for its "tragic tenderness and melancholy".{{sfn|Lucas|1910|p=129}}
+
+== Settings ==
+
+There have been at least two settings by notable composers:
+
+* [[George Alexander Macfarren]], "The Old Familiar Faces", for voice and piano (c. 1865).<ref>{{cite web |url=https://discover.libraryhub.jisc.ac.uk/search?author=Macfarren&title=The%20Old%20Familiar%20Faces&rn=1 |title=The Old Familiar Faces / Poetry by Charles Lamb; [music by G.A. Macfarren] |author=<!--Not stated--> |website=Library Hub Discover |access-date=28 May 2024 }}</ref>
+* [[Jan Mul]], "The Old Familiar Faces", for bass and chamber orchestra (1969).<ref>{{cite web |url=https://webshop.donemus.com/action/front/sheetmusic/7148/The+old+familiar+faces |title=The old familiar faces: for bass and chamber orchestra / music by Jan Mul (1969), poem by Charles Lamb (1798) |author=<!--Not stated--> |website=Donemus |access-date=28 May 2024 }}</ref>
+
+== Citations ==
+{{Reflist}}
+
+== References ==
+
+* {{cite book |last=Blunden |first=Edmund |author-link=Edmund Blunden |date=1933 |title=Charles Lamb and His Contemporaries: Being the Clark Lectures Delivered at Trinity College Cambridge, 1932 |url=https://books.google.com/books?id=KDI3AAAAIAAJ |location=Cambridge |publisher=Cambridge University Press |access-date=28 May 2024 }}
+* {{cite book |last=Courtney |first=Winifred F. |date=1982 |title=Young Charles Lamb 1775–1802 |url=https://books.google.com/books?id=0BeyCwAAQBAJ |location=London |publisher=Macmillan |isbn=9780333315347 |access-date=26 May 2024 }}
+* {{cite book |last1=James |first1=Felicity |editor-last1=Karshan |editor-first1=Thomas |editor-last2=Murphy |editor-first2=Kathryn |date=2020 |chapter=Charles Lamb, Elia, and Essays in Familiarity |title=On Essays: Montaigne to the Present |url=https://books.google.com/books?id=Bb_1DwAAQBAJ |location=Oxford |publisher=Oxford University Press |pages=185–205 |isbn=9780198707868 |access-date=28 May 2024 }}
+* {{cite book |last=Lucas |first=E. V. |author-link=E. V. Lucas |date=1910 |orig-date=1905 |title=The Life of Charles Lamb |edition=5th |location=London |publisher=Methuen }}
+* {{cite book |editor-last=Lucas |editor-first=E. V. |date=1935 |title=The Letters of Charles Lamb to Which Are Added Those of His Sister Mary Lamb |url=https://babel.hathitrust.org/cgi/pt?id=mdp.39015048877156&seq=11 |location=New Haven |publisher=Yale University Press |access-date=22 May 2024 }}
+* {{cite book |editor-last=Marrs, Jr. |editor-first=Edwin W. |date=1975 |title=The Letters of Charles and Mary Anne Lamb. Volume 1: Letters of Charles Lamb, 1796–1801 |url=https://books.google.com/books?id=F-GZDwAAQBAJ |location=Ithaca, NY |publisher=Cornell University Press |isbn=0801409306 |access-date=22 May 2024 |ref=CITEREFMarrs1975 }}
+
+== External links ==
+* {{Wikisource-inline}}
+
+{{Charles Lamb}}
+
+{{DEFAULTSORT:Old Familiar Faces, The}}
+
+[[Category:1798 poems]]
+[[Category:English poems]]
+[[Category:Works by Charles Lamb]]

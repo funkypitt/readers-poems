@@ -1,0 +1,49 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Il_pleure_dans_mon_c%C5%93ur&action=raw
+FETCHED: 2026-12-23
+{{Infobox Poème|image=Paul Verlaine by Cazals (Il pleure dans mon coeur).jpg|légende image=Portrait de [[Paul Verlaine]] par [[Frédéric-Auguste Cazals]] dessiné à la mort de l'auteur.}}
+'''''Il pleure dans mon cœur''''' est un [[poème]] de [[Paul Verlaine]] paru dans le recueil ''[[Romances sans paroles (Verlaine)|Romances sans paroles]]'' en 1874.
+
+== Contexte ==
+Auparavant, Paul Verlaine a déjà écrit trois recueils, [[Poèmes saturniens|''Poèmes Saturniens'']] en 1866, [[Fêtes galantes (Verlaine)|''Fêtes Galantes'']] en 1869 et [[La Bonne Chanson (Verlaine)|La Bonne Chanson]] en 1870. Ce quatrième, ''Romances sans paroles'', a été écrit entre {{date|mai 1872}} et {{date|avril 1873}}, soit une période très marquante dans la vie du poète : sa relation avec [[Arthur Rimbaud]]<ref>{{Lien web |auteur=[[Encyclopædia Universalis]] |titre=Romances sans paroles, Paul Verlain - Fiche de lecture |url=https://www.universalis.fr/encyclopedie/romances-sans-paroles/ |consulté le=25 août 2021}}</ref>. La première version est envoyée à [[Edmond Lepelletier]] en {{date|mai 1873}}<ref>{{Lien web |auteur=Gallica, Bibliothèque nationale de France |titre=Correspondances de Paul Verlaine à Edmond Lepelletier |url=https://gallica.bnf.fr/ark:/12148/bpt6k4636x/f119.item.zoom |date=19 mai 1873 |consulté le=25 août 2021}}</ref>, et les impressions commencent en novembre de la même année<ref>{{Lien web |auteur=Gallica, Bibliothèque nationale de France |titre=Correspondances de Paul Verlaine à Edmond Lepelletier |url=https://gallica.bnf.fr/ark:/12148/bpt6k4636x/f135.item.zoom |date=24 au 28 novembre 1873 |consulté le=25 août 2021}}</ref> alors qu'il est en prison à [[Mons]] à la suite de l'incident en Belgique avec Rimbaud.
+
+Il pleure dans mon cœur est le troisième poème du recueil, il fait partie de la première section : ''[[Ariettes oubliées]].''
+
+== Contenu ==
+Ce texte est un poème en vers constitué de quatre [[Quatrain|quatrains]] hexasyllabiques et d'un schéma de rime assez particulier : ABAA. On observe également un [[Enjambement (poésie)|enjambement]] deux par deux des vers.
+
+Paul Verlaine y raconte sa tristesse à travers la comparaison {{Citation|Il pleure dans mon cœur comme il pleut sur la ville}} et, aux vers suivants, on comprend qu'elle est douloureuse : {{Citation|Quelle est cette langueur qui pénètre mon cœur ?}}. Cette idée revient tout au long du poème puisque le mot « cœur » est répété à cinq reprises exprimant toujours un sentiment de négativité : {{Citation|Pour un cœur qui s’ennuie}}, {{Citation|Dans ce cœur qui s’écœure}}, etc. Cependant, le poète explique au dernier vers qu'il ignore la raison de ce malheur : {{Citation|C’est bien la pire peine de ne savoir pourquoi, sans amour et sans haine, mon cœur a tant de peine !}}.
+
+Le poème contient une [[Épigraphe (littérature)|épigraphe]] : « Il pleut doucement sur la ville. (Arthur Rimbaud.) »<ref>{{Lien web |auteur=Paul Verlaine |titre=Il pleure dans mon cœur |url=https://fr.wikisource.org/wiki/Romances_sans_paroles_(1891)/Il_pleure_dans_mon_c%C5%93ur |site=fr.wikisource.org |consulté le=30 août 2021}}</ref>.
+
+== Interprétations musicales ==
+En 1888, [[Gabriel Fauré]] utilise le poème de Verlaine dans son Op.51 n°3, sous forme d'un duo piano-voix<ref>{{Lien web |titre=4 Mélodies, Op.51 (Fauré, Gabriel) - IMSLP |url=https://imslp.org/wiki/4_M%C3%A9lodies,_Op.51_(Faur%C3%A9,_Gabriel) |site=imslp.org |consulté le=2024-11-24}}</ref>. Il appellera son morceau ''Spleen'', mot emprunté à l'anglais, proche du sens de [[mélancolie]], utilisé par Baudelaire dans ''[[Les Fleurs du mal]].'' 
+
+De même, Claude Debussy mettra en musique le poème, comme il le fera pour [[Liste des œuvres de Claude Debussy|plusieurs autres tirés du. même recueil]], en 1888, sous forme de mélodie pour voix et piano.
+
+En 2026, le compositeur [[Marc Garetto]] réalise une harmonisation pour chœur d'hommes, avec piano d'accompagnement. Cette pièce est incluse dans un recueil "Poèmes entre hommes".
+
+Ce poème a aussi été mis en chanson par de nombreux artistes contemporains, dont:
+
+* Christophe Bourdoiseau (album "La mort du loup")<ref>{{Lien web |langue=fr-FR |titre=Paul Verlaine - Il pleure dans mon coeur - Chanson |url=https://www.youtube.com/watch?v=KnqOzAmA6cc |consulté le=2022-01-06}}</ref>
+* Laurent de Kiev (album "De Musset à Sardou")<ref>{{Lien web |langue=fr-FR |titre=Il pleure dans mon coeur (Paul Verlaine / Laurent de Kiev) |url=https://www.youtube.com/watch?v=JE2KWMDlhkI |consulté le=2022-01-06}}</ref>
+* Phil Guiseppi (album "Parce que c'est Verlaine")<ref>{{Lien web |langue=fr-FR |titre=CHANSON D'AUTOMNE / PHIL GUISEPPI / VERLAINE |url=https://www.youtube.com/watch?v=EE2nx4tzUog |consulté le=2022-01-06}}</ref>
+* [[Axel Bauer]] (album "Grand 8")<ref>{{Lien web |langue=fr-FR |titre=Il pleure dans mon coeur (Paul Verlaine / Axel Bauer) |url=https://www.qobuz.com/fr-fr/album/grand-8-axel-bauer/p27t4k5a9j9uf?utm_source=chatgpt.com |consulté le=2026-10-25}}</ref>
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+| Wikisource = Romances sans paroles (1891)/Il pleure dans mon cœur
+}}
+
+=== Articles connexes ===
+
+* [[Paul Verlaine]]
+* [[Romances sans paroles (Verlaine)|''Romances sans paroles'' (Verlaine)]]
+{{Palette Paul Verlaine}}
+{{Portail|poésie|France au XIXe siècle|XIXe siècle}}
+
+[[Catégorie:1874 en littérature]]
+[[Catégorie:1874 en France]]
+[[Catégorie:Poème de Paul Verlaine]]

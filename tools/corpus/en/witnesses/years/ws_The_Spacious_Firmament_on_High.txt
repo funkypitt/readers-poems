@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=The_Spacious_Firmament_on_High&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title      = The Spacious Firmament on High
+ | author     = Joseph Addison
+ | notes      = A metrical paraphrase of [[Psalms (Bible)|Psalm 19]], first published in ''[[The Spectator]]'', London, August 23, 1712.
+}}
+* "[[Hymns for the Amusement of Children (1791)/Ode to the Creator|Ode to the Creator]]", in the appendix to ''[[Hymns for the Amusement of Children (1791)|Hymns for the Amusement of Children]]'' (1791).
+* Quoted in [[The Age of Reason/Part I/Chapter X|part 1, chapter 10]] of ''[[The Age of Reason]]'' by [[Author:Thomas Paine|Thomas Paine]] (1794).
+* "[[Oxford Book of English Verse 1250-1900/Hymn|Hymn]]" in the ''[[Oxford Book of English Verse 1250-1900]]'' (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1931).
+* "[[Oxford Book of English Verse 1250-1918/Hymn|Hymn]]" in the ''[[Oxford Book of English Verse 1250-1918]]'' (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1940).
+{{DEFAULTSORT:Spacious Firmament on High, The}}
+[[Category:Individual Christian hymns]]

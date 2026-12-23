@@ -1,0 +1,63 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Une_all%C3%A9e_du_Luxembourg&action=raw
+FETCHED: 2026-12-23
+{{Infobox Ouvrage}}
+'''''Une allée du Luxembourg'''''<ref name="Anthol.XIX.NRF" />{{,}}<ref name="Larousse.AgeAmour" />{{,}}<ref>{{Lien web |titre=Odelette 1832 |url=http://www.eclairement.com/Une-allee-du-Luxembourg-de-Gerard |site=eclairement.com |brisé le=29 octobre 2026 |archive-url=https://web.archive.org/web/20180125025444/http://www.eclairement.com:80/Une-allee-du-Luxembourg-de-Gerard |archive-date=25 janvier 2018}}.</ref> ou plus rarement '''''Une allée au Luxembourg'''''<ref>Texte procuré par Wikisource : [[s:Choix de poésies de Nerval/Une allée au Luxembourg]] (édition de 1907, texte établi par [[Alphonse Séché]]).</ref> est un poème de [[Gérard de Nerval]] écrit en 1832 et paru dans le recueil ''[[Odelettes]]'' en 1853. Il décrit le passage d'une jeune fille (dans le [[jardin du Luxembourg]], à Paris) et les émotions que cela entraîne chez le poète.
+
+Le poème est composé de trois [[quatrain]]s d'[[octosyllabe]]s, avec [[rimes alternées]] et respect de l'alternance entre [[rimes masculines]] et [[rimes féminines (poésie)|rimes féminines]].
+
+Lorsque Gérard de Nerval a écrit « ma jeunesse est finie », il a seulement {{nobr|24 ans}}. C'était avant qu'il ne tombe amoureux de [[Jenny Colon]] en 1837, d'un [[amour non partagé]].
+
+== Poème ==
+<center><br/>
+'''Une allée du Luxembourg'''
+</center>
+{{Vers|texte=
+''Elle a passé, la jeune fille''
+''Vive et preste comme un oiseau :''
+''À la main une fleur qui brille,''
+''À la bouche un refrain nouveau.''
+
+''C’est peut-être la seule au monde''
+''Dont le cœur au mien répondrait,''
+''Qui venant dans ma nuit profonde''
+''D’un seul regard l’éclaircirait !''
+
+''Mais non, – ma jeunesse est finie…''
+''Adieu, doux rayon qui m’as lui, –''
+''Parfum, jeune fille, harmonie…''
+''Le bonheur passait – il a fui !''
+| auteur = Gérard de Nerval | ouvrage = Poésies complètes | précision = Calmann Lévy éditeur, 1877, p. 291.
+}}
+
+== Postérité ==
+=== Anthologies et programmes scolaires ===
+
+''Une allée du Luxembourg'' est sélectionnée dans plusieurs [[anthologie]]s poétiques et dans les programmes scolaires.
+
+Ainsi, [[La Nouvelle Revue française|NRF]] - [[Gallimard]] publient ''Une allée du Luxembourg'' parmi les poèmes de Nerval sélectionnés dans l{{'}}''Anthologie de la poésie française du {{s-|XIX}}'', publiée en 1984<ref name="Anthol.XIX.NRF">{{Chapitre|langue=fr |titre chapitre=Une allée du Luxembourg | auteurs ouvrage= Bernard Leuilliot (dir.) | titre ouvrage=Anthologie de la poésie française du {{s-|XIX}} |volume= I - de Chateaubriand à Baudelaire | lieu= |éditeur= [[La Nouvelle Revue française|NRF]] - [[Gallimard]] |année= 1984 |passage= 327 | isbn=2-07-032258-0 }}.</ref>.
+
+L'[[Ministère de l'Éducation nationale (France)|Éducation nationale française]] propose régulièrement ''Une allée du Luxembourg'' dans ses programmes scolaires et dans ses propositions éducatives<ref>{{Lien web |langue=fr |auteur= |titre= Dire l’amour : Évaluation de l'oral en compréhension et en production |url=https://eduscol.education.fr/document/16552/download |site= eduscol.education.fr |éditeur= [[Éduscol]], [[Ministère de l'Éducation nationale (France)|Éducation nationale française]] |date= 2016 |consulté le=12 septembre 2023}}.</ref>.
+
+Les [[éditions Larousse]] présentent ce poème en 2019 dans l'anthologie éducative ''La poésie du {{sp-|XIX|au|XXI}}'', dans le chapitre « L'âge de l'amour : Gérard de Nerval, « Une allée du Luxembourg », ''Odelettes'', 1853 », et pose plus loin (« Pour approfondir ») les questions {{Citation|Dans « Une allée du Luxembourg » de Nerval, quelles significations donner à l'opposition entre la lumière et l'obscurité ?}} et {{Citation|Quels sont les trois temps verbaux utilisés dans « Une allée du Luxembourg » ? Expliquer (...)}}<ref name="Larousse.AgeAmour">{{Chapitre |langue=fr |auteur= |titre chapitre=L'âge de l'amour : Gérard de Nerval, « Une allée du Luxembourg », Odelettes, 1853 |titre ouvrage=La poésie du {{sp-|XIX|au|XXI}} : nouvel objet d'étude du programme de français dans le cadre du bac 2020 |lieu= |éditeur= [[éditions Larousse]] |année=2019 |passage=33, 76 |isbn=2035981379 |isbn2= 9782035981370}} {{Lire en ligne|texte=Extraits en ligne|lien=https://books.google.fr/books?id=smutDwAAQBAJ&newbks=1&newbks_redir=0&printsec=frontcover&pg=PA76&dq=%22Une+all%C3%A9e+au+Luxembourg%22+OR+%22Une+all%C3%A9e+du+Luxembourg%22&hl=fr}}.</ref>.
+
+=== Adaptations musicales ===
+
+Le compositeur [[Georges Auric]] (1899-1983) a écrit une mélodie intitulée ''Une allée au Luxembourg'' sur les vers de Nerval<ref>Journal ''[[Comœdia (journal)|Comœdia]]'' du mardi 7 mai 1929, page 5, colonne 5 : « À la Comédie-Française : La treizième matinée poétique ». Voir dans Gallica : https://gallica.bnf.fr/ark:/12148/bpt6k76468759/f2.item.r=Auric%22Une%20all%C3%A9e%20au%20Luxembourg%22.zoom .</ref>, qui fut représentée en 1929.
+
+== Voir aussi ==
+{{Autres projets|wikisource=Choix de poésies de Nerval/Une allée au Luxembourg|wikisource titre=Une allée au Luxembourg}}
+* ''[[À une passante]]'', poème similaire de [[Charles Baudelaire]] de 1857.
+
+== Notes ==
+{{Références}}
+
+== Liens externes ==
+{{Liens}}
+
+{{Portail|poésie}}
+
+[[Catégorie:Poème français]]
+[[Catégorie:Œuvre de Gérard de Nerval]]
+[[Catégorie:Jardin du Luxembourg]]
+[[Catégorie:1832 en littérature]]
+[[Catégorie:1853 en littérature]]

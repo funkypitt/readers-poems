@@ -1,0 +1,218 @@
+SOURCE: https://www.gutenberg.org/ebooks/70764
+FETCHED: 2026-12-23 (copied from the chain cache tools/corpus/pt/.cache/9aef2554….cache)
+
+[Excerpts of Teófilo Braga (org.), Parnaso portuguez moderno, 1877; line numbers of the cached text in brackets]
+
+[11-24]
+Title: Parnaso portuguez moderno
+        precedido de um estudo da poesia moderna portugueza
+
+Compiler: Teófilo Braga
+
+
+        
+Release date: May 15, 2023 [eBook #70764]
+
+Language: Portuguese
+
+Original publication: Portugal: Francisco Arthur da Silva, 1877
+
+Other information and formats: www.gutenberg.org/ebooks/70764
+
+[7500-7512] first Varella citation of the series
+    Quando no marmor das espaduas bellas,
+    As negras tranças a tremer sacodes,
+    Ebrio de amor, sorvendo seus perfumes,
+             Rimo dez odes.
+
+    Quando á noitinha, me fallando a medo
+    Elevas-me do céo á luz suprema,
+    Esqueçoi-me do mundo e de mim mesmo,
+             Gero um poema.
+
+    L. N. FAGUNDES VARELLA, _Cantos do
+    ermo e da cidade_, p. 149.
+
+
+[7540-7544]
+    Vale a pena, em seu retiro,
+    Cantar o poeta, mesmo?
+
+    FAGUNDES VARELLA, _Ibid._, p. 151.
+
+
+[7596-7600]
+      Eu fosse enumerar!...
+
+    FAGUNDES VARELA, _Ibid._, p. 43.
+
+       *       *       *       *       *
+
+[7656-7730] "O canto dos sabiás" and its citation
+    Pensei sagrar-te o coração demente...
+    Mas ao mirar-te deslumbrou-me o raio...
+    Tinhas nos olhos o perdão sómente!
+
+    FAGUNDES VARELLA, _Ibid._, p. 68.
+
+
+       *       *       *       *       *
+
+
+O CANTO DOS SABIÁS
+
+    Serão de mortos anjinhos
+    O cantar de errantes almas?
+    Dos coqueiros florescentes
+    A brincar nas verdes palmas,
+    Estas notas maviosas
+    Que me fazem suspirar?
+
+        São os sabiás que cantam
+        Nas mangueiras do pomar.
+
+    Serão os genios da tarde
+    Que passam sobre as campinas,
+    Cingindo o collo de opalas,
+    E a cabeça de neblinas,
+    E fogem, nas harpas de ouro
+    Mansamente a dedilhar?
+
+        São os sabiás que cantam,
+        Não vês o sol declinar.
+
+    Ou serão talvez as preces
+    De algum sonhador proscripto,
+    Que vagueia nos desertos,
+    Alma cheia do infinito,
+    Pedindo a Deus um consolo
+    Que o mundo não póde dar?
+
+        São os sabiás que cantam.
+        Como está sereno o mar!
+
+    Ou quem sabe as tristes sombras
+    De quanto amei n'este mundo,
+    Que se elevam lacrimosas
+    De seu tumulo profundo,
+    E vêm os psalmos da morte
+    No meu desterro entoar?
+
+        São os sabiás que cantam.
+        Não gostas de os escutar?
+
+    Serás tu, minha saudade?
+    Tu meu thezouro de amor?
+    Tu que ás tormentas murchaste
+    Da mocidade na flor?
+    Serás tu? Vem, sê bem vinda,
+    Quero-te ainda escutar!
+
+        São os sabiás que cantam
+        Antes da noite baixar.
+
+    Mas ah! delirio insensato!
+    Não és tu sombra adorada!
+    Não ha canticos de anjinhos,
+    Nem de phalange encantada
+    Passando sobre as campinas
+    Nas harpas a dedilhar!
+
+        São os sabiás que cantam
+        Nas mangueiras do pomar!
+
+    FAGUNDES VARELLA, _Ibidem_, p. 34.
+
+       *       *       *       *       *
+
+[8226-8251] Narcisa Amalia, "Fragmentos"
+FRAGMENTOS
+
+    Minh'alma é como a rôla gemedora
+    Que delira, palpita, arqueja e chora,
+    Na folhagem sombria da mangueira;
+    Como um cysne gentil de argenteas plumas,
+    Que fallece de amor sobre as espumas
+    A soluçar a queixa derradeira.
+
+    Meu coração é o lothus do Oriente,
+    Que desmaia aos languores do occidente,
+    Implorando do orvalho as lácteas pérolas;
+    E na penumbra pallida se inclina,
+    E murmura rolando na campina:
+    --Oh brisa, me transporta ás plagas cérulas.
+
+    Ai, quero nos jardins da adolescencia
+    Esquecer-me das urzes da existencia,
+    Nectarisar o fel de acerbas dôres!
+    Depois... remontarei ao paraiso,
+    Nos labios tendo os lirios do sorriso,
+    Sobre as azas dos mysticos amores.
+
+    NARCISA AMALIA, _Nebulosas_, p. 59.
+    Rio de Janeiro, 1872.
+
+
+[8640-8655] Gonçalves Crespo citation
+
+    Na rêde olorosa, silencio! deixae-a
+          Dormir em descanço!...
+    Escravo, balança-lhe a rêde serena;
+    Mestiço, teu leque de plumas acena
+          De manso, de manso.
+
+    O vento que passa tranquillo, de leve,
+          Nas folhas do engá,
+    As aves que abafem seu canto sentido;
+    As rodas do Engenho não façam ruido,
+          Que dorme sinhá.
+
+    A. C. GONÇALVES CRESPO, _Miniaturas_,
+    p. 14. Coimbra, 1871.
+
+
+[5938-5966] Simões Dias, "Sic transit..." (no citation printed)
+SIC TRANSIT...
+
+    Um dia frei Manuel das Bentas Chagas
+    Limpava ás sujas mangas da batina
+    Do seu teimoso pranto as grossas bagas,
+    Sentado á sombra de uma velha ruina.
+
+    Ruíra, ha muitos annos o convento,
+    Onde lédo passara a mocidade,
+    E vinha agora alí, por seu tormento
+    Curtir as agras dores da saudade.
+
+    «Frei Manuel, (lhe pergunto) que pezares
+    Turvam teu rosto que em tal pranto lavas?
+    Tens culpa que ruissem os altares
+    Do templo, onde ao Deus vivo celebravas?
+
+    Não tens culpa, bem sei, choras os damnos
+    Da santa religião, pois viste um dia
+    O que fôra trabalho de mil annos
+    Cair ás mãos da ignara hypocrisia?»
+
+    Frei Manuel me responde:--Esse tão bello
+    Tempo da vida asceta não lamento;
+    Choro, sim, mas por vêr o carmatello
+    Não respeitar a adega do convento.
+
+    J. SIMÕES DIAS.
+
+
+[11691-11700] index
+FILGUEIRAS SOBRINHO:
+O amor um dia nos prendeu, querida                                   217
+
+GONÇALVES CRESPO:
+A sésta                                                              219
+
+QUIRINO DOS SANTOS:
+O filho da lavandeira                                                221
+
+OCTAVIANO HUDSON:
+As crianças                                                          223
+
+CANTOS POPULARES BRAZILEIROS:

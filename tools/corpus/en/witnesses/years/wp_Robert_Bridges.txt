@@ -1,0 +1,202 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Robert_Bridges&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{short description|British poet (1844-1930)}}
+{{about||the American critic, editor and writer|Robert Bridges (critic)|the American lawyer|Robert L. Bridges}}
+{{Use dmy dates|date=March 2021}}
+{{Use British English|date=April 2012}}
+{{Infobox officeholder
+| name        = Robert Bridges
+| image       = Robert Bridges.jpg
+| office      = [[Poet Laureate of the United Kingdom]]
+| monarch     = [[George V]]
+| term_start  = 25 July 1913
+| term_end    = 21 April 1930
+| predecessor = [[Alfred Austin]]
+| successor   = [[John Masefield]]
+| alt         =
+| caption     = 
+| birth_name  = Robert Seymour Bridges
+| birth_date  = {{Birth date|1844|10|23|df=y}}
+| birth_place = [[Walmer]], [[Kent]], England, UK
+| death_date  = {{Death date and age|1930|04|21|1844|10|23|df=y}}
+| death_place = [[Boars Hill]], [[Berkshire]], England
+| occupation  = Writer
+| citizenship = 
+| education   = [[Corpus Christi College, Oxford]]<br>[[St Bartholomew's Hospital]]<br>[[Eton College]]
+| spouse      = [[Monica Bridges]] (born Waterhouse)
+| partner     = 
+| children    = [[Elizabeth Daryush]]<br>[[Edward Bridges, 1st Baron Bridges|Edward Bridges]]
+| relatives   = 
+| awards      = Poet Laureate
+| signature   = 
+| website     =  
+}}
+
+'''Robert Seymour Bridges''' (23 October 1844 &ndash; 21 April 1930) was an English poet who was [[Poet Laureate of the United Kingdom|Poet Laureate]] from 1913 to 1930. A doctor by training, he achieved literary fame only late in life. His poems reflect a deep Christian faith, and he is the author of many well-known hymns. It was through Bridges's efforts that the poet [[Gerard Manley Hopkins]] achieved posthumous fame.
+
+Bridges was a grandson of [[Affleck baronets|Sir Robert Affleck, 4th Baronet]], and a [[stepson]] of the vicar [[John Edward Nassau Molesworth]].<ref name=orb>{{cite ODNB|id=32066|first=Catherine|last=Phillips|title=Bridges, Robert Seymour}}</ref> Bridges studied medicine at [[St Bartholomew's Hospital]], and then practised as a casualty physician at his teaching hospital. He served as a full physician to the Great Northern Central Hospital from 1876 until 1885.<ref name=":0">{{Cite book |last=Jewesbury |first=Eric |title=The Royal Northern Hospital 1856-1956 |publisher=[[H. K. Lewis & Co. Ltd.]] |year=1956 |location=London |pages=II, 142}}</ref> He retired as a physician in 1885, due to suffering from a [[lung disease]].<ref name=":0" /> During the [[First World War]], Bridges was one of the writers serving in Britain's [[War Propaganda Bureau]] at [[Wellington House]].<ref name="Broadview Press">{{cite book|last1=Marlin|first1=Randal|title=Propaganda and the Ethics of Persuasion|date=2002|publisher=Broadview Press |page=91| url=https://books.google.com/books?id=Zp38Ot2g7LEC&pg=91| isbn=9781551113760}}</ref>
+
+==Personal and professional life==
+Bridges was born at [[Walmer]], [[Kent]], in [[England]], the son of John Thomas Bridges (died 1853) and his wife Harriett Elizabeth, daughter of the Rev. [[Affleck baronets|Sir Robert Affleck, 4th Baronet]]. He was the fourth son and eighth child. After his father's death his mother married again, in 1854, to [[John Edward Nassau Molesworth]], vicar of [[Rochdale]], and the family moved there.<ref name=orb>{{cite ODNB|id=32066|first=Catherine|last=Phillips|title=Bridges, Robert Seymour}}</ref>
+
+Bridges was educated at [[Eton College]] and [[Corpus Christi College, Oxford]].<ref>{{cite web|url=http://www.englishverse.com/poets/bridges_robert |title=Bridges, Robert|website =EnglishVerse.com|date=2021|access-date=2023-11-13}}</ref> Leaving Oxford in 1867 with a second-class honours degree in [[Literae humaniores]] in 1867,<ref>'Oxford University Calendar 1895, Oxford: Clarendon Press, 1895: 181</ref> he went on to study medicine in London at [[St Bartholomew's Hospital]], intending to practise until the age of forty and then retire to write poetry. He practised as a casualty physician at his teaching hospital (where he made a series of highly critical remarks about the Victorian medical establishment) and subsequently as a full physician to the Great Northern Central Hospital (1876–85)<ref name=":0">{{Cite book |last=Jewesbury |first=Eric |title=The Royal Northern Hospital 1856-1956 |publisher=[[H. K. Lewis & Co. Ltd.]] |year=1956 |location=London |pages=II, 142}}</ref>(later the [[Royal Northern Hospital]]). He was also a physician to the Hospital for Sick Children.
+
+Lung disease forced Bridges to retire from his post as physician in 1885,<ref name=":0" /> and from that point on he devoted himself to writing and literary research. However, Bridges's literary work started long before his retirement, his first collection of poems having been published in 1873. In 1884 he married [[Monica Bridges|Mary Monica Waterhouse]],<ref name=orb/> daughter of the architect [[Alfred Waterhouse]] [[Royal Academy|R.A.]], and spent the rest of his life in rural seclusion, first at the Manor House [[Yattendon]] in Berkshire, then (from 1905) on the [[Boars Hill]] ridge above Oxford, where he died.<ref name=orb/>
+
+He was elected to the Fellowship of the Royal College of Physicians of London in 1900. He was appointed Poet Laureate in 1913, the only medical graduate to have held the office.
+
+He was the father of poet [[Elizabeth Daryush]] and of the cabinet secretary [[Edward Bridges, 1st Baron Bridges|Edward Bridges]].
+[[File:Memorial to Robert Bridges and Edward Bridges, 1st Baron Bridges, in St Nicholas-at-Wade.jpg|thumb|Memorial to Robert Bridges and Edward Bridges, 1st Baron Bridges, in [[St Nicholas-at-Wade]], Kent]]
+
+==Literary work==
+As a poet Bridges stands rather apart from the current of modern English verse, but his work has had great influence in a select circle, by its restraint, purity, precision and delicacy yet strength of expression. It embodies a distinct theory of [[Meter (poetry)|prosody]]. Bridges's faith underpinned much of his work.<ref>Collins A S, ''English Literature of the Twentieth Century'', University Tutorial Press, London, 1951.</ref>
+
+In the book ''[[Milton's Prosody (book)|Milton's Prosody]]'' (1889), he took an empirical approach to examining Milton's use of [[blank verse]], and developed the controversial theory that Milton's practice was essentially [[Syllabic verse|syllabic]]. He considered [[free verse]] to be too limiting, and explained his position in the essay "[[Humdrum and Harum-Scarum]]". His own efforts to "free" verse resulted in the poems he called "[[Neo-Miltonic Syllabics]]", which were collected in ''New Verse'' (1925). The [[Meter (poetry)|metre]] of these poems was based on syllables rather than accents, and he used the principle again in the long philosophical poem ''The Testament of Beauty'' (1929), for which he was appointed to the [[Order of Merit]] in that year.<ref>{{London Gazette |issue=14553 |date=4 June 1929 |page=567 |city=Edinburgh}}</ref> His best-known poems, however, are to be found in the two earlier volumes of ''Shorter Poems'' (1890, 1894). He also wrote verse plays, with limited success, and [[literary criticism]], including a study of the work of [[John Keats]].
+{{Quote box |width=300px |align=right |quoted=true |bgcolor=#FFFFF0 |salign=right
+ |quote  =<poem>
+'''"Melancholia"'''
+The sickness of desire, that in dark days 
+Looks on the imagination of despair, 
+Forgetteth man, and stinteth God his praise; 
+Nor but in sleep findeth a cure for care. 
+Incertainty that once gave scope to dream 
+Of laughing enterprise and glory untold, 
+Is now a blackness that no stars redeem, 
+A wall of terror in a night of cold.
+
+Fool! thou that hast impossibly desired 
+And now impatiently despairest, see 
+How nought is changed: Joy's wisdom is attired 
+Splendid for others' eyes if not for thee: 
+Not love or beauty or youth from earth is fled: 
+If they delite thee not, 'tis thou art dead.
+</poem>}}
+Bridges's poetry was privately printed in the first instance, and was slow in making its way beyond a comparatively small circle of his admirers. His best work is to be found in his ''Shorter Poems'' (1890), and a complete edition (to date) of his ''Poetical Works'' (6 vols.) was published in 1898–1905.
+
+Despite being made poet laureate in 1913, Bridges was never a very well-known poet and only achieved his great popularity shortly before his death with ''The Testament of Beauty''. However, his verse evoked response in many great British composers of the time. Among those to set his poems to music were [[Hubert Parry]], [[Gustav Holst]] and later [[Gerald Finzi]].<ref>{{citation|first=Gerald |last=Finzi|title=Seven Poems of Robert Bridges for mixed voices|publisher= Boosey and Hawkes|date= 1939}}</ref>
+
+During the [[First World War]], Bridges joined the group of writers assembled by [[Charles Masterman]] as part of Britain's War Propaganda Bureau at [[Wellington House]].<ref name="Broadview Press"/>
+
+At Oxford, Bridges befriended [[Gerard Manley Hopkins]], who is now considered a superior poet but who owes his present fame to Bridges's efforts in arranging the posthumous publication (1918) of his verse.
+
+===Hymnody===
+Bridges made an important contribution to hymnody with the publication in 1899 of his ''[[Yattendon Hymnal]]'', which he created specifically for musical reasons. This collection of hymns, although not a financial success, became a bridge between the Victorian hymnody of the last half of the 19th century and the modern hymnody of the early 20th century.
+ 
+Bridges wrote and also translated historic hymns, and many of these were included in ''[[Songs of Syon]]'' (1904) and the later ''[[English Hymnal]]'' (1906). Several of Bridges's hymns and translations are still in use today:
+
+*"Ah, holy Jesu, how hast thou offended" ("[[Herzliebster Jesu]]", [[Johann Heermann]], 1630)
+*"[[All My Hope on God is Founded|All my hope on God is founded]]" ([[Joachim Neander]], c. 1680)
+*"Happy are they, they that love God"
+*"[[Jesu, Joy of Man's Desiring|Jesu, joy of man's desiring]]" (Martin Jahn, 1661)
+*"Love of the Father, Love of God the Son" ("Amor Patris et Filii", 12th century)
+*"O gladsome light, O grace" ([[Phos Hilaron]])
+*"O sacred head, sore wounded" ("[[O Sacred Head, Now Wounded|O Haupt voll Blut und Wunden]]", [[Paul Gerhardt]], 1656)
+*"O splendour of God's glory bright" (Ambrose, 4th century)
+*"Rejoice, O land, in God thy might"
+**The Baptist Hymn Book, University Press, Oxford 1962
+*"The duteous day now closeth" ("[[Nun ruhen alle Wälder]]", Paul Gerhardt, 1647)
+*"Thee will I love, my God and King"
+*"When morning gilds the skies" (stanza 3; Katholisches Gesangbuch, 1744)
+
+== Phonetic alphabet ==
+[[File:All the World’s a stage in Robert Bridges's phonetic alphabet, 1913.png|center|thumb|500x500px|"All the World’s a Stage" set in Bridges's phonetic alphabet.]]
+Robert Bridges developed his own phonetic alphabet for English, with the help of the phonetician [[David Abercrombie (linguist)|David Abercrombie]],<ref>{{Cite journal |date=16 October 1913 |title=Robert Bridges' literary alphabet |url=https://archive.org/details/independent76newy/page/131/mode/1up |journal=The Independent |volume=76 |pages=131}}</ref> though the letters were designed by the distinguished typographer [[Stanley Morison]], of the [[Monotype Corporation]].<ref>{{Cite book |last=Bridges |first=Robert |url=https://archive.org/details/collectedessaysp0000brid_n2c3 |title=Collected Essays, Papers, &c., of Robert Bridges |publisher=University Press |year=1932 |location=Oxford}}</ref> The [[Oxford University Press]] printed seven volumes of his ''Collected Essays, Papers, &tc.'' in the alphabet. Bridges was also a founding member of the Society for Pure English.<ref>Horsley E M, ''Hutchinson's New Twentieth Century Encyclopedia'', London 1964</ref>
+
+==Major works==
+Dates given are of first publication and significant revisions.
+
+===Poetry collections===
+*The Growth of Love (1876; 1889; 1898), a sequence of (24; 79; 69) sonnets
+*Prometheus the Firegiver: A Mask in the Greek Manner (1883)
+*[[Eros and Psyche (Robert Bridges)|Eros and Psyche: A Narrative Poem in Twelve Measures]] (1885; 1894), a story from the Latin of Apuleius
+*Shorter Poems, Books I–IV (1890)
+*Shorter Poems, Books I–V (1894)
+*New Poems (1899)
+*Demeter: A Mask (1905), performed in 1904 at the opening of the [[Somerville College Library]]
+*Ibant Obscuri: An Experiment in the Classical Hexameter (1916), with reprint of summary of Stone's Prosody, accompanied by 'later observations & modifications'
+*October and Other Poems (1920)
+*The Tapestry: Poems (1925), in [[neo-Miltonic syllabics]]
+*New Verse (1926), includes verse of ''The Tapestry''
+*{{Wikisource link|The Testament of Beauty}} (1929)
+
+===Verse drama===
+*Nero (1885), an historical tragedy; called ''The First Part of Nero'' subsequent to the publication of ''Nero: Part II''
+*The Feast of Bacchus (1889); partly translated from the ''Heauton-Timoroumenos'' of [[Terence]]
+*Achilles in Scyros (1890), a drama in a mixed manner
+*Palicio (1890), a romantic drama in five acts in the Elizabethan manner
+*The Return of Ulysses (1890), a drama in five acts in a mixed manner
+*The Christian Captives (1890), a tragedy in five acts in a mixed manner; on the same subject as [[Pedro Calderón de la Barca|Calderón]]'s ''El Principe Constante''
+*The Humours of the Court (1893), a comedy in three acts; founded on Calderón's ''El secreto á voces'' and on [[Lope de Vega]]'s ''El Perro del hortelano''
+*Nero, Part II (1894)
+
+===Prose===
+*[[Milton's Prosody (book)|Milton's Prosody, With a Chapter on Accentual Verse]] (1893; 1901; 1921), based on essays published in 1887 and 1889
+*Keats (1895)
+*Hymns from the Yattendon Hymnal (1899)
+*Poems by the late Rev. Dr. Richard Watson Dixon: a selection with portrait and memoir by Robert Bridges (1909)
+*The Poems of Digby Mackworth Dolben: edited with a memoir by Robert Bridges (1911)
+*The Spirit of Man (1916)
+*Poems of Gerard Manley Hopkins (1918), edited with notes by R.B.
+*The Necessity of Poetry (1918)
+*Collected Essays, Papers, Etc. (1927–36)
+*Three Friends: Memoirs of Digby Mackworth Dolben, Richard Watson Dixon, Henry Bradley (1932)
+
+==See also==
+*[[Robert Bridges's theory of elision]]
+*[[Milton's Prosody|Bridges's analysis of Milton's later work]]
+
+==References==
+===Citations===
+{{Reflist}}
+
+===Further reading===
+{{refbegin}}
+* {{cite book|last=Bridges|first= Robert|title=The Poetical Works of Robert Bridges|series=Oxford Editions of Standard Authors|location=Oxford |publisher=University Press|edition= 2nd |date= 1936}} (reissued 1953 with ''The Testament of Beauty'')
+* {{cite book|last=Guérard|first= Albert Jr.|title=Robert Bridges: A Study of Traditionalism in Poetry|publisher= Harvard University Press|date= 1942}}
+* {{cite book|last=Phillips|first= Catherine|title=Robert Bridges: A Biography|location= Oxford |publisher=University Press|date= 1992|isbn=0-19-212251-7}}
+* {{cite book|last=Stanford|first= Donald E.|title=In the Classic Mode: The Achievement of Robert Bridges|publisher= Associated University Presses|date= 1978|isbn=0-87413-118-9}}
+{{refend}}
+
+==External links==
+*{{commons category-inline}}
+*{{wikiquote-inline}}
+*{{wikisource author-inline}}
+* {{Gutenberg author |id=5418}}
+* {{Internet Archive author |sname=Robert Seymour Bridges}}
+* {{Librivox author |id=277}}
+* [http://www.poetsgraves.co.uk/bridges.htm Robert Bridges's Grave]
+
+{{s-start}}
+{{succession box|title=British [[Poet Laureate]]|before=[[Alfred Austin]]|after=[[John Masefield]]|years=1913&ndash;1930}}
+{{s-end}}
+
+{{Poets Laureate of the United Kingdom}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Bridges, Robert}}
+[[Category:1844 births]]
+[[Category:1930 deaths]]
+[[Category:19th-century English medical doctors]]
+[[Category:19th-century English dramatists and playwrights]]
+[[Category:19th-century English male dramatists and playwrights]]
+[[Category:19th-century English poets]]
+[[Category:20th-century English poets]]
+[[Category:19th-century hymnwriters]]
+[[Category:Writers from Kent]]
+[[Category:English Anglicans]]
+[[Category:British poets laureate]]
+[[Category:People from Walmer]]
+[[Category:Alumni of Corpus Christi College, Oxford]]
+[[Category:Alumni of the Medical College of St Bartholomew's Hospital]]
+[[Category:Victorian poets]]
+[[Category:People from Yattendon]]
+[[Category:People educated at Eton College]]
+[[Category:English-language spelling reform advocates]]
+[[Category:English Christian hymnwriters]]
+[[Category:British propagandists]]
+[[Category:British people of World War I]]
+[[Category:20th-century English male poets]]
+[[Category:19th-century English male poets]]

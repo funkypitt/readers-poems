@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=A%20slumber%20did%20my%20spirit%20seal
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"A slumber did my spirit seal" is a poem that was written by William Wordsworth in 1798 and first published in volume II of the 1800 edition of Lyrical Ballads. Although the name Lucy is not directly mentioned in the poem, scholars nevertheless believe it to be part of the "Lucy poems" due to the poem's placement in Lyrical Ballads.

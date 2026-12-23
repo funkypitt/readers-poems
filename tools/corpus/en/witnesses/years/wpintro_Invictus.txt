@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Invictus
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Invictus" is a short poem by English poet William Ernest Henley. Henley wrote it in 1875, and in 1888 he published it in his first volume of poems, Book of Verses, in the section titled "Life and Death (Echoes)".
+
+

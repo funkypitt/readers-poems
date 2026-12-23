@@ -1,0 +1,66 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Jean_Passerat&action=raw
+FETCHED: 2026-12-23
+{{à sourcer|date=mars 2011}}
+{{voir homonymes|Passerat}}
+{{Infobox Biographie2}}
+
+'''Jean Passerat''', né à [[Troyes]] le {{Date de naissance|18|octobre|1534}}, mort à [[Paris]] le {{Date de décès|14|septembre|1602}}, est un [[poète]] et [[humaniste]] [[France|français]].
+
+== Présentation ==
+Il étudia le droit à [[Bourges]] avec [[Jacques Cujas]] et [[Alphonse Ier d'Elbène]]. Professeur au [[collège du Plessis]], il devint ensuite, en [[1572]], titulaire d'une chaire d'éloquence au [[Collège de France|collège des Lecteurs royaux]].
+
+Proche du roi [[Henri III de France|Henri III]], il composa pour lui les ''Plaintes de Cléophon'' sur la mort de Damis, en l'honneur des trois [[Mignon (histoire)|mignon]]s ([[Jacques de Caylus]], [[Louis de Maugiron]] baron d'Ampus et Paul Stuard de Caussade de Saint-Maigrin), tués lors d'un duel en [[1578]] ''(voir : [[Duel des Mignons]]).'' Il participa également à la [[satire Ménippée]] contre le roi d'Espagne qui soutint la Ligue (il est l'auteur des épigrammes en vers, dont la satire est émaillée).
+
+En [[1585]], il participa avec ses collègues royaux à une pétition de soutien au professeur de mathématiques et médecin [[Henri de Monantheuil]], par la publication d'un  placet présenté au Roy pour le rétablissement du dit Monanthueil, on y trouve également les signatures de [[Jean Cinquarbres]], [[Louis Duret]], Nicolas Goulu, Jean Pelerin, [[Gilbert Genebrard]], Jacques Helias<ref> Le site [http://www.corpusetampois.com/cls-16-monantholius1565adhollerium.html du corpus Etampois]</ref>.
+
+Excellent orateur, poète français et latin, il mourut en [[1602]], âgé de 68 ans, devenu aveugle. [[Prosper Poitevin]] note au {{s-|XIX|e}}, qu'il a gardé un grand crédit et beaucoup de réputation, quoiqu'on ne lise guère ses œuvres. Il avait la particularité d’être à la fois un [[humaniste]] très éclairé, mais aussi un homme de lettres léger et spirituel.
+
+[[Mathurin Régnier]] lui dédia un sonnet : ''Sonnet sur la mort de Passerat''.
+
+== Œuvres principales ==
+{{Autres projets|wikisource = Jean Passerat}}
+* ''À la lune''
+* ''J'ai perdu ma tourterelle''
+* ''Ode du premier jour de mai''
+* ''Sur un mai''
+
+Il a publié très peu de son vivant. Son œuvre poétique n'a été publiée qu'après sa mort, en [[1606]], par son neveu [[Jean de Rougevalet]]. Ses livres offrent en conséquence des visages différents : dans la ''Satyre Ménippée'' dont il fut le principal collaborateur, il donne la mesure de son talent de poète plein de verve ; dans son traité ''De Literarum'', il montre ses grandes connaissances [[philologique]]s.
+
+== Publications ==
+* ''Nihil. Nemo. Quelque chose. Tout. Le moyen. Si peu que rien. On'', [[Caen]], Imp. de la Veusve de [[Jacques Le Bas]]. [[1596]].
+* ''De Cæcitate Oratio'', Paris, [[Mamert Patisson]], [[1597]].
+* ''Le premier livre des poèmes. Reueus & augmentez par l'autheur en ceste derniere édition'', à Paris, par la veufue [[Mamert Patisson]], Imprimeur ordinaire du Roy, [[1602]].
+* ''De literarum inter se cognatione ac permutatione liber...'' Paris, [[David Douceur]], [[1606]].
+* ''Recueil des Œuvres poétiques'', Paris, [[Abel L'Angelier|Abel L’Angelier]] [[1606]].
+* ''Satyre Menippee de la Vertu du Catholicon d'Espagne et de la tenue des Estats de Paris'', MARTIN Martial (édition critique de), Paris, H. Champion, 2007, "Textes de la Renaissance", {{n°|117}}, 944 p. {{ISBN|9782745314840}}
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+
+=== Bibliographie ===
+* [[Gustave Carré]], ''Histoire populaire de Troyes et du département de l'Aube'', Troyes, Léopold Lacroix, 1881.
+*Etienne Geaorges, ''Les illustres champenois, Jean Passerat'', 1849.
+*Grosley, Pierre-Jean. « Vie de Jean Passerat », dans ''Ephémérides Troyennes'', 1762, p. 99-120.
+
+=== Articles connexes ===
+* Chronologie de la littérature française : [[Littérature française du Moyen Âge]] - [[Littérature du XVIe siècle|{{s-|XVI|e}}]] – [[Littérature française du XVIIe siècle|{{s-|XVII|e}}]] - [[Littérature française du XVIIIe siècle|{{s-|XVIII|e}}]] - [[Littérature française du XIXe siècle|{{s-|XIX|e}}]] - [[Littérature française du XXe siècle|{{s-|XX|e}}]] - [[Littérature du XXIe siècle|{{s-|XXI|e}}]]
+* [[Poésie française du XVIe siècle|Poésie française du {{s-|XVI}}]]
+* [[Liste d'écrivains de langue française par ordre chronologique]]
+
+=== Liens externes ===
+{{Liens}} 
+* [http://www.verse.fr/show.php?table=authors&id=282 Poèmes de Jean Passerat]
+
+{{Portail|Renaissance|poésie}}
+
+{{DEFAULTSORT:Passerat, Jean}}
+[[Catégorie:Écrivain français du XVIe siècle]]
+[[Catégorie:Poète français du XVIe siècle]]
+[[Catégorie:Professeur au Collège de France]]
+[[Catégorie:Naissance en octobre 1534]]
+[[Catégorie:Décès en septembre 1602]]
+[[Catégorie:Naissance à Troyes]]
+[[Catégorie:Décès à Paris]]
+[[Catégorie:Décès à 67 ans]]

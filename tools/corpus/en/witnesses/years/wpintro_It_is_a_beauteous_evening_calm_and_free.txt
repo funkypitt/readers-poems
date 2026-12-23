@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=It%20is%20a%20beauteous%20evening%2C%20calm%20and%20free
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"It is a beauteous evening, calm and free" is a sonnet by William Wordsworth written at Calais in August 1802. It was first published in the collection Poems, in Two Volumes in 1807, appearing as the nineteenth poem in a section entitled 'Miscellaneous sonnets'.
+The sonnet describes an evening walk on the beach with his nine-year-old daughter Caroline Vallon. Wordsworth reflects that if his young daughter is seemingly unaffected by the majesty of the scene it is because, being young, she is naturally at one with nature.

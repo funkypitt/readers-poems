@@ -1,0 +1,13 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=On_Time_(Milton)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|On Time}}
+{{versions
+ | title      = On Time
+ | author     = John Milton
+ | portal     = 
+ | notes      = 
+}}
+* "[[Poems of Mr. John Milton, Both English and Latin, Compos'd at several times/On Time|On Time]]", in ''[[Poems of Mr. John Milton, Both English and Latin, Compos'd at several times]]'' (1645)
+* "[[Poems &c. Upon Several Occasions/On Time|On Time]]", in ''[[Poems &c. Upon Several Occasions]]'' (1673)

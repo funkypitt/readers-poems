@@ -1,0 +1,82 @@
+SOURCE: https://pt.wikipedia.org/wiki/Airas_Nunes
+FETCHED: 2026-12-23
+
+{{Info/Biografia/Wikidata}}
+'''Airas Nunes''' (c. 1230 - 1293) foi um [[clérigo]] e [[trovador]] do século XIII, provavelmente nascido na [[Reino da Galiza|Galiza]].
+
+Sabe-se que entre 1284 e 1289, foi poeta na corte de [[Sancho IV de Castela]].
+
+Os seus poemas foram escritos em [[Língua galego-portuguesa|galaico-português]]. Às vezes citações de outros autores, como [[Dinis de Portugal]], o rei [[Afonso X de Castela]], [[João Zorro]] e [[Nuno Fernandes Torneol]], são encontradas no seu trabalho.
+
+==Obras==
+Aires Nunes é autor de diversos textos, sendo sete [[cantigas de amor]], três [[cantigas de amigo]] e quatro [[cantigas de escárnio]], além de duas [[bailia]]s e um [[pastorela]]. O texto mais conhecido seu talvez seja a ''Bailia das avelaneiras'':
+
+::Bailemos nós já todas três, ai amigas,
+::sô aquestas avelaneiras frolidas;
+::e quen for velida, como nós, velidas,
+::::            se amigo amar,
+::sô aquestas avelaneiras frolidas
+::::             verrá bailar.
+
+::Bailemos nós já todas três, ai irmanas,
+::sô aqueste ramo destas avelanas;
+::e quen for louçana, como nós, louçanas
+::::           se amigo amar,
+::sô aqueste ramo destas avelanas
+::::           verrá bailar.
+
+::Por Deus, ai amigas, mentr’al non fazemos,
+::sô aqueste ramo frolido bailemos;
+::e quen ben parecer, como nós parecemos,
+::::           se amigo amar,
+::sô aqueste ramo sô-l’ que nós bailemos
+::::           verrá bailar.
+
+Walter Mettmann, autor duma edição crítica dos textos das [[Cantigas de Santa Maria]]<ref>METTMANN, Walter (1986)</ref>, crê que muitas dessas cantigas podem ter sido escritas por Airas Nunes.<ref>Cfr. pág 25 de MONTOYA MARTÍNEZ (1988).</ref>
+
+==Diversos==
+O cantor [[Zeca Afonso]] utilizou uma das bailias de Airas Nunes, numa das suas músicas.
+
+== Bibliografia ==
+*{{Citar livro
+ | sobrenome   = BARBOSA
+ | nome        = Giliard Ávila 
+ | editor      = UFSC
+ | título      = O paganismo nas cantigas de amigo: mitos de amor e de fertilidade na bailia das avelaneiras, de Aires Nunes de Santiago. In ''Mafuá''
+ | edição      = n. 13
+ | ano         = 2010
+ |  url         = http://www.mafua.ufsc.br/numero13/ensaios/giliard.htm
+}}
+*{{Citar livro
+ | sobrenome   = METTMANN
+ | nome        = Walter
+ | editor      = Editorial Castalia
+ | título      = Cantigas de Santa María, Volumen 1
+ | ano         = 1986
+ | isbn          = 847039441X| páginas     = 344
+ | url         = http://books.google.es/books?id=38pQxcNEM6wC&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q&f=false
+}}
+*{{Citar livro
+ | sobrenome   = MONTOYA MARTÍNEZ
+ | nome        = Jesús 
+ | editor      = Guida Editori
+ | título      = Cantigas
+ | edição      = Volumen 293 de Letras hispánicas
+ | ano         = 1988
+ | isbn          = 8437607868| páginas     = 326
+ | url         = http://books.google.es/books?id=e3NHJ3SiTIgC&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q&f=false
+}}
+
+{{Referências}}
+
+{{Compositores lusófonos}}
+{{Portal3|Biografias|Literatura|Galiza}}
+
+{{controlo de autoria}}
+
+{{DEFAULTSORT:Nunes, Airas}}
+[[Categoria:Escritores da Galiza]]
+[[Categoria:Música medieval]]
+[[Categoria:Compositores da Espanha]]
+[[Categoria:Trovadores da Galiza]]
+[[Categoria:Poetas cristãos]]

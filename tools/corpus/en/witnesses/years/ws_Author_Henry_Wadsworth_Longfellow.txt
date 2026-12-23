@@ -1,0 +1,86 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Author:Henry_Wadsworth_Longfellow&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{author
+ | firstname    = Henry Wadsworth
+ | lastname     = Longfellow
+ | last_initial = Lo
+ | portal = American literature
+ | description  = American poet and educator; first American to earn a living solely as a poet and the first American to translate Dante's ''Divine Comedy'' into English. {{media|key = y |type = spoken}}
+ }}
+
+==Works==
+===Plays===
+* ''[[Giles Corey of the Salem Farms]]''
+* ''[[John Endicott]]''
+* ''[[Judas Maccabaeus]]''
+* ''[[The Spanish Student]]'' (1842)
+
+===Prose===
+* ''[[Hyperion (Longfellow)|Hyperion]]'' (1900) {{small scan link|Hyperion, a romance.djvu}}
+
+===Poems===
+'''{{small-caps|Voices of the Night}} (1839)''' {{ssl|Voices of the Night (1843, Cambridge).djvu}} and {{ssl|Voices of the Night (18--).djvu}}
+* [[Voices of the Night/Prelude|Prelude]]
+* [[Hymn to the Night]]
+* [[Voices of the Night/A Psalm of Life|A Psalm of Life]]
+* [[The Reaper and the Flowers]]
+* [[The Light of Stars]]
+* [[Footsteps of Angels]]
+* [[Flowers (Longfellow)|Flowers]]
+* [[The Beleaguered City]]
+* [[Midnight Mass for the Dying Year]]
+
+'''{{small-caps|Earlier Poems}} (1839)'''
+* [[An April Day (Longfellow)|An April Day]]
+* [[Autumn (Longfellow, 1828)|Autumn]] (1828)
+* [[Woods in Winter]]
+* [[Hymn of the Moravian Nuns of Bethlehem]]
+* [[Sunrise on the Hills]]
+* [[Selections from the American Poets/The Spirit of Poetry|The Spirit of Poetry]]
+* [[Burial of the Minnisink]]
+* [[L'Envoi (Longfellow)|L'Envoi]]
+
+'''{{small-caps|Ballads and Other Poems}} (1841)'''
+* [[The Luck of
+
+[...]
+
+k|link=Catawba Wine|volume=1|number=3|month=1|year=1858}}
+* "[[Catawba Wine]]" (1858) (from Flight the First)
+* "[[The Challenge]]" (from Flight the Third)
+* "[[Changed]]" (from Flight the Third)
+* "[[Tales of a Wayside Inn/Part Third/The Poet's Tale/Charlemagne|Charlemagne]]" (1863) (from Tales of a Wayside Inn)
+* "[[Charles Sumner (Longfellow)|Charles Sumner]]" (1874) (from Flight the Fourth)
+* {{Littell's link|To Charles Sumner|128|1655}} (1874), later published as part of ''Three Friends of Mine'' (from A Book of Sonnets).
+* "[[Chaucer (Longfellow)|Chaucer]]" (from A Book of Sonnets)
+* "[[Children (Longfellow)|Children]]" (from Flight the First)
+* "[[The Children's Crusade]]" (from In the Harbor)
+* "[[The Children's Hour (Longfellow)|The Children's Hour]]" (1860) (from Flight the Second)
+* "[[Chimes (Longfellow)|Chimes]]" (from In the Harbor)
+* "[[Chrysaor]]" (1850)  (sometimes grouped with "By the Seaside")
+* "[[The City and the Sea (Longfellow)|The City and the Sea]]" (from In the Harbor)
+* "[[The Cobbler of Hagenau]]" (1863) (from Tales of a Wayside Inn)
+* ''{{Atlantic Monthly link|link=Concord|volume=14|number=82|year=1864}}''; published as 'Hawthorne' in Flower-de-Luce.
+* "[[The Cross of Snow]]" (1879) (from A Book of Sonnets)
+* "[[The Cumberland (Longfellow)|The Cumberland]]" (from Flight the Second)
+* "[[A Day of Sunshine]]" (from Flight the Second)
+* "[[Daybreak (Longfellow)|Daybreak]]" (from Flight the First)
+* "[[Daylight and Moonlight]]" (from Flight the First)
+* "[[Decoration Day (Longfellow)|Decoration Day]]" (from In the Harbor)
+* "[[Delia]]" (from Flight the Fifth)
+* "[[The Discoverer of the North Cape]]" (from Flight the First)
+* "[[A Dutch Picture]]" (from Flight the Fifth)
+* "[[Elegiac Verse]]" (from In the Harbor)
+* "[[Tales of a Wayside Inn/Part Third/The Theologian's Tale/Elizabeth|Elizabeth]]" (1863) (from Tales of a Wayside Inn)
+* "[[Emma and Eginhard]]" (1863) (from Tales of a Wayside Inn)
+* "[[The Emperor's Bird's-Nest]]" (from Flight the First)
+* "[[The Emperor's Glove]]" (from Flight the Fifth)
+* "[[Enceladus]]" (from Flight the Second)
+* "[[Epimetheus, or the Poet's Afterthought]]" (from Flight the First)
+* "[[The Falcon of Ser Federigo]]" (1863) (from Tales of a Wayside Inn)
+* "[[Fata Morgana (Longfellow)|Fata Morgana]]" (from Flight the Third)
+* "[[The Fiftieth Birthday of Agassiz]]" (1857) (from Flight the First)
+* "[[Four by the Clock]]" (from In the Harbor)
+* "[[The Four Lake

@@ -1,0 +1,25 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=1911%20Encyclop%C3%A6dia%20Britannica/Arnold%2C%20Matthew
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed) (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+←
+Arnold, Gottfried
+
+1911 Encyclopædia Britannica, Volume 2Arnold, Matthew by Walter Theodore Watts-Dunton and Joshua Girling Fitch
+
+Arnold, Samuel
+→
+
+sister projects: Wikipedia article, quotes, Wikidata item
+
+See also Matthew Arnold on Wikipedia; and our 1911 Encyclopædia Britannica disclaimer.
+
+15396271911 Encyclopædia Britannica, Volume 2 — Arnold, MatthewWalter Theodore Watts-Dunton and Joshua Girling Fitch
+
+​ARNOLD, MATTHEW (1822–1888), English poet, literary critic and inspector of schools, was born at Laleham, near Staines, on the 24th of December 1822. When it is said that he was the son of the famous Dr Arnold of Rugby, and that Winchester, Rugby and Balliol College, Oxford, contributed their best towards his education, it seems superfluous to add that, in estimating Matthew Arnold and his work, training no less than original endowment has to be considered. A full academic training has its disadvantages as well as its gains. In the individual no less than in the species the history of man’s development is the history of the struggle between the impulse to express original personal force and the impulse to make that force bow to the authority of custom. Where in any individual the first of these impulses is stronger than usual, a complete academic training is a gain; but where the second of these impulses is the dominant one, the effect of the academic habit upon the mind at its most sensitive and most plastic period is apt to be crippling. In regard to Matthew Arnold
+
+[...]
+
+ the moment they took pen in hand to write poetry they became sad. It would almost seem as if, like Rossetti, Arnold actually held that poetry was not the proper medium for humour. No wonder, then, if the absence of humour in his poetry did much to mislead the student of his work as to the real character of the man.
+
+After a year at Winchester, Matthew Arnold entered Rugby school in 1837. He early began to write and print verses. His first publication was a Rugby prize poem, Alaric at Rome, in 1840. This was followed in 1843, after he had gone up to Oxford in 1840 as a scholar of Balliol, by his poem Cromwell, which won the Newdigate prize. In 1844 he graduated with second-class honours, and in 1845 was elected a fellow of Oriel College, where among his colleagues was A. H. Clough, his friendship with whom is commemorated in that exquisite elegy Thyrsis. From 1847 to 1851 he acted as private secretary to Lord Lansdowne; and in the latter year, after acting for a short time as assistant-master at Rugby, he was appointed to an inspectorship of schools, a post which he retained until two years before his death. He married, in June 1851, the daughter of Mr Justice Wightman, Meanwhile, in 1849, appeared The Strayed Reveller, and other Poems, by A, a volume which gained a considerable esoteric reputation. In 1852 he published another volume under the same initial, Empedocles on Etna, and other Poems. Empedocles is as undramatic a poem perhaps as was ever written in dramatic form, but studded with lyrical beauties of a very high order. In 1853 Arnold published a volume of Poems under his own name. This consisted partially of poems selected from the two previous volumes. A second series of poems, which contained, however, only two new ones, was published in 1855. So great was the impression made by these in academic circles, that in 1857 Arnold was elected professor of poetry at Oxford, and he held the chair for ten years. In 1858 he published his classical tragedy, Merope. Nine years afterwards his New Poems (1867) were published. While he held the Oxford professorship he published several series of lectures, which gave him a high place as a scholar and critic. The essays[1] On Translating Homer: Three Lectures given at Oxford, published in 1861, supplemented in 1862 by On Translating Homer: Last Words, a fourth lecture given in reply to F. W. Newman’s Homeric Translation in Theory and Practice (1861), and On the Study of Celtic Literature, published in 1867, were full of subtle and brilliant if not of profound criticism. So were the two series of Essays in Criticism, the first of which, consisting of articles reprinted from various reviews, appeared in 1865. The essay on “A Persian Passion Play” was added in the editions of 1875; and a second series, edited by Lord Coleri

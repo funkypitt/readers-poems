@@ -1,0 +1,70 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Sonnets_pour_H%C3%A9l%C3%A8ne&action=raw
+FETCHED: 2026-12-23
+{{Infobox Poème}}
+
+'''''Sonnets pour Hélène''''' est un [[recueil de poèmes]] de [[Pierre de Ronsard]] paru en [[1578 en littérature|1578]]. 
+
+== Genèse et publication ==
+
+Ce recueil est une commande de la reine [[Catherine de Médicis]] pour sa protégée et fille d'honneur, Hélène de Fonsèque (fille de René de Fonsèque, baron de Surgères, et d'[[Maison de Cossé-Brissac|Anne de Cossé]]), afin de la consoler de la perte de son amant à la guerre<ref name=":0" />. Ronsard entreprend de lui écrire un recueil de [[sonnets]], sous la forme du [[Madrigal (forme poétique)|madrigal]], où il loue sa beauté et la compare avec la belle [[Hélène (mythologie)|Hélène]], héroïne de la [[guerre de Troie]].
+
+Une grande différence d'âge sépare Hélène de Ronsard qui est âgé de près de 45 ans lorsqu'ils se rencontrent. C'est la reine qui encourage Ronsard à courtiser Hélène par vers interposés. C'est une œuvre de maturité qui célèbre un [[amour platonique]] pour une belle qui reste indifférente<ref name=":0">{{harvsp|Villey|1914|p=279}}.</ref>. Ronsard retrouve dans ces sonnets l'influence de [[Pétrarque]] avec la figure mythologique d'[[Hélène (mythologie)|Hélène de Troie]]. Les sonnets les plus connus sont ''[[Quand vous serez bien vieille]]''… et ''[[Te regardant assise]]''…
+
+Les ''Sonnets pour Hélène'' sont publiés en 1578 dans une nouvelle édition des ''[[Les Amours (Pierre de Ronsard)|Amours]]''<ref>Malcolm Smith, ''Sonnets pour Hélène'', in Volume 167 de Textes littéraires français, 1998, [https://books.google.fr/books?id=o9YR_MKEtf4C&pg=PA8#v=onepage&q&f=false {{p.|8}}].</ref>.
+
+Bien que le recueil comporte cent onze [[sonnet]]s et quatre autres poèmes<ref>{{Lien web|langue=fr-FR|titre=Ronsard, Sonnets pour Hélène|url=https://www.etudes-litteraires.com/ronsard-sonnets-pour-helene.php|site=www.etudes-litteraires.com|consulté le=2019-05-03}}</ref>, l'un d'entre eux éclipse les autres par sa célébrité, au point d'être parfois pris pour l'unique « Sonnet pour Hélène ». Il s'agit du quarante-troisième sonnet du deuxième livre, souvent désigné par son premier vers : « Quand vous serez bien vieille, au soir, à la chandelle ».
+
+[[Fichier:Illustration Myrtus communis0.jpg|vignette|[[Myrte]]|alt=Photographie de Myrte commune]]
+
+== Références latines et mythologiques ==
+
+{{...}}
+
+[[Fichier:El nacimiento de Venus, por Sandro Botticelli.jpg|vignette|droite|Naissance de [[Vénus (mythologie)|Vénus]] par [[Sandro Botticelli]] (1485).]]
+
+=== Ombres myrteux ===
+
+L'expression « ombres myrteux », au dixième vers de « Quand vous serez bien vieille… », possède plusieurs significations. Le [[myrte]], qui est l'un des symboles de [[Vénus (mythologie)|Vénus]] et par conséquent de la beauté, est un thème privilégié par Ronsard qui voit « d'un mauvais œil » l'arrivée du [[Laurier sauce|laurier]] comme nouveau symbole de l'amour au {{s-|XVI}}<ref>{{Ouvrage|langue=fr|prénom1=Françoise|nom1=Joukovsky|titre=La gloire dans la poésie française et néolatine du 16e siècle : (des rhétoriqueurs à Agrippa d'Aubigné)|éditeur=[[Librairie Droz]]|date=1969-01-01|pages totales=637|isbn=978-2-600-03024-3|lire en ligne=https://books.google.com/books?id=7UMQJ3rcO48C|consulté le=2016-01-20}}</ref>. Ce terme s'ajoute au mot « ombre », ''[[simulacre|eidolon]]'' ou ''phantasma'' en grec (''umbra'', ''simulachrum'' pour les Latins). En mythologie, l'ombre n'était ni le corps ni l'âme, mais un état intermédiaire ayant la figure et la capacité du corps et qui lui servait comme une enveloppe lors de la descente aux enfers<ref>{{Ouvrage|langue=fr|auteur1=[[François Noël]]|prénom1=François-Joseph-Michel|nom1=Noël|titre=Dictionnaire de la fable ou mythologie grecque, latine, égyptienne|éditeur=Le Normant|date=1803-01-01|isbn=|lire en ligne=https://books.google.com/books?id=H38VAAAAQAAJ|consulté le=2016-01-20}}</ref>. L'expression fait donc allusion à un endroit où les amants pourront se retrouver après leur mort.
+
+La référence est le livre VI de l'''[[Énéide]]'' (v. 442-444) de [[Virgile]]. [[Énée]], descendu aux Enfers, voit les divers secteurs correspondant à divers types de morts. Les ombres de ceux qui sont morts d'amour sont dans un bois de myrte :
+{| class="wikitable"
+|'''''Hic, quos durus amor crudeli tabe peredit,''''' 
+'''''secreti celant calles et myrtea circum''''' 
+
+'''''silua tegit; curae non ipsa in morte relinquunt.''''' 
+|Voici ceux qu'un dur amour a rongés d'une langueur cruelle ;
+ils se cachent dans des chemins secrets, protégés de tous côtés
+
+par une forêt de myrtes ; même la mort ne les délivre pas de leurs soucis.
+|}
+
+[[Image:PierreDeRonsard.jpg|vignette|Rose [[Pierre de Ronsard]].]]
+
+== Voir aussi ==
+
+=== Articles connexes ===
+
+* ''[[Les Amours de Cassandre]]''
+
+=== Bibliographie ===
+
+* Michel Simonin, ''Pierre de Ronsard'', Paris, [[Fayard (edition)|Fayard]], 1990.
+* Olivier Pot, ''Inspiration et mélancolie dans les Amours de Ronsard'', Genève, Droz, 1990.
+* André Gendre, ''Ronsard, poète de la conquête amoureuse'', 1970.
+* {{Ouvrage|prénom1=Pierre|nom1=Villey|lien auteur1=Pierre Villey|titre=Pierre de Ronsard|sous-titre=textes choisis et commentés|lieu=Paris|éditeur=[[Plon]]|année=1914}}<ref>{{lien web |langue=en |titre=Pierre de Ronsard; textes choisis et commentés : Ronsard, Pierre de, 1524-1585 : Free Download, Borrow, and Streaming : Internet Archive |url=https://archive.org/details/pierrederonsardt00ronsuoft/page/n5 |site=[[Internet Archive]] |consulté le=14-11-2023}}.</ref>.
+
+=== Liens externes ===
+{{Autres projets|wikisource = Sonnets pour Hélène}}
+{{Liens}}
+* [https://www.etudes-litteraires.com/ronsard-sonnets-pour-helene.php Études littéraires Sonnets pour Hélène]
+
+== Références ==
+{{Références}}
+
+{{Portail|littérature|Renaissance|poésie}}
+
+[[Catégorie:Œuvre de Pierre de Ronsard]]
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Sonnet]]
+[[Catégorie:Poésie du XVIe siècle]]
+[[Catégorie:Livre paru en 1578]]

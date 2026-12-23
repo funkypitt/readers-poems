@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=The%20Unquiet%20Grave
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"The Unquiet Grave" is an Irish / English folk song in which a young man's grief over the death of his true love is so deep that it disturbs her eternal sleep. It was collected in 1868 by Francis James Child as Child Ballad number 78. One of the more common tunes used for the ballad is the same as that used for the English ballad "Dives and Lazarus" and the Irish pub favorite "Star of the County Down".
+
+

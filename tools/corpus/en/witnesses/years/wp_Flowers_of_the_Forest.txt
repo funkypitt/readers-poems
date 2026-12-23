@@ -1,0 +1,121 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Flowers_of_the_Forest&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{short description|Works based on a Scottish folk tune}}
+{{about|the folk tune|the 1934 play|Flowers of the Forest (play)}}
+{{more citations needed|date=July 2016}}
+'''''Flowers of the Forest''''', or '''''The Fluuers o the Forest''''' ([[Roud Folk Song Index|Roud]] 3812), is a [[Scottish folk]] tune and work of [[war poet]]ry commemorating the defeat of the Scottish army, and the death of [[James IV of Scotland|James IV]], at the [[Battle of Flodden]] in September 1513. Although the original words are unknown, the melody was recorded c. 1615–1625 in the John Skene of Halyards Manuscript as "Flowres of the Forrest", although it might have been composed earlier.<ref>''Skene mandora manuscript'', Edinburgh, [[National Library of Scotland]] ms adv.5.2.15</ref>
+
+Several versions of words have been added to the tune, notably [[Jean Elliot]]'s lyrics in 1756 or 1758.  Others include those by Alison Cockburn below.  However, many renditions are played on the [[great Highland bagpipe]]. Due to the content of the lyrics and the reverence for the tune, it is one of the few tunes that many pipers will perform in public only at funerals or memorial services, with play otherwise limited to private practice or to instruct other pipers.<ref>{{Cite web |date=2022-09-01 |title='Flowers of the forest' lyrics and history |url=https://www.classical-music.com/articles/flowers-of-the-forest-lyrics-tune-history |access-date=2025-06-01 |website=Classical Music |language=en}}</ref>
+
+==The air==
+The tune is a simple [[Mode (music)|modal]] melody. Typical of old Scottish tunes it is entirely [[pentatonic]], with the dramatic exception of the 3rd and 5th notes of the second line which are the flattened 7th.<ref>{{Cite book |url=https://www.taylorfrancis.com/books/mono/10.4324/9781003205845/traditional-national-music-scotland-francis-collinson |title=The Traditional and National Music of Scotland |date=2021-10-12 |publisher=Routledge |isbn=978-1-003-20584-5 |language=en |doi=10.4324/9781003205845}}</ref>
+
+==Jean Elliot's lyrics==
+[[Jean Elliot]] (b. 1727), aided in part by popular poetry selections, framed the tune in 1756 as a [[lament]] to the deaths of James IV, many of his nobles, and over 10,000 men – the titular "Flowers of the Forest" – at the [[Battle of Flodden Field]] in northern [[England]] in 1513, a significant event in the [[history of Scotland]].<ref name="ClassicalMusic">{{cite web |title=Flowers of the Forest lyrics and history |url=https://www.classical-music.com/articles/flowers-of-the-forest-lyrics-tune-history |website=Classical Music |publisher=BBC Music Magazine |date=September 1, 2022 |access-date=September 8, 2026}}</ref>
+
+She published it anonymously and it was at the time thought to be an ancient surviving ballad.<ref name="ClassicalMusic" /> However, [[Robert Burns|Burns]] suspected it was an imitation, and together with Ramsay and Sir [[Walter Scott]] eventually discovered its author.
+
+The song, written in [[Scots language|Scots]], is also known as '''''The Floo'ers o' the Forest (are a' wede away)''''' and describes the grief of women and children at the loss of their young men. In some ways the song echoes the [[Old Welsh]] poem ''[[Y Gododdin]]'' about a similar defeat in about 600.
+
+Solo [[bagpipe]] versions of the song are used at services of remembrance, funerals, and other occasions; many in the [[Commonwealth of Nations|Commonwealth]] know the tune simply as "'''The Lament'''" which is played at [[Remembrance Day]] or [[Remembrance Sunday]] ceremonies to commemorate war dead.
+
+The first verse of the song contrasts happier times with grief at the losses:
+
+::I've heard the lilting, at the yowe-milking,
+::Lassies a-lilting before dawn o' day;
+::But now they are moaning on ilka green loaning;
+::"The Flowers of the Forest are a' wede away".
+
+::...
+
+::Dool and wae for the order sent oor lads tae the Border!
+::The English for ance, by guile wan the day,
+::The Flooers o' the Forest, that fought aye the foremost,
+::The pride o' oor land lie cauld in the clay.
+
+The song is mentioned in ''[[The Scots Musical Museum]]'' as ''The flowres of the Forrest'', and the air (or tune) apparently survived, but several versions of the words were written down later, the most usual being by Jean Elliot published about 1755 – see links below.
+
+==Alison Cockburn's lyrics==
+In 1765 the wit and socialite [[Alison Cockburn]] published her lyrics to the ''Flowers of the Forest'' beginning "I've seen the smiling of Fortune beguiling" said to have been written before her marriage in 1731 . It concerns a financial crisis that had ruined the fortunes of a number of the [[Selkirk, Scottish Borders|Selkirk]] [[Laird]]s. Later biographers, however, think it probable that it was written on the departure to London of a certain John Aikman, with whom Alison appears to have had an early attachment.
+
+The first verse runs:
+
+{{poemquote|I've seen the smiling
+Of fortune beguiling,
+I've tasted her pleasures
+And felt her decay;
+Sweet is her blessing,
+And kind her caressing,
+But now they are fled
+And fled far away.<ref>{{Cite web|title=The Flowers of the Forest|url=https://www.heraldscotland.com/life_style/arts_ents/13416119.flowers-forest/|access-date=2021-11-16|website=HeraldScotland|date=8 July 2015 |language=en}}</ref>}}
+
+==Modern usage==
+{{unreferenced section|date=May 2011}}
+
+It was played by two pipers as [[Queen Victoria|HM Queen Victoria's]] body was carried in procession from [[Osborne House]] on its way to [[Windsor, Berkshire|Windsor]] for her funeral in 1901.<ref>{{cite book|url=https://books.google.com/books?id=bxsOAwAAQBAJ&pg=PA154|title=The Highland bagpipe|first=William Laird|last=Manson|year=1901 |publisher=Рипол Классик|isbn=9785877012134|via=Google Books}}</ref>
+
+The piece was played by Pipe Major Colour Sergeant Peter Grant of The Highlanders, Royal Regiment of Scotland at the [[Death and funeral of Prince Philip, Duke of Edinburgh|funeral of HRH Prince Philip, The Duke of Edinburgh]] on Saturday, April 17, 2021 and again in tribute on Friday, September 9, 2022 by a lone piper, Pipe Sergeant Parsons of the London Scottish, at the memorial service of [[Elizabeth II|HM Queen Elizabeth II]]. It was again played by a lone piper as her body left [[St Giles's Cathedral]] in preparation for its journey to London. As per royal tradition, the piece was played by the mass pipes and drums of the Irish and Scots Guards, at the last stage of the state funeral procession, when the Queen's coffin was brought down the hill from [[Windsor Castle]] to the lower ward and [[St George's Chapel, Windsor Castle|St. George's Chapel]]. Traditionally, the piece has always been played for this stage of a monarch's state funeral.<ref>{{Cite web |last=Celebretainment |first=By |title=Queen Elizabeth's procession ends in Windsor |url=https://www.insidenova.com/lifestyles/entertainment/queen-elizabeths-procession-ends-in-windsor/article_537950be-2861-5b0a-8e39-a8b83aa32b6e.html |access-date=2022-11-04 |website=INSIDENOVA.COM |language=en}}</ref>
+
+In late 1942, according to the late [[Duchess of Windsor]]'s memoir ''The Heart Has Its Reasons'', [[The Duke of Windsor]] asked that it be played at the funeral of his brother, [[Prince George, Duke of Kent]], who was killed in a plane crash in the Scottish Highlands. Apparently it was a personal favourite of the Duke of Kent.
+
+It is the official lament of the [[Canadian Armed Forces]], played to honour dead members of the service.<ref>{{Cite web |date=January 11, 2018 |title=Music for commemorative ceremonies |url=https://www.canada.ca/en/services/defence/caf/showcasing/music/music-commemorative-ceremonies.html |website=www.canada.ca}}</ref>
+
+It was standard practice in the [[British military|British]] and [[Canadian military]] to use this tune to mark the death of a soldier serving [[War in Afghanistan (2001–present)|in Afghanistan]] during the official memorial service.<ref>{{cite web |last1=Elliot |first1=Jean |title=A Remembrance Day lament |url=https://avcat.org.au/flowers-of-the-forest-a-remembrance-day-lament/ |access-date=17 November 2022 |website=Australian Veterans' Children Assistance Trust |date=10 November 2020 |publisher=avcat.org}}</ref>
+
+An excerpt from J. Elliot's lyrics to this song was used in John McGrath's play ''Border Warfare'' (1989).<ref>Publ. in McGrath, ''Six-pack: Plays for Scotland'', Edinburgh: Polygon 1996, 1–138, here 40 f.</ref>
+
+The English folk-rock band [[Fairport Convention]] covered the song on their 1970 album ''[[Full House (Fairport Convention album)|Full House]]''.<ref>{{cite web |last1=Erlewine |first1=Michael |title=Full House |url=https://www.allmusic.com/album/full-house-mw0000262333 |website=Allmusic |publisher=RhythmOne |access-date=17 November 2022}}</ref>
+
+The tune was played by a lone piper at the funeral of singer/songwriter [[Sandy Denny]].<ref>{{cite web |last1=Denny |first1=Sandy |title=About Sandy |url=http://www.sandydennyofficial.com/about-sandy/ |website=sandydennyofficial |publisher=Kiss The Frog |access-date=17 November 2022 }}{{Dead link|date=October 2025 |bot=InternetArchiveBot }}</ref>
+
+The track 'Flowers of the Town' by the English folk band [[The Unthanks]] is based on this song but it laments the loss of young men in the [[First World War]]. The lyrics of this version are almost identical to the first of "Two Songs" by [[Cecil Day-Lewis]].<ref>[https://books.google.com/books?id=FdFmmsHbsZsC&dq=cecil%20day%20lewis%20%22lost%20in%20flanders%22&pg=PA195 ''The Complete Poems of C. Day Lewis''], [[Stanford University Press]] (1992) {{ISBN|0-8047-2070-3}}, p. 195</ref>
+
+In 2007, Scottish singer [[Isla St Clair]] was invited to sing ''Flowers of the Forest'' at [[Tyne Cot Cemetery]] in [[Flanders]], Belgium to commemorate the 90th anniversary of the [[Battle of Passchendaele]], in the [[First World War]]. The ceremony was attended by [[Queen Elizabeth II]] and [[Paola Ruffo di Calabria|Queen Paola]], as well as other European Heads of State and Commonwealth Representatives. She also recorded the lament in 1998, for the album ''When the Pipers Play'' and again in 2011, for the [[Scots Guards]] album ''From Helmand To Horse Guards''.
+
+Both versions of the song are part of the traditional music at [[Common Riding#Selkirk|Selkirk Common Riding]] which in part commemorates the loss at Flodden. Jean Elliot's version is known in the town as "The Liltin" and is played after the Casting of the Colours ceremony. Alison Cockburn's version is played as a march by the town band but is also the version more often sung; it is the version known in Selkirk as "The Flo'ers o' the Forest".
+
+Scots/Australian singer-songwriter [[Eric Bogle]] refers to "Flowers of the Forest" in his song "[[No Man's Land (Eric Bogle song)|No Man's Land]]", in which he muses over the grave of a World War I soldier, and wonders whether "Flowers of the Forest" and "[[Last Post]]" were played at the soldier's burial.
+English folk singer [[June Tabor]] recorded Bogle's song, followed by an instrumental version of "Flowers of the Forest", on the album ''Ashes and Diamonds'' (1977).
+
+Australian singer-songwriter [[Graham Dodsworth]] recorded a version of the song with Irish/Australian singer Claire Peters on his 1998 folk music album ''In Good King Arthur's Day''.<ref>{{Cite web |title=Graham Dodsworth – In Good King Arthur’s Day, |url=https://tradandnow.com/product/graham-dodsworth-in-good-king-arthurs-day/ |access-date=2026-12-23 |language=en-AU}}</ref>
+
+The song is heavily referenced in the novel ''[[Sunset Song]]'' by [[Lewis Grassic Gibbon]] and features in the 2015 film of the same name, including a rendition by [[Agyness Deyn]], who plays the lead character, Chris Guthrie.<ref>{{Cite book |last=Gibbon |first=Lewis Grassic |title=Sunset Song}}</ref>
+
+Scottish tenor [[Kenneth McKellar (singer)|Kenneth McKellar]] recorded a version of the song.
+
+[[Michael Nyman]] speeded up the song and re-edited it as part of the score for ''[[The Piano]]''.
+
+English musician [[Mike Oldfield]] covered the song on his 1996 album, [[Voyager (Mike Oldfield album)|''Voyager'']].
+
+The song is quoted at the beginning and end of the historical novel ''The Flowers of the Forest'' by [[Elizabeth Byrd]], which culminates in the [[Battle of Flodden]].
+
+The [[Australian War Memorial]] uses the song during its Last Post ceremony.<ref>{{Cite web |title=The lone piper and Flowers of the forest {{!}} Australian War Memorial |url=https://www.awm.gov.au/commemoration/customs-and-ceremony/piper |access-date=2026-12-23 |website=www.awm.gov.au}}</ref>
+
+==The Forest==
+The Forest was a district and [[Royal forest]] comprising [[Selkirkshire]] (alternatively known as Ettrick Forest or the Shire of the Forest), large parts of [[Peeblesshire]] and parts of [[Clydesdale (district)|Clydesdale]], known for its [[archery|archers]].<ref>{{cite book|url=https://archive.org/details/scottishsongs01chamgoog|page=[https://archive.org/details/scottishsongs01chamgoog/page/n210 118]|quote=The Flowers of the Forest district.|title=The Scottish Songs|first=Robert|last=Chambers|date=7 May 2019|publisher=Ballantyne|via=Internet Archive}}</ref><ref>{{cite web|url=https://www.dsl.ac.uk/entry/snd/forest|title=Dictionary of the Scots Language :: SND :: Forest n.|website=www.dsl.ac.uk}}</ref><ref>{{cite web|url=https://archive.org/details/peeblesselkirk00prinuoft|title=Peebles and Selkirk|first=George C.|last=Pringle|date=7 May 2019|publisher=Cambridge University Press|via=Internet Archive}}</ref><ref>{{cite web|url=https://mainlynorfolk.info/watersons/songs/theflowersoftheforest.html|title=The Flowers of the Forest [Jane Elliot, F.W. Moorman] (Roud 3812)|website=mainlynorfolk.info}}</ref> The archers of Ettrick Forest earned the epithet "Flowers of the Forest" at the [[Battle of Falkirk]] in 1298,<ref>{{cite book|last=Lizars |first=William Home |date=1847 |title=Lizars' Scottish Tourist |url=https://books.google.com/books?id=jmkPAAAAYAAJ&pg=PA264 |page=264 |location=Edinburgh }}</ref> and formed the bodyguard of King [[James IV of Scotland|James IV]] at Flodden, where their corpses were found surrounding their dead monarch.<ref>{{cite book|last=Roth |first=Erik |date=2012 |title=With a Bended Bow: Archery in Medieval and Renaissance Europe |publisher=The History Press Ltd |page=212 |isbn=978-0752463551 }}</ref>
+
+==See also==
+* [[Teribus ye teri odin]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [http://www.earlygaelicharp.info/sources/skene.htm Skene manuscript information]
+* [http://www.simonchadwick.net/harp/Flowers_of_the_forest_may07.mp3 mp3 recording of the Skene tune] {{Webarchive|url=https://web.archive.org/web/20110722101615/http://www.simonchadwick.net/harp/Flowers_of_the_forest_may07.mp3 |date=2011-07-22 }} played on an [[Clàrsach#Historical Gaelic harp|early clàrsach]] by [http://www.simonchadwick.net Simon Chadwick]
+* [http://www.rampantscotland.com/songs/blsongs_forest.htm Traditional Scottish Songs – The Flowers of the Forest] – Jean Elliot's words. Accessed May 2007
+* [http://www.contemplator.com/scotland/forest.html Flowers of the Forest] Alison Cockburn's words and melody. Accessed May 2007
+* [https://calgaryhighlanders.com/about-the-regiment/prose-and-music/regimental-pipe-music-duty-tunes/ Pipe Music – Duty Tunes]
+* [http://www.scottishpoetrylibrary.org.uk/poetry/poems/flowers-forest The Scottish Poetry Library]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Flowers Of The Forest}}
+[[Category:Scottish folk songs]]
+[[Category:17th century in Scotland]]
+[[Category:Culture of Scotland]]
+[[Category:Scots-language works]]
+[[Category:17th century in music]]
+[[Category:Songs based on actual events]]

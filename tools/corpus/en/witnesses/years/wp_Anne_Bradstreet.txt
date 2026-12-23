@@ -1,0 +1,50 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Anne_Bradstreet&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|Anglo-American poet (1612–1672)}}
+{{For|the alleged witch|Anne Bradstreet (Salem witch trials)}}
+{{Multiple issues|
+{{More citations needed|date=March 2025}}
+{{Essay|date=March 2025}}
+}}
+{{Use dmy dates|date=April 2022}}
+{{Infobox writer
+| name = Anne Bradstreet
+| embed = 
+| honorific_prefix = 
+| honorific_suffix = 
+| image=Frontispiece for An Account of Anne Bradstreet The Puritan Poetess, and Kindred Topics, edited by Colonel Luther Caldwell (Boston, 1898) (cropped).jpg
+| caption=Nineteenth century depiction of Anne Bradstreet by [[Edmund H. Garrett]].  No portrait made during her lifetime exists.<ref>{{Cite journal|last=Pender|first=Patricia|date=2015|title=Constructing a Canonical Colonial Poet: Abram E. Cutter's Bradstreetiana and the 1867 Works|journal=The Papers of the Bibliographical Society of America|volume=109|issue=2|pages=223–246|doi=10.1086/681959|issn=0006-128X|jstor=10.1086/681959|s2cid=190658208}}</ref>
+| image_size = 
+| image_upright = 
+| alt = 
+| native_name = 
+| native_name_lang = 
+| pen_name = 
+| birth_name = Anne Dudley
+| birth_date = {{birth date|1612|3|8}}
+| birth_place = [[Northampton]], England
+| death_date = {{Death date and age|1672|9|16|1612|3|20|mf=y}}
+| death_place = [[North Andover, Massachusetts]], U.S.
+| resting_place = 
+| occupation = poet
+
+| language = English
+| citizenship = 
+| education = 
+| alma_mater = 
+| period = 
+| genre = 
+| subject = 
+| movement = 
+| notable_works = 
+| children = 8: Samuel, Dorothy, Sarah, Simon,
+
+[...]
+
+iled to England, carrying her manuscript of poetry. Although Anne later said that she did not know Woodbridge was going to publish her manuscript, in her self-deprecatory poem, ""The Author to Her Book"", she wrote Woodbridge a letter while he was in London, indicating her knowledge of the publication plan. Anne had little choice, however—as a woman poet, it was important for her to downplay her ambitions as an author. Otherwise, she would have faced criticism for being "unwomanly."<ref>Gordon, Charlotte. Mistress Bradstreet: The Untold Story of America's First Poet. New York: Little, Brown, 2005. 240–252 {{ISBN?}}</ref> Anne's first work was published in London as ''The Tenth Muse Lately Sprung Up in America'' "by a Gentlewoman of those Parts".
+[[File:The Tenth Muse by Anne Bradstreet.jpg|thumb|right|220px|Title page, ''The Tenth Muse Lately Sprung Up in America'', printed at [[London]], 1650]]
+The purpose of the publication appears to have been an attempt by devout Puritan men (''i.e.'' Thomas Dudley, Simon Bradstreet, John Woodbridge) to show that a godly and educated woman could elevate her position as a wife and mother, without necessarily placing her in competition with men. In 1678, her self-revised [https://digital.library.upenn.edu/women/bradstreet/1678/1678.html ''Several Poems Compiled with Great Variety of Wit and Learning''] was posthumously published in America, and included one of her most famous poems, "[[wikisource:To My Dear and Loving Husband|To My Dear and Loving Husband]]".<ref>Ellis, J. H. (1867). ''The Works of Anne Bradstreet in Prose and Verse''.</ref> This volume is owned by the Stevens Memorial Library of North Andover and resides in the [[Houghton Library]] vault at Harvard.
+
+A quotation from Bradstreet can be found on a plaque at the Bradstreet Gate in [[Harvard Yard]]: "I came into this Country, where I found a new World and new manners at which my heart rose."<ref>{{cite web|url=http://www.hno.harvard.edu/guide/to_do/to_do9.html |title=The Harvard Guide: Harvard Yard Gates |access-date=2009-01-19 |url-status=dead |archive-url=https://web.archive.org/web/20080907165258/http://www.hno.harvard.edu/guide/to_do/to_do9.html |archive-date=2008-09-07 }}</ref> Unfortunately the plaque seems to be based on a misinterpretation; the following sentence is "But after I was convinced it was the way of God, I submitted to it and joined to the church at Boston." This suggests her heart rose up in protest<ref>{{cite web|url=http://www.vcu.edu/engweb/eng384/bradbio.htm |title=Biography of Anne Bradstreet |access-date=2009-01-19 |url-status=dead |archive-url=https://web.archive.org/web/20090123002950/http://www.vcu.edu/engweb/eng384/bradbio.htm |archive-date=

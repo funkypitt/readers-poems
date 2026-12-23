@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Lines_(Wordsworth,_%22I_heard_a_thousand_blended_notes%22)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Similar|Lines (Wordsworth)|Lines}}
+{{Versions
+ | title      = Lines
+ | author     = William Wordsworth
+ | portal     = 
+ | notes      = {{c|"''I heard a thousand blended notes''"}}
+}}
+*"[[Lyrical Ballads (1798)/Lines written in early spring|Lines written in early spring]]" in ''[[Lyrical Ballads (1798)|Lyrical Ballads]]'' (1798)
+*"[[Lyrical Ballads (1800)/Volume 1/Lines (3)|Lines]]" in ''[[Lyrical Ballads (1800)|Lyrical Ballads]]'' (1800) Volume I.
+*"[[Poems (Wordsworth, 1815)/Volume 2/Lines written in early spring|Lines written in early spring]]" in ''[[Poems (Wordsworth, 1815)|Poems]]'' (1815) Volume II.
+* "[[The Hundred Best Poems (lyrical) in the English language - second series/Lines Written in Early Spring|Lines Written in Early Spring]]" in ''[[The Hundred Best Poems (lyrical) in the English language - second series|The Hundred Best Poems (lyrical) in the English language]]'' (1904), edited by [[Author: Adam Luke Gowans| Adam Luke Gowans]]

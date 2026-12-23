@@ -1,0 +1,21 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Marc-Antoine_Girard_de_Saint-Amant&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = ''Le Paresseux (1631)''
+ | complément         = 
+ | signature          = 
+[...]
+Selon Durand-Lapie, Saint-Amant monte à Paris en 1616 et se met sous la protection du [[Henri de Gondi (1590-1659)|duc de Retz]], famille que son père aurait connue lors de sa période anglaise. Lors d'un séjour à [[Belle-Île-en-Mer]], il écrit son poème ''la Solitude'' qui le consacre comme poète. Lagny doute fortement de cette version. Selon lui, ''La Solitude'' est écrite à Rouen et le duc de Retz ne devient le protecteur de Saint-Amant que vers 1624<ref>{{harvsp|Durand-Lapie|1898|p=52-60}}</ref>. Tous deux s'accordent pour dire que, vers 1620, Saint-Amant est à Paris et  fréquente les milieux littéraires où il est bien reçu. Il fait la connaissance de [[Théophile de Viau]], [[Michel de Marolles]], [[François Le Métel de Boisrobert|Bois-Robert]], [[Nicolas Faret]], [[François de Molière]], [[Claude Malleville]]. Saint-Amant chante le plaisir de vivre, de manger et de boire (''Le Fromage'', ''La Chambre du débauché'', ''Railleries à part'', ''La Jouissance'', ''La Vigne'', ''Chansons à boire'', ''Les Goinfres''). Il écrit avec Bois-Robert et Théophile de Viau pour le  ballet royal des Bacchanales. Il fréquente  l'[[hôtel de Rambouillet]] où il est connu et apprécié sous le nom de Sapurnius<ref>{{harvsp|Durand-Lapie|1898|p=53}}</ref>. Mais il écrit aussi des œuvres plus graves comme ''Les Visions'', ''Le Contemplateur'' dédié à l'évêque de Nantes, [[Philippe Cospéan]] qui a reçu sa conversion<ref>{{harvsp|Durand-Lapie|1898|p=91}}</ref>, des poèmes héroïques ''L'Arion'' dédié au [[Henri II de Montmorency|duc de Montmorency]]<ref>{{harvsp|Lagny|1964|p=75}}</ref> et ''Andromède'' dédié à [[Gaston de France|Gaston d'Orléans]]<ref>{{harvsp|Lagny|1964|p=78}}</ref>, et des œuvres satiriques comme le ''Poète crotté'' . Il collabore avec Bois-Robert à la ''Gazette du Pont-Neuf''.
+
+Saint-Amant produit beaucoup mais sans chercher à publier. Une publication pirate de sa ''Solitude'' le pousse à s'occuper de ses œuvres<ref>{{harvsp|Durand-Lapie|1898|p=104}}</ref>. En 1629 parait une première édition (''Première Partie'') qui rencontre un grand succès : on en compte 20 rééditions entre 1632 et 1668<ref>{{harvsp|Lagny|1964|p=141}}</ref>. À partir de cette date, très régulièrement, Saint-Amant rassemblera les œuvres qu'il crée dans des publications : ''Suite de la première partie'' (1631), ''Deuxième Partie (1643), ''Dernier Recueil''(1659).
+
+Dès 1632, Saint-Amant est reconnu comme chef de file des poètes légers et des bons vivants de son temps<ref>{{harvsp|Durand-Lapie|1898|p=170}}</ref>.
+[...]
+
+== Œuvres ==
+* ''Les Œuvres'', Paris, F. Pomeray, 1628.
+* ''Les Œuvres et Suite des Œuvres'', Paris, N. Trabouillet, 1632.
+* ''Les Œuvres'', Paris, Toussainct Quinet, 1642.

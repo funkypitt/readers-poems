@@ -1,0 +1,304 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=%C3%89variste_de_Parny&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Parny}}
+{{Infobox
+ | nom                = Évariste de Parny
+ | image              = Evariste-de-Parny.jpg
+ | légende            = 
+ | nom de naissance   = Évariste Désiré de Forges, <br />chevalier de Parny
+ | charte             = écrivain
+ | activités          = [[Poésie|Poète]]
+ | date de naissance  = {{date|6|février|1753|en littérature}}
+ | lieu de naissance  = [[Saint-Paul (La Réunion)|Saint-Paul]] de l'[[La Réunion|île Bourbon]], <br />{{France monarchie}}
+ | date de décès      = {{date|5|décembre|1814|en littérature}}
+ | lieu de décès      = [[Ancien 3e arrondissement de Paris]], {{France (1814-1815)}}
+ | langue             = [[français]]
+ | mouvement          = 
+ | genre              = 
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = 
+ | complément         = 
+ | signature          = 
+}}
+
+'''Évariste Désiré de Forges''', chevalier puis vicomte '''de Parny''', est un [[poète]] [[France|français]] né le {{date de naissance|6|février|1753}} à [[Saint-Paul (La Réunion)|Saint-Paul]] de l'[[La Réunion|île Bourbon]] (actuelle [[La Réunion|île de La Réunion]]), et mort le {{date de décès|5|décembre|1814}} à [[Paris]].
+
+== Biographie ==
+Issu d'une famille originaire du [[Berry]], installée en 1698 à l'[[La Réunion|île Bourbon]], Évariste de Parny (ou Évariste Parny<ref>C'est la forme choisie par Catriona Seth, ''Évariste Parny (1753-1814) Créole, révolutionnaire, académicien'', Paris, Hermann, 2014. Présentation sur [http://www.editions-hermann.fr/4506-evariste-parny-1753-1814.html le site de l'éditeur].</ref>) est né en 1753 à [[Plage de l'Hermitage|L'Hermitage]] de [[Saint-Paul (La Réunion)|Saint-Paul]]<ref name="Prosper Ève">''Les Esclaves de Bourbon : La Mer et la montagne'', [[Prosper Ève]], Karthala, {{ISBN|978-2-84586-456-6}}.</ref>.
+
+Il quitte son île natale à l'âge de neuf ans<ref name="Prosper Ève"/> pour venir en France métropolitaine avec ses deux frères, Jean-Baptiste et Chériseuil. Il fait ses études au [[Lycée Émile-Zola de Rennes|collège Saint-Thomas de Rennes]].
+
+D'après l'[[historien]] [[Prosper Ève]], « une tradition développée par ses ennemis veut qu'à dix-sept ans, il a envisagé d'embrasser la carrière ecclésiastique avec l'intention ferme de s'enfermer au [[Abbaye Notre-Dame de la Trappe|couvent de La Trappe]] ». En fait, il a déjà « perdu une foi qui n'a d'ailleurs jamais été trop vive »<ref name="Prosper Ève"/>. La thèse de [[Catriona Seth]] montre que les archives confirment le séjour du futur écrivain à Saint-Firmin<ref>[[Catriona Seth]], ''Evariste Parny (1753-1814)'', thèse, Université de Paris IV - Sorbonne, 1995</ref>. Il part officiellement pour cause de maladie mais il s'agit peut-être d'une maladie diplomatique…
+
+En définitive, Parny choisit une carrière militaire, celle de ses frères et de son père, après avoir estimé qu'il avait trop peu de religion pour prendre l'habit, le [[christianisme]] le séduisant avant tout par les images de la [[Bible]].
+
+Son frère Jean-Baptiste, écuyer du [[charles X|comte d'Artois]], l'introduit à la cour de [[Versailles]] où il fait la connaissance de deux autres militaires qui, comme lui, se feront un nom dans la poésie : [[Antoine Bertin]], originaire comme lui de l'île Bourbon, et de [[Nicolas-Germain Léonard]], qui était, lui, originaire de la [[Guadeloupe]]. En 1772, il est capitaine d'une compagnie de gendarmes du Roi<ref name="Prosper Ève"/>.
+
+En 1773, son père le rappelle à l'île Bourbon, où il revient âgé. Durant ce séjour, l'homme de vingt ans découvre ses dispositions poétiques<ref name="Prosper Ève"/> et tombe passionnément amoureux d'une jeune personne, [[Esther Lelièvre]]<ref name="IleEnIle">{{Lien web |langue=fr |auteur1=Françoise Lionnet |titre=Évariste Parny |url=https://ile-en-ile.org/parny/ |site=[[île en île]] |date=03-01-2021}}.</ref>, que son père l'empêche d'épouser.
+
+S'ennuyant de Paris, il retourne en France métropolitaine en 1775 après avoir indiqué dans une lettre à Bertin qu'il ne saurait se plaire dans un pays où se pratique l'[[esclavage]], contre lequel il s'élève<ref name="Prosper Ève"/>. Peu après son départ, la fille dont il s'est épris est mariée à un [[médecin]]. Cette histoire inspire au jeune homme les ''Poésies érotiques'', publiées en 1778, où Esther apparaît sous le nom d'Éléonore<ref name="IleEnIle" />. Le recueil a d'emblée un grand succès et apporte la célébrité à son auteur<ref name="IleEnIle" />.
+
+En 1777, il rédige ''l’Épitre aux insurgents de Boston'' pour manifester sa solidarité avec les insurgés de la [[Boston Tea Party]], qui réclament la [[liberté]]. Selon Prosper Éve, « ''cet amour de la liberté lui vient certainement de la lecture des [[philosophe]]s, mais il n'a pu naître et croître que par le spectacle des outrances de la société bourbonnaise'' »<ref name="Prosper Ève"/>.
+
+Le {{date-|6 novembre 1779}}, Parny est nommé capitaine au régiment des dragons de la Reine.
+
+En 1783, il revient à l'île Bourbon pour régler la succession de son père et voyage également à l'[[Île Maurice|Île-de-France]]. En 1785, il quitte l'île Bourbon pour [[Pondichéry]] pour suivre, en qualité d'aide de camp, le gouverneur général des possessions françaises dans les Indes. Il ne se plaît pas du tout en Inde mais y recueille une part de la matière de ses ''[[Chansons madécasses (Parny)|Chansons madécasses]]'', parmi les premiers [[Poème en prose|poèmes en prose]] en français.
+
+Il ne tarde pas à revenir en France pour quitter l'état militaire et s'installer en 1786 dans la maison qu'il possède dans le vallon de Feuillancourt, entre [[Saint-Germain-en-Laye]] et [[Marly-le-Roi]], qu'on appelle la Caserne. Avec Bertin et Léonard, il forme la « société de la caserne », qui a coutume de s'y réunir.
+
+Lorsqu'éclate la [[Révolution française]], Parny, qui ne reçoit aucune pension du Roi et qui ne s'intéresse pas particulièrement à la politique, ne se sent pas véritablement concerné. Mais il doit solder les dettes laissées par son frère Jean-Baptiste et, en [[1795]], les remboursements en assignats le ruinent presque complètement. Il obtient une place dans les bureaux du ministère de l'Intérieur où il reste treize mois, puis à l'administration du [[Opéra de Paris|théâtre des Arts]]. En 1804, le comte [[Antoine Français de Nantes|Français de Nantes]] le fait entrer dans l'administration des droits réunis.
+
+En 1802, Parny se marie avec Marie-Françoise Vally et, l'année suivante, il est reçu à l'[[Académie française]], où il occupe le {{36e|fauteuil}}. En 1813, [[Napoléon Ier|Napoléon {{Ier}}]] lui accorde une pension de {{unité|3000|francs}}, mais celle-ci lui est supprimée sous la [[Restauration française|Restauration]] en [[1814]]. Il meurt le {{date-|5|décembre|1814}} et est inhumé au [[cimetière du Père-Lachaise]] ({{11e}} division)<ref name=Moiroux/>{{,}}<ref>{{Lien web |auteur=Amis et Passionnés du Père Lachaise (APPL) |titre=PARNY, Evariste Désiré de FORGES, vicomte de (1753-1814) |url=https://www.appl-lachaise.net/parny-evariste-desire-de-forges-vicomte-de-1753-1814/ |site=Cimetière du Père Lachaise – APPL |date=07/08/2005 |consulté le=05/10/2024}}</ref>.
+
+À cette occasion [[Pierre-Jean de Béranger]] écrit une chanson en son hommage, pour laquelle [[Wilhem]] compose la musique<ref>Voir [https://books.google.fr/books?id=JlZCAAAAYAAJ&pg=PA13&lpg=PA13&dq=Parny+n%27est+plus&source=bl&ots=asNoPqM8Bo&sig=QImhFuOZ7zRpiUtaUqLLQX3AjeY&hl=fr&sa=X&ei=9dBqVa7QLuOv7AaErIPYBA&ved=0CC0Q6AEwAg#v=onepage&q=Parny%20n%27est%20plus&f=false     les paroles] de la chanson et [https://gallica.bnf.fr/ark:/12148/bpt6k2079516/f8.image.r.langFR la musique].</ref>.
+
+== Œuvres ==
+[[File:Œuvres d'Évariste Parny-1808-frontispice-I.jpg|thumb| ''Œuvres d'Évariste Parny'', tome 1, Paris : chez Debray, imprimerie Didot l'aîné, 1808]]
+La poésie de Parny a été extrêmement populaire au début du {{XIXe siècle}}. « ''Je savais par cœur les élégies du chevalier de Parny, et je les sais encore'' », écrit ainsi [[François-René de Chateaubriand|Chateaubriand]] en [[1813]] (Mémoires d'outre-tombe, L.IV, ch. 12).
+
+L'écrivain russe [[Alexandre Pouchkine|Pouchkine]], qui écrivit également de la poésie érotique, avait Parny en grande estime et disait de lui : « Parny, c'est mon maître ».
+
+L'écrivaine russe [[Anna Akhmatova]] dans les deux derniers vers de son poème "Tsarskoé sélo" de 1911 nomme Evariste de Parny:
+"Dire qu'il posait là son tricorne / Et son Parny déjà tout froissé" En faisant référence à Pouchkine qui selon la note de bas de page de l'édition bilingue chez Héros- Limite (2022) "fut élève au lycée de Tsarskoé Sélo et avait une passion pour le poète Parny"({{p.|17}})
+
+[[File:Confessiondunejoliefemme.jpg|thumb|Confession d'une jolie femme. Extrait des Œuvres diverses de E. Parny]]
+Parny s'est fait connaître par ses ''Poésies érotiques'' (1778) qui apportent un peu de fraîcheur dans la poésie académique du {{XVIIIe siècle}}. Il reste aussi par ses ''[[Chansons madécasses (Parny)|''Chansons madécasses'']]'' (1787), où il dit traduire des chansons de Madagascar, et qu'on s'entend pour considérer comme le premier essai de [[poème en prose|poèmes en prose]] en langue française. Elles ont été illustrées par [[Jean Émile Laboureur]] (1920)<ref>Éditions de la Nouvelle Revue Française.</ref>. Certaines ont été mises en musique : par [[Maurice Ravel]] (''[[Chansons madécasses (Ravel)|Chansons madécasses]]'', 1925) et par Zoé De La Rue (Romance : "C'en est fait, j'ai cessé").
+* ''Voyage de Bourgogne'', en vers et en prose, avec [[Antoine Bertin]], 1777.
+* ''Épître aux insurgents de Boston'', 1777.
+* ''Poésies érotiques'', 1778.
+* ''Opuscules poétiques'', 1779.
+* ''Élégies'', 1784.
+* ''[[Chansons madécasses (Parny)|Chansons madécasses]]'', 1787.
+* ''[https://books.google.com/books?id=vP0FAAAAQAAJ&printsec=frontcover&dq=guerre+des+dieux+parny&hl=fr La Guerre des Dieux]'', poème en 10 chants, [[1799]] : poème condamné par un arrêt du {{Date|27|juin|1827}} mais qui a souvent été réimprimé clandestinement.
+* ''Goddam !'', poème en 4 chants, 1804.
+* ''Le Portefeuille Volé'', 1805, contenant : ''Les Déguisements de Vénus'', ''Les Galanteries de la Bible'', ''Le Paradis perdu'' (poème en 4 chants).
+* ''Le Voyage de Céline'', poème, 1806.
+*''Réflexion amoureuse''. Recueil : Poésies érotiques (1778) http://www.poesie-francaise.fr/evariste-de-parny/poeme-reflexion-amoureuse.php
+
+== Ressources ==
+
+=== Bibliographie ===
+Par [[Catriona Seth]] :
+* « Les poètes créoles du {{s-|XVIII|e}} », Paris-Rome, Memini, ''Bibliographie des écrivains français'', 1998, 318 p.
+* « Le corps d’Eléonore : réflexions sur les Poésies érotiques du chevalier de Parny », in ''Roman'' {{numéro|25}} (1988).
+* « Chateaubriand et Parny ''»'', in ''Bulletin de la Société Chateaubriand'' (1989).
+* « Ginguené et Parny ''»'', in ''Ginguené (1748 - 1816), idéologue et médiateur'', textes réunis par Edouard Guitton, Rennes, P.U.R., 1995.
+* « Parny revisité : les lettres de l’abbé du Chatelier à Rosette Pinczon du Sel, un fonds breton inédit », in ''Cahiers Roucher - André Chénier'' {{numéro|16}} (1997).
+* « Entre autobiographie et roman en vers : les Poésies érotiques », in ''Autobiographie et fiction romanesque autour des « Confessions »'', Actes du Colloque de Nice réunis par Jacques Domenech, Nice, Presses universitaires, 1997.
+* « L’éloge des infidèles chez Parny », in ''Poétesses et égéries poétiques (1750 - 1820)'', Cahiers Roucher-André Chénier {{numéro|17}} (1998).
+* « Les Chansons madécasses de Parny : une poésie des origines aux origines du poème en prose » in ''Aux origines du poème en prose : la prose poétique'', sous la direction de Nathalie Vincent-Munnia, Paris, Champion, 2003, {{p.|448-457}}.
+* « Parny et l’Instruction Publique » in ''La République directoriale'', sous la direction de Philippe Bourdin et Bernard Gainot, Clermont-Ferrand, 1998.
+* « Un opéra politiquement correct sous le Directoire : L’Alceste de l’an V », ''Tragédies tardives'', p. p. P. Frantz et F. Jacob, Paris, Champion, 2002, {{p.|169-177}}.
+* « Le réseau Parny », ''Réseaux et sociabilités littéraires en Révolution'', sous la direction de Philippe Bourdin et de [[Jean-Luc Chappey]], Clermont-Ferrand, Presses de l’Université Blaise Pascal, 2007, {{p.|127-141}}.
+*''Évariste Parny (1753-1814) Créole, révolutionnaire, académicien'', Paris, Hermann, 2014. Présentation sur [http://www.editions-hermann.fr/4506-evariste-parny-1753-1814.html le site de l'éditeur].
+
+=== Articles connexes ===
+* [[Liste des familles subsistantes de la noblesse française (A à K)]]
+* [[Liste des familles subsistantes de la noblesse française d'Ancien Régime (A à K)]]
+
+=== Liens externes ===
+{{Autres projets|commons=Category:Évariste de Parny|wikisource=Auteur:Évariste_de_Parny}}
+{{Liens}}
+* « ''[http://www.ac-reunion.fr/pedagogie/lyvergerp/Culture/Evariste_de_Parny.htm Évariste de Parny : éléments biographiques et bibliographiques]'' », [http://www.ac-reunion.fr site Internet] de l'[[Académie de La Réunion]].
+* « ''[https://web.archive.org/web/20061125062731/http://www.clicanoo.com/article.php3?id_article=97586 Évariste Parny (1753 - 1814)]'' », ''[[Journal de l'île de La Réunion]]'', avant le {{date|1er|janvier|2005}}.
+* « ''[http://gw5.geneanet.org/index.php3?b=samlap&lang=fr;p=evariste;n=de+forges+de+parny Sa généalogie]'' », [[GeneaNet]].
+
+== Notes et références ==
+{{Références|références=
+<ref name=Moiroux>{{ouvrage |prénom1=Jules |nom1=Moiroux |titre=Le cimetière du Père Lachaise |lieu=Paris |éditeur=S. Mercadier |année=1908 |lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k6423517n/f281 |passage=271}}</ref>
+}}
+
+{{Palette
+ |{{Palette Succession/Académie française|avant=[[Jean Devaines]]|Numéro=36|Période=1803-1814|après=[[Étienne de Jouy]]
+ }}
+ |{{Palette Composition Académie française
+|jour=election
+|date=20 avril 1803
+|précédent=Pierre Louis de Lacretelle#election
+|suivant=Jean de Dieu-Raymond de Boisgelin de Cucé#deces
+|fauteuil1=François-Urbain Domergue
+|fauteuil2=Nicolas François de Neufchâteau
+|fauteuil3=Roch-Ambroise Cucurron Sicard|nom_fauteuil3=R. A. Cucurron Sicard
+|fauteuil4=Gabriel-Marie Legouvé
+|fauteuil5=André Morellet
+|fauteuil6=Pierre-Louis Roederer
+|fauteuil7=Jean-François Collin d'Harleville|nom_fauteuil7=J. F. Collin d'Harleville
+|fauteuil8=Michel Regnaud de Saint-Jean d'Angély|nom_fauteuil8=M. R. de Saint-Jean d'Angély
+|fauteuil9=Stanislas de Boufflers
+|fauteuil10=Hugues-Bernard Maret
+|fauteuil11=Henri-Cardin-Jean-Baptiste d'Aguesseau|nom_fauteuil11=H. C. J. B. d'Aguesseau
+|fauteuil12=Claude de Thiard de Bissy|nom_fauteuil12=C. de Thiard de Bissy
+|fauteuil13=Jean de Dieu-Raymond de Boisgelin de Cucé|nom_fauteuil13=J. de Dieu-Raymond de Boisgelin
+|fauteuil14=Jacques-André Naigeon
+|fauteuil15=Guy-Jean-Baptiste Target
+|fauteuil16=Antoine-Vincent Arnault
+|fauteuil17=Jean-Pierre-Louis de Fontanes|nom_fauteuil17=J. P. L. de Fontanes
+|fauteuil18=Jean-Girard Lacuée|nom_fauteuil18=J. G. Lacuée
+|fauteuil19=Marie-Joseph Chénier|nom_fauteuil19=M. J. Chénier
+|fauteuil20=Ponce-Denis Écouchard-Lebrun|nom_fauteuil20=P. D. Écouchard-Lebrun
+|fauteuil21=Pierre Louis de Lacretelle
+|fauteuil22=Louis-Philippe de Ségur
+|fauteuil23=Jacques Delille
+|fauteuil24=Volney
+|fauteuil25=Jean-Étienne-Marie Portalis|nom_fauteuil25=J. É. M. Portalis
+|fauteuil26=Jean Baptiste Antoine Suard|nom_fauteuil26=J. B. A. Suard
+|fauteuil27=Jacques-Henri Bernardin de Saint-Pierre|nom_fauteuil27=J. H. Bernardin de Saint-Pierre
+|fauteuil28=Philippe-Antoine Merlin de Douai|nom_fauteuil28=P. A. Merlin de Douai
+|fauteuil29=Jean-François Cailhava de L'Estandoux|nom_fauteuil29=J. F. Cailhava de L'Estandoux
+|fauteuil30=Jean-Jacques-Régis de Cambacérès|nom_fauteuil30=J. J. R. de Cambacérès
+|fauteuil31=Emmanuel-Joseph Sieyès
+|fauteuil32=Lucien Bonaparte
+|fauteuil33=Jean-François Ducis
+|fauteuil34=Dominique Joseph Garat|nom_fauteuil34=D. J. Garat
+|fauteuil35=Armand de Roquelaure|nom_fauteuil35=A. de Roquelaure
+|fauteuil36=Évariste de Parny
+|fauteuil37=Félix Julien Jean Bigot de Préameneu|nom_fauteuil37=F. J. J. Bigot de Préameneu
+|fauteuil38=François Andrieux
+|fauteuil39=Noël-Gabriel-Luce Villar
+|fauteuil40=Pierre Jean Georges Cabanis|nom_fauteuil40=P. J. G. Cabanis
+|date1=1750|membre1=Claude de Thiard de Bissy
+|date2=1771|membre2=Armand de Roquelaure
+|date3=1774|membre3=Jacques Delille
+|date4=1774|membre4=Jean Baptiste Antoine Suard
+|date5=1776|membre5=Jean de Dieu-Raymond de Boisgelin de Cucé
+|date6=1778|membre6=Jean-François Ducis
+|date7=1785|membre7=Guy-Jean-Baptiste Target
+|date8=1785|membre8=André Morellet
+|date9=1787|membre9=Henri-Cardin-Jean-Baptiste d'Aguesseau
+|date10=1788|membre10=Stanislas de Boufflers
+|date11=1803|membre11=François-Urbain Domergue
+|date12=1803|membre12=Nicolas François de Neufchâteau
+|date13=1803|membre13=Roch-Ambroise Cucurron Sicard
+|date14=1803|membre14=Gabriel-Marie Legouvé
+|date15=1803|membre15=Pierre-Louis Roederer
+|date16=1803|membre16=Jean-François Collin d'Harleville
+|date17=1803|membre17=Michel Regnaud de Saint-Jean d'Angély
+|date18=1803|membre18=Jacques-André Naigeon
+|date19=1803|membre19=Antoine-Vincent Arnault
+|date20=1803|membre20=Jean-Pierre-Louis de Fontanes
+|date21=1803|membre21=Jean-Girard Lacuée
+|date22=1803|membre22=Marie-Joseph Chénier
+|date23=1803|membre23=Ponce-Denis Écouchard-Lebrun
+|date24=1803|membre24=Louis-Philippe de Ségur
+|date25=1803|membre25=Volney
+|date26=1803|membre26=Jean-Étienne-Marie Portalis
+|date27=1803|membre27=Jacques-Henri Bernardin de Saint-Pierre
+|date28=1803|membre28=Philippe-Antoine Merlin de Douai
+|date29=1803|membre29=Jean-François Cailhava de L'Estandoux
+|date30=1803|membre30=Jean-Jacques-Régis de Cambacérès
+|date31=1803|membre31=Emmanuel-Joseph Sieyès
+|date32=1803|membre32=Lucien Bonaparte
+|date33=1803|membre33=Dominique Joseph Garat
+|date34=1803|membre34=Félix Julien Jean Bigot de Préameneu
+|date35=1803|membre35=François Andrieux
+|date36=1803|membre36=Noël-Gabriel-Luce Villar
+|date37=1803|membre37=Pierre Jean Georges Cabanis
+|date38=1803|membre38=Hugues-Bernard Maret
+|date39=1803|membre39=Pierre Louis de Lacretelle
+|date40=1803|membre40=Évariste de Parny
+}} 
+ |{{Palette Composition Académie française
+|jour=deces
+|date=5 décembre 1814
+|précédent=Étienne Aignan#election
+|suivant=Étienne de Jouy#election
+|fauteuil1=François-Auguste Parseval-Grandmaison|nom_fauteuil1=F. A. Parseval-Grandmaison
+|fauteuil2=Nicolas François de Neufchâteau
+|fauteuil3=Roch-Ambroise Cucurron Sicard|nom_fauteuil3=R. A. Cucurron Sicard
+|fauteuil4=Alexandre Duval
+|fauteuil5=André Morellet
+|fauteuil6=Pierre-Louis Roederer
+|fauteuil7=Pierre Daru
+|fauteuil8=Michel Regnaud de Saint-Jean d'Angély|nom_fauteuil8=M. R. de Saint-Jean d'Angély
+|fauteuil9=Stanislas de Boufflers
+|fauteuil10=Hugues-Bernard Maret
+|fauteuil11=Henri-Cardin-Jean-Baptiste d'Aguesseau|nom_fauteuil11=H. C. J. B. d'Aguesseau
+|fauteuil12=Charles de Lacretelle
+|fauteuil13=Louis-Benoît Picard
+|fauteuil14=Népomucène Lemercier
+|fauteuil15=Jean-Sifrein Maury
+|fauteuil16=Antoine-Vincent Arnault
+|fauteuil17=Jean-Pierre-Louis de Fontanes|nom_fauteuil17=J. P. L. de Fontanes
+|fauteuil18=Jean-Girard Lacuée|nom_fauteuil18=J. G. Lacuée
+|fauteuil19=François-René de Chateaubriand|nom_fauteuil19=F. R. de Chateaubriand
+|fauteuil20=François-Juste-Marie Raynouard|nom_fauteuil20=F. J. M. Raynouard
+|fauteuil21=Pierre Louis de Lacretelle
+|fauteuil22=Louis-Philippe de Ségur
+|fauteuil23=Vincent Campenon
+|fauteuil24=Volney
+|fauteuil25=Charles-Guillaume Étienne
+|fauteuil26=Jean Baptiste Antoine Suard|nom_fauteuil26=J. B. A. Suard
+|fauteuil27=Étienne Aignan
+|fauteuil28=Philippe-Antoine Merlin de Douai|nom_fauteuil28=P. A. Merlin de Douai
+|fauteuil29=Joseph-François Michaud|nom_fauteuil29=J. F. Michaud
+|fauteuil30=Jean-Jacques-Régis de Cambacérès|nom_fauteuil30=J. J. R. de Cambacérès
+|fauteuil31=Emmanuel-Joseph Sieyès
+|fauteuil32=Lucien Bonaparte
+|fauteuil33=Jean-François Ducis
+|fauteuil34=Dominique Joseph Garat|nom_fauteuil34=D. J. Garat
+|fauteuil35=Armand de Roquelaure|nom_fauteuil35=A. de Roquelaure
+|fauteuil36=Évariste de Parny
+|fauteuil37=Félix Julien Jean Bigot de Préameneu|nom_fauteuil37=F. J. J. Bigot de Préameneu
+|fauteuil38=François Andrieux
+|fauteuil39=Noël-Gabriel-Luce Villar
+|fauteuil40=Antoine Destutt de Tracy|nom_fauteuil40=Destutt de Tracy
+|date1=1771|membre1=Armand de Roquelaure
+|date2=1774|membre2=Jean Baptiste Antoine Suard
+|date3=1778|membre3=Jean-François Ducis
+|date4=1785|membre4=André Morellet
+|date5=1787|membre5=Henri-Cardin-Jean-Baptiste d'Aguesseau
+|date6=1788|membre6=Stanislas de Boufflers
+|date7=1803|membre7=Nicolas François de Neufchâteau
+|date8=1803|membre8=Roch-Ambroise Cucurron Sicard
+|date9=1803|membre9=Pierre-Louis Roederer
+|date10=1803|membre10=Michel Regnaud de Saint-Jean d'Angély
+|date11=1803|membre11=Antoine-Vincent Arnault
+|date12=1803|membre12=Jean-Pierre-Louis de Fontanes
+|date13=1803|membre13=Jean-Girard Lacuée
+|date14=1803|membre14=Louis-Philippe de Ségur
+|date15=1803|membre15=Volney
+|date16=1803|membre16=Philippe-Antoine Merlin de Douai
+|date17=1803|membre17=Jean-Jacques-Régis de Cambacérès
+|date18=1803|membre18=Emmanuel-Joseph Sieyès
+|date19=1803|membre19=Lucien Bonaparte
+|date20=1803|membre20=Dominique Joseph Garat
+|date21=1803|membre21=Félix Julien Jean Bigot de Préameneu
+|date22=1803|membre22=François Andrieux
+|date23=1803|membre23=Noël-Gabriel-Luce Villar
+|date24=1803|membre24=Hugues-Bernard Maret
+|date25=1803|membre25=Pierre Louis de Lacretelle
+|date26=1803|membre26=Évariste de Parny
+|date27=1806|membre27=Pierre Daru
+|date28=1806|membre28=Jean-Sifrein Maury
+|date29=1807|membre29=François-Juste-Marie Raynouard
+|date30=1807|membre30=Louis-Benoît Picard
+|date31=1808|membre31=Antoine Destutt de Tracy
+|date32=1810|membre32=Népomucène Lemercier
+|date33=1811|membre33=François-Auguste Parseval-Grandmaison
+|date34=1811|membre34=François-René de Chateaubriand
+|date35=1811|membre35=Charles de Lacretelle
+|date36=1811|membre36=Charles-Guillaume Étienne
+|date37=1812|membre37=Alexandre Duval
+|date38=1813|membre38=Vincent Campenon
+|date39=1813|membre39=Joseph-François Michaud
+|date40=1813|membre40=Étienne Aignan
+ }}
+}}
+
+{{Portail|poésie|La Réunion|Académie française|politique française}}
+
+{{DEFAULTSORT:Parny, Evariste de}}
+[[Catégorie:Écrivain français du XVIIIe siècle]]
+[[Catégorie:Écrivain réunionnais]]
+[[Catégorie:Poète réunionnais]]
+[[Catégorie:Personnalité réunionnaise du XVIIIe siècle]]
+[[Catégorie:Personnalité réunionnaise du XIXe siècle]]
+[[Catégorie:Antiesclavagiste français]]
+[[Catégorie:Membre de l'Académie française]]
+[[Catégorie:Naissance à Saint-Paul (La Réunion)]]
+[[Catégorie:Naissance en février 1753]]
+[[Catégorie:Décès dans l'ancien 3e arrondissement de Paris]]
+[[Catégorie:Décès en décembre 1814]]
+[[Catégorie:Décès à 61 ans]]
+[[Catégorie:Personnalité inhumée au cimetière du Père-Lachaise (division 11)]]

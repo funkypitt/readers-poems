@@ -1,0 +1,112 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Savetier_et_le_Financier&action=raw
+FETCHED: 2026-12-23
+{{Ébauche|littérature française}}
+{{Infobox Livre
+| titre = Le Savetier et le Financier
+| auteur = [[Jean de La Fontaine]]
+| genre = [[Fable]]
+| pays = {{France}}
+| lieuparution =[[Paris]]
+| éditeur = Claude Barbin
+| dateparution = [[1678 en littérature|1678]]
+| image = Chenu-Oudry-La Fontaine-Le savetier et le financier.jpg
+| légende = Gravure de [[Pierre Chenu]] d'après [[Jean-Baptiste Oudry]], édition Desaint & Saillant, 1755-1759.
+| dessinateur =
+| artiste_couverture =
+| série =
+| collection =
+| type_média =
+| pages =
+| isbn =
+| précédent = [[La Mort et le Mourant]]
+| suivant = [[Le Lion, le Loup et le Renard]]
+}}
+
+'''''Le Savetier et le Financier''''' est la deuxième [[fable]] du livre {{VIII}} de [[Jean de La Fontaine]] situé dans le second recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1678]].
+
+Cette fable a pour source [[Bonaventure Des Périers|Bonaventure des Périers]], ''Nouvelles récréations et joyeux devis, nouvelle 21 : Du savetier Blondeau'' ; et dans [[Horace]], l'''histoire de Vulteius Mena (Épître, I, 7).''
+
+== Texte de la fable ==
+[[Fichier:Fables-11-savetier&financier-1.jpg|vignette|Illustration de [[Benjamin Rabier]] (1906) (début)]]
+[[Fichier:Fables-11-savetier&financier-2.jpg|vignette|Illustration de Benjamin Rabier (1906) (fin)]]
+
+{{vers | texte =
+Un Savetier<ref group=N>raccommodeur de savates et de souliers, cordonnier</ref> chantait du matin jusqu'au soir :
+C'était merveilles de le voir,
+Merveilles de l'ouïr; il faisait des passages<ref group=N>"se dit aussi en musique d'un certain roulement de la voix qui se fait en passant d'une note à l'autre" (dictionnaire de l' Académie Française. 1694), donc trilles ou vocalises</ref>,
+Plus content qu'aucun des sept sages<ref group=N>Les [[sept sages de Grèce]] sont les premiers législateurs légendaires de cités grecques, des hommes politiques et philosophes grecs : Solon (d'Athènes), Thalès (de Millet) et Chilon (de Sparte) ; Bias (de Priène), Anacharsis (prince scythe), Pittacos (de Mythilène) et Cléobulon (de Lindos)</ref>. 
+Son voisin au contraire, étant tout cousu d'or<ref group=N>Allusion aux pièces d'or cachées dans les coutures des vêtements</ref>,
+Chantait peu, dormait moins encor.
+C'était un homme de finance<ref group=N>fermier des impôts publics</ref>.
+Si sur le point du jour parfois il sommeillait,
+Le Savetier alors en chantant l'éveillait,
+Et le Financier se plaignait
+Que les soins de la Providence
+N'eussent pas au marché fait vendre le dormir,
+Comme le manger et le boire.
+En son hôtel il fait venir
+Le chanteur, et lui dit : Or çà, sire Grégoire, 
+Que gagnez-vous par an ? Par an ? Ma foi, monsieur,
+Dit avec un ton de rieur
+Le gaillard<ref group=N>gai, rieur</ref> Savetier, ce n'est point ma manière
+De compter de la sorte ; et je n'entasse guère
+Un jour sur l'autre<ref group=N>je n'entasse guère le gain d'une journée sur le gain d'une autre</ref> : il suffit qu'à la fin
+J'attrape le bout de l'année :
+Chaque jour amène son pain.
+Et bien, que gagnez-vous, dites-moi, par journée ?
+Tantôt plus, tantôt moins : le mal est que toujours
+(Et sans cela nos gains seraient assez honnêtes<ref group=N>"Ni trop haut, ni trop bas" (dictionnaire de Furetière)</ref>),
+Le mal est que dans l'an s'entremêlent des jours
+Qu'il faut chommer<ref group=N>ou chômer. Malgré la suppression de 17 fêtes chômées (vers 1664) par le [[Louis XIV]] et [[Jean-Baptiste Colbert|Colbert]] avec l'accord de l'archevêque de Paris et des évêques du royaume, il reste encore 38 fêtes chômées en plus des dimanches.</ref> ; on nous ruine en fêtes.
+L'une fait tort à l'autre ; et monsieur le Curé
+De quelque nouveau saint charge toujours son prône<ref group=N>Les jours de fêtes chômées sont annoncées dans le prône (l'homélie, où l'on fait l'éloge d'un saint chaque semaine) de la messe du dimanche</ref>
+Le Financier, riant de sa naïveté,
+Lui dit : Je vous veux mettre aujourd'hui sur le trône.
+Prenez ces cent écus : gardez-les avec soin,
+Pour vous en servir au besoin. 
+Le Savetier crut voir tout l'argent que la terre
+Avait, depuis plus de cent ans, 
+Produit pour l'usage des gens.
+Il retourne chez lui ; dans sa cave il enserre<ref group=N>enferme</ref>
+L'argent et sa joie à la fois.
+Plus de chant ; il perdit la voix
+Du moment qu'il gagna ce qui cause nos peines.
+Le sommeil quitta son logis,
+Il eut pour hôte les soucis,
+Les soupçons, les alarmes vaines.
+Tout le jour il avait l'œil au guet ; et la nuit,
+Si quelque chat faisait du bruit,
+Le chat prenait l'argent. À la fin le pauvre homme
+S'en courut chez celui qu'il ne réveillait plus :
+Rendez-moi, lui dit-il, mes chansons et mon somme,
+Et reprenez vos cent écus. 
+|langue=fr
+|auteur = Jean de La Fontaine | ouvrage = Fables de La Fontaine | précision = Le Savetier et le Financier, texte établi par Jean-Pierre Collinet, ''Fables, contes et nouvelles'', Gallimard, « Bibliothèque de la Pléiade », 1991, p. 291}}
+
+== Notes ==
+{{Références|groupe=N}}
+
+== Adaptations ==
+* 1778 : Le Savetier et le financier de [[Henri-Joseph Rigel]], opéra comique en 2 actes
+* 1842 : Fable mise en musique par Jacques Offenbach
+* 1856 : [[Hector Crémieux]] a écrit le livret de l'opérette-bouffe ''[[Le Financier et le Savetier]]'' mise en musique par [[Jacques Offenbach]].
+* 1885 : Fable mise en musique par [[Charles Lecocq (compositeur)|Charles Lecocq]]
+* [[1911  au cinéma|1911]] : ''[[Le Savetier et le Financier (film)|Le Savetier et le Financier]]'',  [[Cinéma muet|film muet]] [[Cinéma français|français]] réalisé par [[Georges Monca]]
+* 2011: par Dominique Rongvaux dans "l'éloge de l'oisiveté"
+
+== Liens externes ==
+{{Autres projets|commons= Category:Le Savetier et le Financier|wikisource = Le Savetier et le Financier}}
+* [http://www.la-fontaine-ch-thierry.net/savfinan.htm  Le Savetier et le Financier], [[Musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0015B Le savetier et le financier] (78 tours numérisé / audio : 2 minutes 24 secondes)  lu par [[Jacques Charon]] sur le site de la [[Médiathèque musicale de Paris|Médiathèque Musicale de Paris]]
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373885/0002B Le savetier et le financier] (78 tours numérisé / audio : 2 minutes 44 secondes) lu par [[Jules-Louis-Auguste Leitner|Jules Leitner]] sur le site de la Médiathèque Musicale de Paris
+* [https://gallica.bnf.fr/ark:/12148/bpt6k129685n/f2.media Les animaux malades de la peste ; Le savetier et le financier] (audio : 3 minutes 44 secondes ; 2 minutes 59 secondes) sur le site de la [[Bibliothèque nationale de France|Bibliothèque Nationale de France]]
+
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{DEFAULTSORT:Savetier et le Financier, Le}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Œuvre littéraire adaptée au cinéma]]

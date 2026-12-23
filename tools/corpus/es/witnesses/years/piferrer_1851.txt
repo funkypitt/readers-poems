@@ -1,0 +1,39 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Pablo_Piferrer&action=raw
+FETCHED: 2026-12-23
+
+{{ficha de escritor
+|imagen =Narciso inglada-Retrato de Pablo Piferrer y Fabregas.jpg
+|descripción  = Retrato de Pablo Piferrer y Fábregas por [[Narciso Inglada]], ilustración de sus ''Composiciones poéticas'', Barcelona, 1851. [[Biblioteca Nacional de España]]}}
+'''Pablo Piferrer y Fábregas''' ([[Barcelona]], 1818-Barcelona, 1848), {{Lang-ca|Pau Piferrer i Fàbregas}}, fue un periodista, poeta y prosista [[España|español]].
+
+==Biografía==
+Tuvo una infancia pobre; su padre fue un laborioso tejedor de velos, oriundo de Vilassar de Mar.<ref>Pablo Piferrer y Fábregas en [https://dbe.rah.es/biografias/9435/pablo-piferrer-y-fabregas Historia Hispánica].</ref> Estudios de letras y Derecho realizados con gran esfuerzo económico. Fue bibliotecario y profesor de retórica en el Colegio Barcelonés. Colaborador de ''[[El Vapor (periódico)|El Vapor]]'', ''El Guardia Nacional'', ''[[Diario de Barcelona]]'' y otros periódicos. Perteneció al grupo de escritores catalanes formado por [[Manuel Milá y Fontanals]], [[Antonio Rubió y Lluch|Rubió y Lluch]], [[Joaquín Rubió y Ors]] y otros, que supieron unir el amor a España y a su lengua con el amor a su región. Milá publicó sus poesías después de su muerte en ''Composiciones poéticas de don Pablo Piferrer, don [[Juan Bautista Carbó]] y don José Semís y Mensá'' (1851). En prosa escribió ''Clásicos españoles'' (1846), antología destinada al uso de los estudiantes que lleva una "Noticia de todas las épocas de nuestra prosa", donde se realiza un estudio estilístico de la prosa española hasta Larra; ''Estudios de crítica'' (1859) es una colección de artículos publicados en el ''Diario de Barcelona'' sobre teatro, libros, historia, música y arte. Inició con [[Francisco Javier Parcerisa]] ''[[Recuerdos y bellezas de España]]'' con erudición arqueológica y sensibilidad artística. Cultivó asimismo la narración breve de tipo histórico ("El castillo de Monsolíu" y "Cap d'estopa") o de tipo social e imaginario ("Cuento fantástico", 1837). Se conserva también un valioso ''Epistolario''.
+
+Se le ha llamado poeta de alma germánica por su popularismo, la melancolía amorosa, la sencillez expresiva y cierta vaguedad en el ambiente. Admiraba de hecho el [[Romanticismo]] alemán, e introdujo la [[balada]] y se percibe la influencia de [[Friedrich Schiller|Schiller]] en la gravedad sentenciosa de sus poemas. Pero hay que destacar también el catalanismo manifiesto en su gusto por el color local y la suma estima en que tenía la poesía catalana popular y trovadoresca. Entre sus poemas destacan "El ermitaño de Montserrat", "Canción de la primavera", "Retorno de la feria", "Alina y el Genio" y "La cascada y la campana", poema simbólico en la que la primera incita a la desesperación y la segunda a la esperanza.<ref>Poemas "El ermitaño de Montserrat" y "La cascada y la campana", en [https://www.cervantesvirtual.com/obra-visor/composiciones-poeticas--0/html/fef32ae6-82b1-11df-acc7-002185ce6064_1.htm Biblioteca Virtual Cervantes].</ref>
+
+== Referencias ==
+{{listaref}}
+
+==Bibliografía==
+*[[Ramón Carnicer Blanco]], ''Vida y obra de Pablo Piferrer''. Madrid: CSIC, 1963
+*Ricardo Navas Ruiz, ''El Romanticismo español''. Madrid: Cátedra, 1982 (3.ª).
+
+== Véase también ==
+*'''[[:Literatura española del Romanticismo]]:''' El Romanticismo en el marco literario español.
+*'''[[:Categoría:Escritores de España del Romanticismo|Escritores españoles del Romanticismo]]:''' Listado de autores románticos.
+*'''[[Romanticismo]]:''' Visión general del movimiento.
+*'''[[Literatura de España]]:''' Evolución de la literatura española.
+==Enlaces externos==
+*[http://bdh.bne.es/bnesearch/Search.do?numfields=1&field1=autor&field1val=%22Piferrer%2c+Pablo%22&field1Op=AND&exact=on&advanced=true&language=esEn Obras digitalizadas de Pablo Piferrer] en la [[Biblioteca Digital Hispánica]] de la [[Biblioteca Nacional de España]].
+*Obras de Pablo Piferrer (9) en [https://www.cervantesvirtual.com/portales/hagiografia_hispanica/obras/autor/piferrer-pablo-1818-1848-565 Biblioteca Virtual Cervantes].
+*"Canción de la primavera" en [https://cienpoesias.org/84 Las cien mejores poesías de la lengua castellana]. Selección de Marcelino Menéndez y Pelayo.
+{{NF|1818|1848|Piferrer, Pablo}}
+[[Categoría:Escritores de España del siglo XIX]]
+[[Categoría:Escritores de España del Romanticismo]]
+[[Categoría:Escritores en español del siglo XIX]]
+[[Categoría:Escritores en catalán del siglo XIX]]
+[[Categoría:Poetas de Barcelona]]
+[[Categoría:Periodistas de España del siglo XIX]]
+[[Categoría:Académicos de la Real Academia de Buenas Letras de Barcelona]]
+[[Categoría:Nacidos en Barcelona]]
+[[Categoría:Fallecidos en Barcelona]]

@@ -1,0 +1,38 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Rayons_et_les_Ombres&action=raw
+FETCHED: 2026-12-23
+{{Ébauche|littérature française|poésie}}{{À sourcer|date=octobre 2022}}
+{{Autre|le film du même nom|Les Rayons et les Ombres (film)}}
+{{Infobox Ouvrage}}
+
+'''''Les Rayons et les Ombres''''' est un recueil de 44 poèmes écrits après [[1830]] et que [[Victor Hugo]] publie en [[1840]].
+
+== L'œuvre ==
+Par cette publication, Victor Hugo prétend amener la poésie au plus près des hommes, leur faire parcourir des chemins universels, au-dessus des luttes et des partis. En quelque sorte, il pense mettre sa pensée au service d'une « Œuvre civilisatrice »<ref>{{Lien web |langue=fr |titre=Page:Hugo - Œuvres complètes, Impr. nat., Poésie, tome II.djvu/543 - Wikisource |url=https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Po%C3%A9sie,_tome_II.djvu/543 |site=fr.wikisource.org |consulté le=2023-05-25}}.</ref>.
+
+''Les Rayons'' traversent l'univers joyeux de la beauté, de l'amour, de la nature en fête et du souvenir des jours heureux ; à l'opposé, ''Les Ombres'' expriment la tristesse, les morts, les rois, les héros oubliés. Ensemble, ils forment la vie.
+
+''Les Rayons'' sont interprétés comme un symbole de la connaissance (d'où la mission de guide du poète) ; à l'inverse, ''Les Ombres'' sont interprétées comme un symbole de l'ignorance (le poète a la mission de guider les gens, en éclairant les Ombres).
+
+Parmi les poèmes du recueil figure ''[[Oceano Nox]]'' ou encore ''[[Fonction du poète]]'' qui remplit exactement son rôle et se révèle très utile pour la compréhension de chacun.
+
+== Postérité ==
+Le film ''[[Les Rayons et les Ombres (film)|Les Rayons et les Ombres]]'' de [[Xavier Giannoli]] fait directement référence au recueil de Hugo<ref name=CNC2026>{{Lien web |langue=fr | titre=Xavier Giannoli : « Donner chair à l’histoire en la reliant à des expériences humaines singulières, c’est la force du cinéma »
+ |url=https://www.cnc.fr/cinema/actualites/xavier-giannoli-donner-chair-a-lhistoire-en-la-reliant-a-des-experiences-humaines-singulieres-cest-la-force-du-cinema_2553781 |interview du [[Centre national du cinéma et de l'image animée|CNC]]|date=30 mai 2026}}</ref> et certains de ses vers sont cités dans le film.
+
+== Références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+ | wikisource  = Les Rayons et les Ombres
+}}
+=== Liens externes ===
+{{Liens}}
+
+{{Palette Victor Hugo}}
+{{Portail|Romantisme|littérature française|poésie}}
+
+{{DEFAULTSORT:Rayons et les ombres}}
+[[Catégorie:Recueil de poèmes de Victor Hugo]]
+[[Catégorie:Livre paru en 1840]]
+[[Catégorie:Poésie du XIXe siècle]]

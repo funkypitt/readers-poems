@@ -1,0 +1,906 @@
+[
+  {
+    "author": "Михаил Кузмин",
+    "title": "Мои предки",
+    "year": 1907,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-005.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D0%B8_%D0%BF%D1%80%D0%B5%D0%B4%D0%BA%D0%B8_%28%D0%9A%D1%83%D0%B7%D0%BC%D0%B8%D0%BD%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = май 1907"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Чудная картина…",
+    "year": 1842,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-007.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A7%D1%83%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1842"
+  },
+  {
+    "author": "Иван Козлов",
+    "title": "Пленный грек в темнице",
+    "year": 1822,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-008.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B3%D1%80%D0%B5%D0%BA_%D0%B2_%D1%82%D0%B5%D0%BC%D0%BD%D0%B8%D1%86%D0%B5_%28%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1822"
+  },
+  {
+    "author": "Алексей Константинович Толстой",
+    "title": "Слеза дрожит в твоём ревнивом взоре…",
+    "year": 1858,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-009.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D0%B5%D0%B7%D0%B0_%D0%B4%D1%80%D0%BE%D0%B6%D0%B8%D1%82_%D0%B2_%D1%82%D0%B2%D0%BE%D1%91%D0%BC_%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B2%D0%BE%D0%BC_%D0%B2%D0%B7%D0%BE%D1%80%D0%B5_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Алексей Константинович Толстой#Стихотворения 1858 г.|Стихотворения 1858]]",
+    "circa": true
+  },
+  {
+    "author": "Елена Гуро",
+    "title": "Детская шарманочка",
+    "year": 1913,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-010.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D1%88%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%D0%BE%D1%87%D0%BA%D0%B0_%28%D0%93%D1%83%D1%80%D0%BE%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1913"
+  },
+  {
+    "author": "Максимилиан Волошин",
+    "title": "Дождь",
+    "year": 1904,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-012.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%94%D0%BE%D0%B6%D0%B4%D1%8C_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1904"
+  },
+  {
+    "author": "Яков Полонский",
+    "title": "Колокольчик",
+    "year": 1854,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-016.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D1%87%D0%B8%D0%BA_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1854"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "Бесы",
+    "year": 1830,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-018.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D1%81%D1%8B_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1830"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Фабрика",
+    "year": 1903,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-019.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 24 ноябре 1903"
+  },
+  {
+    "author": "Алексей Кольцов",
+    "title": "Лес (Посвящено памяти А. С. Пушкина)",
+    "year": 1837,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-023.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D1%81_%28%D0%A7%D1%82%D0%BE%2C_%D0%B4%D1%80%D0%B5%D0%BC%D1%83%D1%87%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81%2C_%D0%BF%D1%80%D0%B8%D0%B7%D0%B0%D0%B4%D1%83%D0%BC%D0%B0%D0%BB%D1%81%D1%8F_%E2%80%94_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1837"
+  },
+  {
+    "author": "Владимир Бенедиктов",
+    "title": "Вальс",
+    "year": 1840,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-025.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81_%28%D0%91%D0%B5%D0%BD%D0%B5%D0%B4%D0%B8%D0%BA%D1%82%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1840"
+  },
+  {
+    "author": "Михаил Ломоносов",
+    "title": "Случились вместе два Астронома в пиру…",
+    "year": 1761,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-031.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BB%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%81%D1%8C_%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%B4%D0%B2%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0_%D0%B2_%D0%BF%D0%B8%D1%80%D1%83_%28%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1761"
+  },
+  {
+    "author": "Николай Огарёв",
+    "title": "Дорога",
+    "year": 1841,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-036.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%28%D0%9E%D0%B3%D0%B0%D1%80%D1%91%D0%B2%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ=15 декабря 1841"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Вхожу я в тёмные храмы…",
+    "year": 1902,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-037.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D1%85%D0%BE%D0%B6%D1%83_%D1%8F_%D0%B2_%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B5_%D1%85%D1%80%D0%B0%D0%BC%D1%8B_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 25 октября 1902"
+  },
+  {
+    "author": "Яков Полонский",
+    "title": "Зимний путь",
+    "year": 1844,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-040.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D1%83%D1%82%D1%8C_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1844"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Кот поёт, глаза прищуря…",
+    "year": 1842,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-043.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D1%82_%D0%BF%D0%BE%D1%91%D1%82%2C_%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D0%BF%D1%80%D0%B8%D1%89%D1%83%D1%80%D1%8F_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1842"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Россия («Опять, как в годы золотые…»)",
+    "year": 1908,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-050.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "платка, Когда звенит тоской острожной Глухая песня ямщика!.. |18 октября 1908}}"
+  },
+  {
+    "author": "Каролина Павлова",
+    "title": "Ты, уцелевший в сердце нищем…",
+    "year": 1854,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-056.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A2%D1%8B%2C_%D1%83%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D1%88%D0%B8%D0%B9_%D0%B2_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%BD%D0%B8%D1%89%D0%B5%D0%BC_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = февраль 1854"
+  },
+  {
+    "author": "Елена Гуро",
+    "title": "Финляндия",
+    "year": 1913,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-062.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F_%28%D0%93%D1%83%D1%80%D0%BE%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1913",
+    "circa": true
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Я тебе ничего не скажу…",
+    "year": 1885,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-063.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%AF_%D1%82%D0%B5%D0%B1%D0%B5_%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE_%D0%BD%D0%B5_%D1%81%D0%BA%D0%B0%D0%B6%D1%83_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ=2 сентября 1885"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Ветер принёс издалёка",
+    "year": 1901,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-065.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%82%D0%B5%D1%80_%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BB%D1%91%D0%BA%D0%B0_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=29 января 1901"
+  },
+  {
+    "author": "Николай Языков",
+    "title": "Конь",
+    "year": 1831,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-067.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D0%BD%D1%8C_%28%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1831"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "О, весна без конца и без краю",
+    "year": 1907,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-079.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9E%2C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0_%D0%B1%D0%B5%D0%B7_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_%D0%B8_%D0%B1%D0%B5%D0%B7_%D0%BA%D1%80%D0%B0%D1%8E_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 24 октября 1907"
+  },
+  {
+    "author": "Александр Одоевский",
+    "title": "Бал",
+    "year": 1825,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-086.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%91%D0%B0%D0%BB_%28%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1825",
+    "circa": true
+  },
+  {
+    "author": "Василий Жуковский",
+    "title": "Море",
+    "year": 1822,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-092.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9C%D0%BE%D1%80%D0%B5_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1822"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Девушка пела в церковном хоре…",
+    "year": 1905,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-093.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0_%D0%BF%D0%B5%D0%BB%D0%B0_%D0%B2_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D0%BD%D0%BE%D0%BC_%D1%85%D0%BE%D1%80%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = август 1905"
+  },
+  {
+    "author": "Евгений Баратынский",
+    "title": "Весна, весна! как воздух чист…",
+    "year": 1835,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ru-098.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%BD%D0%B0%2C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0%21_%D0%BA%D0%B0%D0%BA_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85_%D1%87%D0%B8%D1%81%D1%82_%28%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "См. Из собрания стихотворений 1835 г. В изд. 1835 г. — впервые."
+  },
+  {
+    "author": "Валерий Брюсов",
+    "title": "Творчество",
+    "year": 1895,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/bryusov_tvorchestvo.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29",
+    "evidenceQuote": "ДАТАПУБЛИКАЦИИ=Русские символисты, вып. 3, 1895"
+  },
+  {
+    "author": "Николай Некрасов",
+    "title": "Зелёный Шум",
+    "year": 1863,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-101.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9_%D0%A8%D1%83%D0%BC_%28%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%29",
+    "evidenceQuote": "покуда терпится, Прощай, пока прощается, И — Бог тебе судья!»|<Начало 1863 года>}}",
+    "circa": true
+  },
+  {
+    "author": "Гавриил Державин",
+    "title": "Властителям и судиям",
+    "year": 1780,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/1780_god_v_literature.txt",
+    "evidenceUrl": "https://ru.wikipedia.org/wiki/1780_%D0%B3%D0%BE%D0%B4_%D0%B2_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5",
+    "evidenceQuote": "В 1780 году впервые вышла в печати знаменитая «гневная ода» Гаврилы Романовича Державина «Властителям и судиям»."
+  },
+  {
+    "author": "Николай Языков",
+    "title": "К няне А. С. Пушкина",
+    "year": 1826,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-106.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A_%D0%BD%D1%8F%D0%BD%D0%B5_%D0%90._%D0%A1._%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_%28%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1826"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Вербочки",
+    "year": 1906,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-107.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%80%D0%B1%D0%BE%D1%87%D0%BA%D0%B8_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1—10 февраля 1906"
+  },
+  {
+    "author": "Зинаида Гиппиус",
+    "title": "Посвящение",
+    "year": 1894,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-115.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1894"
+  },
+  {
+    "author": "Велимир Хлебников",
+    "title": "Заклятие смехом",
+    "year": 1910,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/khlebnikov_zaklyatie_smekhom.txt",
+    "evidenceUrl": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BB%D1%8F%D1%82%D0%B8%D0%B5_%D1%81%D0%BC%D0%B5%D1%85%D0%BE%D0%BC",
+    "evidenceQuote": "В марте [[1910 год]]а текст вошёл в сборник «Студия импрессионистов» под редакцией Н. И. Кульбина."
+  },
+  {
+    "author": "Валерий Брюсов",
+    "title": "Сонет к форме",
+    "year": 1894,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-124.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD%D0%B5%D1%82_%D0%BA_%D1%84%D0%BE%D1%80%D0%BC%D0%B5_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1_1913_%28%D0%92%D0%A2%3A%D0%81%29",
+    "evidenceQuote": "И буквами спокойной красоты! 1894."
+  },
+  {
+    "author": "Гавриил Державин",
+    "title": "На смерть князя Мещерского",
+    "year": 1779,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-128.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BA%D0%BD%D1%8F%D0%B7%D1%8F_%D0%9C%D0%B5%D1%89%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Стихотворения Державина 1770-1799#1779|Стихотворения 1779]]"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Я пришёл к тебе с приветом…",
+    "year": 1843,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-130.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB_%D0%BA_%D1%82%D0%B5%D0%B1%D0%B5_%D1%81_%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%D0%BE%D0%BC_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "Что не знаю сам, что́ буду Петь — но только песня зреет. </poem>{{poem-off|1843}}"
+  },
+  {
+    "author": "Мирра Лохвицкая",
+    "title": "Прощание королевы",
+    "year": 1892,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-132.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%89%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_%28%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =17 февраля 1892"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "Узник",
+    "year": 1822,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-133.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A3%D0%B7%D0%BD%D0%B8%D0%BA_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ=1822"
+  },
+  {
+    "author": "Максимилиан Волошин",
+    "title": "Сквозь сеть алмазную зазеленел восток…",
+    "year": 1903,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-134.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BA%D0%B2%D0%BE%D0%B7%D1%8C_%D1%81%D0%B5%D1%82%D1%8C_%D0%B0%D0%BB%D0%BC%D0%B0%D0%B7%D0%BD%D1%83%D1%8E_%D0%B7%D0%B0%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B5%D0%BB_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29",
+    "evidenceQuote": "Всё воспринять и снова воплотить. </poem>{{poem-off|1903 или 1904 }}",
+    "circa": true
+  },
+  {
+    "author": "Аполлон Григорьев",
+    "title": "Вы рождены меня терзать…",
+    "year": 1843,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-136.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%29",
+    "evidenceQuote": "Не скажут вам, мне не сказать.'' (Июнь 1843)''"
+  },
+  {
+    "author": "К. Р. (Константин Романов)",
+    "title": "Сирень",
+    "year": 1888,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-137.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C_%28%D0%9A._%D0%A0.%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=6 июня 1888"
+  },
+  {
+    "author": "Алексей Хомяков",
+    "title": "Сонет («В тени садов и стен Ески-Сарая…»)",
+    "year": 1830,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-138.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD%D0%B5%D1%82_%28%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ= 1830"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Коршун",
+    "year": 1916,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-139.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%BE%D1%80%D1%88%D1%83%D0%BD_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 22 марта 1916"
+  },
+  {
+    "author": "Александр Грибоедов",
+    "title": "А. Одоевскому",
+    "year": 1826,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-140.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%90._%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC%D1%83_%28%D0%93%D1%80%D0%B8%D0%B1%D0%BE%D0%B5%D0%B4%D0%BE%D0%B2%29",
+    "evidenceQuote": "Живого от любви моей сокрыла?..|<1826>}}",
+    "circa": true
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Это утро, радость эта…",
+    "year": 1881,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-145.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%AD%D1%82%D0%BE_%D1%83%D1%82%D1%80%D0%BE%2C_%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%8C_%D1%8D%D1%82%D0%B0_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "{{poem-off|1881?}}",
+    "circa": true
+  },
+  {
+    "author": "Алексей Плещеев",
+    "title": "Вперёд! без страха и сомненья…",
+    "year": 1846,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ru-146.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%28%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%29",
+    "evidenceQuote": "С. 46 - \"Стихотворения А. Плещеева. 1845-1846\". СПб., 1846."
+  },
+  {
+    "author": "Денис Давыдов",
+    "title": "Песня старого гусара",
+    "year": 1817,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-150.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BE_%D0%B3%D1%83%D1%81%D0%B0%D1%80%D0%B0_%28%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1817"
+  },
+  {
+    "author": "К. Р. (Константин Романов)",
+    "title": "Растворил я окно, — стало грустно невмочь…",
+    "year": 1885,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-151.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A0%D0%B0%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D0%BB_%D1%8F_%D0%BE%D0%BA%D0%BD%D0%BE%2C_%E2%80%94_%D1%81%D1%82%D0%B0%D0%BB%D0%BE_%D0%B3%D1%80%D1%83%D1%81%D1%82%D0%BD%D0%BE_%D0%BD%D0%B5%D0%B2%D0%BC%D0%BE%D1%87%D1%8C_%28%D0%9A._%D0%A0.%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=13 мая 1885"
+  },
+  {
+    "author": "Владимир Соловьёв",
+    "title": "В тумане утреннем неверными шагами…",
+    "year": 1884,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-156.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92_%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D0%B5_%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%BC_%D0%BD%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%BC%D0%B8_%D1%88%D0%B0%D0%B3%D0%B0%D0%BC%D0%B8_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1884",
+    "circa": true
+  },
+  {
+    "author": "Александр Блок",
+    "title": "О доблестях, о подвигах, о славе…",
+    "year": 1908,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-158.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9E_%D0%B4%D0%BE%D0%B1%D0%BB%D0%B5%D1%81%D1%82%D1%8F%D1%85%2C_%D0%BE_%D0%BF%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%85%2C_%D0%BE_%D1%81%D0%BB%D0%B0%D0%B2%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "Твоё лицо в его простой оправе Своей рукой убрал я со стола. |30 декабря 1908}}"
+  },
+  {
+    "author": "Валерий Брюсов",
+    "title": "Юному поэту",
+    "year": 1897,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/bryusov_yunomu_poetu.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%AE%D0%BD%D0%BE%D0%BC%D1%83_%D0%BF%D0%BE%D1%8D%D1%82%D1%83_%28%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2%29",
+    "evidenceQuote": "ДАТАПУБЛИКАЦИИ=Me eum esse, 1897"
+  },
+  {
+    "author": "Александр Одоевский",
+    "title": "Сон поэта",
+    "year": 1826,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-162.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%BE%D0%BD_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%28%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "Между июлем 1826 и февралем 1827",
+    "circa": true
+  },
+  {
+    "author": "Иван Суриков",
+    "title": "Рябина",
+    "year": 1864,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-166.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A7%D1%82%D0%BE_%D1%88%D1%83%D0%BC%D0%B8%D1%88%D1%8C%2C_%D0%BA%D0%B0%D1%87%D0%B0%D1%8F%D1%81%D1%8C_%28%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1864",
+    "circa": true
+  },
+  {
+    "author": "Николай Языков",
+    "title": "Песня («Из страны, страны далёкой…»)",
+    "year": 1827,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-168.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%98%D0%B7_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%8B%2C_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%8B_%D0%B4%D0%B0%D0%BB%D1%91%D0%BA%D0%BE%D0%B9_%E2%80%94_%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1827"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Какая ночь! Как воздух чист…",
+    "year": 1857,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-188.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D0%BA%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C%21_%D0%9A%D0%B0%D0%BA_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85_%D1%87%D0%B8%D1%81%D1%82_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "Вот этим воздухом вздохнуть. </poem>{{poem-off|1857?}}",
+    "circa": true
+  },
+  {
+    "author": "Кондратий Рылеев",
+    "title": "К временщику",
+    "year": 1820,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-190.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%89%D0%B8%D0%BA%D1%83_%28%D0%A0%D1%8B%D0%BB%D0%B5%D0%B5%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1820"
+  },
+  {
+    "author": "Василий Жуковский",
+    "title": "Невыразимое",
+    "year": 1819,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-194.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D0%B2%D1%8B%D1%80%D0%B0%D0%B7%D0%B8%D0%BC%D0%BE%D0%B5_%28%D0%96%D1%83%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Василий Андреевич Жуковский/Стихотворения 1817—1825 гг.#1819|Стихотворения 1819]]"
+  },
+  {
+    "author": "Аполлон Григорьев",
+    "title": "Комета",
+    "year": 1843,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-195.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%29",
+    "evidenceQuote": "Цель очищения и цель самосознанья.'' (Июнь 1843)''"
+  },
+  {
+    "author": "Семён Надсон",
+    "title": "Наше поколенье юности не знает…",
+    "year": 1884,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-196.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%88%D0%B5_%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D1%8C%D0%B5_%D1%8E%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BD%D0%B5_%D0%B7%D0%BD%D0%B0%D0%B5%D1%82_%28%D0%9D%D0%B0%D0%B4%D1%81%D0%BE%D0%BD%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1884"
+  },
+  {
+    "author": "Алексей Кольцов",
+    "title": "Песня пахаря",
+    "year": 1831,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-203.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%D0%BF%D0%B0%D1%85%D0%B0%D1%80%D1%8F_%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1831"
+  },
+  {
+    "author": "Кондратий Рылеев",
+    "title": "Гражданин («Я ль буду в роковое время…»)",
+    "year": 1824,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-206.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%AF_%D0%BB%D1%8C_%D0%B1%D1%83%D0%B4%D1%83_%D0%B2_%D1%80%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%28%D0%A0%D1%8B%D0%BB%D0%B5%D0%B5%D0%B2%29",
+    "evidenceQuote": "ища свободных прав, В них не найдет ни Брута, ни Риеги. </poem> {{poem-off|<1824>}}",
+    "circa": true
+  },
+  {
+    "author": "Владимир Соловьёв",
+    "title": "Бедный друг, истомил тебя путь…",
+    "year": 1887,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-211.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%91%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D1%83%D0%B3%2C_%D0%B8%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%BB_%D1%82%D0%B5%D0%B1%D1%8F_%D0%BF%D1%83%D1%82%D1%8C_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1887"
+  },
+  {
+    "author": "Владимир Соловьёв",
+    "title": "У царицы моей есть высокий дворец…",
+    "year": 1875,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-221.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A3_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%BC%D0%BE%D0%B5%D0%B9_%D0%B5%D1%81%D1%82%D1%8C_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29",
+    "evidenceQuote": "Между концом ноября 1875 и 6 марта 1876",
+    "circa": true
+  },
+  {
+    "author": "Лев Мей",
+    "title": "Грёза",
+    "year": 1860,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-223.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%93%D1%80%D1%91%D0%B7%D0%B0_%28%D0%9C%D0%B5%D0%B9%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =Апрель 1860"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "Река раскинулась. Течёт, грустит лениво… (На поле Куликовом, 1)",
+    "year": 1908,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-225.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_%28%D0%91%D0%BB%D0%BE%D0%BA%29/1",
+    "evidenceQuote": "плачь… Покоя нет! Степная кобылица :::: Несется вскачь! |7 июня 1908}}"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "Анчар",
+    "year": 1828,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-231.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%90%D0%BD%D1%87%D0%B0%D1%80_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Стихотворения Пушкина 1826-1836#Стихотворения 1828 г.|Стихотворения 1828]]",
+    "circa": true
+  },
+  {
+    "author": "Денис Давыдов",
+    "title": "Вальс",
+    "year": 1834,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-235.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%81_%28%D0%94._%D0%92._%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1834"
+  },
+  {
+    "author": "Велимир Хлебников",
+    "title": "В пору, когда в вырей…",
+    "year": 1908,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-236.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92_%D0%BF%D0%BE%D1%80%D1%83%2C_%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0_%D0%B2_%D0%B2%D1%8B%D1%80%D0%B5%D0%B9_%28%D0%A5%D0%BB%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1908",
+    "circa": true
+  },
+  {
+    "author": "Алексей Кольцов",
+    "title": "Не шуми ты, рожь",
+    "year": 1834,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-238.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D1%88%D1%83%D0%BC%D0%B8_%D1%82%D1%8B%2C_%D1%80%D0%BE%D0%B6%D1%8C_%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1834"
+  },
+  {
+    "author": "Владимир Соловьёв",
+    "title": "Милый друг, иль ты не видишь…",
+    "year": 1892,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-242.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9C%D0%B8%D0%BB%D1%8B%D0%B9_%D0%B4%D1%80%D1%83%D0%B3%2C_%D0%B8%D0%BB%D1%8C_%D1%82%D1%8B_%D0%BD%D0%B5_%D0%B2%D0%B8%D0%B4%D0%B8%D1%88%D1%8C_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1892"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "На заре ты её не буди…",
+    "year": 1842,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-251.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%B7%D0%B0%D1%80%D0%B5_%D1%82%D1%8B_%D0%B5%D1%91_%D0%BD%D0%B5_%D0%B1%D1%83%D0%B4%D0%B8_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "Не буди ж ты её, не буди… На заре она сладко так спит! </poem>{{poem-off|1842}}"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "Няне",
+    "year": 1826,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-253.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D1%8F%D0%BD%D0%B5_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Стихотворения Пушкина 1826-1836#Стихотворения 1826 г.|Стихотворения 1826]]"
+  },
+  {
+    "author": "Мирра Лохвицкая",
+    "title": "Душе очарованной снятся лазурные дали…",
+    "year": 1896,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/lokhvitskaya_1896.txt",
+    "evidenceUrl": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%2C_%D0%9C%D0%B8%D1%80%D1%80%D0%B0_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%BD%D0%B0",
+    "evidenceQuote": "В [[1896 год в литературе|1896 году]] Лохвицкая выпустила первый сборник «Стихотворения (1889—1895)»",
+    "setCollection": "Стихотворения (1889—1895)"
+  },
+  {
+    "author": "Вильгельм Кюхельбекер",
+    "title": "К Музе",
+    "year": 1819,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-259.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A_%D0%9C%D1%83%D0%B7%D0%B5_%28%D0%9A%D1%8E%D1%85%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D0%BA%D0%B5%D1%80%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1819",
+    "circa": true
+  },
+  {
+    "author": "Зинаида Гиппиус",
+    "title": "Песня («Окно моё высоко над землёю…»)",
+    "year": 1893,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-260.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8F_%28%D0%9E%D0%BA%D0%BD%D0%BE_%D0%BC%D0%BE%D0%B5_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE_%D0%BD%D0%B0%D0%B4_%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D1%8E_%E2%80%94_%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1893"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "Что в имени тебе моём?",
+    "year": 1830,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-266.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A7%D1%82%D0%BE_%D0%B2_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D1%82%D0%B5%D0%B1%D0%B5_%D0%BC%D0%BE%D1%91%D0%BC_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=5 января 1830"
+  },
+  {
+    "author": "Каролина Павлова",
+    "title": "К могиле той заветной…",
+    "year": 1851,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-273.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5_%D1%82%D0%BE%D0%B9_%D0%B7%D0%B0%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%B9_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =Март 1851"
+  },
+  {
+    "author": "Александр Блок",
+    "title": "На железной дороге",
+    "year": 1910,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-275.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B9_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5_%28%D0%91%D0%BB%D0%BE%D0%BA%29",
+    "evidenceQuote": "Дата создания: 14 июня 1910"
+  },
+  {
+    "author": "Мирра Лохвицкая",
+    "title": "Две красоты",
+    "year": 1896,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/lokhvitskaya_1896.txt",
+    "evidenceUrl": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F%2C_%D0%9C%D0%B8%D1%80%D1%80%D0%B0_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%BD%D0%B0",
+    "evidenceQuote": "В [[1896 год в литературе|1896 году]] Лохвицкая выпустила первый сборник «Стихотворения (1889—1895)»",
+    "setCollection": "Стихотворения (1889—1895)"
+  },
+  {
+    "author": "Фёдор Глинка",
+    "title": "Песнь узника",
+    "year": 1826,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-289.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D1%8C_%D1%83%D0%B7%D0%BD%D0%B8%D0%BA%D0%B0_%28%D0%93%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1826"
+  },
+  {
+    "author": "Александр Пушкин",
+    "title": "19 октября 1827 («Бог помочь вам, друзья мои…»)",
+    "year": 1827,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-292.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/19_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_1827_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1827"
+  },
+  {
+    "author": "Максимилиан Волошин",
+    "title": "Полынь",
+    "year": 1907,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-293.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C_%28%D0%92%D0%BE%D0%BB%D0%BE%D1%88%D0%B8%D0%BD%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1907"
+  },
+  {
+    "author": "Каролина Павлова",
+    "title": "Поэт («Он вселенной гость, ему всюду пир…»)",
+    "year": 1839,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-295.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1839"
+  },
+  {
+    "author": "Гавриил Державин",
+    "title": "Лебедь",
+    "year": 1808,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ru-305.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%8C_%28%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%29",
+    "evidenceQuote": "писано в Петербурге 1804, напечатано 1808"
+  },
+  {
+    "author": "Яков Полонский",
+    "title": "Затворница",
+    "year": 1846,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-317.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%97%D0%B0%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D1%86%D0%B0_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ = 1846"
+  },
+  {
+    "author": "Алексей Хомяков",
+    "title": "Не говорите: «То былое…»",
+    "year": 1846,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-330.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%3A_%D0%A2%D0%BE_%D0%B1%D1%8B%D0%BB%D0%BE%D0%B5_%28%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ=1846",
+    "circa": true
+  },
+  {
+    "author": "Николай Карамзин",
+    "title": "Осень («Веют осенние ветры…»)",
+    "year": 1789,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-333.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C_%28%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%29",
+    "evidenceQuote": "навеки! Старец весною Чувствует хладную зиму Ветхия жизни. |1789 }}"
+  },
+  {
+    "author": "Яков Полонский",
+    "title": "Вечерний звон",
+    "year": 1890,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-341.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B2%D0%BE%D0%BD_%28%D0%9F%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "[[Категория:Поэзия 1890 года]]",
+    "circa": true
+  },
+  {
+    "author": "Иван Крылов",
+    "title": "Квартет",
+    "year": 1811,
+    "kind": "published",
+    "evidenceFile": "witnesses/years/ru-345.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B5%D1%82_%28%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%29",
+    "evidenceQuote": "Напечатана в «Новых баснях» 1811 года"
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Печальная берёза…",
+    "year": 1842,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-347.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D0%B5%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B5%D1%80%D1%91%D0%B7%D0%B0_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1842"
+  },
+  {
+    "author": "Иван Суриков",
+    "title": "Зима («Белый снег, пушистый…»)",
+    "year": 1880,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-349.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%B0_%28%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1880"
+  },
+  {
+    "author": "Александр Одоевский",
+    "title": "Струн вещих пламенные звуки…",
+    "year": 1828,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-350.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BD_%D0%B2%D0%B5%D1%89%D0%B8%D1%85_%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B2%D1%83%D0%BA%D0%B8_%28%D0%90._%D0%9E%D0%B4%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+    "evidenceQuote": "<Конец 1828 или начало 1829 (?)",
+    "circa": true
+  },
+  {
+    "author": "Афанасий Фет",
+    "title": "Сияла ночь. Луной был полон сад. Лежали…",
+    "year": 1877,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-352.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%A1%D0%B8%D1%8F%D0%BB%D0%B0_%D0%BD%D0%BE%D1%87%D1%8C._%D0%9B%D1%83%D0%BD%D0%BE%D0%B9_%D0%B1%D1%8B%D0%BB_%D0%BF%D0%BE%D0%BB%D0%BE%D0%BD_%D1%81%D0%B0%D0%B4._%D0%9B%D0%B5%D0%B6%D0%B0%D0%BB%D0%B8_%28%D0%A4%D0%B5%D1%82%29",
+    "evidenceQuote": "|ДАТАСОЗДАНИЯ=2 августа 1877"
+  },
+  {
+    "author": "Каролина Павлова",
+    "title": "Не раз в душе познавши смело…",
+    "year": 1852,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-354.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B5_%D1%80%D0%B0%D0%B7_%D0%B2_%D0%B4%D1%83%D1%88%D0%B5_%D0%BF%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%88%D0%B8_%D1%81%D0%BC%D0%B5%D0%BB%D0%BE_%28%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1852"
+  },
+  {
+    "author": "Владимир Соловьёв",
+    "title": "Ночь на Рождество",
+    "year": 1894,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-359.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%28%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ = 1894"
+  },
+  {
+    "author": "Алексей Константинович Толстой",
+    "title": "Двух станов не боец, но только гость случайный…",
+    "year": 1858,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-360.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%94%D0%B2%D1%83%D1%85_%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2_%D0%BD%D0%B5_%D0%B1%D0%BE%D0%B5%D1%86%2C_%D0%BD%D0%BE_%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D0%B3%D0%BE%D1%81%D1%82%D1%8C_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D0%B9_%28%D0%90._%D0%9A._%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29",
+    "evidenceQuote": "| СОДЕРЖАНИЕ = [[Алексей Константинович Толстой#Стихотворения 1858 г.|Стихотворения 1858]]",
+    "circa": true
+  },
+  {
+    "author": "Зинаида Гиппиус",
+    "title": "Никогда",
+    "year": 1893,
+    "kind": "written",
+    "evidenceFile": "witnesses/years/ru-363.txt",
+    "evidenceUrl": "https://ru.wikisource.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0_%28%D0%97%D0%B8%D0%BD%D0%B0%D0%B8%D0%B4%D0%B0_%D0%93%D0%B8%D0%BF%D0%BF%D0%B8%D1%83%D1%81%29",
+    "evidenceQuote": "| ДАТАСОЗДАНИЯ =1893"
+  }
+]

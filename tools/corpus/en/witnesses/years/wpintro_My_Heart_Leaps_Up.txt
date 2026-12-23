@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=My%20Heart%20Leaps%20Up
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"My Heart Leaps Up", also known as "The Rainbow", is a poem by the British Romantic poet William Wordsworth published in 1807. Noted for its simple structure and language, it describes joy felt at viewing a rainbow.

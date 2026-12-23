@@ -1,0 +1,120 @@
+SOURCE: https://pt.wikisource.org/wiki/Folhas_Ca%C3%ADdas
+FETCHED: 2026-12-23
+
+{{navegar
+|obra      = Folhas Caídas
+|autor     = Almeida Garrett
+|anterior  =
+|posterior =
+|seção     =
+|notas     = {{sobrescrição feita}}
+}}
+{{wikipédia|Folhas Caídas}}
+{{versão para impressão disponível}}
+* [[Folhas Caídas/Advertência|Advertência]]
+{{tabela-começo}}
+==Livro primeiro==
+* [[Ignoto Deo (Almeida Garrett)|Ignoto Deo]]
+* [[Adeus! (Almeida Garrett)|Adeus!]]
+* [[Quando eu sonhava]]
+* [[Aquela noite!]]
+* [[O anjo caído]]
+* [[O Álbum]]
+* [[Saudades (Almeida Garrett)|Saudades]]
+* [[Este inferno de amar]]
+* [[Destino]]
+* [[Gozo e dor]]
+* [[Perfume da rosa]]
+* [[Rosa sem espinhos]]
+* [[Rosa pálida]]
+* [[Flor de ventura]]
+* [[Bela d'amor]]
+* [[Os cinco sentidos]]
+* [[Rosa e lírio]]
+* [[Coquette dos prados]]
+* [[Cascais]]
+* [[Estes sítios!]]
+* [[Não te amo]]
+* [[Não és tu]]
+* [[Beleza]]
+* [[Anjo és]]
+* [[Víbora (Almeida Garrett)|Víbora]]
+{{tabela-meio}}
+
+==Livro segundo==
+* [[Barca Bela]]
+* [[A Coroa]]
+* [[Sina]]
+* [[Ai, Helena!]]
+* [[The rose — A sight]]
+* [[A Rosa — Um suspiro]]
+* [[Retrato (Almeida Garrett)|Retrato]]
+* [[Lucinda]]
+* [[As duas rosas]]
+* [[Voz e aroma]]
+* [[Seus olhos (Almeida Garrett)|Seus olhos]]
+* [[A Délia]]
+* [[A Jovem americana]]
+* [[Adeus, mãe!]]
+* [[Ave, Maria]]
+* [[Os exilados (Almeida Garrett)|Os exilados]]
+* [[Preito]]
+* [[No lumiar]]
+* [[A um amigo]]
+{{tabela-fim}}
+
+[[Categoria:Obras publicadas em 1853]]
+[[Categoria:Almeida Garrett]]
+[[Categoria:Folhas Caídas| ]]
+[[Categoria:Romantismo português]]
+[[Categoria:Poesia portuguesa]]
+
+=====
+SOURCE: https://pt.wikisource.org/wiki/N%C3%A3o_%C3%A9s_tu
+FETCHED: 2026-12-23
+
+{{navegar
+|obra=Não és tu
+|autor=Almeida Garrett
+|notas={{integra|poema=[[Folhas Caídas]]}}
+{{sobrescrição feita}}
+}}
+
+<poem>
+Era assim, tinha esse olhar,
+A mesma graça, o mesmo ar,
+Corava da mesma cor,
+Aquela visão que eu vi
+Quando eu sonhava de amor,
+Quando em sonhos me perdi.
+
+Toda assim; o porte altivo,
+O semblante pensativo,
+E uma suave tristeza
+Que por toda ela descia
+Como um véu que lhe envolvia,
+Que lhe adoçava a beleza.
+
+Era assim; o seu falar,
+Ingénuo e quase vulgar,
+Tinha o poder da razão
+Que penetra, não seduz;
+Não era fogo, era luz
+Que mandava ao coração.
+
+Nos olhos tinha esse lume,
+No seio o mesmo perfume ,
+Um cheiro a rosas celestes,
+Rosas brancas, puras, finas,
+Viçosas como boninas,
+Singelas sem ser agrestes.
+
+Mas não és tu... ai!, não és:
+Toda a ilusão se desfez.
+Não és aquela que eu vi,
+Não és a mesma visão,
+Que essa tinha coração,
+Tinha, que eu bem lho senti.
+</poem>
+
+[[Categoria:Folhas Caídas|{{PAGENAME}}]]

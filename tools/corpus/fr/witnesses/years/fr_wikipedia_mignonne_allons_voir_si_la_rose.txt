@@ -1,0 +1,68 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Mignonne%2C_allons_voir_si_la_rose&action=raw
+FETCHED: 2026-12-23
+{{autre4|un poème|l'essai de [[François Cavanna |Cavanna]]|Mignonne, allons voir si la rose…}}
+{{Infobox Poème
+ | nom         = Mignonne, allons voir si la rose
+ | auteur      = [[Pierre de Ronsard]]
+ | langue      = [[Français]]
+ | publication = ''Les Amours''
+ | date        = [[1553 en littérature|1553]]
+ | type        = [[Ode]]
+ | dédicataire = [[Cassandre Salviati]]
+ | sujet       = La jeunesse, la vieillesse, la mort, le temps et l'amour
+}}
+
+[[Fichier:PierreDeRonsard.jpg|vignette|redresse=1|Rose « [[Pierre de Ronsard (rose)|Pierre de Ronsard]] ».|alt=]]
+
+'''''Mignonne, allons voir si la rose''''' est l'un des [[poème]]s les plus célèbres de [[Pierre de Ronsard]], écrit en {{Date||juillet|1545|en littérature}}.
+
+Ce poème évoque la jeunesse qui passe comme le temps d'une fleur. Cette méditation sur la vieillesse et la mort est un thème récurrent dans la littérature tant religieuse que profane (voir le [[Jacques Lagniet|Recueil des plus illustres poèmes de Jacques Lagniet]]), aussi bien que dans les arts, à cette époque. Il renouvelle ainsi le ''topos'' littéraire du ''[[tempus fugit]]'', le passage du temps.
+
+== Genèse et publication ==
+Cette [[ode]], inspirée du poète latin [[Ausone]]<ref>Voir le poème d'Ausone, [[s:Les Roses (Ausone)|Les Roses]].</ref> (Idylle 14), est publiée pour la première fois sous le titre « Ode à Cassandre » (généralement identifiée à [[Cassandre Salviati]], fille d'un banquier [[italie]]n) avec quelques autres odes à la fin de l'édition augmentée des ''Amours'' de 1553, avant d'être intégrée aux quatre livre d'''Odes'' publiés en 1555.
+
+== Postérité ==
+
+{{Infobox Liste de fichiers
+|titre01   = Interprétation en quatuor de la polyphonie de Guillaume Costeley.
+|fichier01 = Mignonne.ogg
+|type01    = ogg
+}}
+
+Ce poème a inspiré une chanson [[polyphonie|polyphonique]] à [[Guillaume Costeley]] (1530-1606) et une autre à [[Jean de Castro]] (1540-1600)<ref>[http://www.allmusic.com/performance/mignonne-allons-voir-si-la-rose-mq0000870426 Ronsard et les Néerlandais], sur le site allmusic.com, consulté le 25 octobre 2014</ref>, pendant cette même période de la [[Renaissance artistique|Renaissance]].
+
+''Mignonne, allons voir si la rose'' a aussi été mis en musique, toujours au {{s|XVI|e}}, par [[Jehan Chardavoine]], qui en a fait une chanson populaire à une voix, publiée dans son ''Recueil des plus belles et excellentes chansons en forme de voix de ville tirées de divers auteurs et poètes françois tant anciens que modernes ausquelles a été nouvellement adaptée la musique de leur chant commun''<ref>[https://gallica.bnf.fr/ark:/12148/bpt6k70058q/f122.image Partition de l'Ode à Cassandre], sur le site ''Gallica'' de la BNF.</ref>. C'est le premier recueil de chansons populaires françaises à avoir été imprimé ([[1576]]). 
+
+Ce poème a été mis en musique au {{s|XIX|e}} par [[Richard Wagner]] (1813-1883), lors de son séjour à Paris en 1839-1841 (sous la forme d'un ''[[lied]]'' pour une voix et piano WWV 57). 
+
+Il l'a encore été par [[Cécile Chaminade]] (1857-1944) en 1894.
+
+Le groupe français de musique médiévale [[Les Ménestriers]]  propose sa propre interprétation de la version de Jehan Chardavoine dans son album, intitulé ''Les Ménestriers'' paru en 1971<ref>[http://www.discogs.com/Les-Ménestriers-Les-Ménestriers/release/2931044 Album "Les Ménestriers"], sur le site discogs.com</ref>.
+
+La chanteuse et animatrice de télévision pour enfants française [[Dorothée (animatrice)|Dorothée]] enregistre sa propre interprétation du poème qu'elle chante sur la mélodie de Jehan Chardavoine, dans le cadre de la rubrique ''Discopuce'' de l'émission ''Récré A2.'' Son interprétation, orchestrée et arrangée par son habituel compositeur, le musicien [[Gérard Salesses]], paraît sur son album intitulé ''Le jardin des chansons album 3'' et sur son 45 tours Longue durée 5 titres livre-disque ''Le jardin des chansons volume 1,'' tous deux sortis chez AB Productions en 1982.
+
+== Notes et références ==
+
+{{Références|taille=30}}
+
+== Voir aussi ==
+=== Articles connexes ===
+* ''[[Les Amours de Cassandre]]''
+
+=== Bibliographie ===
+* {{Ouvrage|langue=FR|prénom1=Pierre de|nom1=Ronsard|titre=Œuvres de P. de Ronsard, gentilhomme vandomois. Tome 2 / avec une notice biographique et des notes, par Ch. Marty-Laveaux|date=1584|lire en ligne =https://gallica.bnf.fr/ark:/12148/bpt6k9761633x|consulté le=2022-07-27}}
+* Pierre de Ronsard, ''Œuvres complètes'', tome I, éd. par J. Céard, D. Ménager et M. Simonin, Paris, [[Bibliothèque de la Pléiade]], 1993
+
+=== Liens externes ===
+{{Liens}}
+{{Autres projets
+| wikisource titre = « Mignonne, allons voir si la rose » ''Les Odes'', texte original établi par Hugues Vaganay, Garnier, 1923
+| wikisource       = « Mignonne, allons voir si la rose »
+}}
+
+{{Portail|Poésie|Renaissance|roses et rosiers}}
+
+[[Catégorie:Poème français]]
+[[Catégorie:Œuvre de Pierre de Ronsard]]
+[[Catégorie:1545]]
+[[Catégorie:Rose dans la littérature]]

@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=The_Passionate_Shepherd_to_His_Love&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+| title = The Passionate Shepherd to His Love
+| author = Christopher Marlowe
+| notes = "Published in 1599 (six years after the poet's death). In addition to being one of the best-known love poems in the English language, it is considered one of the earliest examples of the pastoral style of British poetry in the late Renaissance period. It is composed in iambic tetrameter (four feet of unstressed/stressed syllables), with seven (sometimes six, depending on the version) stanzas each composed of two rhyming couplets. It is often used for scholastic purposes for its regular meter and rhythm. 
+
+"The poem was the subject of a well-known 'reply' by [[Author:Walter Raleigh|Walter Raleigh]], called "[[The Nymph's Reply to the Shepherd]]".' {{WP link|1=The Passionate Shepherd to His Love}}
+}}
+* "[[A Collection of Poems/Sonnets to Sundry Notes of Musicke#passionate-shepherd|Live with me and be my Love]]" in ''[[A Collection of Poems/Sonnets to Sundry Notes of Musicke|Sonnets to Sundry Notes of Musicke]]'' (in ''[[A Collection of Poems]]'' (1709)
+* "[[The Golden Treasury of English Songs and Lyrics/Book 1/Poem 5|The Passionate Shepherd to his Love]]" in the ''[[Golden Treasury of English Songs and Lyrics]]'' (1861), edited by [[Author:Francis Turner Palgrave|Francis Turner Palgrave]]
+
+{{DEFAULTSORT:Passionate Shepherd to His Love, The}}

@@ -1,0 +1,62 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=The_Tempest&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|Play by William Shakespeare}}
+{{italic title}}
+{{About|the Shakespeare play||Tempest (disambiguation)}}
+{{Use British English|date=July 2018}}
+{{Use dmy dates|date=September 2021}}
+{{Infobox book
+| italic_title             = no
+| name                     = The Tempest
+| image                    = First-page-first-folio-tempest.jpg
+| image_size               = 
+| border                   = 
+| alt                      = 
+| caption                  = Title page of the part in the [[First Folio]]
+| author                   = [[William Shakespeare]]
+| editors                  = [[Edward Blount]] and [[William Jaggard|Isaac Jaggard]]
+| original_title           = 
+| orig_lang_code           = 
+| working_title            = 
+| translator               = 
+| illustrator              = 
+| cover_artist             = 
+| publication_place        = England
+| language                 = English
+| series                   = 
+| release_number           = 
+| subject                  = 
+| genre                    = [[Shakespearean comedy]]<br>[[Tragicomedy]]
+| set_in                   = 
+| publisher                = 
+| publisher2               = 
+| publication_date         = 1623
+| english_publication_date = 
+| published                = 
+| media_type               = 
+| pages                    = 
+| awards                   = 
+| isbn                     = 
+| isbn_note                = 
+| oclc                     = 
+| dewey                    = 
+| congress                 = 
+| p
+
+[...]
+
+], constantly seeks a suitor for her, thus mirroring the relationship between Miranda and Prospero.{{sfn|Vaughan|Vaughan|1999|p=12}} Other dramatic influences on Prospero's character include [[Robert Greene (dramatist)|Greene's]] [[Friar Bacon and Friar Bungay|Friar Bacon]], [[Christopher Marlowe|Marlowe's]] [[Doctor Faustus (play)|Dr. Faustus]] and Shakespeare's own [[Henry IV, Part 1|Owen Glendower]].{{sfn|Mowat|Werstine|2015|p=215}} Bremo in ''[[Mucedorus]]'' may have influenced Caliban.{{sfn|Kermode|1954|p=lix}}
+
+Scholars have debated the influence of [[Virgil]]'s ''[[Aeneid]]'', which Robert Wiltenburg described as "the main source of the play ... not the source of the plot ... but the work to which Shakespeare is responding".{{sfn|Orgel|1987|p=39}}
+
+Recently, scholars have also identified the influence on the Tempest of [[John Marston (playwright)|Marston]]'s ''[[The Malcontent]]'',{{sfn|Vaughan|Vaughan|2011|p=142}} [[Beaumont and Fletcher]]'s ''[[Philaster (play)|Philaster]]''{{sfn|Vaughan|Vaughan|2011|p=142}} and the anonymous romance ''Primaleon, Prince of Greece''.{{sfn|Vaughan|Vaughan|2011|p=147}}
+
+== Text ==
+[[File:First-page-first-folio-tempest.jpg|thumb|right|upright|The first page of ''The Tempest'', printed in the First Folio of 1623]]
+''The Tempest'' first appeared in print in 1623 in the collection of 36 of Shakespeare's plays titled, ''Mr. William Shakespeare's Comedies, Histories, & Tragedies; Published according to the True and Original Copies'', which is known as the [[First Folio]]. The plays, including ''The Tempest'', were gathered and edited by [[John Heminges]] and [[Henry Condell]].{{sfn|Vaughan|Vaughan|1999|p=125}}
+
+The Folio text was based on a handwritten manuscript of ''The Tempest'' prepared by [[Ralph Crane]], a [[scrivener]] employed by the King's Men. Crane probably copied from Shakespeare's rough draft, and based his style on Ben Jonson's Folio of 1616. Crane is thought to have neatened texts, edited the divisions of acts and scenes, and sometimes added his own improvements. He was fond of joining words with hyphens, and using elisions with apostrophes, for example by changing "with the king" to read: "wi'th' King".<ref>''The Tempest'' 1.2.112</ref> The elaborate stage directions in ''The Tempest'' may have been due to Crane; they provide evidence regarding how the play was staged by the King's Men.{{sfn|Orgel|1987|pp=56–62}}
+
+The entire First Folio project was delivered to the blind print

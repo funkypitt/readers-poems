@@ -1,0 +1,160 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Sir_Patrick_Spens&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{short description|Traditional song}}
+{{For|the 20th-century politician|Patrick Spens, 1st Baron Spens}}
+[[File:Sir Patrick Spens window, Abbot House Dunfermline.jpg|thumb|160px|Stained-glass window by Charles Cameron Baillie, c.1930]]
+
+'''"Sir Patrick Spens"''' is one of the most popular of the [[Child Ballads]] (No. 58) ([[Roud Folk Song Index|Roud]] 41), and is of [[Scotland|Scottish]] origin.<ref>[[Francis James Child]], ''English and Scottish Popular Ballads'', [http://www.sacred-texts.com/neu/eng/child/ch058.htm "Sir Patrick Spens"]</ref> It is a  maritime [[ballad]] about a disaster at sea.
+
+==Background==
+''Sir Patrick Spens'' remains one of the most anthologized of British popular ballads, partly because it exemplifies the traditional ballad form. The strength of this ballad, its emotional force, lies in its unadorned narrative which progresses rapidly to a tragic end that has been foreshadowed almost from the beginning. It was first published in eleven stanzas in 1765 in Bishop [[Thomas Percy (bishop of Dromore)|Thomas Percy]]'s ''[[Reliques of Ancient English Poetry]]'', based on "two [[manuscript|MS.]] copies transmitted from Scotland".<ref name=Williams>{{cite web|url=http://sites.williams.edu/sirpatrickspens/|title=Ballad of Sir Patrick Spens|work=williams.edu}}</ref>
+
+The protagonist is referred to as "young Patrick Spens" in some versions of the ballad.<ref>Lyle, Emily, ''The Ballad'', in Willcocks, Clive (Ed.) (2014), ''Sir Patric Spens: The Background of the Ballad and the Vision of the Artist - Robert Burns, Limner'', Dunfermline Heritage Community Projects, p. 47 {{ISBN|978-0-9557244-3-5}}</ref>
+
+==Plot==
+The story as told in the ballad has multiple versions, but they all follow the same basic plot. The [[King of Scotland]] has called for the greatest sailor in the land to command a ship for a royal errand. The name "Sir Patrick Spens" is mentioned by a courtier, and the king despatches a letter. Sir Patrick is dismayed at being commanded to put to sea in the dead of winter, clearly realising this voyage could well be his last.
+
+Versions differ somewhat at this point. Some indicate that a storm sank the ship in the initial crossing, thus ending the ballad at this point, while many have Sir Patrick safely reaching [[Norway]]. In Norway tension arises between the Norwegian lords and the Scots, who are accused of being a financial burden on the king. Sir Patrick, taking offence, leaves the following day. Nearly all versions, whether they have the wreck on the outward voyage or the return, relate the bad omen of seeing "the new mune late yestreen, [[Earthshine|with the auld mune in her airms]]", and [[Tide#Timing|modern science]] agrees the tides would be at maximum force at that time. The winter storms have the best of the great sailor, sending him and the Scottish lords to the bottom of the sea.
+
+==Version==
+[[Francis James Child]] collected some eighteen versions of ''Sir Patrick Spens''. There is no one definitive version of more validity than any other, because the song continues in oral tradition and it may be interpreted in both  the singing and the transcription.<ref>{{cite book|last=Atkinson|first=David|editor=Van Mierlo, Wim |title=Textual Scholarship and the Material Book|year=2007|publisher=Rodopi|location=Amsterdam, Netherlands|isbn=978-90-420-2818-0|page=154|chapter=Editing the Child Ballads}}</ref> This is one version:<blockquote>
+{|
+|- style=text-align:center
+| colspan=2 | "Sir Patrick Spens"
+|- style="vertical-align:top"
+| |
+<poem>
+1. The king sits in Dunfermline toune
+drinking the blude reid wine,
+"O whar can I get skeely skipper,
+To sail this ship o' mine?"
+
+2. Up and spak an eldern knicht,
+Sat at the kings richt kne:
+"Sir Patrick Spens is the best sailor
+That sails upon the se."
+
+3. The king has written a braid letter,
+And signed it wi his hand,
+And sent it to Sir Patrick Spens,
+Was walking on the strand.
+
+4. To Noroway! to Noroway!
+to Noroway oer the faem!
+The king's daughter to Noroway
+'Tis thou maun bring her hame.
+
+5. The first line that Sir Patrick red,
+A loud lauch lauched he;
+The next line that Sir Patrick red,
+A teir blinded his ee.
+
+6. "O wha is this has don this deid,
+This ill deid don to me,
+To send me out this time o' yeir,
+To sail upon the se!</poem>
+|style="padding: 0em 4em 5%" |
+<poem>
+7. "Mak haste, mak haste, my mirry men,
+Our guid ship sails the morne":
+"O say na sae, my master deir,
+I feir a deadlie storme.
+
+8. "Yestreen I saw the new moone,
+Wi the auld moone in her arme,
+And I feir, I feir, my master deir,
+That we will cum to harme."
+
+9. O loth, o loth,
+The Scots lords were
+To weet their cork-heild schoone;
+Bot lang owre a' the play wer playd,
+Thair hats they swam aboone.
+
+10. O lang, lang may the ladies sit,
+Wi' their fans into their hand
+Or ere they see Sir Patrick Spens
+Come sailing to the strand.
+
+11. O lang, lang may the ladies stand,
+Wi thair gold kems in their hair,
+Waiting for thair ain deir lords,
+For they'll se thame na mair.
+
+12. Haf owre, haf owre to Aberdour,
+Tis fiftie fathom deip,
+And thair lies guid Sir Patrick Spens,
+The Scots lords at his feit.
+</poem>
+|}</blockquote>
+==Analysis==
+The story itself is simple and yet universal in its theme: the courageous knight dutifully obeys the command of his king despite the knowledge that he will almost certainly be going to his death. In the two-stanza exchange between Spens and the old
+sailor, [[Mark Strand]] and [[Eavan Boland]] have noted "the immediacy, music, and fatalism of the ballad..."{{Refn|{{cite book|last1=Strand |first1=Mark |author1-link=Mark Strand |last2=Boland |first2=Eavan |author2-link=Eavan Boland |title=The Making of a Poem: A Norton Anthology of Poetic Forms |location=New York |publisher=W. W. Norton |date=2000 |url=<!--n/a-->|page=75 |isbn=<!--0393049167, -->9780393049169}} ''apud'' Hurley & O'Neill 2012, p. 191.<ref name="hurley&oneill2012"/>}}
+
+William Bowman Piper identifies a pattern of contrasts between authority, represented by the anonymous king, and nobility, as displayed by Patrick Spens.<ref>{{cite journal|last=Piper |first=William Bowman |author-link=<!--William Bowman Piper--> |title=The Composition of 'Sir Patrick Spence' |journal=Philological Quarterly |volume=81 |number=4 |date=Fall 2002 |url=https://www.proquest.com/docview/211228785 |page=|id={{ProQuest|211228785}} }}</ref> The references to the women awaiting the arrival of their men describe an experience common to any dangerous enterprise in peacetime or in war, and as old as the Bible.<ref>NAB Judges 5:28-30</ref>
+
+==Historicity==
+[[File:Ruins of Malcolm's Tower, Dunfermline.jpg|thumb|190px|Ruins of Malcolm's Tower, Dunfermline]]
+William H. Matchett considers the ballad probably to be fiction.<ref>Matchett, William H., "The Integrity of 'Sir Patrick Spens'", ''Modern Philology'', Vol. 68, No. 1 (Aug., 1970), University of Chicago Press, pp. 25-31</ref>
+
+The events of the ballad are similar to, and may chronicle, an actual event: 
+*In 1290, the Scottish heir to the throne, the seven-year-old [[Margaret, Maid of Norway]], was being conveyed across the [[North Sea]] to Scotland when she took sick and died. Her mother, [[Margaret of Scotland, Queen of Norway|Margaret]] was married to [[Eric II of Norway]] in the summer of 1281. She was conducted to the wedding in Bergen by a number of knights and nobles, who were drowned on the return voyage.
+*The name "Patrick Spens" has no historical record, and, like many of the heroes of such ballads, is probably an invention,<ref>Francis James Child, ''The English and Scottish Popular Ballads'', v 2, p 19, Dover Publications, New York 1965</ref> although some historians believe that he was actually Sir [[Patrick Vans]] of Barnbarroch.<ref>Maurice Lindsay, "The Lowlands of Scotland", p. 175, Robert Hale & Co, 1973</ref> Vans was the original ambassador sent to negotiate the marriage between [[James VI and I|James VI]] and [[Anne of Denmark]], and accompanied James VI when he set out during tempestuous weather in October 1589 to bring home his bride, who had been driven back to the coast of Norway by storms. It was [[Thomas Finlayson Henderson]]’s theory that the ballad was most likely based on this voyage.
+
+The opening lines refer to a king who is located in [[Dunfermline]] where historically there was a royal residence, [[Dunfermline Palace]]. The mention of the place further connects it with the Patrick Vans hypothesis cited above, as James VI resided in the palace during the plague in Edinburgh in 1585, and subsequently gave it as a present to his bride Anne of Denmark<ref>John G. Dunbar, ''Scottish Royal Palaces'', Tuckwell, East Linton, 1999, pp. 89, 91-4.</ref>.
+
+Earl's Knowle on [[Papa Stronsay]] is traditionally held to be the final resting place of Sir Patrick Spens. The history relating to the burial of Sir Patrick Spens on Earl’s Knowle on Papa Stronsay is related by [[William Edmonstoune Aytoun]] (b. Edinburgh 21 June 1813, d. 4 August 1865), Sheriff and Lord Admiral of Orkney and Shetland. It was after his retirement from this position that he edited a collection of Scottish poetry in which the first poem is Sir Patrick Spens.  In his foreword to the poem Aytoun, he  writes:
+:“It is true that the name of Sir Patrick Spens is not mentioned in history; but I am able to state that tradition has preserved it. In the little island of Papa Stronsay, one of the Orcadian group, lying over against Norway, there is a large grave or tumulus, which has been known to the inhabitants, from time immemorial, as ‘The grave of Sir Patrick Spens’. The Scottish ballads were not early current in Orkney, a Scandinavian country; so it is very unlikely that the poem could have originated the name. The people know nothing beyond the traditional appellation of the spot, and they have no legend to tell. Spens is a Scottish, not a Scandinavian name. Is it, then, a forced conjecture, that the shipwreck took place off the iron bound coast of the northern islands, which did not then belong to the Crown of Scotland? ‘Half ower to [[Aberdour]]’ signifies nothing more than that the vessel went down half-way between Norway and the port of embarkation.”<ref>{{cite web|url=http://www.papastronsay.com/island/index.html|title=The Island and its history|website=Papastronsay.com}}</ref>
+
+==Influence==
+*The ballad fragment ''Hardyknute'' (1719), attributed to [[Elizabeth Wardlaw|Elizabeth Halket, Lady Wardlaw]], appears to draw phrases from a version of ''Sir Patrick Spens''.
+* [[Walter Scott]] published a version in his 1802 anthology ''[[Minstrelsy of the Scottish Border]]''.
+*[[Samuel Taylor Coleridge]] opens "[[Dejection: An Ode]]" quoting the old sailor's apprehension of the weather having seen "... the new Moon, With the old Moon in her arms".<ref>{{cite web|url=http://www.poetryfoundation.org/poem/173229|title=Dejection: An Ode|website=Poetryfoundation.org|date=24 March 2023 }}</ref>
+*In ''The Old Seaport'' [[David Macbeth Moir]] cites Spens as an heroic seaman, mirrored in the men of [[Culross]].<ref>{{cite web|url=http://www.poetryexplorer.net/poem.php?id=10108830|title=Poetry Explorer- Classic Contemporary Poetry, THE OLD SEAPORT, by DAVID MACBETH MOIR|author=|website=Poetryexplorer.net}}</ref>
+*In the 1903 ''[[Edinburgh: Picturesque Notes]]'', [[Robert Louis Stevenson]] quotes the verse "O lang, lang may the ladies sit, Wi' their fans into their hand..." comparing them to the sailors' wives of Leith and the fisherwomen of Cockenzie  "...crowding to the tail of the harbor with a shawl about their ears..." looking for the return of the boats.<ref>{{Cite web|url=https://books.google.com/books?id=31kLAAAAYAAJ&pg=PA89|title=Edinburgh: Picturesque Notes|first=Robert Louis|last=Stevenson|date=July 4, 1903|publisher=Seeley & Company, Limited|access-date=July 4, 2026|via=Google Books}}</ref>   
+* [[Robert Lucas Pearsall]]: "Sir Patrick Spens", a 10-part vocal arrangement for double choir.<ref>{{Cite web|url=https://www.scribd.com/document/500829995/Sir-Patrick-Spens-Pearsall|title=Sir Patrick Spens Ballad Lyrics &#124; PDF &#124; Choral Music &#124; Vocal Music|website=Scribd.com|access-date=July 4, 2026}}</ref>
+* [[Herbert Howells]]: "Sir Patrick Spens", Op. 23 (1917)
+* [[Louis MacNeice]]’s poem ‘’The North Sea’’ (1948) recounts a voyage to Norway and includes many references to Sir Patrick Spens.
+* In ''Euphoria'' by author [[Lily King]] the lead characters Nell and Bankston, fictionalized versions of [[Margaret Mead]] and [[Gregory Bateson]] recite part of the poem, alternating the opening lines, during a tense night encamped with a primitive tribe in [[New Guinea]].
+
+==Recordings==
+Artists who have recorded musical versions of the ballad include:
+*[[Buffy Sainte Marie]] on her album ''Little wheel spin and spin'', released in 1966
+*[[Peter Bellamy]] on his 1982 album "The Maritime England Suite"
+*[[Ewan MacColl]] on several occasions
+*[[Fairport Convention]] on their 1970 album ''[[Full House (Fairport Convention album)|Full House]]'', and with [[Sandy Denny]] in the reissue of ''[[Liege & Lief]]''
+*[[Nic Jones]] on his 1970 album, ''Ballads and Songs''
+*[[Jackie Leven]] on his 1997 album ''Fairytales For Hard Men''
+*[[Martin Carthy]] on his 1998 album ''Signs of Life''
+*[[John Roberts (musician)|John Roberts]] on his 2003 album ''Sea Fever'', as well as a song derived from another Child Ballad, ''[[The Sweet Trinity]]''
+*[[June Tabor]] in her 2003 album ''[[An Echo of Hooves]]''
+*[[Jim Malcolm]] Live at Glenfarg 2004, Home 2002 
+*[[James Yorkston]] on his 2005 mini-album ''Hoopoe''
+*[[Robin Williamson]] on his 2006 album ''[[The Iron Stone]]''
+*[[Kris Drever]] on his 2006 mini-album ''Black Water'', titled "Patrick Spence"
+*[[Martin Simpson]] on his 2009 album ''[[True Stories (Martin Simpson album)|True Stories]]''
+*[[Anaïs Mitchell]] and Jefferson Hamer on the album ''[[Child Ballads (album)|Child Ballads]]''
+*[[John Langstaff]] on his 1964 album ''Nottamun Town''
+* Being a well-documented song publicised by [[Mudcat Café|Mudcat]],<ref>{{cite web |url=https://mudcat.org/thread.cfm?threadid=151603|title=Sir Patrick Spens |website=Mudcat.org|access-date=24 January 2024}}</ref> and Mainly Norfolk,<ref>{{cite web|url=https://mainlynorfolk.info/sandy.denny/songs/sirpatrickspens.html |title= Sir Patrick Spens|website=Mainlynorfolk.info|access-date=24 January 2024}}</ref> the song was recorded by [[Jon Boden]] and [[Oli Steadman]] for inclusion in their respective lists of daily folk songs "[[A Folk Song a Day]]"<ref>{{cite web|url=https://www.afolksongaday.com/?page_id=5354|title=A Folk Song A Day: Song List|website=Afolksongaday.com|access-date=24 January 2024}}</ref> and "365 Days Of Folk".<ref>{{cite web|url=https://medium.com/@365daysoffolk|title=365 Days Of Folk: Song List|website=Medium.com|access-date=24 January 2024}}</ref>
+*[[West of Eden (band)|West of Eden]] as a 2026 single
+
+==See also==
+*[[List of the Child Ballads]]
+
+==References==
+{{Reflist|refs=
+<ref name="hurley&oneill2012">{{cite book|last1=Hurley |first1=Michael D. |author1-link=Michael D. Hurley |last2=O'Neill |first2=Michael |author2-link=Michael O'Neill (academic) |chapter=Ch. 8 Ballad and Narrative |title=Poetic Form: An Introduction |publisher=Cambridge University Press |date=2012 |chapter-url=https://books.google.com/books?id=Qpkg-0UsIMwC&dq=sir+patrick+spens+analysis&pg=PA190  |at=p. 191 and n2<!--189– 212–--> |isbn=<!--052177294X, -->9780521772945 }}</ref>
+
+}}
+
+==External links==
+{{wikisource|Sir Patrick Spens}}
+* [https://www.theguardian.com/books/booksblog/2010/mar/15/poem-of-the-week-sir-patrick-spens Rumens, Carol. "Sir Patrick Spens", ''The Guardian'', 15 March, 2010]
+{{Francis James Child}}
+{{Authority control}}
+
+[[Category:Child Ballads]]
+[[Category:Fairport Convention songs]]
+[[Category:Fictional knights|Spens, Patrick]]

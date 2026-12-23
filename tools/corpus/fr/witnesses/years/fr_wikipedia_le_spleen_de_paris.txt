@@ -1,0 +1,115 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Spleen_de_Paris&action=raw
+FETCHED: 2026-12-23
+{{Sous-titre/Littérature|''Petits Poèmes en prose''}}
+{{Infobox Ouvrage}}
+
+'''''Le Spleen de Paris''''', également connu sous le titre '''''Petits Poèmes en prose''''', est un recueil posthume de [[poème en prose|poèmes en prose]] de [[Charles Baudelaire]], établi par [[Charles Asselineau]] et [[Théodore de Banville]]. Il a été publié pour la première fois en 1869 dans le quatrième volume des ''Œuvres complètes'' de Baudelaire par l'éditeur [[Calmann-Lévy|Michel Lévy]] après la mort du poète.
+
+== Historique ==
+[[Fichier:Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg|vignette|Charles Baudelaire photographié par [[Étienne Carjat]], vers 1862.]]
+
+Les cinquante pièces qui composent ce recueil ont été rédigées entre 1857 (''Le Crépuscule du soir'') et 1864. Une quarantaine d'entre elles ont paru dans divers journaux de l'époque (selon la volonté de Baudelaire, certains poèmes ont été publiés dans la revue littéraire ''[[L'Artiste]]'', dirigée par son ami [[Arsène Houssaye]] auquel il dédie son œuvre, et une autre dans des journaux à grands tirages comme ''[[La Presse (France)|La Presse]]'' ou ''[[Le Figaro]]''). Selon une lettre de 1862 qui sert de dédicace aux éditions postérieures<ref name=":0">{{Ouvrage|auteur1=Charles Baudelaire|titre=Lettre à Arsène Houssaye|passage=208|lieu=Paris|éditeur=Cl. Pichois, Gallimard, Bibliothèque de la Pléiade|date=1973}}</ref>, Baudelaire a été inspiré en les écrivant par l'exemple d'[[Aloysius Bertrand]].
+{{citation bloc|J'ai une petite confession à vous faire. C'est en feuilletant, pour la vingtième fois au moins, le fameux ''Gaspard de la Nuit'' d'Aloysius Bertrand (un livre connu de vous, de moi et de quelques-uns de nos amis, n'a-t-il pas tous les droits à être appelé ''fameux'' ?) que l'idée m'est venue de tenter quelque chose d'analogue, et d'appliquer à la description de la vie moderne, ou plutôt d'une vie moderne et plus abstraite, le procédé qu'il avait appliqué à la peinture de la vie ancienne, si étrangement pittoresque<ref name=":0" />.}}
+
+Les dix poèmes restants ont été publiés à titre posthume entre 1867 et 1869.
+
+[[Fichier:Le port manuscrit de Baudelaire.jpg|vignette|gauche|[[Le Port (Baudelaire)|''Le Port'']], petit poème en prose, pièce XLI - Manuscrit de Baudelaire.]]
+
+Le titre ''Petits Poèmes en prose'' est celui de l'édition posthume de 1869. Mais Baudelaire lui-même avait évoqué à plusieurs reprises le titre ''Le Spleen de Paris'' pour désigner le recueil qu'il complétait au gré de son inspiration et de ses publications. S'il imagina plusieurs titres successifs, sa correspondance atteste clairement son choix pour le titre ''Le Spleen de Paris'' (qui se rapproche des titres de deux parties des ''[[Les Fleurs du mal|Fleurs du mal]]'' : ''Spleen et Idéal'' et ''Tableaux parisiens''). Pour exemple, dans une lettre du {{date-|6 février 1866}}, il écrit à Hippolyte Garnier : {{citation|''Le Spleen de Paris'', pour faire pendant aux ''Fleurs du mal''}}, ou encore : {{citation|''Le Spleen de Paris'' (poëmes en prose)}}, l'expression ''Poèmes en prose'' désignant moins un titre qu'un genre (il n'est employé comme titre du vivant de Baudelaire que de 1862 à 1863 pour des publications de quelques poèmes en prose dans des périodiques)<ref>Cf. Claude Pichois, notice du ''Spleen de Paris'' in Charles Baudelaire, ''Œuvres complètes'', tome 1, Paris, Gallimard, « Bibliothèque de la Pléiade », 1975, p. 1297-1301.</ref>. Le {{date|7|février|1864}}, le journal ''[[Le Figaro]]'' publia d'ailleurs quatre de ces pièces en prose sous le titre ''Le Spleen de Paris.'' La ''[[Revue de Paris]]'' en publia six autres le {{date-|25 décembre}} de la même année. Cependant, depuis la publication posthume des œuvres complètes, le recueil porte indifféremment ces deux titres.
+
+{{refnec|''Le Figaro'' a choisi d'arrêter son choix sur un des titres proposés par Baudelaire, mais c'est bien au terme de « spleen » qu'il faut surtout prêter attention plus qu'au lieu-dit de Paris. Comme on le voit à la lecture du recueil, Paris n'est pas le décor principal de l'expérience poétique. Cependant, ''Le Spleen de Paris'' ne se trompe pas de lieu, le spleen de Baudelaire est bel et bien un mal de « vauriens » de Paris, et Baudelaire nous présente le diagnostic d'un malaise social lié à une ville plus qu'une simple indication cartographique pour situer son épanchement poétique. }}
+
+Seule la dernière pièce du recueil (''Épilogue'') est en vers. Il est aujourd'hui établi que Baudelaire n'avait pas prévu de l'y inclure<ref>Steve Murphy, ''Logiques du dernier Baudelaire'', p. 35.</ref>.
+
+{{refnec|Si l'auteur est libéré de la contrainte de la rime, il se doit tout de même de donner un rythme, une structure proche de la poésie à son écriture, de crainte de tomber dans le récit classique.}} À titre d'exemple, la {{XXXVIIe|pièce}}, ''Les Bienfaits de la lune'' (1863), propose une symétrie entre deux paragraphes : mêmes phrases, même structure grammaticale et continuité dans le deuxième paragraphe de l'idée du premier. De même, la {{XLVIIIe|pièce}}, ''Anywhere out of the World''<ref>« N'importe où hors du monde ».</ref> (1867, posthume), est construite principalement autour de quatre semi-[[anaphore (rhétorique)|anaphores]], quatre petites phrases basées sur la même idée, les mêmes mots s'intercalant entre les paragraphes principaux.
+
+== Réception ==
+Comme le souligne [[Robert Kopp]], {{citation|jusqu'au milieu des années 1960, Baudelaire a été considéré comme l'auteur d'un seul livre, ''[[Les Fleurs du mal|Les Fleurs du Mal]]''}}<ref>{{Article|langue = fr|auteur1 = Robert Kopp|titre = Une prose longtemps négligée|périodique = Le Magazine Littéraire|numéro = 548|mois = octobre|année = 2014|lire en ligne = |pages = 82}}</ref>. En effet, la condamnation en justice des ''Fleurs du Mal ''et leur publication organisée du vivant de l'auteur ont renforcé l'importance accordée à l'œuvre en vers de Baudelaire. ''Le Spleen de Paris'' souffre lui très tôt d'une publication partielle et posthume, qui réunit les poèmes publiés dans la presse sans concours de l'auteur alors mort. La critique se concentre donc logiquement sur l'œuvre versifiée de Baudelaire au début du {{s-|XX|e}} en mettant l'accent sur le classicisme de Baudelaire dans lequel Cassagne voit un nouveau Racine<ref>{{Ouvrage|langue = fr|auteur1 = Cassagne|titre = Versification et métrique de Charles Baudelaire|éditeur = |année = 1906|isbn = |lire en ligne = }}</ref>. Le tournant opéré dans la critique dans les années 1960 continue d'accorder peu d'importance aux poèmes en prose et se concentre, dans le sillage de Walter Benjamin, sur l'héritage poétique contrasté que laisse Baudelaire et sur son abondante œuvre critique<ref>{{Article|langue = fr|auteur1 = Robert Kopp|titre = Une prose longtemps négligée|périodique = Le Magazine Littéraire|numéro = 548|mois = octobre|année = 2014|lire en ligne = |pages = }}</ref>.
+
+La première [[monographie]] consacrée entièrement aux poèmes en prose est publiée par [[Steve Murphy]] en 2003 avec ''Logiques du dernier Baudelaire''. Cette lecture de plusieurs poèmes en prose capitaux dans l'œuvre baudelairienne est suivie par la parution en 2014 d'une étude d'[[Antoine Compagnon]] centrée elle aussi sur la prose de Baudelaire<ref>{{Ouvrage|langue = fr|auteur1 = Antoine Compagnon|titre = Baudelaire, l'irréductible|éditeur = Flammarion|année = 2014|isbn = |lire en ligne = }}</ref>.
+
+== Contenu ==
+{{Colonnes|taille=20|
+* ''À [[Arsène Houssaye]]''
+* I. ''[[L'Étranger (Baudelaire)|L'Étranger]]''
+* II. ''[[Le Désespoir de la vieille]]''
+* III. ''[[Le Confiteor de l'artiste]]''
+* IV. ''[[Un plaisant]]''
+* V. ''[[La Chambre double]]''
+* VI. ''[[Chacun sa chimère]]''
+* VII. ''[[Le Fou et la Vénus]]''
+* VIII. ''[[Le Chien et le Flacon]]''
+* IX. ''[[Le Mauvais Vitrier]]''
+* X. ''[[À une heure du matin]]''
+* XI. ''[[La Femme sauvage et la Petite-maîtresse]]''
+* XII. ''[[Les Foules]]''
+* XIII. ''Les Veuves''
+* XIV. ''[[Le Vieux Saltimbanque]]''
+* XV. ''[[Le Gâteau (Baudelaire)|Le Gâteau]]''
+* XVI. ''[[L'Horloge (Le Spleen de Paris)|L'Horloge]]''
+* XVII. ''[[Un hémisphère dans une chevelure]]''
+* XVIII. ''[[L'Invitation au voyage]]'' <small>({{2e|version}})</small>
+* XIX. ''[[Le Joujou du pauvre]]''
+* XX. ''[[Les Dons des fées]]''
+* XXI. ''[[Les Tentations, ou Éros, Plutus et la Gloire]]''
+* XXII. ''[[Le Crépuscule du soir (Le Spleen de Paris)|Le Crépuscule du soir]]''
+* XXIII. ''[[La Solitude (Baudelaire)|La Solitude]]''
+* XXIV. ''[[Les Projets]]''
+* XXV. ''[[La Belle Dorothée]]''
+* XXVI. ''[[Les Yeux des Pauvres]]''
+* XXVII. ''[[Une mort héroïque]]''
+* XXVIII. ''[[La Fausse Monnaie]]''
+* XXIX. ''[[Le Joueur généreux]]''
+* XXX. ''[[La Corde (Baudelaire)|La Corde - À Édouard Manet]]''
+* XXXI. ''[[Les Vocations]]''
+* XXXII. ''[[Le Thyrse - À Franz Liszt]]''
+* XXXIII. ''[[Enivrez-vous]]''
+* XXXIV. ''[[Déjà !]]''
+* XXXV. ''[[Les Fenêtres (Baudelaire)|Les Fenêtres]]''
+* XXXVI. ''[[Le Désir de peindre]]''
+* XXXVII. ''[[Les Bienfaits de la lune]]''
+* XXXVIII. ''[[Laquelle est la vraie ?]]''
+* XXXIX. ''[[Un cheval de race]]''
+* XL. ''[[Le Miroir (Baudelaire)|Le Miroir]]''
+* XLI. ''[[Le Port (Baudelaire)|Le Port]]''
+* XLII. ''[[Portraits de maîtresses]]''
+* XLIII. ''[[Le Galant Tireur]]''
+* XLIV. ''[[La Soupe et les Nuages]]''
+* XLV. ''[[Le Tir et le Cimetière]]''
+* XLVI. ''[[Perte d'auréole]]''
+* XLVII. ''[[Mademoiselle Bistouri]]''
+* XLVIII. ''[[Anywhere out of the World - N'importe où hors du monde]]''
+* XLIX. ''[[Assommons les Pauvres !]]''
+* L. ''[[Les Bons Chiens - À M. Joseph Stevens]]''
+* ''[[Épilogue (Baudelaire)|Épilogue]]''}}
+
+== Éditions illustrées ==
+* ''Le Spleen de Paris'', seize lithographies originales de [[Michèle Battut]], Club du livre, 1988
+* ''Le Spleen de Paris'', avec des gravures sur cuivre de [[Paul Hannaux]] ; Paris, Aux dépens d'un amateur (Impr. La Ruche), 1950
+* ''Petits Poèmes en prose'', avec des pointes sèches de [[Emili Grau i Sala]] ; Paris, Les Heures Claires, 1948
+* ''Petits Poèmes en prose'', illustrations aquarelles de [[Serge Ivanoff]] ; Paris, Javal et Bourdeau, 1933
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets|wikisource = Petits Poèmes en prose}}
+
+=== Bibliographie ===
+* Barbara Johnson, ''Défigurations du langage poétique. La Seconde Révolution baudelairienne'', Flammarion, Paris, 1979
+* Dolf Oehler, ''Le Spleen contre l'oubli. {{date-|Juin 1848}}'', Payot, coll. « Critique de la politique », Paris, 1996
+* Patrick Labarthe, ''Baudelaire : Le Spleen de Paris'', Gallimard, coll. « Foliothèque », Paris, 2000
+* Steve Murphy, ''Logiques du dernier Baudelaire'', Champion, coll. « Essais », Paris, 2007
+* [[Antoine Compagnon]], ''Baudelaire, l'irréductible'', Flammarion, 2014 {{commentaire|En 2012-2013, Antoine Compagnon, professeur au [[Collège de France]], a dédié sa leçon annuelle à l'étude des poèmes en prose de Baudelaire. }}
+* ''Le Magazine Littéraire'', en {{date-|octobre 2014}}, dédie son dossier spécial au « dernier Baudelaire » et publie de nombreuses contributions qui ont trait à la redécouverte du ''Spleen de Paris''.
+* Violaine Boneu, Sandrine Bédouret-Larraburu, ''Baudelaire Le Spleen de Paris'', Neuilly, Atlande, coll. Clés concours Lettres {{s-|XIX}}, 2014
+
+=== Liens externes ===
+{{Liens}}
+* {{Lien web |titre=Petits Poèmes en prose (Sélection) |url=http://www.litteratureaudio.com/livre-audio-gratuit-mp3/baudelaire-charles-petits-poemes-en-prose-selection-version-2.html |site=Litteratureaudio.com |consulté le=}}
+
+{{Palette|Charles Baudelaire}}
+{{Portail|littérature française|Poésie|années 1860|France au XIXe siècle}}
+
+{{DEFAULTSORT:Spleen de Paris}}
+[[Catégorie:Petits poèmes en prose]]

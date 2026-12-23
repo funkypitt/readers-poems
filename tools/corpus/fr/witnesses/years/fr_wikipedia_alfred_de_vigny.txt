@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Alfred_de_Vigny&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+Son « aventure » espagnole est pour lui l'occasion de composer ''Le Trappiste'', ''Dolorida'' et ''Eloa'', poèmes bien accueillis qui contribuent à éclairer son nom. En 1824 il collabore à ''[[la Muse française]]'', fréquente le salon de [[Virginie Ancelot]] et fait la connaissance de [[Marie d'Agoult|Marie de Flavigny]], future comtesse d'Agoult. Alors qu'il est en garnison à Bayonne, il s'éprend d'une Anglaise, Lydia Bunbury, qu'il épouse l'année suivante.
+
+En 1826, il s'installe à Paris avec sa femme, et publie ''[[Poèmes antiques et modernes|Les poèmes antiques et modernes]]'' et ''[[Cinq-Mars (roman)|Cinq-Mars]]'', premier vrai [[roman historique]] à la française. Considéré comme le [[Walter Scott]] français, il s'essaye également au théâtre, avec une adaptation en vers d’''[[Othello ou le Maure de Venise|Othello]]''. La première représentation à la [[Comédie-Française]], le {{Date|24 octobre 1829}}, est houleuse, et préfigure celle d'''[[Hernani]]''. Il assiste sagement à la création de la pièce le {{Date|25|2|1830}}, aux côtés notamment de [[Théophile Gautier]] et [[Gérard de Nerval]]. Un mois plus tard, ''Christine'' d’[[Alexandre Dumas]] enfonce le clou du [[théâtre romantique]]. Après la première du {{Date|30 mars}}, Dumas prie Hugo et Vigny de corriger son texte, ce qui est chose faite dans la nuit même{{sfn|Saint Bris|1997|p=151}}.
+
+[[Fichier:Binettes 014.JPG|vignette|Binettes contemporaines.]]

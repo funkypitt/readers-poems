@@ -1,0 +1,44 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Lope_de_Vega&action=raw
+FETCHED: 2026-12-23
+NOTE: passage of the article (wikitext)
+
+ seglar no fue prodigio; aunque para mí sí lo es que haya en el mundo quien apetezca una mujer (dexando la profesión) tan desatinadamente fea, que en su cara se han vaziado fariseos para las procesiones y en su alma neçedades para matar entendimientos''. L. de Vega, carta al duque de Sessa (Toledo, 9 de junio de 1615), citada por Cayetano Alberto de la Barrera y Leirado, ''Nueva biografía de Lope de Vega'', Madrid, Atlas, 1973.</ref>
+
+La expresión literaria de esta crisis y sus arrepentimientos son las ''Rimas sacras'', publicadas en 1614; allí dice: «Si el cuerpo quiere ser tierra en la tierra / el alma quiere ser cielo en el cielo», dualismo irredento que constituye toda su esencia. Las ''Rimas sacras'' constituyen un libro a la vez introspectivo en los [[soneto]]s (utiliza la técnica de los [[ejercicios espirituales]] que aprendió en sus estudios con los [[Compañía de Jesús|jesuitas]]) como devoto por los poemas dedicados a diversos santos o inspirados en la [[iconografía]] sacra, entonces en pleno despliegue gracias a las recomendaciones emanadas del [[Concilio de Trento]]. Le sorprendió entonces la revolución estética provocada por las ''[[Soledades]]'' (1613) de [[Luis de Góngora]] y, si bien incrementó la tensión esté
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Rimas_sacras&action=raw
+FETCHED: 2026-12-23
+NOTE: index of the recueil on Wikisource (first 30 lines)
+
+{{encabezado
+|título=Rimas sacras
+|autor=Lope de Vega
+}}
+{{Índice auxiliar|título={{Anclaje+|Índice}}|
+I.	- [[Cuando me paro a contemplar mi estado (Lope de Vega)|Cuando me paro a contemplar mi estado]]<br>
+II.	- [[Pasos de mi primera edad, que fuistes]]<br>
+III.	- [[Entro en mí mismo para verme, y dentro]]<br>
+IV.	- [[Si desde que nací, cuanto he pensado]]<br>
+V.	- [[¿Qué ceguedad me trujo a tantos daños?]]<br>
+VI.	- [[Si de la muerte rigurosa y fiera]]<br>
+VII.	- [[¿Quién sino yo tan ciego hubiera sido]]<br>
+VIII.	- [[¡Oh corazón más duro que diamante!]]<br>
+IX.	- [[Una vez habló Dios el día tercero]]<br>
+X.	- [[¿Será bien aguardar, cuerpo indiscreto]]<br>
+XI.	- [[¿En qué bárbara tierra me guardara]]<br>
+XII.	- [[Si es el instante fin de lo presente]]<br>
+XIII.	- [[Engaño es grande contemplar de suerte]]<br>
+XIV.	- [[Pastor que con tus silbos amorosos]]<br>
+XV.	- [[¡Cuantas veces, Señor, me habéis llamado!]]<br>
+XVI.	- [[Muere la vida, y vivo yo sin vida]]<br>
+XVII.	- [[¡Oh, bien hayan las lágrimas lloradas]]<br>
+XVIII.	- [[¿Qué tengo yo, que mi amistad procuras?]]<br>
+XIX.	- [[Aquí cuelgo la lira que desamo]]<br>
+XX.	- [[La lengua del amor, a quien no sabe]]<br>
+XXI.	- [[Tardar en convertirse, error notable]]<br>
+XXII.	- [[Yo dormiré en el polvo, y si mañana]]<br>
+XXIII.	- [[Nunca me vi tan lejos de temeros]]<br>
+XXIV.	- [[En estos prados fértiles y sotos]]<br>
+XXV.	- [[En esta tabla de tu Cruz divina]]<br>

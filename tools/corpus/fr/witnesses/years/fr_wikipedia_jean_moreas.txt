@@ -1,0 +1,152 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Jean_Mor%C3%A9as&action=raw
+FETCHED: 2026-12-23
+{{Infobox Biographie2
+ | charte            = poète
+ | nom de naissance  = {{grec moderne|Ιωάννης Αδαμάντιου Παπαδιαμαντόπουλος}}
+ | date de naissance = 3 avril 1856
+ | date de décès     = 30 mars 1910
+ | lieu de décès     = Saint-Mandé (Seine)
+ | mouvement         = [[symbolisme (art)]], manifeste de l'[[École romane]]
+ | œuvres principales = * ''Les Syrtes'' (1884)
+* ''Cantilènes'' (1886)
+* ''Stances'' (1899-1901 puis 1920)
+}}
+
+'''Jean Moréas''', nom de plume d'Ioánnis Adamántiou Papadiamantópoulos (en {{lang-el|Ιωάννης Αδαμάντιου Παπαδιαμαντόπουλος}}), né à [[Athènes]] le {{Date de naissance|3|avril|1856}} et mort à [[Saint-Mandé]] ([[Seine (département)|Seine]]) le {{Date de décès|30|mars|1910}}<ref>{{Lien web |langue=fr |titre=État civil |url=https://archives.valdemarne.fr/recherches/archives-en-ligne/etat-civil |site=archives.valdemarne.fr |consulté le=2024-04-30}}</ref>, est un poète [[symbolisme (art)|symboliste]] grec d'expression française, naturalisé français par décret en 1910.
+
+== Biographie ==
+Son grand-père [[Ioánnis Papadiamantópoulos]], originaire de [[Corinthe]], participa à la [[guerre d'indépendance grecque]] et fut élu à l'[[Assemblée nationale d'Épidaure]] en 1822.
+
+Issu d'une famille distinguée d'Athènes<ref>Robert A. Jouanny, ''Moréas, écrivain grec'', ch. II "Histoire d'une Famille", Lettres Modernes Minard, Athènes, 1975, {{p.|51-53}}</ref>{{,}}<ref>Ernest Raynaud "Jean Moreas: L'Homme: sa vie intime" en ''Jean Moréas et les "Stances'", ''Paris (1929), {{p.|11-12}}''[https://gallica.bnf.fr/ark:/12148/bpt6k5452490r.image.f16]'';</ref>, fils de magistrat, Jean Moréas reçoit une éducation française et vient à [[Paris]] en [[1875]] pour y faire ses études de droit. Il y fréquente les cercles littéraires, notamment [[les Hydropathes]]. Il rentre brièvement en Grèce avant de revenir se fixer à Paris vers [[1880]].
+
+Il publie dans ''[[Lutèce (revue)|Lutèce]]'' et ''[[Le Chat noir]]'' et fait paraître ses premiers recueils poétiques, ''Les Syrtes'' en [[1884]] et ''Cantilènes'' en [[1886]]. D'inspiration [[Paul Verlaine|verlainien]]ne, ces deux recueils pourraient se rattacher au [[décadentisme|mouvement décadent]] si leur auteur ne récusait celui-ci pour revendiquer l'étiquette « symboliste ». Il rejette en effet l'ésotérisme de la poésie décadente ainsi que l'ambiguïté de l'épithète et note que « la critique, puisque sa manie d'étiquetage est incurable, pourrait les appeler plus justement des symbolistes ».
+
+Il développe cette conception dans le « Manifeste littéraire » qu'il publie dans le supplément littéraire du ''[[Le Figaro|Figaro]]'' du {{date|18|septembre|1886}}, qui fonde le [[symbolisme (art)|mouvement symboliste]] en rompant tant avec le décadentisme qu'avec le [[Parnasse (poésie)|Parnasse]]<ref>{{Ouvrage|langue=sq|auteur1=Mentor Faix Hoxha|titre=Encyclopédie, les personnalités albanaises de France|lieu=Tirana, Albanie|éditeur=Edlora|année=2024|pages totales=521|passage=296|isbn=978-9-9288-0330-6}}</ref>. Le {{date|1|octobre|1886}}, Jean Moréas fonde en outre une revue, ''[[Le Symboliste]]'', avec [[Paul Adam]] et [[Gustave Kahn]].
+
+Selon lui, « la poésie symboliste : cherche à vêtir l'Idée d'une forme sensible qui, néanmoins, ne serait pas son but à elle-même, mais qui, tout en servant à exprimer l'Idée, demeurerait sujette, » ce qui suppose « un style archétype et complexe : d'impollués vocables, la période qui s'arcboute alternant avec la période aux défaillances ondulées, les pléonasmes significatifs, les mystérieuses ellipses, l'anacoluthe en suspens, tout trope hardi et multiforme. »
+
+Moréas cherche à passer de la théorie à la pratique avec ''Les Demoiselles Goubert'' ([[1886]]), écrit en collaboration avec [[Paul Adam]], grand roman symboliste qui connaît un échec complet. Le recueil de poésie ''Le Pèlerin passionné'' ([[1891]]) suscite une indifférence polie. L'auteur y prend déjà ses distances avec les influences germaniques et scandinaves sensibles dans une partie de l'inspiration symboliste.
+
+Approfondissant cette esthétique, il se détourne du symbolisme pour fonder en [[1892]] l'[[École romane]], qui veut rompre avec l’hermétisme et opposer à l'obscurité et aux brumes du nord la lumière du monde gréco-latin, provoquant un vif débat au sein de la revue ''[[L'Ermitage]]'', entre autres. Mais tout comme il s'était rapidement détourné du symbolisme après l'avoir créé, Moréas délaisse le romanisme pour le néo-classicisme. Son recueil le plus célèbre, ''Stances'' ([[1899]]), illustre cette nouvelle ambition avec plus de bonheur que les œuvres antérieures, dans une langue d'une pureté classique qui rappelle [[André Chénier]]. Onze stances seront mises en musique par [[Reynaldo Hahn]] dans son recueil ''Les Feuilles blessées''<ref>Sylvain P. Labartette, « ''Les Feuilles blessées », L’Éducation musicale-''Lettre d'information - n°128 janvier-février 2020</ref>, édité chez Heugel en 1907.
+
+Il est naturalisé français par un décret paru le {{date|1 février 1910}} (décret n° 4337, Bulletin des lois n° 28).
+
+Alors domicilié au 129 [[Avenue du Général-Leclerc (Paris)|avenue d'Orléans]] à [[14e arrondissement de Paris|Paris 14e]], il meurt le {{date|30 mars 1910}} au 64 [[Chaussée de l'Étang|chaussée de l'Etang]] à [[Saint-Mandé]]. Son ami [[Émile Meyerson|Emile Meyerson]] est l'un des deux témoins qui signent son acte de décès.
+
+Il est symboliquement inhumé au [[cimetière du Père-Lachaise]] ({{89e}} division), Moréas ayant désiré être incinéré.
+
+Présent à la cérémonie de crémation, [[Paul Valéry]] aurait eu ce mot d'adieu, très « fin-de-siècle » : {{citation|Quelle belle fin ! Il s'en va comme un cigare…}}<ref>{{Ouvrage|langue=fr|auteur1=Jean Claude Carrière|auteur2=Guy Bechtel|titre=Le livre des bizarres|lieu=Paris|éditeur=[[Éditions Robert Laffont|Robert Laffont]]}}</ref>.
+
+== Distinctions ==
+[[Fichier:Jean Moréas by Vallotton.PNG|thumb|Jean Moréas par [[Félix Vallotton]].]]
+
+* {{Déco Officier de la Légion d'honneur}}<ref>[http://www.culture.gouv.fr/public/mistral/leonore_fr?ACTION=CHERCHER&FIELD_1=NOM&VALUE_1=PAPADIAMANTOPOULO Dossier Papadiamantopoulo] dans le site [https://www.culture.gouv.fr/documentation/leonore/leonore.htm Leonore]</ref>
+
+== Publications ==
+[[Fichier:GauguinMoreasDessin.jpg|thumb|[[Paul Gauguin]], ''Soyez Symboliste. Portrait de Jean Moréas'', 1890-1891.]]
+* ''Les Syrtes'' (1884), Nouvelle édition: L. Vanier (Paris), 1892, 1 vol., 98 p., in-12, {{gallica|n=bpt6k5430986d}}
+* ''Les Cantilènes'', L. Vanier (Paris), 1886, 1 vol., in-16, {{gallica|n=bpt6k6101120v}}
+* « Le Symbolisme », in: ''Le Figaro'', samedi {{date|18 septembre 1886}}, Supplément littéraire, {{p.|1-2}}
+* ''Les premières armes du symbolisme'', L. Vanier (Paris), 1889, {{gallica|n=bpt6k1079099}}
+* ''Le Pèlerin passionné'', L. Vanier (Paris), 1891, 1 vol., 129 p., in-12, {{gallica|n=bpt6k1133607}}
+* ''Eriphyle'', ''poème, suivi de quatre sylves'', Bibliothèque artistique & littéraire, Paris, 1894, 45 p., in-8°
+* ''Les Stances'', Livres I et II [portrait par [[Antonio de La Gandara]] (1861-1917)], Éditions de La Plume (Paris), 1899, 40 f., in-4°, {{gallica|n=bpt6k110573h}}.
+* '' Poésies (1886-1896)'', Bibliothèque artistique et littéraire (Paris), 1898, 1 vol., 239 p., in-16, {{gallica|n=bpt6k548601}}
+* ''Les Stances'', Livres III, IV, V et VI, Éditions de La Plume (Paris), 1901, in-8° carré.
+* ''Le Voyage de Grèce'', Éditions de la Plume (Paris), 1902, {{gallica|n=bpt6k200718x}}.
+* ''Iphigénie'', [tragédie en cinq actes], Mercure de France (Paris), 1904
+* ''Paysages et sentiments'', E. Sansot (Paris), 1906, 1 vol., 106 p., in-16, {{gallica|n=bpt6k80183d}}
+* ''Poèmes et sylves, 1886-1896'', Mercure de France (Paris), 1907, 1 vol., 238 p., in-18, {{gallica|n=bpt6k54879f}}
+* '' Premières poésies, 1883-1886'', Mercure de France (Paris), 1907, 1 vol., 237 p., in-18, {{gallica|n=bpt6k548783}}
+* ''Esquisses et souvenirs'', Société du "Mercure de France" (Paris), 1908, {{gallica|n=bpt6k208079d}}
+* ''Contes de la Vieille France'', Mercure de France (Paris), 1910
+* ''Variations sur la vie et les livres'', Mercure de France (Paris), 1910, 1 vol., 316 p., {{unité|19|cm}}, {{gallica|n=bpt6k29706j}}
+* ''En rêvant sur un album de dessins'', Mercure de France (Paris), 1911, 190 p.
+* ''Réflexions sur quelques poètes'', [publié par Raymond de La Tailhède et H. D.], Mercure de France (Paris), 1912,{{gallica|n=bpt6k200980x}}
+* ''Le septième livre des Stances - Poèmes inédits de feu Jean Moréas'', [[François Bernouard]] (Paris), [portrait inédit par Antoine Ouvré], 1920.
+* ''Trois nouveaux contes de la vieille France'' Emile-Paul (Paris), 1921
+
+; En collaboration :
+* avec [[Paul Adam]] : ''Les demoiselles Goubert : mœurs de Paris'', Tresse et Stock (Paris), 1886, 1 vol., 216 p., in-18, {{gallica|n=bpt6k1149370}}
+* avec [[Paul Adam]] :''Le thé chez Miranda'', Tresse et Stock (Paris), 1886, 1 vol., 214 p., in-16, {{gallica|n=bpt6k113361m}}
+* ''Le Symboliste'' (Paris), [journal hebdomadaire paraissant le jeudi] , rédacteur en chef: Jean Moréas ; secrétaire: [[Paul Adam]], directeur : Gustave Kahn (1859-1936), M. Soirat (Paris), 1886, {{gallica|n=bpt6k122664n}}
+
+;Témoignage :
+* ''Contemporains pittoresques'',"Jean Moréas", in Guillaume Apollinaire, ''Le Flâneur des deux rives'', Gallimard, 1975.
+
+== Poèmes mis en musique ==
+* [[Reynaldo Hahn]]'', Les Feuilles blessée'' (1907), cycle de onze mélodies sur des poèmes de Jean Moréas
+* [[Francis Poulenc]], ''Airs chantés'' (1927-28), quatre mélodies sur des poèmes de Jean Moréas
+* [[Adrien Tsilogiannis]], ''Trois airs de Jean Moréas'' pour voix et 6 instruments (2022), sur des poèmes (tirés de "Autant en emporte le vent", 1886-1887) de Jean Moréas
+* [[Henriëtte Bosmans]], ''La Comtesse Esmérée'' (1950)
+
+== Hommages et prix Jean-Moréas ==
+
+=== Hommages ===
+
+[[Fichier:Statue of poet @ Square des Poètes @ Paris 16 (32739729700).jpg|vignette|Buste de Jean Moréas au [[jardin des Poètes]], dans le [[16e arrondissement de Paris|{{16e}} arrondissement]] de [[Paris]].]]
+
+* Buste dans le jardin Zappeion (Athènes)
+* Buste dans le [[jardin des Poètes]] (Paris)
+* La [[Rue Jean-Moréas|rue Jean Moréas]] lui rend hommage à [[17e arrondissement de Paris|Paris 17e]] depuis 1926 sur l'emplacement du [[Bastions de l'enceinte de Thiers|bastion {{n°|48}}]] de l'[[enceinte de Thiers]].
+* Buste à [[Patras]] (Grèce), à la sortie de la gare.
+
+=== Prix Jean-Moréas ===
+Le prix Jean-Moréas a été attribué pour la première fois le {{date|21 décembre 1927}} au Café de Cluny. Le lauréat était [[Guy-Charles Cros]]. On pourra lire les détails des circonstances de l'attribution dans le ''Journal littéraire'' de [[Paul Léautaud]] au {{date|22 décembre 1927}}.
+
+== Notes et références ==
+{{Références}}
+
+== Bibliographie ==
+* Emile Hennequin: « Les poètes symbolistes », in: ''Revue de Genève'', t. 1, 1885, {{p.|230-8}}
+* [[Anatole France]] : « Le symbolisme. Décadents et déliquescents. Simples observations sur un manifeste de Jean Moréas », in: ''Le Temps'', dimanche {{date|25 septembre 1886}}
+* [[Maurice Barrès]] : « Jean Moréas, symboliste », in: ''Le Figaro'', jeudi {{date|25 décembre 1890}}
+* [[Raymond de La Tailhède]] : ''Ode à Jean Moréas'', Imprimerie Nouvelle, 1891, 4 p.
+* [[Charles Maurras]], ''Jean Moréas'', Paris, Plon-Nourrit, 1891
+* André Beaunier: « Jean Moréas », in: ''La poésie nouvelle'', [Arthur Rimbaud, Jules Laforgue, Gustave Kahn, Jean Moréas, Emile Verhaeren, [[Henri de Régnier]], Francis Vielé-Grifflin, [[Maurice Maeterlinck]], Stuart Merrill, Francis Jammes, Paul Fort, Max Elskamp, etc.], Société du Mercure de France (Paris), 1902, {{unité|18|cm}}, {{p.|137-171}}, {{gallica|n=bpt6k114092c/f141}}
+* [[Jean de Gourmont (écrivain)|Jean de Gourmont]]: ''Jean Moréas'', Librairie E. Sansot & Cie (Paris), 1905 ([https://archive.org/details/jeanmorasbiogr00gour/page/n7 lire en ligne]).
+* [[Maurice Barrès]] : ''Adieu à Moréas'', Émile-Paul (Paris), 1910
+* Maxime Brienne: ''Jean Moréas, poète de la banlieue Sud et du Petit Montrouge'', 1923, 4 p.
+* [[Marcel Coulon]]: ''Au chevet de Moréas'', Éditions du Siècle, 1926, 124 p.
+* Ernest Raynaud: ''Jean Moréas et les "Stances"'', E. Malfère (Paris), 1929, 1 vol., 149 p., {{unité|19|cm}}, {{gallica|n=bpt6k5452490r}}
+* René Georgin: ''Jean Moréas'', La Nouvelle Revue Critique (Paris), 1930, 255 p.
+* Louis Roussel: ''L'Hellénisme de Jean Moréas'', Éditions du Feu, 1932, 149 p.
+* {{de}} Julia Weber: ''Jean Moréas und die französische Tradition'', Volkhardt & Wilbert (Nüremberg), 1934, 115 p.
+* Robert Niklaus: ''Jean Moréas, poète lyrique'', Les Presses Universitaires de France, 1936, 250 p.
+* Louis Thomas: ''Souvenirs sur Moréas'', Aux Armes de France, 1941, 158 p.
+* Alexandre Embiricos: ''Les étapes de Jean Moréas'', La Concorde (Lausanne), 1948, 193 p.
+* John Davis Butler: ''Jean Moreas and Les Stances: the Making of a Poet'', Stanford University, 1963, 686 p.
+* {{en}} John Davis Butler: ''Jean Moréas. A critique of his poetry and philosophy'', Mouton (La Haye), 1967, 236 p.
+* Robert A. Jouanny: ''Moréas, écrivain français'', Lettres modernes (Paris), 1968, 810 p.
+* Robert A. Jouanny: ''Moréas, écrivain grec'', Lettres Modernes (Paris), 1975, 453 p.
+* {{Article|auteur1=Patrick Thériault|titre=Une illustration (sé)rieuse du “Manifeste” symboliste. ''Les demoiselles Goubert'' de Jean Moréas et Paul Adam|périodique=[[Études françaises (revue)|Études françaises]]|volume=59|numéro=2|pages=19-42|date=2023|lire en ligne=https://doi.org/10.7202/1112412ar}}.
+
+== Voir aussi ==
+{{Autres projets
+ |commons=Category:Jean Moréas
+ |wikisource=Jean Moréas
+ |wikiquote=Jean Moréas
+}}
+
+=== Articles connexes ===
+* [[École romane]]
+* [[Décadentisme]]
+
+=== Liens externes ===
+{{Liens}}
+* {{Lien web|langue=fr|url=http://www.unjourunpoeme.fr/auteurs/moreas-jean |titre=Choix de poèmes|site = unjourunpoeme.fr}}.
+
+{{Portail|littérature francophone|poésie|France au XIXe siècle|Grèce}}
+
+{{DEFAULTSORT:Moreas, Jean}}
+[[Catégorie:Écrivain grec francophone]]
+[[Catégorie:Poète grec du XIXe siècle]]
+[[Catégorie:Poète grec du XXe siècle]]
+[[Catégorie:Poète symboliste français]]
+[[Catégorie:Naissance en avril 1856]]
+[[Catégorie:Naissance à Athènes]]
+[[Catégorie:Décès à Saint-Mandé]]
+[[Catégorie:Personnalité inhumée au cimetière du Père-Lachaise (division 89)]]
+[[Catégorie:Décès dans le département de la Seine]]
+[[Catégorie:Décès en mars 1910]]
+[[Catégorie:Décès à 53 ans]]

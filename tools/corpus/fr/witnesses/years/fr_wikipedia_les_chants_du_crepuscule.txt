@@ -1,0 +1,12 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Chants_du_cr%C3%A9puscule&action=raw
+FETCHED: 2026-12-23
+{{ébauche|littérature française}}
+{{Infobox Ouvrage}}
+'''''Les Chants du crépuscule''''' est un [[Anthologie|recueil]] de [[Poésie|poèmes]] de [[Victor Hugo]] publié en [[1835]]<!-- Ou 1836 ? Des sources donnent des dates contradictoires ; exemple : 1836 : http://www.poesie-francaise.fr/victor-hugo-les-chants-du-crepuscule/ ; 1835 : http://www.victor-hugo.lu/cgi-bin/baseportal.pl?htx=/vh&cap=vie -->.
+{{Autres projets|wikisource = Les Chants du crépuscule}}
+{{Palette Victor Hugo}}
+{{Portail|littérature française|Romantisme|poésie|années 1830}}
+{{DEFAULTSORT:Chants du crepuscule}}
+[[Catégorie:Recueil de poèmes de Victor Hugo]]
+[[Catégorie:Poésie du XIXe siècle]]
+[[Catégorie:Livre paru en 1836]]

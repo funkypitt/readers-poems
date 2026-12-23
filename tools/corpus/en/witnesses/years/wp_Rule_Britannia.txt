@@ -1,0 +1,232 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Rule,_Britannia!&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1740 British patriotic song}}
+{{other uses|Rule Britannia (disambiguation)}}
+{{Use British English|date=July 2016}}
+{{Use dmy dates|date=July 2016}}
+{{Listen|type=music|filename='Rule, Britannia!' (United States Army Strings).oga|title="Rule, Britannia!"|description=[[United States Army Band]] Strings ensemble |filename2=Rule, Britannia.ogg|title2="Rule, Britannia!"|description2=[[Phonograph cylinder]] recorded by Albert Farrington in 1914 for [[Edison Records]]}}
+[[File:Rule Britannia 1.png|thumb|First page of an 1890s edition of the sheet music]]
+[[File:Rule Britannia 2.png|thumb|Second page]]
+
+"'''Rule, Britannia!'''" is a British [[Patriotism|patriotic]] song, originating from the 1740 poem "Rule, Britannia" by [[James Thomson (poet, born 1700)|James Thomson]]<ref name = "ODNB">{{Cite ODNB|title = Thomson, James| last= Sambrook|first=James |date = 24 May 2008}}</ref> and set to music by [[Thomas Arne]] in the same year.<ref>{{cite book | last = Scholes| first = Percy A| title = [[The Oxford Companion to Music]]| publisher = [[Oxford University Press]]| year = 1970| pages = 897 | edition = tenth}}</ref> It is most strongly associated with the [[Royal Navy]] but is also used by the [[British Army]].<ref>{{cite web |title=Rule Britannia 
+|url=http://www.norfolkbc.fsnet.co.uk/rule_britannia.htm |date=2002 |archive-url=https://web.archive.org/web/20091122170956/http://www.norfolkbc.fsnet.co.uk/rule_britannia.htm |archive-date=22 November 2009 |website=The Britannia and Castle: Norfolk Section |access-date=16 July 2015}}</ref> Later in 1940<ref>{{Cite web |title=BBC - Proms - Henry Wood (1869-1944) - Fantasia on British Sea-Songs (1905) with additional numbers arranged by Bob Chilcott* (2005) |url=http://www.bbc.co.uk/proms/2007/aboutmusic/p72_wood.shtml |archive-url=https://web.archive.org/web/20080131114333/http://www.bbc.co.uk/proms/2007/aboutmusic/p72_wood.shtml |archive-date=2008-01-31 |access-date=2026-11-11 |website=www.bbc.co.uk}}</ref> Malcolm Sargent made his [https://www.youtube.com/watch?v=bWVPPrJT-SU modern arrangement] of the song, which he went on to use during the BBC Last Night of the Proms in the decades following after World War 2.<ref>{{Cite news |last=Cannadine |first=David |date=2007-09-06 |title=Last Night Fever |url=https://www.lrb.co.uk/the-paper/v29/n17/david-cannadine/last-night-fever |access-date=2026-11-11 |work=London Review of Books |language=en |volume=29 |issue=17 |issn=0260-9592}}</ref>
+
+== ''Alfred'' ==
+{{main|Alfred (Arne opera)}}
+The song was originally the final musical number in Thomas Arne's ''[[Alfred (Arne opera)|Alfred]]'', a [[masque]] about [[Alfred the Great]], co-written by [[James Thomson (poet, born 1700)|James Thomson]] and [[David Mallet (writer)|David Mallet]] and first performed at [[Cliveden]], the country home of [[Frederick, Prince of Wales]], on 1 August 1740.<ref>Scholes p. 897.</ref>
+
+The work was initially devised to commemorate the accession of Frederick's grandfather [[George I of Great Britain|George I]]<!-- As a *commemoration* of George I's accession in *August* 1714, is correct. --> and the birthday of the [[Princess Augusta of Great Britain|Princess Augusta]].<ref>''[[Daily Post (London newspaper)|London Daily Post]]'', 2 August 1740, cited in {{cite journal|title=The Celebrated Ode in Honour of Great Britain, Called 'Rule, Britannia'|journal=[[The Musical Times and Singing Class Circular]]|volume=41|number=686|date=1 April 1900|pages=228–231|jstor=3368400|doi=10.2307/3368400}}</ref>
+
+== Original lyrics ==
+This version is taken from [[s:The Works of James Thomson/Rule, Britannia!|''The Works of James Thomson'' by James Thomson, Published 1763, Vol II, p. 191]], which includes the entire text of ''Alfred''.
+
+{{poemquote|
+When Britain first, at Heaven's command
+Arose from out the azure main;
+This was the charter of the land,
+And guardian angels sung this strain:
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+
+The nations, not so blest as thee,
+Must, in their turns, to tyrants fall;
+While thou shalt flourish great and free,
+The dread and envy of them all.
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+
+Still more majestic shalt thou rise,
+More dreadful, from each foreign stroke;
+As the loud blast that tears the skies,
+Serves but to root thy native oak.
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+
+Thee haughty tyrants ne'er shall tame:
+All their attempts to bend thee down,
+Will but arouse thy generous flame;
+But work their woe, and thy renown.
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+
+To thee belongs the rural reign;
+Thy cities shall with commerce shine:
+All thine shall be the subject main,
+And every shore it circles thine.
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+
+The Muses, still with freedom found,
+Shall to thy happy coast repair;
+Blest Isle! With matchless beauty crown'd,
+And manly hearts to guard the fair.
+
+"Rule, Britannia! rule the waves:
+"Britons never will be slaves."
+}}
+
+== "Married to a Mermaid" ==
+In 1751 Mallet re-used the text of "Rule, Britannia!", omitting three of the original six stanzas and adding three new ones by [[Lord Bolingbroke]], to form the repeated chorus of the comic song "Married to a Mermaid". This became extremely popular when Mallet produced his masque ''Britannia'' at [[Theatre Royal, Drury Lane|Drury Lane Theatre]] in 1755.<ref name="Chartier">{{cite web|last=Chartier|first=Roger|title=Married To A Mermaid|url=http://www.sailorsongs.com/married_to_a_mermaid.html|access-date=26 October 2017|website=Sailor Songs}}</ref>
+
+"Married to a Mermaid" tells the story of a young man, in some versions a sailor or a farmer, who falls overboard from a ship and is married to a [[mermaid]], and later rises from the sea and says goodbye to his comrades and messmates and his ship's captain. It is a traditional sailors' song and regularly performed by choirs, and its lyrics have many versions. A version written, composed and performed by [[Arthur Lloyd (musician)|Arthur Lloyd]] has the lyrics:<ref name="Chartier">{{cite web|last=Chartier|first=Roger|title=Married To A Mermaid|url=http://www.sailorsongs.com/married_to_a_mermaid.html|access-date=26 October 2017|website=Sailor Songs}}</ref>
+
+{{poemquote|
+'Twas on the deep Atlantic,
+Midst Equinoctial gales;
+This young farmer fell overboard
+Among the sharks and whales;
+He disappeared so quickly,
+So headlong down went he,
+That he went out of sight
+Like a streak of light
+To the bottom of the deep blue sea.
+Singing Rule Britannia,
+Britannia rules the waves
+Britons never, never, never shall be slaves...
+
+We lowered a boat to find him,
+We thought to see his corse,
+When up to the top he came with a bang,
+And sang in a voice so hoarse,
+'My comrades and my messmates,
+Oh, do not weep for me,
+For I'm married to a mermaid,
+At the bottom of the deep blue sea.'
+Singing Rule Britannia,
+Britannia rules the waves
+Britons never, never, never shall be slaves...
+
+He said that as he went down,
+Great fishes he did see;
+They seemed to think as he did wink,
+That he was rather free.
+But down he went so quickly,
+Saying, '{{'}}Tis all up with me,'
+When he met a lovely mermaid
+At the bottom of the deep blue sea.
+Singing Rule Britannia,
+Britannia rules the waves
+Britons never, never, never shall be slaves...
+
+She came at once unto him,
+And gave him her white hand,
+Saying, 'I have waited long, my dear,
+To welcome you to land.
+Go to your ship and tell them,
+You'll leave them all for me;
+For you're married to a mermaid
+At the bottom of the deep blue sea.'
+Singing Rule Britannia,
+Britannia rules the waves
+Britons never, never, never shall be slaves...
+
+The wind was fair, the sails set,
+The ship was running free;
+When we all went to the captain bold,
+And told what we did see.
+He went unto the ship's side,
+And loudly bellowed he,
+'Be happy as you can, my man,
+At the bottom of the deep blue sea.'
+Singing Rule Britannia,
+Britannia rules the waves
+Britons never, never, never shall be slaves.
+}}
+
+== Symbolism ==
+"Rule, Britannia!" soon developed an independent life of its own, separate from the masque of which it had formed a part. First heard in London in 1745, it achieved instant popularity. It quickly became so well known that [[Handel]] quoted it in his ''[[Occasional Oratorio]]'' in the following year. Handel used the first phrase as part of the Act II soprano aria, "Prophetic visions strike my eye", when the soprano sings it at the words "War shall cease, welcome peace!"<ref>Scholes p. 898</ref> The song was seized upon by the [[Jacobitism|Jacobites]], who altered Thomson's words to a pro-Jacobite version.<ref>{{cite book | last = Pittock| first = Murray G. H| title = Poetry and Jacobite Politics in Eighteenth-Century Britain and Ireland  | publisher = Cambridge University Press| year =1994  | pages =83 |isbn=0-521-41092-4}} "when royal Charles by Heaven's command, arrived in Scotland's noble Plain, etc"</ref>
+
+According to Armitage<ref>{{cite book | last =Armitage | first = David| title =The Ideological Origins of the British Empire  | publisher =Cambridge University Press | year = 2000 | pages = 173}}</ref> "Rule, Britannia" was the most lasting expression of the conception of Britain and the British Empire that emerged in the 1730s, "predicated on a mixture of adulterated mercantilism, nationalistic anxiety and libertarian fervour". He equates the song with [[Henry St John, 1st Viscount Bolingbroke|Bolingbroke]]'s ''On the Idea of a Patriot King'' (1738), also written for the private circle of Frederick, Prince of Wales, in which Bolingbroke had "raised the spectre of permanent standing armies that might be turned against the British people rather than their enemies".<ref>Armitage, p.185</ref> Hence British naval power could be equated with civil liberty, since an island nation with a strong navy to defend it could afford to dispense with a [[standing army]] which, since the time of [[Cromwell]], was seen as a threat and a source of tyranny.
+
+At the time it appeared, the song was not a celebration of an existing state of naval affairs, but an exhortation. Although the [[Dutch Republic]], which in the 17th century presented a major challenge to English sea power, was obviously past its peak by 1745, Britain did not yet "rule the waves", although, since it was written during the [[War of Jenkins' Ear]], it could be argued that the words referred to the alleged Spanish aggression against British merchant vessels that caused the war. The time was still to come when the Royal Navy would be an unchallenged dominant force on the oceans. The jesting lyrics of the mid-18th century would assume a material and patriotic significance by the end of the 19th century.
+
+[[File:Britannia rules the waves IMG 2210.JPG|thumb|''Britannia rule the waves'': decorated plate made in [[Liverpool]] circa 1793–1794 ([[Musée de la Révolution française]]).]]
+
+"Rule, Britannia!" is often written as simply "Rule Britannia", omitting both the comma and the exclamation mark, which changes the interpretation of the lyric by altering the punctuation. [[Richard Dawkins]] recounts in his 1976 book ''[[The Selfish Gene]]'' that the repeated exclamation "Rule, Britannia! Britannia, rule the waves!" is often rendered as "Rule, Britannia! Britannia rule'''s''' the waves!", changing the meaning of the verse. This addition of a terminal 's' to the lyrics is used as an example of a successful [[meme]].<ref>{{cite book| last = Dawkins| first = Richard| author-link = Richard Dawkins| title = The Selfish Gene| publisher = [[Oxford University Press]] | year = 1989| pages = 324| url = https://books.google.com/books?id=WkHO9HI7koEC| isbn = 0-19-286092-5}}</ref>
+
+Maurice Willson Disher notes that the change from "Britannia, rule the waves" to "Britannia rules the waves" occurred in the Victorian era, at a time when the British did rule the waves and no longer needed to be exhorted to rule them.  Disher also notes that the Victorians changed [[Shall and will|"will" to "shall"]] in the line "Britons never shall be slaves".<ref>Disher, Maurice Willson. ''Victorian Song'', Phoenix House, 1955.</ref>
+
+The song assumed extra significance in 1945 at the conclusion of [[World War II]] when it was played at the ceremonial surrender of the [[Japanese imperial army]] in [[Singapore]]. A massed military band of [[Second Australian Imperial Force|Australian]], [[British Army|British]] and [[US Army|American]] forces played as Supreme Allied Commander [[Louis Mountbatten, 1st Earl Mountbatten of Burma]] arrived.<ref>{{Cite book |url=https://books.google.com/books?id=cghbp0WbhxAC&q=rule%2520britannia%2520world%2520war&pg=PA459 |title=The British Empire and the Second World War |last=Jackson |first=Ashley |date=2006 |publisher=A&C Black |isbn=9781852854171 |pages=459 |language=en}}</ref>
+
+"Rule, Britannia!" (in an orchestral arrangement by Sir [[Malcolm Sargent]]) is traditionally performed at the [[BBC]]'s [[Last Night of the Proms]], normally with a guest soloist (past performers have included [[Jane Eaglen]], [[Bryn Terfel]], [[Thomas Hampson]], [[Joseph Calleja]], and [[Felicity Lott]]). It has always been the last part of Sir [[Henry Wood]]'s 1905 [[Fantasia on British Sea Songs]], except that for many years up until 2000, the Sargent arrangement has been used. However, in recent years the inclusion of the song and other patriotic tunes has been much criticised—notably by [[Leonard Slatkin]]—and the presentation has been occasionally amended.<ref>{{cite web| url =http://news.bbc.co.uk/1/hi/entertainment/music/2078500.stm| title =Proms Conductor Derides Britannia | access-date = 3 April 2007| work=[[BBC News]] | date=1 July 2002}}</ref> For some years the performance at the Last Night of the Proms reverted to Sir Henry Wood's original arrangement. When Bryn Terfel performed it at the Proms in 1994 and 2008 he sang the third verse in [[Welsh language|Welsh]]. The text is available at ''[[:cy:Rule Britannia|Rule Britannia]]'' {{in lang|cy}}.
+
+== Musical derivatives ==
+{{more citations needed|section|date=February 2022}}
+Arne's tune has been used by, or at least quoted by, a great many composers of which the following are a few examples.
+
+The melody was the theme for a set of [[variation form|variations]] for piano by [[Ludwig van Beethoven]] ([[WoO]] 79, 1803)<ref>Scholes (p. 898) says "Beethoven wrote piano variations on the tune (poor ones), and many composers who were no Beethovens have done the like".</ref> and he also used it in "[[Wellington's Victory]]", Op. 91 (1813) and in extracted and varied form in the second movement of his [[Piano Sonata No. 24 (Beethoven)|Piano Sonata No. 24, Op. 78]], "À Thérèse" (1809).
+
+The music has been used for the American patriotic song ''Rise Columbia!''<ref>{{YouTube|id=J8fAX5cDd2E|title=Rise, Columbia!}}</ref>
+
+It was also quoted in ''Combat naval'' ("Britannia: an allegorical overture") by [[Daniel Steibelt]].
+
+[[Richard Wagner]] wrote a concert [[overture]] in D major based on the theme in 1837 ([[List of compositions by Richard Wagner|WWV]] 42). He subsequently made it the basis of his "Große Sonata" for piano, Op. 4.
+[[Ferdinand Ries]] quotes from it in "The Dream" (also known as "Il sogno") for piano, Op. 49, and wrote Variations on Rule Britannia for orchestra, Op. 116.
+[[Johann Strauss I]] quoted the song in full as the introduction to his 1838 [[waltz]] "Huldigung der Königin Victoria von Grossbritannien" (Homage to Queen Victoria of Great Britain), Op. 103, where he also quotes the British [[national anthem]] "[[God Save the Queen]]" at the end of the piece. [[Johann Wilhelm Hässler]] quotes part of the theme in the last movement of his ''Grand Concert'' Op. 50.
+
+The French organist-composer [[Alexandre Guilmant]] included this tune in his ''Fantaisie sur deux mélodies anglaises'' for [[pipe organ|organ]] Op. 43, where he also makes use of the song "[[Home! Sweet Home!]]". Likewise, the French composer [[Alexandre Goria]] used the tune as part of his [[List of compositions by Alexandre Goria#cite ref-85|''Salut à la Grande Brétagne'']] – Six airs anglese transcrite et variée, 1re. Suite No. 8, Op. 44.
+
+[[Arthur Sullivan]] quoted from "Rule, Britannia!" on at least three occasions in music for his [[comic opera]]s written with [[W. S. Gilbert]] and [[Bolton Rowe]]. In ''[[Utopia, Limited]]'' (1893), Sullivan used airs from "Rule, Britannia!" to highlight references to Great Britain. In ''[[The Zoo]]'' (written with Rowe in 1875) Sullivan applied the tune of "Rule, Britannia!" to an instance in which Rowe's libretto quotes directly from the patriotic march. Finally, to celebrate the jubilee of Queen Victoria in 1887, Sullivan added a chorus of "Rule, Britannia!" to the finale of ''[[HMS Pinafore]]'', which was playing in revival at the [[Savoy Theatre]]. Sullivan also quoted the tune in his 1897 ballet ''[[Victoria and Merrie England]]'', which traced the "history" of England from the time of the [[druid]]s up to [[Queen Victoria's Diamond Jubilee]], which the work was meant to celebrate.
+
+==Chart performance==
+During the 2020 [[BBC Proms]], held at the [[Royal Albert Hall]], [[London]], a recorded version of the song featuring Welsh [[mezzo-soprano]] [[Della Jones]] charted at number 10 on the UK Singles Chart.<ref>{{cite web|url=https://www.officialcharts.com/charts/singles-sales-chart/20200828/7509/|title=Official Singles Sales Chart on 28/8/2020 28 August 2020 – 3 September 2020 |website=Official Charts|date=28 August 2020|access-date=21 January 2024}}</ref>
+
+===Weekly charts===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ Weekly chart performance for "Rule Britannia"
+! scope="col"| Chart (2020)
+! scope="col"| Peak<br />position
+|-
+{{single chart|UK|10|date=20200828|rowheader=true|access-date=21 January 2024}}
+|-
+|}
+
+== References ==
+
+{{Reflist}}
+
+== Bibliography ==
+{{refbegin}}
+*{{Cite book| publisher = I Walsh| last = Arne| first = Thomas| title = The Masque of Alfred| location = London| date = 1753| url = http://en.instr.scorser.com/D/316960.html}}  Note the repetition of the second line and of the word "Britannia" in the first line of the chorus.
+*Thomas Augustine Arne: ''Alfred''. Musica Britannica vol.&nbsp;XLVII, editor: Alexander Scott, Stainer & Bell, London 1981, {{ISBN|0-85249-476-9}} (full score, [[Urtext edition]])
+{{refend}}
+
+== External links ==
+{{Commons category|Rule, Britannia!}}
+{{wikisource}}
+* [https://imslp.org/wiki/Rule_Britannia_(Arne%2C_Thomas_Augustine) Rule, Britannia!]: Scores at [[International Music Score Library Project]]
+*   [http://www.arthurlloyd.co.uk/Songs1/mermaid.htm Married To A Mermaid]
+*   [http://www.farmersboys.com/music/Misc%20Rule%20Brittania.mp3 Band version] (121KB, MP3 file)
+*   [http://www.cix.co.uk/~lumpkin/rulebrit.mp3 BBC Symphony Orchestra, Bryn Terfel, Last Night of the Proms, Live 1994 copyright BBC and Teldec Classics GmbH], (4:27 min, ca 4 MB, MP3 file, which has four verses, the third sung in Welsh)
+*   [https://web.archive.org/web/20060821172036/http://www.beethoven-haus-bonn.de/sixcms/detail.php?id=5099&template=werkseite_digitales_archiv_en&_eid=5057&_ug=Pieces%20for%20two%20hands&_werkid=221&_mid=Works%20by%20Ludwig%20van%20Beethoven&_seite=1 Beethoven Haus Bonn, Variationen über das englische Volkslied "Rule Britannia" für Klavier (D-Dur) WoO 79]
+*   [https://www.youtube.com/watch?v=rB5Nbp_gmgQ "Rule, Britannia!"] [[Sarah Connolly]] at the Last Night of the [[Proms]] 2009
+
+{{Thomas Arne}}
+
+{{Authority control}}
+
+[[Category:British patriotic songs]]
+[[Category:Choral compositions]]
+[[Category:Compositions by Thomas Arne]]
+[[Category:Compositions for symphony orchestra]]
+[[Category:Concert band pieces]]
+[[Category:Orchestral compositions with chorus]]
+[[Category:Rangers F.C. songs]]
+[[Category:1740 songs]]
+[[Category:Songs about the United Kingdom]]
+[[Category:Works about the British Armed Forces]]
+[[Category:Sea shanties]]
+[[Category:Songs based on poems]]
+[[Category:Britannia]]
+[[Category:Frederick, Prince of Wales]]
+[[Category:England national football team songs]]
+[[Category:Princess Augusta of Great Britain]]
+[[Category:Songs of the American Revolutionary War]]
+[[Category:Ulster loyalism]]

@@ -1,0 +1,15 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Minstrelsy_of_the_Scottish_Border&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|Collection of ballads edited by Walter Scott}}
+{{Distinguish|text=Walter Scott's narrative poem [[The Lay of the Last Minstrel]] or with the collection [[Northumbrian Minstrelsy]]}}
+{{Use dmy dates|date=December 2018}}
+{{EngvarB|date=December 2018}}
+{{italic title}}
+[[File:Scott by Saxon.JPG|thumb|Engraving of an 1805 portrait of [[Walter Scott]] by [[James Saxon (painter)|James Saxon]]]]
+'''''Minstrelsy of the Scottish Border''''' is an anthology of [[Border ballad]]s, together with some from north-east Scotland and a few modern [[Ballad#Literary ballads|literary ballads]], edited by [[Walter Scott]].  It was first published by [[Archibald Constable]] in Edinburgh in 1802, but was expanded in several later editions, reaching its final state in 1830, two years before Scott's death.  It includes many of the most famous Scottish ballads, such as "[[Sir Patrick Spens]]", "[[Tam Lin|The Young Tamlane]]", "[[The Three Ravens|The Twa Corbies]]", "[[Earl Brand|The Douglas Tragedy]]", "[[Clerk Saunders]]", "[[Kemp Owyne|Kempion]]", "[[The Wife of Usher's Well]]", "[[The Twa Sisters|The Cruel Sister]]", "[[The Daemon Lover|The Dæmon Lover]]", and "[[Thomas the Rhymer#Ballad|Thomas the Rhymer]]".  Scott enlisted the help of several collaborators, notably [[John Leyden]], and found his ballads both by field research of his own and by consulting the manuscript collections of others.  Controversially, in the editing of his texts he preferred literary quality over scholarly rigour, but ''Minstrelsy of the Scottish Border'' nevertheless attracted high praise from the first.  It was influential both in Britain and on the Continent, and helped to decide the course of Scott's later career as a poet and novelist.  In recent years it has been called "the most exciting collection of ballads ever to appear".
+
+== Contents ==
+
+The contents of the 1812 edition were as follo

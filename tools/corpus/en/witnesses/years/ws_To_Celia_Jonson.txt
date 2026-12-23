@@ -1,0 +1,12 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=To_Celia_(Jonson)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|To Celia}}
+{{versions
+| title = To Celia
+| author = Ben Jonson
+| notes = Published 1616. The poem was set to music with the title "'''Drink to Me Only with Thine Eyes'''" sometime after 1770.
+}}
+* "[[Oxford Book of English Verse 1250-1900/To Celia|To Celia]]", in ''[[Oxford Book of English Verse 1250-1900]]'', (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1931).
+* "[[The Canadian Soldiers' Song Book/Drink to Me Only with Thine Eyes|Drink to Me Only with Thine Eyes]]", in ''[[The Canadian Soldiers' Song Book]]'' (1918).

@@ -1,0 +1,187 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=List_of_poems_by_Samuel_Taylor_Coleridge&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|none}}
+This article lists the complete poetic bibliography of [[Samuel Taylor Coleridge]] (1772–1834), which includes fragments not published within his lifetime, epigrams, and titles such as ''[[The Rime of the Ancient Mariner]]'' and ''[[Kubla Khan]]''.<ref>{{Cite web |title=The Complete Poetical Works of Samuel Taylor Coleridge Vol I and II |url=https://www.gutenberg.org/files/29090/29090-h/29090-h.htm |website=gutenberg.org}}</ref>
+
+== Poetry ==
+{| class="wikitable sortable"
+|+Poetry of Samuel Taylor Coleridge
+!width=300|Title
+!width=250|Subtitle
+!First line
+!Composition Date
+!Publication Date
+!width=150|Class
+|-
+| rowspan="1" |[[Easter Holidays]]. 
+|
+|"Hail! festal Easter that dost bring"
+|1787
+|1912
+|
+|-
+| rowspan="1" |Dura Navis.
+|
+|"To tempt the dangerous deep, too venturous youth,"
+|1787
+|1893
+|
+|-
+| rowspan="1" |Nil Pejus est Caelibe Vitâ. 
+|[In Christ's Hospital Book]
+|"What pleasures shall he ever find?"
+|1787
+|1893
+|
+|-
+| rowspan="1" |Sonnet: To the Autumnal Moon
+|
+|"Mild Splendour of the various-vested Night!"
+|1788
+|1796
+|
+|-
+| rowspan="1" |Anthem for the Children of Christ's Hospital. 
+|
+|"Seraphs! around th' Eternal's seat who throng"
+|1789
+|1834
+|
+|-
+| rowspan="1" |Julia.
+|[In Christ's Hospital Book]
+|"Julia was blest with beauty, wit, and grace:"
+|1789
+|1834
+|
+|-
+| rowspan="1" |Quae Nocent Docent. 
+|O! mihi praeteritos referat si Jupiter annos!
+|"Oh! might my ill-past hours return again!"
+|1789
+|1893
+|
+|-
+| rowspan="1" |The Nose. 
+|
+|"Ye
+
+[...]
+
+="1" |Israel's Lament
+|A Hebrew Dirge, chaunted in the Great Synagogue, St. James's Place, Aldgate, on the day of the Funeral of her Royal Highness the Princess Charlotte. By Hyman Hurwitz, Master of the Hebrew Academy, Highgate: with a Translation in English Verse, by S. T. Coleridge, Esq., 1817.'
+|"Mourn, Israel! Sons of Israel, mourn!"
+|1817
+|1817
+|
+|-
+| rowspan="1" |Fancy in Nubibus, or the Poet in the Clouds. 
+|
+|"O! it is pleasant, with a heart at ease,"
+|1817
+|1818, February 7
+|
+|-
+| rowspan="1" |The Tears of a Grateful People
+|
+|"Oppress'd, confused, with grief and pain,"
+|1820
+|1820
+|
+|-
+| rowspan="1" |Youth and Age. 
+|
+|"Verse, a breeze mid blossoms straying,"
+|1823-1832
+|1834
+|
+|-
+| rowspan="1" |The Reproof and Reply
+|Or, The Flower-Thief's Apology, for a robbery committed in Mr. and Mrs. ——'s garden, on Sunday morning, 25 May 1823, between the hours of eleven and twelve.
+|""Fie, Mr. Coleridge!—and can this be you?"
+|1823
+|1834
+|
+|-
+| rowspan="1" |First Advent of Love. 
+|
+|"O fair is Love's first hope to gentle mind!"
+|1824
+|1834
+|
+|-
+| rowspan="1" |The Delinquent Travellers
+|
+|"Some are home-sick—some two or three,"
+|1824
+|1912
+|
+|-
+| rowspan="1" |Work without Hope. 
+|
+|"All Nature seems at work. Slugs leave their lair—"
+|1825, February 21
+|1828
+|
+|-
+| rowspan="1" |Sancti Dominici Pallium. A Dialogue between Poet and Friend.
+|Found Written on the Blank Leaf at the Beginning of Butler's. 'book of the Church' (1825)
+|"I note the moods and feelings men betray,"
+|1825 or 1826
+|1827, May 21
+|
+|-
+| rowspan="1" |Song. ('Though veiled,' &c.) 
+|
+|"Though veiled in spires of myrtle-wreath,"
+|1825
+|1828
+|
+|-
+| rowspan="1" |A Character. 
+|
+|"A bird, who for his other sins"
+|1825
+|1834
+|
+|-
+| rowspan="1" |The Two Founts.
+|Stanzas Addressed to a Lady on Her Recovery With Unblemished Looks, From a Severe Attack of Pain
+|"'Twas my last waking thought, how it could be"
+|1826
+|1827
+|
+|-
+| rowspan="1" |Constancy to an Ideal Object
+|
+|"Since all that beat about in Nature's range,"
+|1826?
+|1817
+|
+|-
+| rowspan="1" |The Pang more Sharp than All. An Allegory
+|
+|"He too has flitted from his secret nest,"
+|1825-6?
+|1834
+|
+|-
+| rowspan="1" |Duty surviving Self-love. The only sure Friend of declining Life.
+|
+|"Unchanged within, to see all changed without,"
+|1826
+|1828
+|
+|-
+| rowspan="1" |Homeless
+|
+|"'O! Christmas Day, Oh! happy day!"
+|1826
+|1827, January
+|
+|-
+| rowspan="1" |Lines suggested by the last Words of Berengarius; ob. Anno Dom. 1088
+|
+|"No

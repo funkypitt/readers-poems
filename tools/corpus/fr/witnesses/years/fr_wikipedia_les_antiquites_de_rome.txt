@@ -1,0 +1,44 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Les_Antiquit%C3%A9s_de_Rome&action=raw
+FETCHED: 2026-12-23
+{{Titre en italique}}
+{{Infobox Livre
+| titre = Les Antiquités de Rome
+| genre = [[Poésie lyrique]]
+| pays = {{France}}
+| lieuparution = [[Paris]]
+| éditeur = 
+| auteur = [[Joachim du Bellay]]
+| dateparution = {{date|||1558|en littérature}}
+| image =
+| légende =
+| dessinateur =
+| artiste_couverture =
+| série =
+| collection =
+| type_média =
+| pages =
+| isbn =
+| précédent = 
+| suivant = [[Les Regrets]]
+}}
+'''''Les Antiquités de Rome''''' (1558) est un [[recueil de poèmes]] de [[Joachim du Bellay]] qui compte 32 [[sonnet]]s suivis d'un ''Songe'' ou ''Vision'', composé de 15 sonnets. Du Bellay y médite sur les ruines et la [[Rome antique|civilisation romaine]], en exprimant son admiration pour la grandeur latine et sa mélancolie devant l'anéantissement de la Rome antique.
+
+== Éditions ==
+* <!-- Veuillez ne pas modifier cette citation exacte du texte de 1558 en ancien français. -->''Le premier livre des antiquités de Rome, contenant une génerale description de sa grandeur, et comme une déploration de sa ruine : par Joach. Du Bellay Ang. Plus un songe ou vision sur le même sujet, du même auteur. A Paris, de l'imprimerie de Federic Morel, rue S. Jan de Beauvais, au franc Meurier. M. D. LVIII. Avec privilege du Roy.''<ref>[https://gallica.bnf.fr/ark:/12148/bpt6k71123k Gallica.bnf.fr]</ref> {{frm}}<!-- Veuillez ne pas modifier cette citation exacte du texte de 1558 en ancien français. -->
+
+== Notes et références ==
+{{Autres projets
+| commons           = 
+| commons titre     = 
+| wikisource        = Les Antiquités de Rome
+| wikisource titre  = Les Antiquités de Rome
+| wikiquote         = 
+| wikiquote titre   = 
+}}
+{{Références}}
+
+{{Portail|littérature française|poésie|Renaissance}}
+
+{{DEFAULTSORT:Antiquites de Rome}}
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Œuvre de Joachim du Bellay]]

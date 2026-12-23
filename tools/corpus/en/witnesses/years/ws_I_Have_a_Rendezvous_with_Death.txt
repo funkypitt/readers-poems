@@ -1,0 +1,10 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=I_Have_a_Rendezvous_with_Death&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+|title=I Have a Rendezvous with Death
+|author=Alan Seeger}}
+
+*[[Poems (Seeger)/Last Poems/I Have a Rendezvous with Death...|I Have a Rendezvous with Death...]] in ''[[Poems (Seeger)|Poems]]'' (1916)
+*[[A treasury of war poetry, British and American poems of the world war, 1914-1919/I Have a Rendezvous with Death|I Have a Rendezvous with Death]] in ''[[A treasury of war poetry, British and American poems of the world war, 1914-1919]]'' (1917)

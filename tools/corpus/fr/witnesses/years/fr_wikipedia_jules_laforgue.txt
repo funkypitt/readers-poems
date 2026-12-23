@@ -1,0 +1,200 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Jules_Laforgue&action=raw
+FETCHED: 2026-12-23
+{{confusion|Jules Lafforgue}}
+{{Voir homonymes|Laforgue}}
+{{Infobox Biographie2
+ | charte             = poète
+ | nom                = Jules Laforgue
+ | image              = Photo de Jules Laforgue.JPG
+ | légende            = Portrait photographique de Jules Laforgue (1885).
+ | nom de naissance   = 
+ | surnom             = 
+ | activités          = 
+ | date de naissance  = {{Date de naissance|15|août|1860}}
+ | lieu de naissance  = [[Montevideo]], {{Uruguay}}
+ | date de décès      = {{Date de décès|20|août|1887|16|août|1860}}
+ | lieu de décès      = [[Paris]], {{France}}
+ | langue             = [[français]]
+ | mouvement          = 
+ | genre              = [[Poésie]]
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = *''Les Complaintes''
+*''L'Imitation de Notre-Dame la Lune''
+*''Des Fleurs de bonne volonté''
+*''Derniers vers''
+*''Spleen''
+ | complément         = 
+ | signature          = 
+}}
+
+'''Jules Laforgue''' né le {{date de naissance|16|août|1860|en littérature}} à [[Montevideo]] et mort le {{date de décès|20|août|1887|en littérature}} à [[Paris]], est un [[poète]] français associé à la [[Décadentisme|Décadence]] et au [[Symbolisme (art)|Symbolisme]].
+
+Connu pour être un des inventeurs du [[vers libre]], il mêle, en une vision [[pessimisme|pessimiste]] du monde, [[mélancolie]], [[humour]] et [[Registre familier|familiarité]] du style parlé.
+
+== Biographie ==
+=== Enfance ===
+Né d'une famille qui avait émigré en Uruguay comme nombre de Pyrénéens espérant y faire fortune<ref group="N">Signalons que [[Lautréamont]], poète né en Uruguay, avait un père qui y travaillait en tant que diplomate dans les années 1840, et était originaire de [[Tarbes]]. Et [[Jules Supervielle]], poète également né en Uruguay, était issu d'une famille d'origine basco-béarnaise ayant fondé une banque familiale à [[Montevideo]] dans les années 1880.</ref>, Jules Laforgue est le deuxième de onze enfants. Son père, Charles Laforgue avait ouvert un modeste établissement éducatif libre, dispensant des cours de français, de latin et de grec ; après son mariage avec la fille d'un commerçant français<ref>{{Lien web|nom1=Lemaire|prénom1=Jacques|titre=Biographie de Jules Laforgue|url=http://www.poetes.com/laforgue/biograph.htm|site=www.poetes.com|consulté le=2017-03-11}}.</ref>, Pauline Lacolley, il se fit embaucher comme caissier à la banque Duplessis<ref group=N>Qui gérait les intérêts de certains Français installés en Uruguay.</ref> où il finit par être pris comme associé.
+
+À l’âge de six ans, Jules vient en France avec sa mère, ses grands-parents et ses cinq frères et sœurs, s'établir dans la ville de [[Tarbes]] d’où est originaire le père. Jules et son frère aîné Émile y sont confiés à des cousins. Entre 1868 et 1875, il est pensionnaire au [[Lycée Théophile-Gautier (Tarbes)|lycée Théophile Gautier]] de Tarbes et s'y révèle un assez bon élève, mais sans excellence. Il a pour répétiteur [[Théophile Delcassé]], avec qui il restera en relations.
+
+En {{date|octobre 1876}}, il rejoint à [[Paris]] sa famille, revenue d’[[Uruguay]] en {{date|mai 1875}}, et s'installe au 66, [[Rue des Moines (Paris)|rue des Moines]]. Sa mère meurt en couches en {{date|avril 1877}} d'un douzième enfant qui ne survécut pas. Son père, souffrant, retourne à Tarbes, tandis que Laforgue reste à Paris poursuivre ses études au lycée Fontanes (actuel [[lycée Condorcet]]). Le père et ses onze enfants déménagent rive gauche au 5, [[rue Berthollet]], Émile étant inscrit à l’[[École nationale supérieure des beaux-arts|École des beaux-arts]]. Laforgue trouve en sa sœur Marie, troisième de la fratrie, une vraie confidente.
+
+Il échoue au [[Baccalauréat (France)|baccalauréat]] de philosophie {{incise|il aurait essayé à trois reprises}}, en partie à cause de sa timidité, incapable d'assurer l'oral. Il se tourne alors vers la littérature et la lecture des poètes et des philosophes, et racontera qu'il passait alors cinq heures par jour dans les bibliothèques, ne se nourrissant que très peu.
+{{saut|20px}}        
+<gallery mode="packed" heights="250" caption="">
+Fichier:Jules Laforgue et son frère Emile.JPG|Jules Laforgue et son frère aîné Émile, pensionnaires au lycée de Tarbes (1868).
+File:Trop tard.png|''Trop tard'' (1878), autographe, localisation inconnue.
+</gallery>
+
+=== Des débuts difficiles ===
+[[Fichier:Jules Laforgue by Vallotton.jpg|vignette|redresse|Portrait posthume de Jules Laforgue par [[Félix Vallotton]] paru dans ''Le Livre des masques'' de [[Remy de Gourmont]] (1898).]]
+
+Après ces études avortées, il mène à Paris une vie relativement difficile.
+
+Il collabore en 1879 à sept livraisons de ''La Guêpe'', revue éditée à [[Toulouse]] par les anciens lycéens de Tarbes, et y produit critiques et dessins légendés au ton moins comique qu'ironique, ainsi qu'au premier numéro de l'éphémère revue ''L'Enfer''<ref>Jean-Louis Debauve, ''Les Pages de ''La Guêpe, Paris, A. G. Nizet, 1969.</ref>.
+
+Fin 1880, il publie ses trois premiers textes dans la revue ''[[La Vie moderne (revue)|La Vie moderne]]''<ref group=N>''Les Fiancés de Noël'' ({{date|25 décembre 1880}}) ; ''Le Public du dimanche au Salon'' ({{date|4 juin 1881}}) ; ''Tristesse de réverbère'' ({{date|3 septembre 1881}}).</ref> dirigée par [[Émile Bergerat]] qui lui en donne vingt francs.
+ 
+Sur la recommandation de son ami [[Gustave Kahn]] et par l’intermédiaire de [[Paul Bourget]], alors auteur à peine connu, il devient secrétaire du critique et collectionneur d’art [[Charles Ephrussi]], qui dirige la ''[[Gazette des beaux-arts]]'', et possède une collection de tableaux [[impressionniste]]s. Jules Laforgue acquiert alors un goût sûr pour la peinture. Il gagne {{unité|150|francs}} par mois, et travaille sur une étude portant sur [[Albrecht Dürer]], que compte signer [[Ephrussi]]. Il figure avec ce dernier représenté dans ''[[Le Déjeuner des canotiers]]'' (1880-1881) d'[[Auguste Renoir]]<ref>{{Lien|lang=de|fr=John House}}, ''Renoir'', catalogue RMN, 1985, {{ISBN|9780810915756}}, {{p.|180-181}}.</ref>.
+
+Il avait rencontré [[Gustave Kahn]] au tout début de l'année {{date|1880}} dans une réunion littéraire régulière de la rive gauche, le club des [[Les Hydropathes|Hydropathes]] où se croisaient [[Alphonse Allais]], [[Charles Cros]], [[Émile Goudeau]], et nombre de poètes que l’on appellera plus tard les [[Symbolisme (art)|symbolistes]]. Kahn rapporte que Jules rencontra [[Stéphane Mallarmé]], et qu'ils s'apprécièrent<ref>Gustave Kahn, « Les Origines du symbolisme », ''[[Revue blanche]]'', {{date|1er novembre 1901}}.</ref>.
+
+Il vivait à cette époque dans une chambre meublée située [[rue Monsieur-le-Prince]].
+
+Gustave Kahn, encore<ref>{{Chapitre|auteur1=Gustave Kahn|titre chapitre=Les Origines du Symbolisme|titre ouvrage=Symbolistes et Décadents|lieu=Paris|éditeur=Léon Vanier|année=1902|passage=p. 26-27|lire en ligne=https://gallica.bnf.fr/ark:/12148/bd6t54350862r/f28.item}}</ref> : {{citation|[Il avait] un aspect un peu clergyman et correct un peu trop pour le milieu. […] Je l'avais un peu remarqué à cause de sa tenue, et aussi pour cette particularité qu'il semblait ne pas venir là pour autre chose que pour écouter des vers ; ses tranquilles yeux gris s’éclairaient et ses joues se rosaient quand les poèmes offraient le plus petit intérêt… Il m'apprit qu'il voulait se consacrer à l'histoire de l'art et il méditait aussi un drame sur [[Jérôme Savonarole|Savonarole]].}}
+
+=== Dernières années ===
+
+[[Fichier:WinterhalterKaiserinAuguste.jpg|vignette|redresse|L'impératrice [[Augusta de Saxe-Weimar-Eisenach|Augusta]].]]
+
+Par le biais de [[Paul Bourget]], ami d'[[Amédée Pigeon]], Laforgue succède à ce dernier au poste de lecteur de l'impératrice allemande [[Augusta de Saxe-Weimar-Eisenach]], princesse libérale et francophile, âgée de {{nobr|71 ans}} et grand-mère du futur Kaiser [[Guillaume II (empereur allemand)|Guillaume II]].
+
+Il part le {{date|18 novembre 1881}} pour [[Berlin]], juste au moment de la mort de son père, à l'enterrement duquel il ne peut assister.
+
+Avant de partir, il abandonne sa part d'héritage au profit de sa fratrie<ref>D'après G. Jean-Aubry, {{opcit}}, 1922, {{p.|XXV}}.</ref>. Il s'arrête dans un premier temps à [[Coblence]] au château de Stolzenfels. On le conduit ensuite à Berlin, au [[palais des Princesses]], situé sur [[Unter den Linden]], où on lui attribue un appartement situé au rez-de-chaussée et comprenant trois pièces.
+
+Son travail consiste à lire à l’impératrice, deux heures par jour, les meilleures pages des romans français, et des articles de journaux comme ceux de la ''[[Revue des deux Mondes]]''<ref>Numéro du {{date|15 novembre 1881}}.</ref>. L'usage de parler le français à la cour de Prusse remonte au {{s-|XVIII}}.
+
+Il s’agit d’un emploi rémunérateur, payé tous les trois mois, pour un total de {{formatnum:9000}} francs annuel, qui lui laisse du temps libre et lui permet de voyager à travers l’Europe. L'impératrice partait en villégiature de mai à novembre : Laforgue devait l'accompagner. Mais surtout, une fois cette « corvée impériale » effectuée, il se consacre à la lecture et achète de nombreux livres. Le soir, il va au cirque ou dans des cafés<ref group=N>Le cirque Renz, le café Bauer.</ref>. Laforgue ne put effectuer aucun voyage à Paris durant cette période, bien qu'il disposât d'une période de quinze jours de congés par an<ref group=N>Jean-Aubry (et Lefrère) laissent entendre que son train de vie berlinois ne lui laissait pas grand-chose à la fin de chaque trimestre : les dépenses se partageaient entre le coût de sa garde-robe et le respect de l'étiquette, à sa charge, ses dépenses nocturnes, ses achats de livres, les sommes qu'il envoyaient à sa fratrie, et surtout, l'édition de ses premiers ouvrages qu'il finança lui-même, chez Vanier, réputé dur en affaires.</ref>.
+
+Ses premiers contacts avec des Français vivant à Berlin sont rares : il croise le futur correspondant musical du ''[[Le Temps (1861-1942)|Temps]]'', Th. Lindenlaub, grâce auquel il va se lier d'amitié avec le critique [[Théodore de Wyzewa]] et le jeune pianiste belge [[Théo Ysaÿe]]. Malgré cela, il éprouve le poids de l'exil, de l'ennui et de la mélancolie, comme il l'exprime dans sa correspondance avec son ami le mathématicien Charles Henry (1859-1926).
+
+Il rédige au cours de ces cinq années une série de textes sur la ville de Berlin et la cour impériale, dont quelques-uns seront envoyés à la ''[[Gazette des beaux-arts]]''. En {{date|mars 1885}}, il publie dans la revue ''[[Lutèce (revue)|Lutèce]]'' quelques-unes de ses « complaintes » qui seront publiées ensuite par [[Léon Vanier]], aux frais de Laforgue, et dédiées à Paul Bourget. Vanier, éditeur de [[Paul Verlaine]], publiera également ''L’Imitation de Notre-Dame la Lune'', toujours à [[compte d'auteur]].
+
+En 1886, il quitte son poste de lecteur. En janvier de cette année-là, à Berlin, il avait rencontré une jeune Anglaise, Leah Lee (née le {{date|9 avril 1861}} à [[Teignmouth]])<ref>''Devon & Cornwall Notes & Queries'', volumes 31 à 32, J.G. Commin, 1968, {{p.|193}} [https://books.google.fr/books?id=oFRJAAAAMAAJ&q=Leah+Lee+Teignmouth+1861&dq=Leah+Lee+Teignmouth+1861&hl=fr&sa=X&ved=2ahUKEwjr_sekrZH0AhUPlBQKHX8pAcEQ6AF6BAgDEAM].</ref>, qui lui donnait des cours d'anglais. Elle devient sa compagne, puis il l'épouse le {{date|31 décembre}} à [[Londres]]. Il rentre alors à Paris. Son état de santé se dégrade rapidement : atteint de [[Tuberculose|phtisie]], il meurt le {{date|20 août 1887}} à son domicile du 8, [[rue de Commaille]]<ref>Archives de l'état-civil de la Ville de Paris, acte de décès {{numéro|1475}} ([http://canadp-archivesenligne.paris.fr/archives_etat_civil/1860_1902_actes/aec_visu_img.php?registre=V4E_06046&type=AEC&&bdd_en_cours=actes_ec_1883_1892&vue_tranche_debut=AD075EC_V4E_06046_0034&vue_tranche_fin=AD075EC_V4E_06046_0064&ref_histo=2984&cote=V4E%206046 vue 26/31 en ligne]).</ref>.
+
+Il est inhumé au [[cimetière parisien de Bagneux]] ({{8e|division}}), tout juste ouvert.
+
+Sa femme, atteinte du même mal, succombera le {{date|6 juin 1888}} à Londres<ref>{{en}} « Leah Lee and Jules Laforgue », in: ''Teignmouth in Verse'' ([https://keatsghost.wordpress.com/connections/people/leah-lee-jules-laforgue/ en ligne]).</ref>.
+
+{{saut|20px}}        
+<gallery mode="packed" heights="200" caption="">
+File:8 rue de Commaille (Paris 7e) - Dernier domicile de Jules Laforgue, poète français.jpg|Immeuble 8, [[rue de Commaille]] à [[Paris]].
+File:Tombe de Jules LAFORGUE (1860-1887) - Tombe au Cimetière parisien de Bagneux.jpeg|Tombe de Jules Laforgue au [[cimetière parisien de Bagneux]].
+File:Statue de Jules Laforgue au Jardin Massey de Tarbes.jpg|[[Firmin Michelet]], ''Monument à Jules Laforgue'' (1938), [[Tarbes]], [[Jardin Massey]].
+</gallery>
+
+== Œuvres ==
+Jules Laforgue a collaboré à des revues telles que ''[[la Revue indépendante]]'', ''[[le Décadent]]'', ''[[la Vogue]]'', ''[[le Symboliste]]'', ''[[La Vie moderne (revue)|la Vie moderne]]'', ''[[l'Illustration]]''. Il était proche d'écrivains et de critiques comme [[Édouard Dujardin]] et [[Félix Fénéon]].
+
+Il jouait avec les mots et en créait fréquemment. Il dessinait. C'était un passionné de musique. Il refusait toute règle de forme pour l’écriture de ses vers. Sa poésie, mais aussi sa prose, se caractérisent ainsi par une [[Coupe en poésie|coupe]] multiforme<ref>{{Article|auteur1=Jean-Pierre Bertrand|titre=Enjeux et figurations de la coupe chez Laforgue|périodique=Études françaises|volume=27|numéro=1|date=printemps 1991|lire en ligne=https://doi.org/10.7202/035836ar|pages=63-73}}</ref>. Empreints de [[spleen baudelairien|spleen]], d'un sentiment de malheur et d'une vaine recherche d’évasion, ses écrits témoignent d'une grande lucidité.
+
+Selon [[Charles Dantzig]], son emploi abondant des points d'exclamation et des points de suspension {{incise|que l'on peut trouver dans des poèmes des ''Complaintes'' ou des ''Moralités légendaires''}}, a influencé l'écriture de [[Louis-Ferdinand Céline]], lequel se targuait d'être l'inventeur de ce style de ponctuation<ref>Charles Dantzig, ''Dictionnaire égoïste de la littérature française'', Grasset, 2005, éd. de poche, 2009 ([http://www.lepetitcelinien.com/2011/10/dictionnaire-egoiste-de-la-litterature.html extrait en ligne sur ''lepetitcelinien.com''].</ref>.
+
+En [[1992 en littérature|1992]], les [[éditions Fata Morgana]] publient sous le titre ''Voix magiques'' un ensemble de notes inédites, souvent de premier jet, jamais réunies en volume, sur les lectures de Laforgue consacrées à des poètes, qui sont ses aînés, ses maîtres et ses amis : [[Charles Baudelaire|Baudelaire]], [[Tristan Corbière|Corbière]], [[Charles Cros|Cros]], [[Victor Hugo|Hugo]], [[Arthur Rimbaud|Rimbaud]], [[Stéphane Mallarmé|Mallarmé]].
+
+=== Poésie ===
+{{Encadré | alignement = right | fond = #E6E6FA | largeur = 300px | titre =Poème sans titre extrait du {{10e}} texte du recueil posthume ''Derniers vers'' (1890).| contenu =
+<poem>
+J’aurai passé ma vie le long des quais
+À faillir m’embarquer
+Dans de bien funestes histoires
+Tout cela pour l’amour
+De mon cœur fou de la gloire d’amour
+</poem>}}
+* ''Les Complaintes'', chez l'éditeur [[Léon Vanier]] ([[1885 en littérature|1885]]) <small>[https://gallica.bnf.fr/ark:/12148/btv1b8618383m Lire sur Gallica] et sur [https://fr.wikisource.org/wiki/Les_Complaintes_(Mercure_de_France_1922) Wikisource]</small>.
+* ''[[L’Imitation de Notre-Dame la Lune]]'' ([[1886 en littérature|1886]]) <small>[https://gallica.bnf.fr/ark:/12148/bpt6k1045498x Lire sur Gallica] et sur [https://fr.wikisource.org/wiki/L%E2%80%99Imitation_de_Notre-Dame_la_Lune_(Mercure_de_France_1922) Wikisource]</small>.
+* ''Le Concile féerique'' ([[1886 en littérature|1886]]) <small>[https://gallica.bnf.fr/ark:/12148/btv1b86183841 Lire sur Gallica]</small>.
+
+=== Publications posthumes ===
+* ''Des Fleurs de bonne volonté'' ([[1890 en littérature|1890]]).
+* ''Derniers Vers de Laforgue''<ref group=N>Publié par son ami [[Félix Fénéon]].</ref> ([[1890 en littérature|1890]]).
+* ''Œuvres complètes'' en 3 volumes<ref group=N>rassemblant 311 poèmes</ref>, [[Mercure de France]], ([[1901 en littérature|1901]]-[[1903 en littérature|1903]]).
+* ''Le Sanglot de la terre'' ([[1901 en littérature|1901]]).
+* ''Premiers poèmes'' ([[1903 en littérature|1903]])
+* ''Anthologie poétique de Jules Laforgue'' ([[1952 en littérature|1952]]).
+* ''Quelques poèmes'', enrichis de [[Burin (gravure)|burins originaux]] de [[Jean Couy]], Bibliophiles et graveurs d'aujourd'hui ([[1958 en littérature|1958]]).
+* ''Voix magiques'' , introduction de [[Daniel Grojnowski]], Illust. de Jules Laforgue, 88 pages, [[Éditions Fata Morgana]], ([[1992 en littérature|1992]]) • {{ISBN|978-2-85194-041-4}}
+
+=== Traduction ===
+* ''Feuilles d’herbe'' (''Leaves of grass'', de [[Walt Whitman]])<ref>Publiée dans la ''[[Nouvelle Revue française]]'' en 1918.</ref>.
+
+=== Contes en prose ===
+* ''Moralités légendaires'' ([[1887 en littérature|1887]]), publication posthume parue sous la direction d’[[Édouard Dujardin]] et [[Félix Fénéon]], à la Librairie de la Revue indépendante de littérature et d'art, accompagnée d'un portrait dessiné et gravé à l'eau-forte par Émile Laforgue ; rééd. Paris, Georges Crès et {{Cie}}, 1920<ref>[https://gallica.bnf.fr/ark:/12148/btv1b86183826 En ligne sur Gallica].</ref> ; le recueil contient notamment ''Hamlet ou les suites de la piété filiale''.
+
+=== Varia ===
+* ''Une vengeance à Berlin''<ref group=N>Reprise dans ''Berlin, la cour et la ville''.</ref>, nouvelle, ''L'Illustration'', {{date|7 mai 1887}}.
+* [Jean Vien]<ref group=N>Pseudonyme choisi par Laforgue en vue d'une publication, afin de ne pas froisser la cour et Augusta.</ref>, ''Berlin, la cour et la ville'', préfacé par [[G. Jean-Aubry]], éditions de la Sirène ([[1922 en littérature|1922]]).
+* ''Stéphane Vassiliew'', nouvelle, ([[1946 en littérature|1946]])<ref group=N>Rédigée en 1881 et présentée par François Ruchon.</ref>{{,}}<ref>[http://www.miscellanees.com/l/laforg01.htm Lire en ligne].</ref>.
+
+=== Éditions illustrées ===
+* ''Les Complaintes'', avec 25 [[eau-forte|eaux-fortes]] de [[Gabriel Dauchot]], Société normande des amis du livre, 1957.
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=N}}
+
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* [[Camille Mauclair]], ''Jules Laforgue'', préface de [[Maurice Maeterlinck]], Paris, [[Mercure de France]], 1896. {{commentaire biblio SRL|Mauclair établit la première édition des « œuvres complètes » en 1902, au Mercure de France. De nombreux inédits, ainsi que sa correspondance, suivront (6 volumes, 1922-1930), puis en 1970, [[Pascal Pia]] présentera 66 poèmes inédits (Livre de Poche), et les éditions l'Âge d'homme publieront 3 volumes des Œuvres complètes entre 1986 et 2000.}}
+* [[Rémy de Gourmont]], ''Le Livre des masques. Portraits symbolistes. Gloses et documents sur les écrivains d'hier et d'aujourd'hui'', illustré par [[Félix Vallotton]], Paris, Mercure de France, 1896, {{pp.|205-209}} ([https://gallica.bnf.fr/ark:/12148/bpt6k81601v lire sur Gallica]).
+* [[Gustave Kahn]], ''Symbolistes et Décadents'', Paris, Vve [[Léon Vanier]], 1902, {{pp.|181-189}}.
+* [[Henri Guilbeaux]], ''Jules Laforgue'', coll. « Portraits d'hier », {{n°|47}}, Paris, H. Fabre, {{date|15 février 1911}}, {{pp.|131-158}}.
+* « Introduction » de [[G. Jean-Aubry]], {{p.|IX-CXV}}, in: ''Berlin, la cour et la ville'' par Jules Laforgue, Paris, [[Éditions de La Sirène]], 1922.
+* {{Article|auteur1=Jean-Pierre Bertrand|titre=Enjeux et figurations de la coupe chez Laforgue|périodique=[[Études françaises (revue)|Études françaises]]|volume=27|numéro=1|date=printemps 1991|lire en ligne=https://doi.org/10.7202/035836ar|pages=63-73}}
+* François Ruchon, ''Jules Laforgue (1860-1887) : sa vie-son œuvre'', Genève, A. Ciana, 1924.
+* Gervasio et Alvaro Guillot-Muñoz, ''Lautréamont et Laforgue'', Montevideo, A. Barreiro y Ramos, 1925.
+* Léon Guichard, ''Jules Laforgue et ses poésies'', Paris, Presses universitaires France, 1950.
+* Marie-Jeanne Durry, ''Jules Laforgue'', coll. « Poètes d'aujourd'hui », Paris, P. Seghers, 1952 ; nombreuses rééditions.
+* {{en}} Warren Ramsey, ''Jules Laforgue and the ironic inheritance'', New York, Oxford University Press, 1953.
+* [[Pierre Brunel]], ''Les Complaintes de Jules Laforgue'', Éditions du temps, 2000.
+* Lisa Block de Behar, ''Jules Laforgue ou les métaphores du déplacement'', Paris, L'Harmattan, 2004.
+* [[Jean-Jacques Lefrère]], ''Jules Laforgue'', Paris, Fayard, 2005, {{nb p.|650}}
+* [[Laurent Nunez]], ''Si je m'écorchais vif'', Grasset, 2015. {{commentaire biblio SRL|essai littéraire sur l’effacement d'écrivains ayant pris congé d’eux-mêmes dans lequel l'auteur cède la parole à un [[Maurice Blanchot]] qui, dans des pages restées inédites, évoquerait un Laforgue disparaissant dans son recueil des ''Complaintes''.}}
+
+=== Articles connexes ===
+* [[Décadentisme]]
+* [[Vers libre]]
+
+=== Liens externes ===
+{{Autres projets|commons=Category:Jules Laforgue|wikisource=Jules Laforgue|wikiquote=Jules Laforgue}} 
+{{liens}}
+* [http://www.laforgue.org/index.html  Site des amis de Jules Laforgue]
+
+{{Portail|littérature française|poésie|Uruguay}}
+
+{{CLEDETRI:Laforgue, Jules}}
+[[Catégorie:Écrivain français du XIXe siècle]]
+[[Catégorie:Écrivain uruguayen francophone]]
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Poète symboliste français]]
+[[Catégorie:Nouvelliste français du XIXe siècle]]
+[[Catégorie:Traducteur français du XIXe siècle]]
+[[Catégorie:Traducteur depuis l'anglais vers le français]]
+[[Catégorie:Traducteur de poésie]]
+[[Catégorie:Auteur publié par les éditions Mercure de France]]
+[[Catégorie:Auteur publié par les éditions Fata Morgana]]
+[[Catégorie:Élève du lycée Condorcet]]
+[[Catégorie:Personnalité liée à Tarbes]]
+[[Catégorie:Personnalité uruguayenne née d'un parent français]]
+[[Catégorie:Mort de la tuberculose]]
+[[Catégorie:Personnalité inhumée au cimetière parisien de Bagneux]]
+[[Catégorie:Naissance en août 1860]]
+[[Catégorie:Naissance à Montevideo]]
+[[Catégorie:Décès en août 1887]]
+[[Catégorie:Décès dans le 7e arrondissement de Paris]]
+[[Catégorie:Décès à 27 ans]]

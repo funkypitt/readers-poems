@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Charles_P%C3%A9guy&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+
+=== Poésie ===
+* ''[[s:La Tapisserie de sainte Geneviève et de Jeanne d'Arc|La Tapisserie de Sainte Geneviève et de Jeanne d'Arc]]'', 1913.
+* ''[[s:La Tapisserie de Notre-Dame|La Tapisserie de Notre-Dame]]'', 1913.
+* ''Prières dans la cathédrale de Chartres'', 1998, Corsaire.

@@ -1,0 +1,154 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=La_Cigale_et_la_Fourmi_%28La_Fontaine%29&action=raw
+FETCHED: 2026-12-23
+{{Homonyme|La Cigale et la Fourmi}}
+
+{{Infobox Livre
+ | titre              = La Cigale et la Fourmi
+ | sous-titre         = 
+ | auteur             = [[Jean de La Fontaine]]
+ | pays               = {{France}}
+ | préface            = 
+ | directeur          = 
+ | genre              = [[Fable]]
+ | distinctions       = 
+ | lieuparution       = [[Paris]]
+ | éditeur            = [[Claude Barbin (libraire)|Claude Barbin]]
+ | collection         = 
+ | dateparution       = [[1668 en littérature|1668]]
+ | image              = Grandville - Fables de La Fontaine - 01-01 . La cigale et la fourmi.jpg
+ | taille image       = 
+ | légende            = Illustration par [[Grandville]] de La Cigale et la Fourmi (1838-1840).
+ | alternative        = 
+ | dessinateur        = 
+ | artiste_couverture = 
+ | série              = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = 
+ | suivant            = [[Le Corbeau et le Renard]]
+}}
+
+[[Fichier:La-Cigale-et-la-Fourmi.ogg|vignette|Version oralisée de la fable.]]
+
+'''''La Cigale et la Fourmi''''' est la première [[fable]] du [[Livre I des Fables de La Fontaine]] située dans le premier recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en mars [[1668]]. Les vers sont en [[heptasyllabe]]s. Il s'agit d'une réadaptation d'une fable d'[[Ésope]] qui a inspiré [[La Cigale et la Fourmi|d'autres auteurs]]. La Fontaine a pris connaissance de la version d'Ésope à travers les travaux d'[[Aphthonios]].
+
+Cette fable, très connue de générations d'écoliers, est celle qui a fait l'objet du plus grand nombre de commentaires, d'autant que La Fontaine ne prend pas parti et que la morale conclusive n'est pas explicitée<ref>{{Lien web |titre=La Cigale et la Fourmi - La Fontaine - Commentaire |url=https://bacdefrancais.net/la-cigale-et-la-fourmi-fontaine.php |site=bacdefrancais.net}}.</ref>. L'absence de morale permet à La Fontaine de valoriser l'un et l'autre des personnages en renvoyant dos à dos l'esprit matérialiste, individualiste et bourgeois de la Fourmi et le comportement aristocratique, artiste et bohème incarné par la Cigale<ref>{{Lien web |langue=fr-FR |prénom1=Par Amélie |nom1=Vioux |titre=La cigale et la fourmi, La Fontaine : analyse |url=https://commentairecompose.fr/la-cigale-et-la-fourmi/ |site=commentaire composé}}.</ref>.
+
+[[Jean-Jacques Rousseau]] déconseillait d'apprendre la fable aux enfants, la considérant comme ambiguë et trop difficile à interpréter<ref>{{Lien web |titre=Lecture analytique de  ''La Cigale et la Fourmi'' |url=http://profelle.e-monsite.com/pages/sqce-1-argumentation/la-la-cigale-et-la-fourmi.html |site=e-monsite.com |brisé le=15 novembre 2026 |archive-url=https://web.archive.org/web/20190131145655/http://profelle.e-monsite.com/pages/sqce-1-argumentation/la-la-cigale-et-la-fourmi.html |archive-date=31 janvier 2019}}.</ref>.
+
+== Texte de la fable ==
+
+
+<br />{{vers | texte =
+La Cigale, ayant chanté
+Tout l'été,
+Se trouva fort dépourvue
+Quand la bise fut venue<ref>Quand la bise fut venue : c'est-à-dire l'hiver, quand le vent sec et froid (la bise) souffle du nord ou du nord-est.</ref> :
+Pas un seul petit morceau
+De mouche ou de vermisseau.
+Elle alla crier famine
+Chez la Fourmi sa voisine,
+La priant de lui prêter
+Quelque grain pour subsister
+Jusqu'à la saison nouvelle.
+« Je vous paierai, lui dit-elle,
+Avant l'Oût<ref>Oût : mois d'Août.</ref>, foi d'animal,
+Intérêt et principal. »
+La Fourmi n'est pas prêteuse :
+C'est là son moindre défaut<ref>La Fourmi n'a pas le défaut d'être prêteuse, elle ne commet pas l'imprudence de dilapider ses biens (pour la Fourmi, prêter est un défaut).</ref>.
+« Que faisiez-vous au temps chaud ?
+Dit-elle à cette emprunteuse<ref>Emprunteuse : Richelet souligne que le féminin a une connotation burlesque.</ref>.
+— Nuit et jour à tout venant<ref>À tout venant : à tous ceux qui venaient, qui passaient.</ref>
+Je chantais, ne vous déplaise.
+— Vous chantiez ? J’en suis fort aise.
+Eh bien ! Dansez maintenant. »
+|langue=fr
+|auteur = [[Jean de La Fontaine]]
+}}
+
+
+== Sources possibles de la fable ==
+[[Ésope]] en fournit une version (''[[La Cigale et la Fourmi]]'') à laquelle il donne une morale explicite : il faut se garder de la négligence, pour éviter les chagrins<ref>{{Lien web |langue=français grec |traducteur=Emile Chambry |titre=LA CIGALE ET LES FOURMIS |url=https://archive.org/details/EsopeFablesEmileChambry/page/n341/mode/2up |site=archive.org}}.</ref>.
+
+[[Marie de France (poétesse)|Marie de France]], inspirée par Ésope, écrit « Le Grillon et la Fourmi » au XII<sup>e</sup> siècle<ref>{{Lien web |auteur1=Charlotte Chaulin |titre=-Qui était Marie de France, auteure de fables bien avant Jean de la Fontaine ? - Geo.fr |url=https://www.geo.fr/histoire/qui-etait-marie-de-france-auteure-de-fables-bien-avant-jean-de-la-fontaine-215007 |site=Geo.fr |date=29 juin 2023}}.</ref>. Sa morale est également explicite : « Il ne faut vivre, on peut le voir,/ En insouciance et nonchaloir. / Mais, comme on le peut, tout au moins, / S’efforcer d’acquérir du bien. Qui est nanti est préféré / A qui vient geindre et quémander. »
+
+== Illustrations ==
+
+<gallery>
+La Fontaine003.JPG|Illustration de l'Imprimerie-librairie Quantin (Paris) ({{s-|XIX}}).
+La cigale et la fourmi illustration dore.jpg|Dessin de [[Gustave Doré]], gravé par [[Louis Édouard Fournier]], édition [[Louis Hachette]], 1868.
+Gustave Doré, La Cigale et la Fourmi.jpg|Dessin préparatoire de [[Gustave Doré]] vers 1868.
+JULES LEFEBVRE - La Cigale (National Gallery of Victoria, Melbourne, 1872. Óleo sobre lienzo, 186.7 x 123.8 cm).jpg|''[[La Cigale (Lefebvre)|La Cigale]]'', huile sur toile de [[Jules Lefebvre]] en 1872.
+Fables de La Fontaine - Epinal - La Cigale et la Fourmi.jpg|[[Image d'Épinal|Image d’Épinal]], estampe de E. Phosti (1895).
+Fables-01-cigale.jpg|Illustration de [[Benjamin Rabier]] (1906).
+Avelot - Fables de La Fontaine - La cigale et la fourmi.jpg|Illustration en silhouettes d'[[Henri Avelot]] (1932).
+</gallery>
+
+== Éditions ==
+<!-- Liste chronologique, non exhaustive-->
+* [[1668]] : édition de [[Claude Barbin (libraire)|Claude Barbin]], Paris ;
+* [[1838]] : édition [[Louis Hachette]], dessins de [[Gustave Doré]] (1832-1883), gravés par [[Louis Édouard Fournier]] (1857-1917).
+
+== Adaptations cinématographiques ==
+* [[1909 au cinéma|1909]] : ''[[La Cigale et la Fourmi (film, 1909)|La Cigale et la Fourmi]]'', [[Cinéma muet|film muet]] [[Cinéma français|français]] réalisé par [[Louis Feuillade]] ;
+* [[1910 au cinéma|1910]] : ''[[La Cigale et la Fourmi (film, 1910)|La Cigale et la Fourmi]]'', [[Cinéma muet|film muet]] [[Cinéma français|français]] réalisé par [[Georges Monca]] ;
+
+== Mise en musique, interprétations et adaptations ==
+La fable a été mise en musique par
+* [[Jacques Offenbach]] en 1842,
+* [[Camille Saint-Saëns]] en 1850 (?),
+* [[Benjamin Godard]] en 1872, [[Charles Gounod]] en 1882,
+* [[Charles Lecocq (compositeur)|Charles Lecoq]] en 1885,
+* [[s:fr:Auteur:Léopold Dauphin|Léopold Dauphin]] en 1898,
+* [[André Caplet]] en 1919, [[Dmitri Chostakovitch]] en 1921,
+* [[Maurice Delage (compositeur)|Maurice Delage]] en [[1931 en musique classique|1931]],
+* [[Marcelle de Manziarly]] en 1935, [[Francis Poulenc]] en 1940, [[Joseph Jongen]] en 1941,
+* [[Paul Hindemith]] en 1942,
+* par [[Charles Trenet]] et [[Django Reinhardt]] (qui l'ont interprétée) en 1941,
+* puis [[Ferenc Farkas]] en 1977,
+* [[Antal Doráti]] en 1981,
+* par [[Xavier Benguerel i Godó|Xavier Benguerel]] (1998).
+
+De nombreux humoristes ont parodié le texte de la fable : [[Pierre Perret]], [[Pierre Repp]], [[Pierre Péchin]], [[Pit et Rik]] ''(La Cicrane et la Frourmi'').
+
+== Autour de la fable ==
+[[Jean-Henri Fabre]] a relevé les erreurs de comportement des protagonistes : la cigale ne mange pas de mouches ou de vers et meurt à la fin de l'été ; elle ne peut donc « crier famine » auprès d'une fourmi qui, elle, dort l'hiver et, carnivore, n'amasse pas de grain<ref>{{Lien web |titre=Fable Jean de La Fontaine : la cigale et la fourmi |url=http://www.la-fontaine-ch-thierry.net/cigale.htm |site=la-fontaine-ch-thierry.net}}.</ref>. Néanmoins, cette dernière erreur peut être remise en cause, puisqu'il existe des [[Messor (genre)|fourmis granivores]].
+
+== Notes et références ==
+{{références}}
+
+== Voir aussi ==
+=== Articles connexes ===
+* [[Cicadidae|Cigale]] - [[Fourmi]]
+* [[Fables de La Fontaine]]
+* [[Liste des Fables de La Fontaine]]
+* [[Gratification différée]]
+* [[Test du marshmallow]]
+
+=== Bibliographie ===
+* {{Chapitre |prénom1=Ghislaine |nom1=Chagrot  |lien auteur1= |titre chapitre= « La Cigale et la Fourmi » illustrée ou les modes d’anthropomorphisation des insectes de la fable |auteurs ouvrage= Christiane Connan-Pintado (dir.) |titre ouvrage=L'insecte au miroir des livres pour la jeunesse |sous-titre ouvrage=Présences, représentations, discours |lieu=Clermont-Ferrand |éditeur=Presses universitaires Blaise-Pascal |collection= Littératures |année=2022 |DOI= 10.4000/books.pubp.7132 |isbn=978-2-38377-056-5 |lire en ligne=https://books.openedition.org/pubp/7267 |passage=253-273 }}.
+
+=== Liens externes ===
+{{Autres projets|commons=Category:La cigale et la fourmi|wikisource = La Cigale et la Fourmi }}
+* [http://www.la-fontaine-ch-thierry.net/cigale.htm  La Cigale et la Fourmi], [[musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+* {{Bases}}    
+* {{Autorité}}    
+* {{Dictionnaires}}
+* Fiche de [http://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373753/0001A?highlight=*&posInPage=94&bookmark=71602951-8358-4bd1-8d53-5e863199bb82&queryid=7dba811c-0835-40b9-9925-9ba1414979c4&searchType=num ''la Cigale et la fourmi (78 tours numérisé)''] , deux interprétations (une interprétation avec la Cigale sympathique et une autre interprétation avec la Fourmi sympathique) par [[Georges Berr]] (audio : 2 minutes 10 secondes) sur le site de la [[Médiathèque musicale de Paris]]
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373129/0001A La cigale et la fourmi] (78 tours numérisé) (audio : 55 secondes), interprétée par [[Jacques Charon]] sur le site de la Médiathèque Musicale de Paris
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374773/0001A?highlight=*&posInPage=12&bookmark=73acafa3-3f54-4cc3-8c4d-2b9d08986c11&queryid=57a9b2ba-3f8f-4c8a-aa94-c0ae16f506e7&searchType=all La cigale et la fourmi] (78 tours numérisé) (audio : 49 secondes), interprétée par [[François Périer]] sur le site de la Médiathèque Musicale de Paris
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0001A La cigale et la fourmi] (78 tours numérisé) (audio : 45 secondes), interprétée par [[Berthe Bovy]] sur le site de la Médiathèque Musicale de Paris
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375051/0001A Le loup et l'agneau - La cigale et la fourmi (fables en argot à la manière de Boby Forest)] racontées par [[Yves Deniaud (acteur)|Yves Deniaud]] (78 tours numérisé / audio : 2 minutes 12 secondes) sur le site de la Médiathèque Musicale de Paris
+* [https://gallica.bnf.fr/ark:/12148/bpt6k129255c.r=La%20Fontaine?rk=364808;4 La besace ; La cigale et la fourmi et Le loup et l'Agneau] (audio : 2 minutes 45 secondes ; 3 minutes 11 secondes), fables lues par [[Paul Œttly]] sur le site de la [[Bibliothèque nationale de France|Bibliothèque Nationale de France]]
+*[https://gallica.bnf.fr/ark:/12148/bpt6k129680r?rk=1437775;2 La cigale et la fourmi et Le corbeau et le renard ; Le loup et l'agneau et La mort et le bûcheron] (audio : 2 minutes 13 secondes ; 3 minutes 06 secondes) lues par [[Andrée de Chauveron]] et par M. Delbost sur le site de la Bibliothèque Nationale de France.
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{CLEDETRI:Cigale et la Fourmi, la}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Fourmi de fiction]]
+[[Catégorie:Cicadidae|-]]

@@ -1,0 +1,26 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Enivrez-vous&action=raw
+FETCHED: 2026-12-23
+{{titre en italique}}
+{{ébauche|poésie|littérature française}}
+{{Infobox Poème}}
+
+'''''Enivrez-vous''''' est un poème de [[Charles Baudelaire]], publié le {{date-|7 février 1864}} dans ''[[Le Figaro]]'' n°937<ref>{{Article|langue=fr|auteur1=[[Charles Baudelaire]]|titre=Enivrez-vous|périodique=[[Le Figaro]]|numéro=937|date=07-02-1864|lire en ligne={{Gallica|id=bpt6k270281t/f5}}|accès url=libre|pages=5}}</ref> puis repris dans le recueil posthume ''[[Petits poèmes en prose]]''.
+
+== Notoriété ==
+* Le poète et résistant arménien [[Missak Manouchian]] l'a traduit en arménien dans la revue littéraire ''[[Tchank]]'' en 1930<ref>{{Article|langue=hy|auteur1=[[Missak Manouchian]]|titre=Արբեցէ՛ք|traduction titre=Enivrez-vous|périodique=[[Tchank]]|numéro=2|date=01-08-1930|lire en ligne=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Ftert.nla.am%2Farchive%2FNLA%2520AMSAGIR%2FJanqP%2F1930%282%29.pdf%2Findex.html#federation=archive.wikiwix.com&tab=url|format=pdf|pages=21}}. Consulté le {{date|27|10|2025}}.</ref>.
+* Il a été mis en musique par [[Henri Dutilleux]] dans sa dernière œuvre ''Le temps, l'horloge'' en [[2007]].
+* [[Serge Reggiani]] l'a lu dans une interview et l'a enregistré dans un studio pour le mettre sur un disque. Ce poème fait de plus partie de son tour de chant lors de sa tournée en [[1993]], chanté juste avant Madame Nostalgie.
+* Le groupe franco-anglais [[Stereolab]] l'a mis en musique dans son album ''[[Peng!]]'' en [[1992]].
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes == 
+{{Autres projets|wikisource = Enivrez-vous}}
+{{Liens}}
+
+{{Palette|Charles Baudelaire}}
+{{Portail|littérature française|France au XIXe siècle|poésie|années 1860}}
+
+[[Catégorie:Petits poèmes en prose]]
+[[Catégorie:Poème de Charles Baudelaire]]

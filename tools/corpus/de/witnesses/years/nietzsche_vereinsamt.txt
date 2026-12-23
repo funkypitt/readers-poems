@@ -1,0 +1,60 @@
+SOURCE: https://de.wikipedia.org/w/index.php?title=Der_Freigeist/Vereinsamt&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article (wikitext)
+
+[[Datei:Nietzsche1882.jpg|miniatur|hochkant|Friedrich Nietzsche, 1882 (Photographie von [[Gustav Adolf Schultze]])]]
+
+'''Der Freigeist''' ist der letzte Titel eines [[Gedicht]]s von [[Friedrich Nietzsche]].
+Die 1884 geschriebenen Verse entstanden während seiner Arbeit am vierten Teil der philosophischen Dichtung ''[[Also sprach Zarathustra]]''.<ref>Jörg Schönert, Friedrich Nietzsche: „Der Freigeist“, in: Lyrik und Narratologie, Text-Analysen zu deutschsprachigen Gedichten vom 16. bis zum 20. Jahrhundert, de Gruyter, Berlin 2007, S. 186</ref>
+
+Nietzsche gab dem Gedicht unterschiedliche Überschriften wie ''Abschied'' und ''Heimweh'', ''Die Krähen schrei’n'', ''Aus der Wüste'' und schließlich ''Vereinsamt'', unter der es in gekürzter Form 1894 erstmals in ''Das Magazin für Literatur'' veröffentlicht wurde.
+
+Das Werk gilt als sein berühmtestes Gedicht<ref>Rüdiger Ziemann: Die Gedichte. In: Henning Ottmann (Hrsg.): Nietzsche-Handbuch. Leben, Werk, Wirkung. Metzler, Stuttgart u. a. 2000, S. 152</ref> und findet sich in zahlreichen Lyrik-Anthologien wie dem ''[[Der Große Conrady|Großen Conrady]]'' oder dem ''[[Der Ewige Brunnen|Ewigen Brunnen]]''.
+
+== Text: Der Freigeist (Vereinsamt) ==
+<poem>
+Die Krähen schrei’n
+Und ziehen schwirren Flugs zur Stadt;
+Bald wird es schnei’n
+Wohl dem, der jetzt noch Heimat hat!
+
+Nun stehst du starr,
+Schaust rückwärts ach! wie lange schon!
+Was bist du Narr
+Vor Winters in die Welt entfloh’n?
+
+Die Welt, ein Thor
+Zu tausend Wüsten stumm und kalt!
+Wer das verlor,
+Was du verlorst, macht nirgends Halt.
+
+Nun stehst du bleich,
+Zur Winter-Wanderschaft verflucht,
+Dem Rauche gleich,
+Der stets nach kälter’n Himmeln sucht.
+
+Flieg’, Vogel, schnarr’
+Dein Lied im Wüsten-Vogel-Ton!
+Versteck’, du Narr,
+Dein blutend Herz in Eis und Hohn!
+
+Die Krähen schrei’n
+Und ziehen schwirren Flugs zur Stadt :
+Bald wird es schnei’n,
+Weh dem, der keine Heimat hat
+
+Zweiter Teil: Antwort:
+
+Daß Gott erbarm’!
+Der meint, ich sehnte mich zurück
+In’s deutsche Warm.
+In’s dumpfe deutsche Stuben-Glück!
+
+Mein Freund, was hier
+Mich hemmt und hält, ist dein Verstand,
+Mitleid mit dir!
+Mitleid mit deutschem Quer-Verstand!
+</poem>
+
+== Form und Inhalt ==
+Der erste Teil des Gedichts umfasst sechs [[Strophe]]n mit jeweils vier ([[Hebung (Verslehre)|zwei]]- und vierhebigen) [[Jambus|jambischen]] Versen im einfachen [[Kreuzreim]]. Die zweite und fünfte Strophe weisen starke [[Enjambement]]s auf. Durch [[Alliteration]]en in Worten wie „Wüste“, „Winter“, „Wanderschaft“ oder „Halt“, „Heimat

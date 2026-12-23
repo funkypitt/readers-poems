@@ -1,0 +1,44 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=L%27Olive&action=raw
+FETCHED: 2026-12-23
+{{titre en italique|fr}}
+{{Voir homonymes|Olive (homonymie)}}
+{{Infobox Poème}}
+'''''L'Olive''''' est un [[recueil de poèmes]] publié par [[Joachim du Bellay]] entre [[1549]] et [[1550]]. L'auteur célèbre dans ce recueil une maîtresse imaginaire en s'inspirant de [[Pétrarque]].
+
+== Contexte ==
+[[Image:Joachim du Bellay.png|vignette|upright|[[Joachim du Bellay]].]]
+Du Bellay rédige en [[1549]] un manifeste, la ''[[Défense et illustration de la langue française]]'', considéré comme celui de la [[Pléiade (XVIe siècle)|Pléiade]], groupe de sept poètes (dont lui-même), [[Jacques Peletier du Mans]], [[Rémy Belleau]], [[Antoine de Baïf]], [[Pontus de Tyard]] et [[Étienne Jodelle]] réunis autour de leur mentor [[Pierre de Ronsard]]. Il s'agit d'une réponse à l'''Art poétique français'' de [[Thomas Sébillet]]<ref>{{harvsp|Tucker 2000|p=24}}</ref>. Ce texte théorique sert, selon George Hugo Tucker, aux trois recueils poétiques que Du Bellay publie l'année suivante : ''L'Olive'', ''L'Antérotique'' et ''Vers lyriques''<ref>{{harvsp|Tucker 2000|p=21}}</ref>.
+
+Publié une première fois en [[1549]] puis en [[1550]] <ref>[https://www.universalis.fr/encyclopedie/joachim-du-bellay/2-l-olive/ Fiche de L'Olive sur l'Encyclopedia Universalis], consultée le 7 octobre 2018</ref>{{,}}<ref name="Port73">{{Harvsp|Port|1978|p=73}}</ref>,  ''L'Olive'' est le premier recueil de sonnets de Du Bellay, imitant le style de l'italien [[Pétrarque]] et pouvant être considéré comme un ''[[Canzoniere]]'' à la française<ref>{{harvsp|Tucker 2000|p=23-24}}</ref>. Ce n'est néanmoins pas le premier recueil de ce type en France, puisque [[Maurice Scève]] avait publié cinq ans plus tôt, en 1544, son recueil ''Délie, objet de plus haute vertu''. Cependant, c'est le premier recueil de [[sonnet]] amoureux, quelques semaines avant ''Les Erreurs amoureuses'' de [[Pontus de Tyard]]<ref>François Roudaut, préface aux ''Regrets'' de Du Bellay, Paris, Le Livre de Poche, 2002, p.8</ref>.
+
+== Analyse ==
+''L'Olive'' comporte 50 sonnets écrits en 1549 mais en comportera 115<ref>[[Joachim Du Bellay]], ''L’Olive'', édition critique par Ernesta Caldarini, [[Droz (édition)|Droz]], « Textes littéraires français » 214, 2002, p. 36.</ref> à sa publication en 1550 chez Corrozet et L'Angelier<ref>{{Ouvrage|langue=fr|prénom1=Joachim Du Bellay|nom1=(1522?-1560)|titre=L'Olive - Joachim Du Bellay (1522?-1560) - Œuvre - Ressources de la Bibliothèque nationale de France|date=1549|lire en ligne=https://data.bnf.fr/fr/15599472/joachim_du_bellay_l_olive/|consulté le=2018-10-04}}</ref>.
+
+Le style est élevé, sinon abscons, bien que Du Bellay ait auparavant critiqué {{citation|l'obscurité}} de Maurice Scève<ref>{{harvsp|Tucker 2000|p=23}}</ref>. Il s'agit d'un véritable cycle combinant pétrarquisme et [[néo-platonisme]]. Ce cycle raconte essentiellement la plainte d'un amant privé de sa Dame. Le style élevé est là pour suggérer l'aura divine de la femme aimée<ref>{{harvsp|Noirot-Maguire}}, premier paragraphe de l'article</ref>.
+
+== Réception ==
+La réception de ''L'Olive'' s'inscrit dans les polémiques autour des théories présentées dans la ''Défense et illustration de la langue française''. Dans sa préface à sa traduction d'Iphigénie, Thomas Sébillet réplique à Du Bellay que ses théories et ses œuvres ne conduisent qu'à faire des œuvres de plagiat<ref>{{harvsp|Tucker 2000|p=26 et 141}}</ref>. [[Barthélemy Aneau|Barthélémy Aneau]], dans ''Le Quintil horacien'', accuse également Du Bellay d'abandonner les formes françaises pour utiliser des formes étrangères, faisant ainsi un acte antipatriotique<ref>{{harvsp|Tucker 2000|p=26}}</ref>. Du Bellay réaffirme ses convictions dans la seconde préface à ''L'Olive'', rédigée en réponse à ces objections en {{date-|octobre 1550}}.
+
+== Bibliographie ==
+* {{Ouvrage|id=Gadoffre|auteur=[[Gilbert Gadoffre]]|titre=Du Bellay et le sacré|lieu=[[Paris]]|éditeur=[[Gallimard]], coll. Tel|année=1978}}.
+* {{Ouvrage|id=Rieu|auteur=Josiane Rieu|titre=L'esthétique de Du Bellay|lieu=Paris|éditeur=[[SEDES]]|année=1994}}.
+* {{Ouvrage|id=Tucker 2000|auteur=George Hugo Tucker|titre=Les Regrets et autres œuvres poétiques|éditeur=Gallimard, coll. "Foliothèque"|lieu=Paris|année=2000}}.
+* {{Ouvrage|id=Roger-Vasselin|auteur=Bruno Roger-Vasselin|titre=Du Bellay, une révolution poétique ? La Deffence, et illustration de la langue françoyse & l'Olive (1549-1550)|éditeur=[[PUF]]|lieu=Paris|année=2007}}.
+* {{Ouvrage | auteur = [[Célestin Port]]| titre =Dictionnaire historique, géographique et biographique de Maine-et-Loire et de l'ancienne province d'Anjou|sous-titre = D-M | tome = 2 | éditeur=H. Siraudeau et Cie | numéro d'édition= 2 | lieu = [[Angers]] | année =1978 |pages totales= | bnf = 346493103}}
+* {{Article|id=Noirot-Maguire|auteur=Corinne Noirot-Maguire|titre=L'Olive de 1550 : l'épreuve de la fascination idolâtre|lieu=Paris|revue=L'information littéraire|date=2008|numéro=60|pages=44-51}} ([https://www.cairn.info/revue-l-information-litteraire-2008-1-page-44.htm Lire en ligne])
+
+== Notes et références ==
+<references />
+
+== Voir aussi ==
+{{Autres projets|wikisource=L'Olive}}
+
+=== Liens externes ===
+{{liens}}
+* [https://www.lettres-et-arts.net/histoire-litteraire-moyen-age-16eme/olive-bellay+8 L’Olive de Du Bellay Étude du sonnet 92 de L'Olive de 1550 de Du Bellay]
+
+{{Portail|poésie|littérature française|Renaissance|Royaume de France}}
+
+{{DEFAULTSORT:Olive}}
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Œuvre de Joachim du Bellay]]

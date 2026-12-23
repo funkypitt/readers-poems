@@ -1,0 +1,21 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Ode_on_a_Grecian_Urn&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|1819 poem by John Keats}}
+{{pp-move}}
+{{Use dmy dates|date=April 2022}}
+[[File:keats urn.jpg|thumb|alt=A fine-line drawing of an urn. It is tall, with high scrolled handles. Around the middle is a frieze of figures, of which four can be seen. From left to right, a naked man with a helmet and sword, a dancing woman in a flowing garment, a robed woman carrying a spear and a naked man with a cloak hanging from his shoulder. The drawing is inscribed "By John Keats".|Tracing of an engraving of the [[Sosibios Vase|Sosibios vase]] by [[John Keats|Keats]]]]
+
+"'''Ode on a Grecian Urn'''" is a poem written by the English [[Romantic poetry|Romantic poet]] [[John Keats]] in May 1819, first published anonymously in ''Annals of the Fine Arts for 1819''<ref>{{Cite web|url=https://babel.hathitrust.org/cgi/pt?id=mdp.39015012982370&view=1up&seq=148|title=Annals of the fine arts. v.4 1819|website=HathiTrust|language=en|access-date=2019-08-31}}</ref> (see [[1820 in poetry]])''.''
+
+The poem is one of the "[[John Keats's 1819 odes|Great Odes of 1819]]", which also include "[[Ode on Indolence]]", "[[Ode on Melancholy]]", "[[Ode to a Nightingale]]", and "[[Ode to Psyche]]". Keats found existing forms in poetry unsatisfactory for his purpose, and in this collection he presented a new development of the [[ode]] form. He was inspired to write the poem after reading two articles by English artist and writer [[Benjamin Haydon]]. Through his awareness of other writings in this field an
+
+[...]
+
+<ref>Magunson 1998 p. 208</ref> He may have recalled his experience with the Elgin Marbles<ref>Gittings 1968 p. 319</ref> and their influence on his [[sonnet]] "On Seeing the Elgin Marbles".<ref>Gumpert 1999</ref> Keats was also exposed to the [[Townley Vase|Townley]], [[Borghese Vase|Borghese]], and Holland House vases and to the classical treatment of subjects in [[Robert Burton (scholar)|Robert Burton's]] ''[[The Anatomy of Melancholy]]''. Many contemporary essays and articles on these works shared Keats's view that classical Greek art was both idealistic and captured Greek virtues. Although he was influenced by examples of existing Greek vases, in the poem he attempted to describe an ideal artistic type, rather than a specific original vase.<ref>Motion 1999 pp. 390–391</ref><ref>{{Cite journal |last=Chamberlain |first=Tim |date=2005 |title=The Elusive Urn |url=https://www.academia.edu/1532559 |journal=The British Museum Magazine |issue=52 |pages=36–38 |archive-date=20 January 2025 |access-date=6 June 2024 |archive-url=https://web.archive.org/web/20250120033515/https://www.academia.edu/1532559 |url-status=dead }}</ref>
+
+Although "Ode on a Grecian Urn" was completed in May 1819, its first printing came in January 1820 when it was published with "Ode to a Nightingale" in the ''Annals of Fine Art'', an art magazine that promoted views on art similar to those Keats held.<ref>Motion 1999 p. 390</ref> Following the initial publication, the ''Examiner'' published Keats's ode together with Haydon's two previously published articles.<ref>MacGillivray 1938 pp. 465–466</ref> Keats also included the poem in his 1820 collection ''Lamia, Isabella, The Eve of St Agnes, and Other Poems''.<ref>Matthews 1971 pp. 149, 159, 162</ref>
+
+==Structure==
+In 1819, Keats had attempted to write sonnets, but found that the form did not satisfy his purpose because the pattern of rhyme worked against the tone that he wished to achieve. When he turned to the ode form, he found that the standard [[Pindar]]ic form used by poets such as [[John Dryden]] was inadequate for properly discussing philosophy.<ref>Gittings 1968 pp. 310–311</ref> Keats developed his own type of ode in "Ode to Psyche", which preceded "Ode on a Grecian Urn" and other odes he wrote in 1819. Keats's creation established a new poetic tone that accorded with his aesthetic ideas about poetry. He further altered this new form in "Ode to a Nightingale" and "Ode on a Grecian Urn" by adding a secondary voice within the ode, creating a dialogue

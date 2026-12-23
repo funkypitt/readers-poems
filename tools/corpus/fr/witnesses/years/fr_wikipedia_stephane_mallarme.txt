@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=St%C3%A9phane_Mallarm%C3%A9&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+Stéphane Mallarmé commence à être connu d'un plus large public à partir de 1884 seulement quand [[Paul Verlaine]] l'inscrit dans sa série des ''[[Les Poètes maudits|Poètes maudits]]'' et que Joris-Karl Huysmans, la même année, le loue dans son roman ''A Rebours''. Mallarmé écrira par la suite sa poésie "Prose pour des Esseintes" en guise de remerciement.
+
+En 1887, il fait paraître une édition de ses ''Poésies'' qui montrent sa recherche stylistique, comme dans le ''[[Sonnet en X]]'', {{citation|Ses purs ongles très haut dédiant leur onyx}}, ou le sonnet en octosyllabes ''Une dentelle s'abolit'' ({{citation|Une dentelle s'abolit / Dans le doute du Jeu suprême / À n'entrouvrir comme un blasphème / Qu'absence éternelle de lit}}). Son ambition d'écrire un poème absolu trouve son aboutissement dans un poème graphique de 1897, ''[[Un coup de dés jamais n'abolira le hasard]]'', qui est jugé [[hermétisme|hermétique]] dès sa parution. En 1899, un an après sa mort, paraîtra le recueil intitulé ''Poésies'' chez l'éditeur Deman. Le reproche d'hermétisme restera attaché à l'art mallarméen.
+
+Porteur de modernité et proche des avant-gardes en art comme en littérature, il est reconnu comme un maître par les poètes de la jeune génération, d'[[Henri de Régnier]] et des [[Symbolisme (art)|symbolistes]] à [[Paul Valéry]]. Mallarmé se révèle avoir été l'instigateur, dans la seconde moitié du {{S-|XIX}}, d'un renouveau de la [[poésie]] dont l'influence se mesure encore sur des poètes comme [[Yves Bonnefoy]].

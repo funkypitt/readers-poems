@@ -1,0 +1,40 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Louis_Duchosal&action=raw
+FETCHED: 2026-12-23
+{{voir homonymes|Duchosal}}
+{{Ébauche|écrivain suisse}}
+{{Infobox Biographie2
+|charte=écrivain
+}}
+
+'''Louis Duchosal''', né à [[Genève]] le {{date de naissance|12|avril|1862}} et mort le {{date de décès|28|février|1901}} aux [[Les Eaux-Vives|Eaux-Vives]], était un [[écrivain]] et [[poète]] [[suisse]].
+Atteint de paralysie (ataxie locomotrice) dès son adolescence, il se plongea dans les livres et les études en autodidacte. Il se fit un nom dans le journalisme et les milieux littéraires romands des années 1880 et 1890, publiant articles et poèmes dans des revues. Il fut ensuite bibliothécaire de l'[[Institut national genevois]], et figura parmi les créateurs de la ''Revue de Genève'' en [[1886]]. Sa poésie est de tendance [[symbolisme (art)|symboliste]].
+<gallery>
+File:Louis Duchosal par Pierre-Eugène Vibert.jpg|Portrait gravé par [[Pierre-Eugène Vibert|P.-E. Vibert]] (1917)
+Louis Duchosal plaque.jpg|Rue de Rive à Genève
+</gallery>
+== Bibliographie ==
+*''Le Guet'', comédie en un acte (1890)
+*''Le Livre de Thulé'' (1891)
+*''La Forêt Enchantée'' (1892)
+*''Le Rameau d'or'' (1894)
+*''Derniers vers'' (1905)
+*''Posthuma'' (1910)
+
+== Liens externes ==
+{{Autres projets
+| wikisource = Louis Duchosal
+}}
+* {{autorité}}
+*{{DHS|15939|auteur=|rm=|date=}}
+
+{{Portail|Genève|poésie}}
+
+{{DEFAULTSORT:Duchosal, Louis}}
+
+[[Catégorie:Poète suisse romand]]
+[[Catégorie:Écrivain suisse d'expression française]]
+[[Catégorie:Naissance en avril 1862]]
+[[Catégorie:Décès en février 1901]]
+[[Catégorie:Naissance à Genève]]
+[[Catégorie:Décès dans le canton de Genève]]
+[[Catégorie:Décès à 38 ans]]

@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Music%2C%20When%20Soft%20Voices%20Die
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Music, When Soft Voices Die" is a poem by Percy Bysshe Shelley, written in 1821 and first published in the collection Posthumous Poems of Percy Bysshe Shelley in 1824 in London by John and Henry L. Hunt with a preface by Mary Shelley. The poem is one of the most anthologised, influential, and well-known of Shelley's works.

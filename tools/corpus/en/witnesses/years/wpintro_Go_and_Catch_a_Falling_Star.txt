@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Go%20and%20Catch%20a%20Falling%20Star
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+Song: Go and Catch a Falling Star, also known simply as Song, is a poem by John Donne, one of the leading English metaphysical poets. Probably first passed round in manuscript during the final decade of the 16th century, it was not published until the first edition of Donne's collected poems in 1633 - two years after the poet's death. The poem conveys a humorously misogynistic theme that criticizes women's supposedly inevitable infidelity. It is written in a lyrical form consisting of three stanzas rhyming ABABCCDDD, with lines that vary in length in a regular sequence. The first stanza demands a variety of impossible feats and the second suggests a life-long journey in search of the marvellous. For the speaker, finding female constancy is an impossibility or - the third stanza reflects - should such a rarity be discovered, it would not last.

@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=She%20Walks%20in%20Beauty
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"She Walks in Beauty" is a short lyrical poem in iambic tetrameter written in 1814 by Lord Byron. It is one of Byron's most famous and popular works. The poem appeared in Hebrew Melodies, published by John Murray in London in 1815.

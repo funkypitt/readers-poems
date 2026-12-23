@@ -1,0 +1,70 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Ae_Fond_Kiss_(song)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1791 song by Robert Burns}}
+{{Use dmy dates|date=September 2022}}
+{{Listen|filename=Ae Fond Kiss.ogg|title=Ae Fond Kiss|description=The tune for ''Ae Fond Kiss''}}
+"'''Ae Fond Kiss'''" is a [[Scots language|Scots]] song written by [[Robert Burns]] in 1791. It is Burns's most recorded love song.
+
+==History==
+[[File:The grave of 'Clarinda', Canongate Kirkyard.jpg|thumb|Grave of "Clarinda" in [[Canongate Kirkyard]]]]
+After the publication of his collected poems, the [[Kilmarnock volume]], Burns regularly travelled and stayed at [[Edinburgh]]. While there he established a platonic relationship with Mrs [[Agnes Maclehose]] and they began a regular correspondence using the pseudonyms "Clarinda" and "Sylvander". Burns wrote "Ae fond kiss" after their final meeting and sent it to Maclehose on 27 December 1791 before she departed Edinburgh for Jamaica to be with her estranged husband.<ref name="aeFondBBC">{{cite web |url=https://www.bbc.co.uk/arts/robertburns/works/ae_fond_kiss/|title=Ae Fond Kiss |last1=Gray |first1=Pauline |last2=O'Rourke|first2=Danny |website=[[BBC]] |publisher=BBC |access-date=23 January 2014}}</ref><ref name=AFKms>{{cite web|url = http://digital.nls.uk/robert-burns/edinburgh/ae-fond-kiss.html|title = Robert Burns: 1759–1796: Ae fond kiss |type=facsimile of manuscript |date = 2014|website = National Library of Scotland|access-date = 23 January 2014|archive-date = 2 February 2014|archive-url = https://web.archive.org/web/20140202162218/http://digital.nls.uk/robert-burns/edinburgh/ae-fond-kiss.html|url-status = dead}}</ref>
+
+The letter<ref name=AFKms/> is held by [[National Library of Scotland]] as part of the Watson Autograph collection of manuscripts.<ref>{{cite web |url=http://digital.nls.uk/robert-burns/manuscripts/watson.html |title=The Watson Autograph collections: MSS 586-587 |author=<!--Staff writer(s); no by-line.--> |date=2014 |website=National Library of Scotland |access-date=23 January 2014 |archive-date=2 February 2014 |archive-url=https://web.archive.org/web/20140202162215/http://digital.nls.uk/robert-burns/manuscripts/watson.html |url-status=dead }}</ref>
+
+Burns's original setting of three verses in eight lines was set to the tune of "Rory Dall's Port". The musical score<ref>{{cite web|url=http://digital.nls.uk/87798712|title=Rory Dall's Port|publisher=National Library of Scotland|type=digital facsimile}}</ref> was published in the collection of Scottish folks songs known as the ''[[Scots Musical Museum]]''. (The melody playable on the link here is not "Rory Dall's Port", but perhaps is now more associated with the words than the original.)
+
+== Lyrics ==
+[[File:Close-up of the inscription (OpenBenches 6872).jpg|thumb|The first line on a memorial plaque]]
+
+:{{lang|sco|Ae fond kiss, and then we sever;}}
+:{{lang|sco|Ae fareweel, alas, for ever!}}
+:{{lang|sco|Deep in heart-wrung tears I'll pledge thee,}}
+:{{lang|sco|Warring sighs and groans I'll wage thee!}}
+:{{lang|sco|Who shall say that Fortune grieves him}}
+:{{lang|sco|While the star of hope she leaves him?}}
+:{{lang|sco|Me, nae cheerfu' twinkle lights me,}}
+:{{lang|sco|Dark despair around benights me.}}
+
+:{{lang|sco|I'll ne'er blame my partial fancy;}}
+:{{lang|sco|Naething could resist my Nancy;}}
+:{{lang|sco|For to see her was to love her,}}
+:{{lang|sco|Love but her, and love for ever.}}
+:{{lang|sco|Had we never loved sae kindly,}}
+:{{lang|sco|Had we never loved sae blindly,}}
+:{{lang|sco|Never met—or never parted,}}
+:{{lang|sco|We had ne'er been broken-hearted.}}
+
+:{{lang|sco|Fare thee weel, thou first and fairest!}}
+:{{lang|sco|Fare thee weel, thou best and dearest!}}
+:{{lang|sco|Thine be ilka joy and treasure,}}
+:{{lang|sco|Peace, enjoyment, love, and pleasure!}}
+:{{lang|sco|Ae fond kiss, and then we sever!}}
+:{{lang|sco|Ae fareweel, alas, for ever!}}
+:{{lang|sco|Deep in heart-wrung tears I'll pledge thee,}}
+:{{lang|sco|Warring sighs and groans I'll wage thee!}}
+
+===Glossary===
+* {{lang|sco|ae}} (pronounced {{IPA|sco|eː|}} {{respell|AY}} or {{IPA|sco|jeː|}} {{respell|YAY}}) = one<ref>{{Cite book|url=https://archive.org/details/cu31924081114674/page/n17|title=Lowland Scots Pronunciation|date=n.d.|first=Marjory|last=Kennedy-Fraser|location=Glasgow|publisher=Paterson Sons & Co.|page=12}}</ref><ref>{{cite web |url=https://dsl.ac.uk/entry/snd/ae |title=AE, YAE, adj. |publisher=Dictionaries of the Scots Language |access-date=12 June 2026}}</ref>
+* {{lang|sco|ilka}} = every
+* {{lang|sco|Nancy}} = pet form of Agnes
+* {{lang|sco|sae}} = so
+
+== Recordings ==
+* [[Steve Harley]] – on ''[[Uncovered (Steve Harley album)|Uncovered]]'' (2020)<ref>{{cite web|url=https://www.allmusic.com/album/uncovered-mw0003342827 |title=Uncovered - Steve Harley &#124; Songs, Reviews, Credits |publisher=AllMusic |date=2020-02-21 |access-date=2020-04-06}}</ref>
+* [[Fairground Attraction]] – on ''[[Ay Fond Kiss]]'' (1990)
+
+== References ==
+{{Wikisource|Ae Fond Kiss, and Then We Sever}}
+{{Reflist}}
+
+{{Robert Burns}}
+{{Authority control}}
+
+[[Category:Poetry by Robert Burns]]
+[[Category:1790s songs]]
+[[Category:1791 in Scotland]]
+[[Category:1791 poems]]
+[[Category:Songs with lyrics by Robert Burns]]
+[[Category:Scots-language works]]

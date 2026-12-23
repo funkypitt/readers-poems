@@ -1,0 +1,148 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=La_Laiti%C3%A8re_et_le_pot_au_lait&action=raw
+FETCHED: 2026-12-23
+{{Infobox Livre
+ | titre              = La Laitière et le pot au lait
+ | auteur             = [[Jean de La Fontaine]]
+ | genre              = [[Fable]]
+ | pays               = {{France}}
+ | lieuparution       = [[Paris]]
+ | éditeur            = [[Hachette Livre|L. Hachette]]
+ | dateparution       = [[1868 en littérature|1868]]
+ | image              = La Laitiere et le Pot au Lait.jpg
+ | légende            = ''La Laitière et le pot au lait'', illustration par [[Gustave Doré]], {{S-|XIX}}.
+ | dessinateur        = [[Gustave Doré]].
+ | artiste_couverture = 
+ | série              = 
+ | collection         = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[Le Coche et la Mouche]]
+ | suivant            = [[Le Curé et le Mort]]
+}}
+
+'''''La Laitière et le pot au lait''''' est la neuvième ou dixième (selon certaines éditions) [[fable]] du [[Livre VII des Fables de La Fontaine|livre {{VII}}]] du second recueil des ''[[Fables de La Fontaine]]'', édité pour la première fois en [[1678]].
+
+[[Fichier:PL Jean de La Fontaine Bajki 1876 434.png|centré|vignette|Illustration de [[Gustave Doré]].]]
+[[Fichier:P1140999 Cognacq-Jay JB Huet La Laitière rwk.jpg|vignette|''La Laitière'' de [[Jean-Baptiste Huet]] ([[musée Cognacq-Jay]]).]]
+[[Fichier:Grandville - Fables de La Fontaine - 07-10 . La Laitiere et le Pot au Lait.jpg|alt=|vignette|Dessin de [[Grandville]].]]
+
+== Sources ==
+La Fontaine s'est inspiré<ref name=Michel>La Fontaine, ''Fables. Tome second'', par Pierre Michel et Maurice Martin, Paris, Bordas, 1967, {{p.|43}}.</ref> d'une fable de [[Bonaventure des Périers]] intitulée « Comparaison des alquemistes à la bonne femme qui portait une potée de lait au marché » (publié après la mort du conteur en [[1558]])<ref group="n">{{Lien web |titre=Nouvelles récréations et joyeux devis, Lyon, 1561 |url=http://xtf.bvh.univ-tours.fr/xtf/view?docId=tei/B693836101_A489170/B693836101_A489170_tei.xml&chunk.id=n15 |site=xtf.bvh.univ-tours.fr |consulté le=2023-02-21 |extrait=Et ne les (les Alquemistes) sauroit-on mieux comparer qu'à une bonne femme qui portoit une potée de laict au marché, faisant son compte ainsi: qu'elle la vendroit deux liards: de ces deux liards elle en achèteroit une douzaine d'œufs, lesquels elle mettroit couver, et en auroit une douzaine de poussins: ces poussins deviendroient grands, et les feroit chaponner: ces chapons vaudroient cinq sols la piece, ce seroit un escu et plus, dont elle achèteroit deux cochons, male et femelle: qui deviendroient grands et en feroient une douzaine d'autres, qu'elle vendroit vingt sols la pièce; après les avoir nourris quelque temps, ce seroient douze francs, dont elle achèteroit une jument, qui porteroit un beau poulain, lequel croistroit et deviendroit tant gentil: il sauteroit et feroit Hin. Et en disant Hin, la bonne femme, de l'aise qu'elle avoit en son compte, se prit à faire la ruade que feroit son poulain: et en ce faisant sa potée de laict va tomber, et se répandit toute. Et voilà ses œufs, ses poussins, ses chapons, ses cochons, sa jument et son poulain, tous par terre.}}</ref>.
+
+Bonaventure des Périers s'était lui-même inspiré d'une fable de [[Nicolas de Pergame]], auteur du ''Dialogus creaturarum moralisatus'' ([[1482]]). Dans celle-ci, une jeune femme, transportant du lait à la ville, s'arrête au bord d'un fossé et se met à imaginer de fructueuses plus-values. De profit en profit, elle en arrive à l'opulence et fait un beau mariage : {{citation bloc|Étant ainsi merveilleusement charmée et ravie par cette rêverie intérieure, et songeant quelle grande joie elle aurait à se voir conduite à l'église par son mari à cheval, elle s'écria : « Allons ! Allons ! » En ce disant, elle frappa la terre de son pied, croyant éperonner le cheval ; mais son pied glissa ; elle tomba dans le fossé, et tout son lait se répandit<ref>Texte traduit du latin dans Henri Régnier, ''Œuvres de J. de La Fontaine'', tome 2, Paris, Hachette, 1884, {{p.|148}}. Cité par [[Christian Vandendorpe]], « [https://www.academia.edu/9162715/Actions_manqu%C3%A9es_et_imaginaire Actions manquées et imaginaire] », {{p.|4}}.</ref>.}}
+
+Nicolas de Pergame avait emprunté son sujet à [[Jacques de Vitry]], qui utilise une histoire similaire dans un ''[[exemplum]]'' recueilli dans ses ''Sermones vulgares'' ([[1240]]), mais la raison du faux mouvement est légèrement différente : {{citation bloc|Elle s'arrête au bord d'un fossé et calcule ce qu'elle pourra bien acheter avec le produit de la vente. Elle achèterait un poussin et le nourrirait jusqu'à ce qu'il devienne une poule, dont les œufs lui donneraient nombre de poussins ; ceux-ci vendus, elle achèterait un porc qu'elle engraisserait et qu'elle vendrait pour acheter un poulain et elle le nourrirait jusqu'à ce qu'on puisse monter dessus : « Je le monterai et le conduirai au pâturage en disant ''Io! Io!'' ». En disant cela, elle se mit à bouger les pieds et les talons comme si elle avait des éperons et se mit à battre des mains de joie<ref>Jacques de Vitry, ''The exempla or Illustrative stories from the Sermones vulgares'', Édités par Thomas F. Crane, New York : Burt Franklin, 1971, {{p.|20}}.</ref>.}} 
+
+Selon [[Friedrich Max Müller|Max Müller]]<ref>Max Müller, « On the migration of fables » in ''Chips from a german workshop'', IV, New York, 1876,  {{p.|139-198}}.</ref>, cette histoire est en fait une variante d'un récit du ''[[Pañchatantra]]'', « Le Brâhmane qui brisa les pots »<ref group=n>{{citation|Dans la ville de Dévikota, il y avait un brâhmane nommé Dévasarman. Pendant l'équinoxe du printemps, ce brâhmane trouva un plat qui était plein de farine d'orge. Il prit ce plat ; puis il alla coucher chez un potier, dans un hangar où il y avait une grande quantité de vases. Pour garder sa farine, il prit un bâton qu'il tint dans sa main, et, pendant la nuit, il fit ces réflexions : « Si je vends ce plat de farine, j'en aurai dix kapardakas ; avec ces dix kapardakas, j'achèterai des jarres, des plats et d'autres ustensiles, que je revendrai. Après avoir ainsi augmenté peu à peu mon capital, j'achèterai du bétel, des vêtements et différents objets. Je revendrai tout cela, et, quand j'aurai amassé une grande somme d'argent, j'épouserai quatre femmes. Je m'attacherai de préférence à celle qui sera la plus belle ; et, lorsque ses rivales jalouses lui chercheront querelle, je ne pourrai pas retenir ma colère, et je les frapperai ainsi avec mon bâton. » En disant ces mots, il se leva et lança son bâton. Le plat d'orge fut mis en morceaux, et une grande quantité de vases furent brisés. Le potier accourut à ce bruit, et, voyant ses pots dans un pareil état, il fit des reproches au brâhmane, et le chassa de son hangar.}} Texte dans Edouard Lancereau, ''Hitopadesa ou l'instruction utile''. Traduit du sanscrit. Paris, Jannet, 1855, {{p.|182}}. [https://gallica.bnf.fr/ark:/12148/bpt6k27732m/f192.image En ligne]</ref>. Jacques de Vitry aurait pris connaissance de cet ouvrage indien alors qu'il était évêque de [[Saint-Jean-d'Acre]], en Palestine, entre [[1216]] et [[1226]]. De fait, la parenté entre les deux récits est évidente : {{citation bloc|Dans chacun de ces récits, nous sommes en présence d'un personnage pauvre qui, à partir d'un bien extrêmement modeste en sa possession, imagine une série de transactions marchandes très fructueuses grâce auxquelles il arrive à l'opulence. Et c'est au moment précis où il jouit de cette situation qu'un mouvement moteur parasite, engendré par son excitation ou sa colère, lui fait perdre le peu qu'il possédait<ref>[[Christian Vandendorpe]], « [https://www.academia.edu/9162715/Actions_manqu%C3%A9es_et_imaginaire Actions manquées et imaginaire] », {{p.|5}}.</ref>.}}
+
+Le texte indien du ''Pañchatantra'', rédigé vers le {{-s-|III}}, a été traduit en persan en [[570]]. Il a ensuite fait l'objet d'une traduction-adaptation en arabe vers 750, sous le titre [[Pañchatantra#La version arabo-persane : Le Livre de Kalîla et Dimna|''Kalîla et Dimna'']], ouvrage qui sera ensuite traduit en grec et en hébreu. Ce livre est traduit en espagnol en [[1251]] sous le titre ''[[Calila y Dimna]]''. 
+
+Un certain nombre des récits du ''Calila y Dimna'' seront repris dans ''[[Le Comte Lucanor|El Conde Lucanor]]'', un recueil d'''[[Exemplum|exempla]]'' et de contes moralisants rédigé par [[Don Juan Manuel]] vers [[1335]]. On y trouve cette fable dans le septième ''[[exemplum]]'' : il s'agit d'une femme qui va au marché, avec un pot de miel sur la tête, et qui, imaginant les fructueuses opérations qu'elle fera avec l'argent de la vente, s'enthousiasme au point qu'elle éclate de rire et se frappe le front, brisant ainsi le pot<ref>{{Lien web |langue=es |titre=Conde Lucanor:Ejemplo 7 - Wikisource |url=https://es.wikisource.org/wiki/Conde_Lucanor:Ejemplo_7 |site=es.wikisource.org |consulté le=2023-02-21}}</ref>. 
+
+Une autre traduction du texte arabe est faite en latin en [[1278]], par [[Jean de Capoue]] sous le titre ''Directorium Humanae Vitae''. En [[1644]], [[Gilbert Gaulmin]] traduit en français une version persane du ''[[Pañchatantra]]'', qu'il publie sous le titre ''Le Livre des lumières ou la Conduite des Rois, composée par le sage Pilpay Indien, traduite en français par David Sahid, d’Ispahan, ville capitale de Perse''<ref>Auguste Louis Armand Loiseleur-Deslongchamps, ''[https://books.google.ca/books?id=q_MyAQAAMAAJ&dq=Le+Livre+des+lumi%C3%A8res+ou+la+Conduite+des+Rois,+compos%C3%A9e+par+le+sage+Pilpay+Indien&hl=fr&source=gbs_navlinks_s Essai sur les fables indiennes et sur leur introduction en Europe]'', 1838</ref>. Le jésuite [[Pierre Poussines]] en fait aussi une traduction en [[1666]] sous le titre ''Specimen sapientiæ Indorum veterum'' (« Modèle de la sagesse des anciens Indiens »), mais en s'appuyant sur la version grecque de [[Syméon Seth]]<ref>Nicole Cottard, « Le Livre de Kalila et Dimna », dans Jean Glenisson, ''Le Livre au Moyen Âge'', Brepols, 1988, {{p.|144-145}}.</ref>. [[Jean de La Fontaine|La Fontaine]] reconnaît sa dette à l'égard de la source indienne dans la préface de sa seconde collection de ''Fables'' et fait plusieurs fois mention de Pilpay (XII, 2 ; XII, 15), mais cette fable ne fait pas partie de ces recueils.
+
+Une histoire similaire, avec un ermite qui brise un pot de beurre (ou de [[saindoux]], selon les éditions), est racontée dans le conte ''{{Lien|langue=de|trad=Geschichte des Einsiedlers mit dem Schmalz|Histoire du saint homme et de sa cruche de beurre}}''. Celui-ci est présent dans certaines [[Liste des contes des Mille et Une Nuits|versions des ''Mille et Une Nuits'']], dont celle de [[Jamel Eddine Bencheikh]] et [[André Miquel]] (2005).
+
+Cette histoire est évoquée par [[François Rabelais|Rabelais]] dans son ''Gargantua'' ([[1535]]), mais le héros en est un cordonnier : {{citation|J'ay grand peur que toute cette entreprinse sera semblable à la farce du pot au laict, duquel un cordonnier se faisoit riche par resverie ; puis, le pot cassé, n'eut de quoy disner.}}<ref>Rabelais, ''[[s:Gargantua/Édition Juste, 1535|Gargantua]]'', Livre I, chap. XXXIII, {{p.|121}}.</ref>.
+
+== Texte de la fable ==
+[[Fichier:De melkboerin en de kan met melk (titel op object) Fabel van La Fontaine (serietitel op object) Imagerie Artistique Série 6 (serietitel op object), RP-P-OB-205.857.jpg|vignette|''La Laitière et le pot au lait'', traduit en néerlandais, illustré par [[Hermann Vogel (illustrateur français)|Hermann Vogel]].]]
+[[Fichier:La Perrette illustration in The Original Fables of La Fontaine.png|vignette|Illustration de 1913.]]
+[[Fichier:The fables of La Fontaine (1853) (14778111911).jpg|vignette|Illustration de 1853.]]
+{{vers | texte =
+Perrette, sur sa tête ayant un Pot au lait
+            Bien posé sur un coussinet,
+Prétendait<ref group=N>Espérait.</ref> arriver sans encombre à la ville.
+Légère et court vêtue elle allait à grands pas,
+Ayant mis ce jour-là, pour être plus agile,
+            Cotillon<ref group=N>Petite jupe, jupon, jupe de dessous plus courte, « se dit particulièrement de celle des enfants, des paysannes ou des petites gens (dictionnaire de Furetière).</ref> simple, et souliers  plats.
+            Notre laitière ainsi troussée<ref group=N>Vêtue, habillée.</ref>
+            Comptait déjà dans sa pensée
+Tout le  prix de son lait, en employait l’argent ;
+Achetait un cent d’œufs<ref group=N>Cent œufs, c'est beaucoup pour un pot de lait (ce que donne par jour une vache) ; elle peut de façon plus réaliste espérer ce que pond une poule, c'est-à-dire de dix à quinze œufs.</ref>, faisait triple couvée :
+La  chose allait à bien par son soin diligent.
+            « Il m’est, disait-elle, facile
+D’élever des poulets autour de ma maison ; 
+            Le renard sera bien habile
+S’il ne m’en laisse assez pour avoir un cochon.
+Le porc à s’engraisser coûtera peu de son ;
+Il était quand je l’eus de grosseur raisonnable :
+J’aurai le revendant de l’argent bel et bon.
+Et qui m’empêchera de mettre en notre étable,
+Vu le prix dont il<ref group=N>Le prix que représente le porc.</ref> est, une vache et son veau,
+Que je verrai sauter au milieu du troupeau ? »
+Perrette là-dessus saute aussi, transportée.
+Le lait tombe ; adieu veau, vache, cochon, couvée.
+La Dame de ces biens, quittant d’un œil marri 
+            Sa fortune ainsi répandue,
+            Va s’excuser à son mari, 
+            En grand danger d’être battue.
+            Le récit en farce<ref group=N>Comédie populaire qui fleurit surtout au {{s2-|XIV|XV}}. Sans doute une allusion à Rabelais : « cette entreprise sera semblable à la farce du pot au lait » (''Gargantua'', chapitre XXXIII).</ref> en fut fait ;
+            On l'appela le « Pot au lait ».
+           
+            Quel esprit ne bat la campagne ?
+            Qui ne fait châteaux en Espagne<ref group=N>Faire des châteaux en Espagne (ou en Asie ou en Albanie), c'est faire des châteaux dans des pays où l'on n’est pas, des châteaux qu'on ne verra pas, c'est se repaître de chimères.</ref> ? 
+Picrochole, Pyrrhus<ref group=N>Picrochole (parodiant Pyrrhus dans ''[[Gargantua]]'', XXXIII) et [[Pyrrhus Ier|Pyrrhus]], le roi d'Épire (319-272) ([[Plutarque]], ''Vie de Pyrrhus'') avaient rêvé de conquérir le monde entier... et avaient malgré les victoires échoué.</ref>, la Laitière, enfin tous,
+            Autant les sages que les fous ?
+Chacun songe en veillant, il n’est rien de plus doux :
+Une flatteuse erreur emporte alors nos âmes ;
+            Tout le bien du monde est à nous,
+            Tous les honneurs, toutes les  femmes.
+Quand je suis seul, je fais au plus brave un défi ;
+Je m'écarte<ref group=N>Je m'égare, je m'éloigne, je me détourne.</ref>, je vais détrôner le Sophi<ref group=N>Titre donné au roi de Perse (le chah ou shah).</ref> ;
+            On m’élit Roi, mon peuple m’aime ;
+Les diadèmes vont sur ma tête pleuvant :
+Quelque accident fait-il que je rentre en moi-même ;            
+            Je suis gros Jean<ref group=N>Être Gros-Jean comme devant, c'est être un lourdaud, un homme de rien, un homme sans conséquence
+[Des Périers].</ref> comme devant.
+|langue=fr
+|auteur = Jean de La Fontaine | ouvrage = Fables de La Fontaine | précision = La Laitière et le pot au lait, texte établi par Jean-Pierre Collinet, ''Fables, contes et nouvelles'', Gallimard, « Bibliothèque de la Pléiade », 1991, p. 266}}
+
+== Interprétations ==
+Cette fable livre une leçon de simplicité et de modestie. On y trouve aussi une réflexion sur l'écriture qui pour La Fontaine doit être sobre et simple. Plusieurs indices créent un effet de miroir entre Perrette et La Fontaine qui permet au fabuliste de réfléchir avec une certaine autodérision au style de la fable<ref>{{Lien web|langue=fr-FR|nom1=Vioux|prénom1=Par Amélie|titre=La laitière et le pot au lait, La Fontaine : commentaire|url=http://commentairecompose.fr/la-laitiere-et-le-pot-au-lait/|site=commentaire composé}}</ref>.
+
+== Illustrations ==
+[[File:Fragonard, Jean-Honoré - Perrette et le pot au lait - J 29 - Musée Cognacq-Jay.jpg|thumb|right|''[[Perrette et le pot au lait (Fragonard)|Perrette et le pot au lait]]'', par [[Jean-Honoré Fragonard]], vers 1770.]]
+[[File:La Fontaine, La laitière et le pot au lait.jpg|thumb|right|Benjamin Rabier, 1909.]]
+''Les Fables de La Fontaine'' furent abondamment représentées en peinture, en gravure, en tapisserie et en fresque :
+
+*tableau ''La Laitière'' de [[Jean-Baptiste Huet]] ([[musée Cognacq-Jay]]) ;
+*tableau ''[[Perrette et le pot au lait (Fragonard)|Perrette et le pot au lait]]'' de [[Jean-Honoré Fragonard]], peint vers 1770 ;
+
+* dessin de [[Grandville]] (1803-1847) ;
+* [[Gustave Doré]] (1832-1883) ;
+* [[Benjamin Rabier]], 1909 ;
+* décor [[Fresque|a fresco]] dans le préau, de l'école du {{numéro|42}} [[rue Dussoubs]] à Paris en 1923  par le peintre [[Eugène Chapleau]] (1882-1969) sur le thème des : ''Fables'', et finalement c'est sans aucune explication que le décor sur deux panneaux de toile marouflée fut confié à [[Constant Louche]]. L'un d'eux illustre ''La Laitière et le pot au lait''<ref>Archives de Paris : VR 573.</ref> ;
+* en 1930, [[Margaret Baer Austin]], [[Madeleine Massonneau]], [[Margaret Ann Dorson]], membres de l'Association ''La Fresque'', fondée par [[Paul Baudoüin]] en 1925 réalisent dans le préau de l'école de la [[rue Beauregard (Paris)|rue Beauregard]] à Paris, une fresque sur le thème des ''Fables de La Fontaine'' ;
+* fresque représentant'' Les Fables de La Fontaine '' en 1953, sur l'ensemble des quatre murs de la grande salle de l'école Bel Air à [[Saint-Servan]] par le peintre [[Geoffroy Dauvergne]]<ref>Alain Valtat, ''Catalogue raisonné du peintre Geoffroy Dauvergne'', éditions Levana, Sceaux, 1996, XIX - {{p.|338-347}}.</ref>.
+
+== Mise en musique ==
+
+* [[Benjamin Godard]] (1872)
+
+== Notes ==
+{{Références|group=n}}
+
+=== Notes du texte de la fable ===
+{{Références|groupe=N}}
+
+== Références ==
+{{Références|colonnes=2}}
+
+== Liens externes ==
+{{Autres projets|commons= Category:La Laitiere et le Pot au Lait|wikisource=La Laitière et le pot au lait}}
+* [http://www.la-fontaine-ch-thierry.net/laitiere.htm La Laitière et le pot au lait], [[musée Jean-de-La-Fontaine]] à [[Château-Thierry]].
+*[https://gallica.bnf.fr/ark:/12148/bpt6k127922t.r=La%20Fontaine?rk=450646;0 La Laitière et le pot au lait] (90 tours numérisé / audio : 2 minutes 31 secondes), lue par [[René Delbost]] (voix masculine) en 1912 sur le site de la [[Bibliothèque nationale de France]].
+*[https://gallica.bnf.fr/ark:/12148/bpt6k1296814/f2.media Le Chat, la Belette et le Petit Lapin ; la Laitière et le pot au lait] (audio : 2 minutes 42 secondes ; 2 minutes 28 secondes), fables racontées par [[Andrée de Chauveron]] sur le site de la Bibliothèque nationale de France.
+*[https://gallica.bnf.fr/ark:/12148/bpt6k1081355p/f2.media La Laitière et le pot au lait ; Les Loups et les Brebis] (audio : 3 minutes 05 secondes ; 2 minutes 20 secondes), voix parlée d'[[Eugène Silvain]] sur le site de la Bibliothèque nationale de France.
+*[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373129/0002A Perrette et le pot au lait] (78 tours numérisé / audio : 1 minute 56 secondes), récitée par [[Jacques Charon]] (voix masculine) sur le site de la [[médiathèque musicale de Paris]].
+*[https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375593/0002B La Laitière et le pot au lait] (78 tours numérise / audio : 1 minute 29 secondes), récitée par J. Renier (voix féminine) sur le site de la médiathèque musicale de Paris.
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000375051/0002B La Laitière et le pot au lait - Le Lièvre et la Tortue (fables en argot à la manière de Boby Forest)] racontées par [[Yves Deniaud (acteur)|Yves Deniaud]] (78 tours numérisé / audio 2 minutes 59 secondes) sur le site de la médiathèque musicale de Paris.
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|Contes|poésie|littérature française}}
+{{DEFAULTSORT:Laitiere et le Pot au lait}}
+[[Catégorie:Fable de La Fontaine]]

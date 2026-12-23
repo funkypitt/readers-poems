@@ -1,0 +1,22 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Contes_d%27Espagne_et_d%27Italie&action=raw
+FETCHED: 2026-12-23
+{{Infobox Ouvrage}}
+
+'''''Contes d'Espagne et d'Italie''''' est le premier recueil de poèmes d'[[Alfred de Musset]], publié en {{date|décembre 1829}}<ref>Mais la page de titre porte 1830.</ref>. Il contient la fameuse ''[[Ballade à la lune]]'', qui déclencha la fureur des {{citation|classiques}}.
+
+Le recueil se distingue par le mélange des genres : stance, sonnet, chanson, dialogue rimé (''Don Paez''), pièce dramatique (''Les Marrons du feu''), etc. L'auteur utilise une diversité de vers : [[alexandrin]]s, [[octosyllabe]]s, etc. Il prend des libertés par rapport aux formes classiques de la versification : désarticulation des vers, enjambement des strophes.
+
+L'[[Espagne]] est présente par le conte de ''Don Paez'' et les petites pièces ''Barcelone'', ''Madrid''. L'[[Italie]] est représentée par ''Portia'', ''Venise'' et ''Les Marrons du feu''. Mais d'autres pièces n'ont de rapport ni avec l'Espagne, ni avec l'Italie, pays où Musset n'était alors jamais allé mais qui étaient à la mode dans les cercles romantiques<ref>Maurice Allem, ''Alfred de Musset'', Paris, Arthaud, 1940 ; 2{{e}} éd., 1948.</ref>.
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+{{Liens}}
+* [https://essentiels.bnf.fr/fr/article/14de9063-7bf5-4eb5-9bdf-d3ff9bf3162d-contes-espagne-et-italie BnF Les essentiels], article de Roger Musnik.
+
+{{Portail|poésie|romantisme}}
+
+[[Catégorie:Œuvre poétique d'Alfred de Musset]]
+[[Catégorie:Recueil de poèmes en français]]
+[[Catégorie:Livre paru en 1829]]

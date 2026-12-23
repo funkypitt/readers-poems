@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=To%20His%20Coy%20Mistress
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"To His Coy Mistress" is a metaphysical poem written by the English author Andrew Marvell (1621–1678). It is considered one of Marvell's finest and is possibly the best recognised carpe diem poem in English.
+It was written during or just before the English Interregnum (1649–1660)—perhaps in the early 1650s when Marvell was serving as a tutor to the daughter of the retired commander of the New Model Army, Sir Thomas Fairfax—and published posthumously in 1681.

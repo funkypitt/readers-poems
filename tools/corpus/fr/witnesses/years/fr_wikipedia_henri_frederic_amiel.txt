@@ -1,0 +1,120 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Henri-Fr%C3%A9d%C3%A9ric_Amiel&action=raw
+FETCHED: 2026-12-23
+{{voir homonymes|Amiel}}
+{{Infobox Biographie2|charte=écrivain|activités=[[Écrivain]], [[philosophe]]}}
+
+'''Henri-Frédéric Amiel''', né le {{Date de naissance|27|septembre|1821}} à [[Genève]] ([[Suisse]]) et mort le {{Date de décès|11|mai|1881}} dans la même ville, est un [[écrivain]] et [[philosophe]] [[suisse]], auteur d'un [[journal intime]] exceptionnel tant par son volume ({{Unité|17000|pages}}) que par la valeur et l'universalité de son message.
+
+== Biographie ==
+Il est le premier fils d'''<nowiki/>'Henri Amiel''' et de Caroline Brandt. Deux tragédies familiales marquent son enfance : la mort de sa mère (d'une [[tuberculose]]), alors qu'il n'a que onze ans, et, moins de deux ans plus tard, le [[suicide]] de son père, qui se jette dans le [[Rhône]]. Henri-Frédéric, alors âgé de 13 ans, et ses deux sœurs cadettes, Fanny et Laure, sont recueillis par leur oncle Frédéric Amiel et leur tante Fanchette, déjà parents de onze enfants. Ce séjour dure sept ans. Après avoir commencé ses études dans sa ville natale, Henri-Frédéric voyage en [[Suisse]], en [[Italie]], en [[France]] et en [[Belgique]]. En [[Allemagne]], il s'arrête d'abord pendant neuf mois à [[Heidelberg]]. Puis, de 1844 à 1848, à [[Berlin]], il étudie la [[philosophie]] (avec [[Friedrich Wilhelm Joseph von Schelling|Schelling]]), la [[psychologie]] (avec [[Friedrich Eduard Beneke]]), la [[philologie]] et la [[théologie]]. Il fut l'un des premiers étrangers à s'intéresser à la philosophie de [[Arthur Schopenhauer|Schopenhauer]], qu'il présenta à ses étudiants en 1866 déjà, mais son éducation et son caractère l'empêchèrent d'y adhérer, en lui faisant préférer celle de [[Karl Christian Friedrich Krause|Krause]]<ref>Fabrizio Frigerio, "Les notes de cours d'Henri-Frédéric Amiel sur la philosophie de Schopenhauer", in : ''{{Langue|de|Zeit der Ernte, Festschrift für Arthur Hübscher}}'', Stuttgart-Bad Cannstatt, Frommann-Holzboog, 1982, {{p.|248-260}}.</ref>.
+
+En 1849, il revient à Genève et devient professeur d’esthétique et de littérature française, à l'[[université de Genève]], grâce à son étude ''Du mouvement littéraire dans la Suisse romande et de son avenir''. De 1854 jusqu'à sa mort, il conserve sa chaire de philosophie.
+
+Il introduit dans les langues française et anglaise, aux alentours de 1860, le terme d’[[inconscient]], au sens de ce qui est non conscient<ref>{{Ouvrage|prénom1=Élisabeth|nom1=Roudinesco|prénom2=Michel|nom2=Plon|titre=Dictionnaire de psychanalyse|lieu=Paris|éditeur=[[Librairie Arthème Fayard|Fayard]]|année=2011|isbn=}} {{p.|731}}.</ref>.
+
+En 1854, Henri-Frédéric Amiel crée la Société Genevoise des Écrivains (SGE) dont il assure la première présidence. Son but est d'offrir un cadre à la vie littéraire genevoise, d'encourager le dialogue entre littérature et philosophie et d'inscrire la littérature genevoise dans un horizon européen. Aujourd'hui, la Société Genevoise des Écrivaines et des Écrivains existe toujours et est soutenue par la ville de Genève.
+
+Vers 1870, Berthe Vadier écrit un cahier de poésie qu'elle soumet à H.-F. Amiel. De là débute une relation « d'un maître et d'une élève »<ref name=":0">{{Ouvrage|auteur1=Berthe Vadier|titre=Henri-Frédéric Amiel|sous-titre=étude biographique|lieu=Paris|éditeur=Librairie Fischbacher|année=1886|pages totales=288|lire en ligne=https://books.google.ch/books?id=z44NAAAAIAAJ&pg=PP1&dq=henri+fr%C3%A9d%C3%A9ric+amiel|consulté le=15 juillet 2021|partie=p. 3}}</ref>. À la suite de cette rencontre, il va loger à la pension Chappuis, tenue par Berthe Vadier et sa mère, pour les dernières années de sa vie et il meurt chez elles<ref>{{Ouvrage|langue=fr|auteur1=Henri-Frédéric Amiel|titre=Journal intime|sous-titre=Édition intégrale publiée sous la direction de Bernard Gagnebin et Philippe M. Monnier|lieu=Lausanne|éditeur=L’Âge d’homme|année=1976|pages totales=1246|passage=35-36|lire en ligne=https://books.google.ch/books?id=6fm-jHQTmg0C&printsec=frontcover|consulté le=15 juillet 2021}}</ref>. Il est enseveli au cimetière de [[Clarens (Vaud)|Clarens]].
+
+Par [[Testament (droit)|testament]], H.-F. Amiel confie à Fanny Mercier son ''Journal intime'', sa correspondance, ses notes de cours, ses manuscrits. Berthe Vadier publie bon nombre d'informations en 1886 dans une première étude biographique sur Amiel<ref name=":0" />.
+
+== Œuvres ==
+Amiel publia plusieurs volumes de poèmes, d’études historiques ou philologiques et des essais philosophiques influencés par la [[Idéalisme allemand|philosophie idéaliste allemande]]. L’œuvre la plus populaire qu'il publia durant toute sa vie était la chanson patriotico-militariste ''Roulez, tambours !'' (1857).
+
+=== ''Journal intime'' ===
+La postérité vint à Amiel grâce à son monumental journal intime de {{formatnum:17000}} pages (16 847 exactement), qu’il tint de 1839 à 1881. C’est après sa mort qu’on le découvrit. Les courts extraits qui furent publiés dès 1882 (cinq cents pages seulement furent retenues), en deux volumes<ref>{{Ouvrage|auteur1=Henri-Frédéric Amiel|préface=Edmond Schérer|titre=Fragments d'un Journal intime|sous-titre=précédés d'une étude par Edmond Schérer|tome=I-II|lieu=Paris, Genève, Neuchâtel|éditeur=Sandoz et Thuilier|date=1883-1884|pages totales=236|lire en ligne=https://books.google.ch/books?id=Lqo6AQAAMAAJ&printsec=frontcover&dq=scherer+fragments+amiel|consulté le=15 juillet 2021}}</ref>, grâce aux soins d'une institutrice amie du [[diariste]], Fanny Mercier, et du critique [[Edmond Schérer]], provoquèrent une grande sensation à cause de la clarté de la pensée de l'auteur, de la sincérité de son introspection, de l'exactitude des détails, de sa vision découragée de l'existence et de sa tendance à la critique de soi. Ils influencèrent les écrivains de la fin du {{s-|XIX}} et du début du {{s-|XX}} non seulement en Suisse, mais aussi ailleurs en Europe (par exemple [[Léon Tolstoï]]).
+
+L'intégralité du ''Journal'' d'Amiel a été publié en douze volumes aux [[éditions L'Âge d'Homme]] sous la direction de [[Bernard Gagnebin]].
+
+On y trouve notamment cette phrase devenue célèbre : {{citation|Un paysage quelconque est un état de l'âme.}} (''Journal intime'', 31 octobre 1852)
+
+=== Postérité et critiques du ''Journal'' ===
+Depuis le {{date|4 juin 1996}} (jours de ses 50 ans), l'artiste français [[Gérard Collin-Thiébaut]] recopie le ''Journal intime'' d'Amiel. En {{date|septembre 2025}}, il en est à son 152e cahier ({{date|septembre 1866}}). Les dix premiers cahiers présentés en permanence dans son « Atelier d'Aujourd'hui », au [[musée d'art moderne et contemporain de Genève]]<ref>[http://, et douze d'entre eux sont conservés dans la collection du musée. www.gerardcollinthiebaut.com/pages/oeuv/copie/co_jrinti.htm MAMCO].</ref>de 1996 à 2010, font partie de la Collection du MAMCO.
+
+[[Pascal Bruckner]], dans ''Le Sacre des pantoufles'' (Grasset, 2022) jette un regard sans complaisance sur le journal d'Amiel, qui, selon lui, « incarne mieux qu'un autre notre destin d'événementiellement faibles ». Pour Bruckner, Amiel est un « velléitaire forcené », le seul diariste de l'histoire ayant « marqué une constance dans l'insipide qui lui vaudrait le titre d'empereur de l'[[atonie]]<ref>Pascal Bruckner, ''Le Sacre des pantoufles'', Grasset, 2022, {{p.|124-125}}.</ref>. »
+
+Géraldine Sauquet a donné en 2026 une étude d'ensemble du ''Journal intime''.
+
+=== Autres œuvres ===
+[[Fichier:J L Pellet.jpg|vignette|droite|Plaque commémorative à la rue Étienne Dumont à Genève.]]
+* ''Berlin au printemps de l’année 1848'' (1849)
+* ''Du mouvement littéraire dans la Suisse romane et de son avenir'' (1849)<ref>[https://www.amiel.org/atelier/oeuvre/editions/mouvementlitteraire.htm ''Du mouvement littéraire dans la Suisse romande et de son avenir'' (texte scanné)] site ''amiel.org'' consulté le 25 octobre 2008.</ref>
+* ''Grains de mil'' (1854), poésies et pensées
+* ''L'Académie de Genève. Étude'' (1859)[https://books.google.fr/books?id=YFo7AAAAcAAJ&printsec=frontcover&hl=fr&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false]
+* ''Il penseroso'' (1858), poésies-maximes
+* ''La Cloche'' (1860), poème de [[Friedrich von Schiller|Schiller]]
+* ''La Part du rêve'' (1863), nouvelles poésies
+* ''L’Escalade de MDCII'' (1875), [[ballade]] historique
+* ''[[Charles le Téméraire]]'' (1876), romancero historique
+* ''Les Étrangères'' (1876), poésies traduites de diverses littératures
+* ''L’Enseignement supérieur à Genève depuis la fondation de l’Académie depuis le {{date|5 juin 1559}}'' (1878)
+* ''[[Jean-Jacques Rousseau]] jugé par les Genevois d’aujourd’hui'' (1879)
+* ''Jour à jour'' (1880), poésies intimes
+* ''Fragments d’un journal intime'' (1883-1884, 1887, 1923, 1927)
+* ''Philine'' (1927), fragments inédits du Journal intime
+* ''Lettres de jeunesse'' (1904)
+* ''Essais, critiques'' (1931) (réédités en 2006)
+* Frédéric Amiel - Élisa Guédin, ''Correspondance (1869-1881)'', ''[[Les Moments littéraires]]'', Hors série {{n°|3}} (2020)
+
+== Archives ==
+{{Cite archive|fonds=Papiers Henri-Frédéric Amiel|lien auteur=Henri-Frédéric Amiel|langue=fr|dates=1700-1979|importance={{nombre|14|mètres linéaires}}, papiers personnels, correspondances, œuvres, manuscrits scientifiques, journal intime, cours et travaux universitaires, papiers des familles Amiel et alliées (Stroehlin, Montilhon, Johannot, Foriel, Lagrange, Diedey, Brandt et Zimmermann), correspondances familiales, journal intime de sa mère Caroline Amiel, née Brandt (1801-1832).|cote=CH BGE Arch. Amiel 1-76, Ms. fr. 3001-3130, Ms. fr. 7264-7287, Ms. fr. 9126/1, Ms. fr. 9126/5-7, Ms. fr. 9138/2|ville=Genève|institution=[[Bibliothèque de Genève]]|isil=CH-000007-9|présentation en ligne=https://archives.bge-geneve.ch/archive/fonds/amiel_henri_frederic|consulté le=29 juillet 2021}}
+
+== Notes et références ==
+{{Traduction/Référence|de|Henri-Frédéric Amiel|3=37089555}}
+{{Références}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* ''Les Écrivains célèbres'', tome III, le {{sp-|XIX|et le|XX}}, Éditions d’art Lucien Mazenod.
+* Isaak Benrubi, ''L'idéal moral chez Rousseau, [[Germaine de Staël|Mme de Staël]] et Amiel'', A. Jullien, Genève, 1940, 334 p.
+* Bernard Bouvier, ''Henri-Frédéric Amiel. Fragments d'un journal intime'', Paris, Stock, 1932.
+* Fabrizio Frigerio, "Les notes de cours d'Henri-Frédéric Amiel sur la philosophie de Schopenhauer", in : ''{{Langue|de|Zeit der Ernte, Festschrift für Arthur Hübscher}}'', Stuttgart-Bad Cannstatt, Frommann-Holzboog, 1982, {{p.|248-260}}.
+* {{Lien web|auteur1=[[Guy Poitry]]|titre=Corps et journal intime: Guérin, Amiel, Constant|url=https://archive-ouverte.unige.ch/unige:197122|site=Université de Genève|date=2004}}
+* Géraldine Sauquet, ''Le Journal intime d'Henri-Frédéric Amiel: l'écriture de soi à l'épreuve du temps'', Champion, 2026.
+* {{Ouvrage|auteurs=Ursula Schöni|titre=Henri-Frédéric Amiel. Réflexions sur les Français et les Allemands à l'occasion de la guerre franco-prussienne de 1870-71|éditeur=|année=1972|pages totales=123|oclc=561477}}
+* {{Ouvrage|titre=Henri-Frédéric Amiel (1821-1881)|lieu=Genève|éditeur=|collection=La revue de belles-lettres|année=1974|oclc=43124122}}
+* {{Ouvrage|langue=fr|auteurs=Pierre Trahard|titre=Henri-Frédéric Amiel, juge de l'esprit français|lieu=Paris|éditeur=[[Éditions Honoré Champion|H. Champion]]|année=1978|pages totales=108|oclc=4529531}}
+* {{Ouvrage|langue=fr|auteurs=[[Albert Thibaudet]]|titre=Amiel ou la part du rève.|lieu=Paris|éditeur=[[Hachette Livre|Hachette]]|année=1929|pages totales=226|isbn=978-2-07-012834-1}}
+* {{Ouvrage|titre=Amiel et ses amies|sous-titre=Égérie : correspondance, 1853-1868|lieu=Lausanne|éditeur=|collection=Au cœur du monde|année=2004|pages totales=358|isbn=978-2-8251-1740-8|oclc=56328958|lire en ligne=https://books.google.com/books?id=OBp4pLV-gIkC&printsec=frontcover}}
+* {{Ouvrage|titre=Amiel et sa plus jolie amie, Élisabeth Guédin|sous-titre=une lecture du journal intime d'Amiel|éditeur=Métamorphoses|collection=Ne m'oubliez pas|année=2004|pages totales=111|isbn=|oclc=428229972}}
+{{Autres projets
+|commons=Category:Henri-Frédéric Amiel
+|wikisource=Auteur:Henri-Frédéric Amiel
+|q=Henri-Frédéric Amiel
+}}
+
+=== Liens externes ===
+{{Liens}}
+* {{Helveticat}}
+* {{DHS|16053|Amiel, Henri-Frédéric|auteur=Philippe Monnier}}
+* [http://www.amiel.org Site consacré à l'auteur]
+* [https://www.gutenberg.org/etext/8545 Une édition électronique anglaise du journal]
+* [http://www.lagedhomme.com Les éditions L'Âge d'Homme]
+* ''[http://derives.tv/spip.php?article643 Pour en finir avec la rumeur]'' par [[Yves Tenret]] (présentation du ''Journal'' d'Amiel)
+* {{Lien web |auteur=Véronique Goncerut |titre=Henri-Frédéric Amiel (1821-1881) |url=https://institutions.ville-geneve.ch/fr/bge/bge-numerique/personnalites/amiel/ |site=Bibliothèque de Genève Numérique, Personnalités [[Bibliothèque de Genève|ville-ge.ch/bge]] |date=novembre 2021 |consulté le=20 juillet 2022}}
+* {{Lien web |titre=Intime/Extime : Amiel, 200 ans d'histoire du journal intime |description=À l’occasion du bicentenaire de la naissance d’H.-F. Amiel, la [[Bibliothèque de Genève]] conte une histoire de l’écriture intime,  en 5 épisodes sous forme d'entretiens |url=https://blog.bge-geneve.ch/amiel/ |site=[[Bibliothèque de Genève]] Le Blog |date=2021 |consulté le=9 août 2022}}
+
+{{Portail|philosophie|littérature francophone|poésie|langues germaniques|culture de la Suisse|Genève}}
+
+{{DEFAULTSORT:Amiel, Henri-Frédéric}}
+[[Catégorie:Écrivain genevois]]
+[[Catégorie:Écrivain professeur]]
+[[Catégorie:Auteur suisse de journal intime]]
+[[Catégorie:Poète suisse romand]]
+[[Catégorie:Poète suisse du XIXe siècle]]
+[[Catégorie:Épistolier suisse]]
+[[Catégorie:Épistolier du XIXe siècle]]
+[[Catégorie:Essayiste suisse du XIXe siècle]]
+[[Catégorie:Philosophe suisse du XIXe siècle]]
+[[Catégorie:Traducteur suisse du XIXe siècle]]
+[[Catégorie:Traducteur de poésie]]
+[[Catégorie:Traducteur de littérature germanique]]
+[[Catégorie:Traducteur depuis l'allemand vers le français]]
+[[Catégorie:Traducteur d'œuvres littéraires de Johann Wolfgang von Goethe]]
+[[Catégorie:Professeur à l'Université de Genève]]
+[[Catégorie:Naissance en septembre 1821]]
+[[Catégorie:Naissance à Genève]]
+[[Catégorie:Décès en mai 1881]]
+[[Catégorie:Décès à Genève]]
+[[Catégorie:Décès à 59 ans]]
+[[Catégorie:Personnalité inhumée dans le canton de Vaud]]

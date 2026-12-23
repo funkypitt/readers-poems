@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Hesperides%20%28poetry%20collection%29
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+Hesperides () (complete title, Hesperides; or the Works both Human and Divine of Robert Herrick Esq.) is a book of poetry published in 1648 by English Cavalier poet Robert Herrick. This collection of 1200 lyrical poems, his magnum opus, was published under his direction, and established his reputation. It is replete with carpe diem sentiments. The title refers to the Hesperides, nymphs of the evening in Greek mythology.

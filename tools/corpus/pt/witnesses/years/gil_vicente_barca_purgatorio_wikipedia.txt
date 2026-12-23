@@ -1,0 +1,33 @@
+SOURCE: https://pt.wikipedia.org/wiki/Auto_da_Barca_do_Purgat%C3%B3rio
+FETCHED: 2026-12-23
+
+O '''''Auto da barca do Purgatório''''' é uma peça [[Teatro|teatral]] de [[Gil Vicente]], escrita em [[1518]]. Apresenta uma uniformidade na condição social das personagens, que são de pessoas de condição humilde e cujo destino é o seguinte:
+
+* Ficam na praia purgatória, expiando pequenas faltas até merecerem a glória:
+** um lavrador, que se apresenta de arado nas costas, explorado por todos e cujas fadigas e sacrifícios evitam a sua condenação;
+** Marta Gil, uma regateira, que praticou pequenas faltas;
+** um pastor que, embora crente, cedeu às tentações;
+** uma pastora menina, que também terá de expiar pequenas faltas.
+* Vai para o céu um menino de pouca idade que nem chegou a pecar.
+* Vai para o inferno um “taful” (jogador), [[Batota|batoteiro]] e mentiroso.
+
+Neste auto há cenas cômicas, como a entre o taful e o diabo que jogam cartas na parte final da peça. Há também uma personagem cômica, Marta Gil, faladeira, sempre com uma justificativa na ponta da língua e sempre movimentando as ancas, o que constitui motivo de graça. É bem instrutivo.
+
+Este auto foi representado à rainha D. Leonor no Hospital de Todos os Santos na cidade de Lisboa, nas matinas do Natal.
+
+Personagens: Anjo (arrais do céu), Diabo (arrais do Inferno), Companheiro do Diabo, Lavrador, Marta Gil (regateira), Pastor, Moça Pastora, Menino, Taful, Três Anjos.
+
+Argumento: Todos os defuntos pretendem embarcar na barca do Anjo.
+O Lavrador, a regateira Marta Gil, o Pastor e a Pastora (representantes do povo) são condenados a expiar os seus pecados no Purgatório. Com o arrais do inferno segue o Taful. Apenas o Menino embarca com o arrais do céu. 
+
+== Romance ''Remando vão remadores'' ==
+
+''Remando vão remadores'' é um [[romance]] que surge logo no início da peça. É cantado, segundo as indicações do autor, por três anjos segurando remos. É apontado como sendo uma adaptação de [[Gil Vicente]] do famoso romance popular ''[[Romance da Barca Bela|Barca Bela]]'', ainda hoje cantado como [[canção de Natal]] ou [[Janeiras|Reis]]<ref name="remando">{{Citar livro |sobrenome=Fontes |nome=Manuel de Costa |título=Gil Vicente's Remando Vão Remadores and Barca Bela |língua=Inglês |edição=1 |local=Nova Iorque |editora=State University of New York |ano=2000 |página=93 |capítulo=6}}</ref>. Apesar da melodia não ter chegado à atualidade, o compositor português [[Frederico de Freitas]] escreveu música para os versos no seu ''Tríptico Vicentino''.<ref name="vicentino">{{citar web |url=http://www.mic.pt:8080/cimcp/dispatcher?where=2&what=2&show=1&obra_id=4769&lang=PT |título=Tríptico Vicentino |acessodata=23 de julho de 2015 |publicado=Centro de Investigação & Informação da Música Portuguesa |língua=Português}}</ref>
+
+{{referências}}
+
+{{Gil Vicente}}
+{{esboço-literatura}}
+
+{{DEFAULTSORT:Auto Barca Purgatorio}}
+[[Categoria:Peças de teatro de Gil Vicente]]

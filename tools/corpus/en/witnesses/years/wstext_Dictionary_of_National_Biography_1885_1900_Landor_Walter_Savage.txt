@@ -1,0 +1,25 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Dictionary%20of%20National%20Biography%2C%201885-1900/Landor%2C%20Walter%20Savage
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed) (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+←
+Landor, Robert Eyres
+
+Dictionary of National Biography, 1885-1900, Volume 32Landor, Walter Savage by Leslie Stephen
+
+Landsborough, David
+→
+
+sister projects: Wikipedia article, quotes, Wikidata item
+
+1904 Errata appended.
+
+1231109Dictionary of National Biography, 1885-1900, Volume 32 — Landor, Walter Savage1892Leslie Stephen
+
+​LANDOR, WALTER SAVAGE (1775–1864), author of 'Imaginary Conversations' born on 30 Jan. 1775, was the eldest son of Walter Landor, by his second wife, Elizbeth, daughter of Charles Savage. The Landors had been settled for some generations at Rugeley, Staffordshire. Their descendant's fancy ennobled his ancestry, and he believed, gratuitously as it seems, that one of his mother's ancestors was Arnold Savage, speaker of the House of Commons in the reign of Henry VII. The elder Landor was a physician, but after coming to his inheritance, resigned his practice, living partly at Warwick, and partly at Ipsley Court, his second wife's property. By his first wife he had one daughter, married to her cousin, Humphry Arden, who inherited her mother's property. His own estates in Staffordshire were entailed upon his eldest son. His second wife was coheiress with her three sisters of their father, Charles Savage, who had only a small estate; but after her marriage she inherited from two great-uncles, wealthy London merchants, the Warwickshire estates of Ipsley Court and Tachbrook, which had formerly belonged to the Savages. These estates were also entailed upon the 
+
+[...]
+
+e as those plays, or 'conversations in verse,' succeeded with the public, Landor gained warm admirers, many of whom were his personal friends. At Bath he was intimate with Sir William Napier; during his first years there he visited Armilage Brown at Plymouth, and John Kenyon, down to his death in 1856, was a specially warm friend. Southey's mind was giving way when he wrote a last letter to his friend in 1839, but he continued to repeat Landor's name when generally incapable of mentioning any one. Julius Hare, whom he frequently visited at Hurstmonceaux sent during his last illness (in 1854) for Landor, and spoke of him affectionately till the end. Landor occasionally visited town to see Lady Blessington. Forster's review of the 'Shakespeare' had led to a friendship, and Forster was in the habit of going with Dickens to Bath, in order to celebrate on the same day Landor's birth and Charles I's execution. Landor greatly admired Dickens's works, and was especially moved by 'Little Nell.' Dickens drew a portrait of some at least of Landor's external peculiarities in his Boythorne in 'Bleak House.' Forster had helped Landor in the publication of his plays, and was especially useful in the colection of his works, which appeared in 1846, Forster harvng objected to the insertion into this of his Latin poetry. Landor yielded, and published his 'Poemata et Inscriptiones' separately in 1847. In the same year he published the ' Hellenics,' including the poems published under that title in the collected works, together with English translations of the Latin idyls. The collected works also included the conversations regained from N. P. Willis, Some additional poems, conversations, and miscellaneous writings were published in 1863 as 'Last Fruit off an Old Tree.' It contained also some letters originally written to the 'Examiner,' then edited by Forster, on behalf of Southey's family, which had led, to Landor's pleasure, to the bestowal of one of the chancellor's livings upon Cuthbert, the son of his old friend
+
+In the beginning of 1857 Landor's mind was evidently weakened. He unfortunately got himself mixed up in a miserable quarrel, in which two ladies of his acquaintance were concerned. He gave to one of them a legacy of 100l. received from his friend Kenyon. She, without his knowledge, transferred half of it to the other. They then quarrelled, and the second lady accused the first of having obtained the money from La

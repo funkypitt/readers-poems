@@ -1,0 +1,168 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Nicolas_Gilbert&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Gilbert}}
+{{confusion|Gilbert Nicolas}}
+{{Infobox Biographie2
+ | charte             = poète
+ | nom                = Nicolas Gilbert
+ | image              = N. Gilbert.jpg
+ | légende            = Nicolas Joseph Florent Gilbert.
+ | nom de naissance   = 
+ | surnom             = 
+ | activités          = [[Poète]]
+ | date de naissance  = {{Date de naissance|15 décembre 1750}}
+ | lieu de naissance  = [[Fontenoy-le-Château]] ([[Royaume de France]])
+ | date de décès      = {{Date de décès|16 novembre 1780|15 décembre 1750}}
+ | lieu de décès      = [[Paris]] ([[Royaume de France]])
+ | langue             = 
+ | mouvement          = 
+ | genre              = 
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = 
+ | complément         = 
+ | signature          = 
+}}
+
+'''Nicolas Joseph Florent Gilbert''', né le {{Date|15|décembre|1750}}<!-- dans le sud du [[duché de Lorraine]]--> à [[Fontenoy-le-Château]] et mort le {{Date|16|novembre|1780}} à [[Paris]], est un [[poète]] lorrain [[Francophonie|francophone]].
+
+== Biographie ==
+Nicolas Joseph Florent Gilbert naît le {{Date|15 décembre 1750}} à [[Fontenoy-le-Château]]. Baptisé le lendemain il a pour marraine Marie Iroy et pour parrain, son grand-père, Nicolas Joseph Florent Blancheville dont on lui donne les prénoms. On trouve parfois la graphie fautive de Laurent au lieu de Florent ; le son F terminant Joseph aidant à la confusion entre F'Laurent et Florent. Sur son acte de baptême, conservé aux [[archives départementales des Vosges]], le prénom est orthographié Florens.  
+
+Son père, maire de [[Fontenoy-le-Château]], propriétaire de deux  fermes, y exerce le métier de  marchand de grains. Son éducation est confiée au curé du village, un jésuite qui, voyant en lui {{citation|un esprit apte à être éduqué}}, lui apprend le [[latin]]. Puis le jeune Nicolas part faire ses [[humanités]] au [[Collège de l'Arc (Dole)|collège de l'Arc]] à [[Dole (Jura)|Dole]].
+
+=== Débuts littéraires ===
+En 1768, à la mort de son père, il monte à [[Nancy]], ancienne capitale du duché de Lorraine devenu Français en 1766, où il côtoie quelque temps les cercles littéraires. Il fréquente les salons de Darbès et ceux du comte de Lupcourt et est reçu chez l'avocat Mandel. Il y fait ses débuts, avec un roman « persan », ''Les Familles de Darius et d'Hidarne'' ou ''Statira et Amestris'' ({{Date|||1770}}) et quelques pièces poétiques, dont son début poétique, composé de trois [[Héroïde|héroïdes]] et, entre plusieurs odes, ''le Jugement dernier'' ({{Date|||1773}}).
+
+Après 1770, il part pour [[Paris]], avec en poche ses premiers vers, ainsi qu’une lettre, signée de {{Mme}} de La Verpillière, femme du prévôt des marchands de [[Lyon]] et mécène. Cette lettre recommande le jeune poète à [[Jean Le Rond d'Alembert|D’Alembert]]. Il semble que D’Alembert, lui ayant promis une place de précepteur, n’honore pas cette espérance, et le reçoit d’ailleurs assez froidement. Gilbert s'en souviendra quand il composera sa satire du ''Dix-huitième siècle'' :  
+
+{{vers|texte=Et ce froid d'Alembert, chancelier du Parnasse,
+Qui se croit un grand homme et fit une [[Discours préliminaire de l'Encyclopédie|préface]]    
+| auteur = Nicolas Gilbert
+| ouvrage = [[s:Le Dix-Huitième Siècle|Le Dix-huitième siècle]]}}
+
+Il fait publier ses premières pièces en vers en {{Date|||1771}} ; le volume est en butte à l’indifférence générale. [[Friedrich Melchior Grimm|Melchior Grimm]] écrit dans sa ''Correspondance littéraire'' : « M. Gilbert a donné, il y a quelque temps, un ''Début poétique'' qui n’a été lu de personne. »
+
+Il présente successivement en 1772, puis en 1773, deux pièces au concours de l’[[Académie française]]. Son œuvre ''Le Poète malheureux'', emplie d’accents élégiaques, non dénuée d’un certain talent ou en tout cas, d’une certaine sensibilité, n’obtient pas même une mention ; c’est [[Jean-François de La Harpe]], directeur du ''[[Mercure de France]]'', qui reçoit le prix. 
+
+Sa deuxième pièce, ''L’Ode du Jugement Dernier'', subit le même sort. Gilbert en concevra alors une haine certaine pour La Harpe en particulier, qu’il surnomme {{Citation|le Pindare des déserts}} dans ''[[s:Le Dix-Huitième Siècle|Lle Dix-huitième siècle]]''<ref name="Clément">{{Ouvrage|langue=fr|auteur=Jean Marie Bernard Clément|lien auteur=Jean-Marie-Bernard Clément|titre=Tableau annuel de la littérature|sous-titre=|lieu=Paris|éditeur=Emery|année=1801|tome=2|numéro=3-4|lire en ligne={{Gallica|id=bpt6k63073998/f75}}|oclc=28921711|pages totales=428|passage=63|format livre=3 vol. ; 21 cm}}.</ref>, ainsi que pour les [[Collaborateurs de l'Encyclopédie|Encyclopédistes]], voire les [[Philosophe (Lumières)|Philosophes]] en général, qui tiennent tout le Parnasse littéraire français et en moissonnent les hommages. En retour, La Harpe n’aura de cesse de tenir en mépris tout ce que produira Gilbert.
+
+Probablement en 1774, par l’entremise de [[François-Thomas-Marie de Baculard d'Arnaud|Baculard d’Arnaud]], Gilbert rencontre [[Élie Fréron]], qui dirige ''[[l'Année littéraire]]'', pendant anti-philosophique du ''[[Mercure de France]]''<ref>''Grosso modo'', ''l’Année Littéraire'' se place du côté des [[Contre-Lumières|anti-philosophes]], le ''[[Mercure de France]]'' du côté des philosophes, mais la frontière est en réalité bien plus floue ou plus subtile.</ref>. Gilbert assiste probablement à des dîners organisés par Fréron et s’engage à ses côtés, sans doute par rancœur envers le milieu littéraire parisien dans un premier temps. Grâce à la recommandation de Fréron, Gilbert obtint les faveurs de l’archevêché et plusieurs pensions, dont une du roi.
+
+=== ''Le Dix-huitième siècle'' ===
+En 1775 paraît sa première pièce majeure. C’est une satire en vers, ''Le Dix-huitième siècle'', qui donne la caricature de son temps ; la philosophie y est le principe de la « chute des arts », de la « perte des mœurs ». Tout y est matière à charge : la bourgeoisie, la noblesse, le clergé libertin ; la littérature du moment y est passée au peigne fin. Des généralités sociales, on passe bientôt aux attaques ''ad hominem'' ; à la fin de la satire, du reste, le nom honni paraît enfin : [[Voltaire]]. Le ''Dix-huitième siècle'' est véritablement à sa parution, et pour reprendre le mot de [[Joris-Karl Huysmans|Huysmans]], {{citation|un météore dans le champ littéraire}} de l’époque ; il n’est en effet pas de bon ton de se moquer de ceux qui sont les moteurs du Progrès, pensionnés par les plus grandes têtes couronnées d’Europe, comptant sur de nombreux appuis à la Cour et dans les cercles intellectuels. La critique se déchaîne, mais Grimm verra tout de même la marque d’un certain talent chez Gilbert. Vivement critiqué ou applaudi, il est indéniable qu’à partir de 1775, le jeune poète est une figure reconnue de la littérature en cette fin d’[[Ancien Régime]].
+
+C’est dans le genre satirique que Gilbert fera au reste fortune, durant le peu d’années qu’il lui reste à vivre. En 1776 — année de la mort de Fréron et de la reprise de l'''Année littéraire'' par son fils —, paraît une ''Diatribe sur les prix académiques''. Le poète n’a en effet pas oublié ses cuisants échecs aux prix de l’Académie quelques années auparavant, et fustige dans cette pièce en prose la teneur fade des œuvres primées au concours. Puis il fait publier en 1778 une défense de la satire, ''Mon apologie'', dialogue en vers entre un philosophe nommé Psaphon, et Gilbert lui-même mis en scène ; c’est son deuxième succès du genre.
+
+=== Mort d'un poète ===
+Quelques mois avant sa mort, il écrit une ''Ode imitée de plusieurs psaumes'', plus généralement connue sous le nom d'''Adieux à la vie'', un poème dont la thématique pré-[[Romantisme|romantique]] sera reprise par [[Alfred de Vigny]] dans ''[[Stello]]'' et ''[[Chatterton (Vigny)|Chatterton]]'' :
+
+{{vers|texte=(...) Au banquet de la vie, infortuné convive,
+J'apparus un jour, et je meurs.
+Je meurs ; et, sur ma tombe où lentement j'arrive,
+Nul ne viendra verser des pleurs.
+
+Salut, champs que j'aimais ! et vous, douce verdure !
+Et vous, riant exil des bois !
+Ciel, pavillon de l'homme, admirable nature,
+Salut pour la dernière fois !
+
+Ah ! puissent voir longtemps votre beauté sacrée
+Tant d'amis sourds à mes adieux !
+Qu'ils meurent pleins de jours ! que leur mort soit pleurée !
+Qu'un ami leur ferme les yeux !    
+| auteur = Nicolas Gilbert
+| ouvrage = Adieux à la vie}}
+[[Fichier:AP-2114.jpg|vignette|La mort du poète, Nicolas Gilbert, par [[Raymond Quinsac Monvoisin]]. Huile sur toile conservée au [[Musée de l'Assistance publique - Hôpitaux de Paris]].]]
+
+À la fin du mois de juin, une chute de cheval lui occasionne une blessure à la tête. Le {{Date|24 octobre 1780}}, Gilbert est conduit à l'[[Hôtel-Dieu de Paris]]. À la suite d'une [[trépanation]], il y meurt le {{Date|16 novembre}} à l'âge de 29 ans, après avoir avalé une clé dans une crise de délire, épisode surtout légendaire rapporté par le contempteur de Gilbert, La Harpe, après sa mort. L'épisode vaudra à [[Paul-Jean Toulet|Toulet]] ce vers : ''Mourir comme Gilbert en avalant sa clé.'' Un tableau est réalisé sur cet événement par le peintre [[Raymond Quinsac Monvoisin]] et se trouve aujourd'hui au [[Musée de l'Assistance publique - Hôpitaux de Paris]]<ref>{{Lien web|langue=fr|nom1=SAS|prénom1=Armadillo|titre=Résultats pour «monvoisin» - Les collections du musée de l’Assistance Publique – Hôpitaux de Paris|url=http://musee-collections.aphp.fr/app/photopro.sk/aphp/doclist?fpsearch=monvoisin#sessionhistory-gAQeMH1i|site=musee-collections.aphp.fr|consulté le=2017-05-19}}</ref>. 
+
+Il fut inhumé le {{Date|17 novembre}} dans la « grande cave » de l'église [[Église Saint-Pierre-aux-Bœufs de Paris|Saint-Pierre-aux-Bœufs]] sur l'[[Île de la Cité]] avant d'être transféré au [[cimetière de Clamart]] à Paris. Son extrait mortuaire portait  : {{citation bloc|L'an 1780, le 17 novembre, a été inhumé dans la grande cave de cette église, le corps de Nicolas Joseph Florens Gilbert, avocat au parlement, âgé de trente ans environ, natif de Fontenoy-le-Château, dioscèse de Besançon, décédé la veille muni des sacrements rue Neuve Notre Dame. Ont assisté à l'enterrement M. [[Louis-Jean-Baptiste Simonet de Maisonneuve|J-B Simonet de Maisonneuve]] et M. Ch. Salaün bourgeois de Paris demeurant rue du Faubourg Saint-Antoine qui ont signé avec nous.}}
+
+Il laisse, selon Van Bever, {{citation|le souvenir d’un esprit chagrin et d’un génie malheureux}}.
+
+[[Nicolas François de Neufchâteau|François de Neufchateau]] dans son poème ''Les Vosges'', consacrera une strophe à son compatriote<ref>''Les Vosges'' écrit par François de Neufchateau et déclamé pour la [[fête de la fondation de la République]] à [[Épinal]] en 1796.</ref> :
+
+{{vers|texte=Au rang des bons esprits dont j'exhume la gloire,
+Dois-je placer '''Gilbert''' ? Parmi nous étant né
+Du Dernier Jugement ce chantre infortuné,
+L'indigence altéra son cerveau pindarique;
+Il vendit au clergé sa plume satirique
+Du talent le plus rare, ô malheureux emploi !
+Sa muse, fléchissant sous cette affreuse loi,
+Contre la raison même abuse de ses armes;
+Mais ses derniers adieux nous font verser des larmes.    
+| auteur = François de Neufchateau
+| ouvrage = Les Vosges}}
+
+== L’émergence d’un mythe ==
+[[Fichier:Gilbert par Manuella.JPG|redresse|vignette|Statue de Gilbert par [[Anne de Rochechouart de Mortemart|Manuela]], 1898.]]
+[[Fichier:Gilbert Fontenoy.JPG|redresse|vignette|Statue de Gilbert à Fontenoy-le-Château d'après [[Nicolas-Constant Cadé]] érigée en 1953.]]
+Toutefois, la mort de Gilbert ne signe pas l’oubli définitif de son nom. {{style|Il y a plusieurs seuils à passer pour assurer la postérité d’une œuvre ; la mort est un de ces seuils}}, et c’est La Harpe qui, bien malgré lui, va d’une manière ou d’une autre, permettre au nom de Gilbert de survivre, et de connaître une certaine fortune littéraire durant tout le siècle qui va suivre. La Harpe, tâchant une fois de plus de ridiculiser le poète, va effectivement rédiger une notice nécrologique qui paraîtra dans le ''Mercure de France'' en 1780, puis qu’il intégrera plus tard dans sa ''Correspondance littéraire'', notice dans laquelle il relate dans ses moindres détails, la mort supposée du poète : {{Citation bloc|Gilbert s’était logé à Charenton, dans le voisinage de la maison de campagne de M. de Beaumont, archevêque de Paris, car, en sa qualité d’apôtre de la religion, il se croyait obligé de faire sa cour au prélat, qui l’avait, en effet, recommandé à M. de Vergennes, et avait obtenu pour lui une des pensions que le ministre des Affaires étrangères peut prendre sur le privilège qu’il accorde aux papiers politiques. Il était allé chez l’archevêque, qui ne le reçut pas avec toute la distinction qu’il en attendait, et qui le fit manger avec ses secrétaires et ses valets de chambre. Gilbert, déjà mal disposé, fut tellement aigri de cette réception, qu’il rentra chez lui la tête absolument tournée. La fièvre le prit pendant la nuit, et le matin il alla, en chemise et en redingote, demander les sacrements au curé de Charenton, qui l’exhorta vainement à rentrer chez lui. Il courut de là chez l’archevêque, et la plupart des gens de la maison n’étant pas encore levés, il parvint jusqu’à la chambre de ce prélat, se roula par terre comme un possédé, en criant qu’on lui donnât les sacrements, qu’il allait mourir, et que les philosophes avaient gagné le curé de Charenton pour lui refuser les sacrements. L’archevêque, effrayé de ses cris et de ses convulsions, le fit porter à l’Hôtel-Dieu, dans la salle où l’on traite les fous. Là, sa folie ne fit qu’augmenter ; il faisait sa confession à haute voix ; et, comme un autre fou avait la manie de crier les arrêts du parlement, Gilbert criait de son côté que c’était lui qu’on allait pendre. Dans un de ces accès, il avala la clef de sa cassette, qui lui resta dans l’œsophage. Il mourut vingt-quatre heures après, ne pouvant pas être secouru, et s’accusant toujours lui-même, sans qu’il en faille pourtant rien conclure contre lui, car le cri de la folie n’est pas toujours celui de la conscience.}} 
+
+Ce texte, {{style|on le voit, nous}} présente Gilbert agonisant dans les affres de la folie. Ce n’est pas tout ; les détracteurs du poète accuseront le parti anti-philosophe d’avoir laissé mourir de faim leur supposé protégé. Ces légendes qui courent sur la mort de Gilbert sont toutefois fausses. Loin d’avoir agonisé sur un grabat d’hôpital, malheureux, pauvre et affamé comme on tente alors de la faire accroire, le poète, dans les dernières années de sa vie, reçoit plusieurs pensions : 800 livres du roi, 600 livres de Mesdames, 100 écus sur le ''Mercure de France'', 500 livres de l’archevêché. La somme de dix louis qu'il aurait laissés par testament à un jeune soldat, [[Charles XIV Jean|Bernadotte]], sont une légende. Néanmoins, le maire de Fontenoy-le-Château, Abel Daubié, n'hésitera pas à solliciter le [[roi de Suède]], [[Oscar II]], petit-fils de Bernadotte lorsqu'en 1897 la ville de Fontenoy envisagera d'ériger un monument à la mémoire du poète<ref>La Lanterne, 22 juillet 1897, p. 1, ''La statue de Gilbert''.</ref>.
+
+Cette série de fables courant sur la mort du poète, loin de le desservir, lui permettent de passer à la postérité sous le signe du poète maudit, à l’exemple de [[Thomas Chatterton|Chatterton]] ou de [[Jacques Clinchamps de Malfilâtre|Malfilâtre]].
+
+== Postérité ==
+{{style|De ce fait, Gilbert passe l’épreuve de la mort avec un certain succès}}, sous l’image du poète malheureux, maudit, rejeté par son siècle. Quoique le poète ait connu une gloire littéraire certaine durant sa vie, grâce à son œuvre satirique, ce sont ses œuvres plus personnelles {{style|qui lui assureront de quoi vivre dans les mémoires des siècles suivants}}, à savoir, ''Le Poète malheureux'', et ''Les Adieux à la vie''. Dès 1819, en effet, le [[romantisme]], en quête de figure tutélaire, reprend à son compte la part élégiaque de Gilbert, au même titre que la dimension de révolte présente dans l’œuvre d’[[André Chénier]] : les deux noms sont bien souvent associés dans la pensée des Romantiques. De [[Alfred de Musset|Musset]] à [[Gustave Flaubert|Flaubert]], indéniablement romantique par ses origines (voir sa ''Correspondance''), en passant par [[Alfred de Vigny|Vigny]] (il est l’une des trois figures emblématiques du ''[[Stello]]'', avec [[Thomas Chatterton|Chatterton]] et André Chénier), ou encore [[Charles Nodier]] (qui édite les ''Œuvres complètes'' de Gilbert en 1826), tous reconnaissent l’influence certes mineure, mais bien présente, du poète dans leur inspiration, et l’âme du mouvement.
+
+Flaubert, dans son [[dictionnaire des idées reçues]] : « BANQUET : La plus franche des cordialités ne cesse d’y régner. On en emporte le meilleur souvenir et on ne se sépare jamais sans s’être donné rendez-vous pour l’année prochaine. Un farceur doit dire : « Au banquet de la vie, infortuné convive… ».
+
+Le nom de Gilbert ne tombe définitivement dans l’oubli qu’à l’aube du {{s-|XX}} moment où {{refnec|son nom se perd dans les périodiques}}, et où le romantisme lui-même achève de tomber en désuétude.
+
+== Œuvres ==
+* ''Les Familles de Darius et d'Hidarne'', La Haye et Paris, 2 vol., 1770.
+* ''Début poétique'', Paris, 1771.
+* ''Le Poète malheureux ou Le Génie aux prises avec la fortune'', Paris, 1772.
+* ''Le Jugement dernier'', Paris, 1773.
+* ''Le Carnaval des auteurs ou les masques reconnus et punis'', Paris, 1773.
+* ''Le Siècle'', Paris, 1774.
+* ''Éloge de Léopold, duc de Lorraine'', 1774.
+* ''Le Dix-Huitième siècle'', Paris, 1775.
+* ''Le Jubilé'', Paris, 1775.
+* ''Diatribe sur les prix académiques'', Paris, 1776.
+* ''Mon apologie'', Amsterdam, 1778.
+* ''Ode sur la guerre présente, ou Le Combat d'Ouessant'', Paris, 1778.
+* ''Ode imitée de plusieurs psaumes'', dite ''Adieux à la vie'', 1780.
+
+== Hommages ==
+La ville de [[Fontenoy-le-Château]] lui a fait ériger une statue, sur une place portant son nom, après avoir lancé une souscription<ref>[[L'Est Républicain]], 11 février 1898, ''Le monument de Gilbert'', col.2</ref>. La première statue érigée en {{Date|août 1898}}<ref>''Revue de Champagne et de Brie : histoire, biographie, archéologie, documents inédits, bibliographie, beaux-arts'', p.757, éd. Léon Frémont, 1898 </ref> était l'œuvre de la [[Anne de Rochechouart de Mortemart|Duchesse d'Uzès]]<ref>Georges Moreau, Pierre Larousse, ''Revue universelle: recueil documentaire universel et illustré'', p. 762, éd. Larousse., 1898</ref>. Elle fut retirée, pour être fondue, pendant la seconde guerre mondiale. Une nouvelle statue, l'actuelle, fut érigée en 1953<ref>''Le Pays lorrain : revue régionale bimensuelle illustrée'', p. 126, 1953 </ref> d'après un exemplaire en plâtre réalisé par Constant Cadé et exposé au Salon du Palais des Champs Elysée en 1873<ref>''Explication des ouvrages de peinture, sculpture, architecture, gravure, et lithographie des artistes vivants exposés au Palais des Champs-Elysées'', P. 408, Éd.Charles de Mourgues frères, 1873</ref>.
+
+Les villes de [[La Haye (Vosges)|La Haye]], [[Rue Gilbert|Nancy]] et [[Épinal]]<ref>Jean Bossu, ''Chronique des rues d'Épinal'', tome I, Épinal, 1976, {{pp.}} 122-124.</ref> ont donné le nom de Gilbert à une rue et Fontenoy à une place. 
+
+Dans les [[catacombes de Paris]], le ''Sarcophage du Lacrymatoire'' dit ''Tombeau de Gilbert'' porte sur son socle les vers du poète : « Au banquet de la vie, infortuné convive, j'apparus un jour et je meurs… »'' Il ne contient aucune relique du poète.
+
+== Notes et références ==
+{{Références}}
+
+== Bibliographie ==
+* ''Poètes et romanciers de la Lorraine'', Théodore Puymaigre, éd. Pallez et Rousseau, 1848.
+* ''Les Échos de ma lyre'', Gilbert, p. 159-167, Augustin Devoille, éd. J. Vermot, Paris, 1859.
+* ''Journal de la Société d'archéologie et du comité du Musée lorrain'', Société d'archéologie lorraine, 1862.
+* ''Annales de la Société d'émulation du département des Vosges'', 1893.
+* ''Le Poète Gilbert, Nicolas-Joseph-Florent, (1750-1780)'', étude biographique et littéraire, Ernest Laffay, éd.Bloud et Barral, 1899.
+* ''Nicolas Joseph Florent Gilbert : l'œuvre satirique'', thèse de doctorat, Bernard Visse, université de Nancy, 1986.
+* ''Dictionnaire des littératures de Lorraine'', [[Michel Caffier]], éd. Serpenoise, 2003.
+* ''La Malédiction littéraire : du poète crotté au génie malheureux'', [[Pascal Brissette]], Montréal, Presses de l’Université de Montréal, coll. « Socius », 2005, {{nb p.|410}} {{ISBN|2-7606-1978-8}}.
+* ''La Clé de mon âme'', nouvelle, Bernard Visse, ed. U.E.V, nº 15, 2007.
+* ''Un poète vosgien oublié, Nicolas Gilbert de Fontenoy-le-Château'', Marie-Louise Jacotey, dans ''La Nouvelle revue Lorraine'', nº 20, {{Date|juillet 2013}}, p.41-46.
+* ''Nicolas Gilbert le poète malheureux ?'', Véronique André-Durupt, dans ''L’Écho des 3 Provinces'', nº 192, février-{{Date|mars 2018}}, p. 3.
+* ''Nicolas Gilbert, Œuvres complètes, Sans titre aux portes de la gloire'', édition critique de Bernard Visse, éd. Classiques Garnier, Constitution de la modernité, nº 39, 2023, {{nb p.|1124}} {{ISBN|978-2-406-14597-4}}.
+
+== Liens externes ==
+{{Liens}}
+* [http://www.culture.gouv.fr/public/mistral/joconde_fr?ACTION=RETROUVER&FIELD_1=Ctyob&VALUE_1=&FIELD_2=AUTR&VALUE_2=&FIELD_3=Clieu&VALUE_3=&FIELD_4=REPR&VALUE_4=%27GILBERT%20NICOLAS%20JOSEPH%20LAURENT%27&FIELD_5=Cdate&VALUE_5=&FIELD_6=Cdecv&VALUE_6=&FIELD_7=LOCA&VALUE_7=&FIELD_8=Mat%e9riaux%20%2f%20Techniques&VALUE_8=&FIELD_9=Titre&VALUE_9=&NUMBER=3&GRP=0&REQ=%28%28%27GILBERT%20NICOLAS%20JOSEPH%20LAURENT%27%29%20%3aREPR%20%29&USRNAME=nobody&USRPWD=4%24%2534P&SPEC=9&SYN=1&IMLY=&MAX1=1&MAX2=250&MAX3=250&DOM=All Projet de dalle funéraire par David d'Angers]
+
+{{Portail|Duché de Lorraine|poésie|XVIIIe siècle|Vosges}}
+
+{{DEFAULTSORT:Gilbert, Nicolas}}
+[[Catégorie:Écrivain français du XVIIIe siècle]]
+[[Catégorie:Poète français du XVIIIe siècle]]
+[[Catégorie:Écrivain lorrain]]
+[[Catégorie:Naissance en décembre 1750]]
+[[Catégorie:Naissance à Fontenoy-le-Château]]
+[[Catégorie:Naissance dans la province de Lorraine]]
+[[Catégorie:Décès en novembre 1780]]
+[[Catégorie:Décès à 29 ans]]
+[[Catégorie:Mort de façon insolite]]

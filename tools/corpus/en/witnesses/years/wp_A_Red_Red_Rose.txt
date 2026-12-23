@@ -1,0 +1,127 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=A_Red,_Red_Rose&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1794 poem and song by Robert Burns}}
+{{use dmy dates|date=November 2024}}
+{{Infobox musical composition
+| name                = A Red, Red Rose
+| type                = Song
+| composer            = Peter (Pietro) Urbani (1797)<br />[[Niel Gow]] (1799)<br />Traditional (1821)
+| other_name          = My Love Is Like a Red, Red Rose
+| text                = [[Robert Burns]]
+| language            = [[Scots language|Scots]]
+}}
+{{Listen|type=music|filename=My Love is Like a Red, Red Rose.ogg|title="A Red, Red Rose" (MIDI realization of the 1821 version based on "Low Down in the Broom")}}
+
+"'''A Red, Red Rose'''" is a [[1794 in music|1794]] song in [[Scots language|Scots]] by [[Robert Burns]] based on traditional sources. The song is also referred to by the title "'''(Oh) My Love is Like a Red, Red Rose'''" and is often published as a poem. Many composers have set Burns' lyric to music, but it gained worldwide popularity set to the traditional tune "Low Down in the Broom"
+
+It has a [[Roud Folk Song Index]] number of 12946.
+
+==Text==
+<poem style="float:left;">1. My {{not a typo|luve's}} like a red, red rose,
+That's newly sprung in June:
+O my luve's like the melodie
+That's sweetly play'd in tune.
+
+2. As fair art thou, my bonnie lass,
+So deep in luve am I:
+And I will luve thee still, my dear,
+Till a'the seas gang dry.</poem>
+<poem style="margin-left:1em; float:left;">3. Till a'the seas gang dry, my dear,
+And the rocks melt wi' the sun:
+I will luve thee still, my dear,
+While the sands o' life shall run.
+
+4. And fare thee {{not a typo|weel}}, my only luve,
+And fare thee weel a while!
+And I will come again, my luve,
+Tho' it were ten thousand mile.</poem>{{clear|left}}
+
+==Background==
+{{multiple image
+| footer    = Publication in ''A Selection of Scots Songs Harmonized Improved with Simple and Adapted Graces'' by Peter Urbani, Edinburgh, {{circa|1793}}
+| align     = right
+| direction = horizontal
+| image1    = The red red Rose (first page).png
+| width1    = 150
+| image2    = The red red Rose (second page).png
+| width2    = 143
+}}
+In the final years of his short life, Burns worked extensively on traditional Scottish songs, ensuring the preservation of over 300 songs, including "[[Auld Lang Syne]]". He collaborated with [[James Johnson (engraver)|James Johnson]] on a folk music collection called the ''[[Scots Musical Museum]]'' (published in six volumes between 1787-1803). Burns also contributed to [[George Thomson (musician)|George Thomson's]] five-volume ''[[A Select Collection of Original Scottish Airs for the Voice]]'' (1793–1841).<ref name="McCue">{{cite web|last=McCue|first=Kirsteen|title=O My Luve's Like a Red, Red Rose: Does Burns's Melody Really Matter|url=http://burnsc21.glasgow.ac.uk/a-red-red-rose-2/|website=Editing Robert Burns for the 21st Century|publisher=Glasgow University|access-date=23 January 2018|date=14 February 2014}}</ref>{{rp|69–70}}
+
+Burns intended "A Red, Red Rose" to be published in Thomson's collection. In 1794, he wrote to [[Alexander Cunningham (lawyer)|Alexander Cunningham]] that he and Thomson disagreed on the song's merits, "What to me appears to be the simple and the wild, to him, and I suspect to you likewise, will be looked on as the ludicrous and the absurd."<ref name="Lindsay">Lindsay, Maurice. ''[https://archive.org/details/theburnsencyclop0000lind/page/367/mode/1up The Burns Encyclopedia]'', "Pietro Urbani". New York: St. Martin's Press. 1980.</ref>{{rp|367}}
+
+At the time, Thomson's publishing project was rivaled by the Italian musician Pietro Urbani who called his anthology ''A Selection of Scots Songs''. Burns and Urbani spent three days together in 1793, collaborating on various songs. Burns recalls, "I likewise gave (Urbani) a simple old Scots song which I had pickt up in this country, which he had promised to set in a suitable manner. I would not even have given him this, had there been any of Mr Thomson's airs, ''suitable to it'', unoccupied." Urbani began to boast of a partnership with Burns on the ''Scots Songs'' anthology. Burns called this a "damned falsehood", and ended their friendship.<ref name="Lindsay" />{{rp|366}}
+
+Nevertheless, Urbani was the first to press with "A Red, Red Rose" in 1794, publishing it in the second book of his anthology.<ref>Urbani, Pietro. ''[https://archive.org/details/selectionofscots0102urba/page/16/mode/2up A selection of Scots songs : harmonized improved with simple, and adapted graces]'' Edinburgh : Urbani & Liston, 1794.</ref> In his book, Urbani coyly refers to Burns without naming him, "the words of the RED, RED ROSE were obligingly given to him by a celebrated Scots poet, who was so struck by them when sung by a country girl that he wrote them down and, not being pleased with the air, begged the author to set them to music in the style of a Scots tune, which he has done accordingly."<ref name="Lindsay" />{{rp|367}}
+
+==Sources==
+Burns is best understood as a compiler or a [[Redaction (editorial synthesis)|redactor]] of "A Red, Red Rose" rather than its author. F.B. Snyder wrote that Burns could take "childish, inept" sources and turn them into magic, "The electric magnet is not more unerring in selecting iron from a pile of trash than was Burns in culling the inevitable phrase or haunting cadence from the thousands of mediocre possibilities."<ref>Snyder, Franklyn Byss. ''[https://archive.org/details/lifeofrobertburn0000unse/page/470/mode/2up The Life of Robert Burns]''. New York: Macmillan Co. 1932. 470.</ref>
+
+One source that is often cited for the song is a Lieutenant Hinches' farewell to his sweetheart, which Ernest Rhys asserts is the source for the central metaphor and some of its best lines.<ref>[https://books.google.com/books?id=AQVAAAAAYAAJ&dq=lieutenant%20hinches%20red%20red%20rose%20burns&pg=PA1 The Lyric Poems of Robert Burns]. Ernest Rhys, editor. Dent, 1895. 1</ref> Hinches' poem, "O fare thee well, my dearest dear", bears a striking similarity to Burns's verse, notably the lines that refer to "ten thousand miles" and "Till a' the seas gang dry, my dear".<ref>Cuningham, Allan. ''[https://books.google.com/books?id=3ddLAAAAcAAJ&dq=O%20fare%20thee%20well%2C%20my%20dearest%20dear%20hinches&pg=PA418 The Works of Robert Burns complete in one volume with life]''. H. G. Bohn, 1842. 418.</ref>
+
+A ballad originating from the same period entitled "[[The Turtle Dove]]" also contains similar lines, such as "Though I go ten thousand mile, my dear" and "Oh, the stars will never fall down from the sky/Nor the rocks never melt with the sun".<ref name="Motherwell">{{cite book|last1=Burns|first1=Robert|editor1-last=Motherwell|editor1-first=William|editor2-last=Hogg|editor2-first=James|title=The Works of Robert Burns|date=1834|publisher=A. Fullerton|pages=274–277|url=https://books.google.com/books?id=SCELAQAAIAAJ&q=The%20Turtle%20Dove%20%2F%20Ten%20Thousand%20Miles%20robert%20burns&pg=PA275|access-date=23 January 2018}}</ref>{{rp|275}} Of particular note is a collection of verse dating from around 1770, ''The Horn Fair Garland'', which Burns inscribed, "Robine Burns aught this buik and no other".<ref>''[https://books.google.com/books?id=_8dBAAAAYAAJ&dq=robert%20burns%20the%20horn%20fair%20garland&pg=PA385 Memorial Catalogue of the Burns Exhibition Held in the Galleries of the Royal Glasgow Institute of the Fine Arts]''. W. Hodge, 1898. 385.</ref> A poem in this collection, "The loyal Lover's faithful promise to his Sweet-heart on his going on a long journey" also contains similar verses such as "Althou' I go a thousand miles" and "The day shall turn to night, dear love/And the rocks melt in the sun".<ref name="Motherwell" />{{rp|276–277}}
+
+An even earlier source is the [[broadside ballad]] "The Wanton Wife of Castle-Gate: Or, The Boat-mans Delight", which dates to the 1690s.<ref>[http://ebba.english.ucsb.edu/ballad/31004/transcription "The Wanton Wife of Castle-Gate: / Or, The Boat-mans Delight"]. Printed for Alex. Milbourn, W. Onely, T. Thackeray at the Angel in Duck-lane, 1693–1695?</ref> Midway through the ballad, Burns' first stanza can be found almost verbatim: "Her Cheeks are like the Roses, that blossoms fresh in June; O shes like some new-strung Instrument thats newly put in tune." The provenance for such a song is likely medieval.<ref>Burns, Robert. [https://archive.org/details/poemssongs1958burn/page/n19/mode/1up ''Robert Burns's Poems and Songs''], James Kinsley (ed.) London: Dent. 1958. xvi.</ref>
+
+==Music==
+===Urbani===
+Pietro Urbani was the first composer to score Burns' poem in 1794. Like most of the pieces in ''Scots Songs'', it is orchestrated for a small chamber ensemble of 2 [[violin]]s, [[viola]], and harpsichord. Unlike most other settings of the poem, Urbani puts it in {{music|time|3|4}}, which creates certain metrical problems that results in missplaced stresses. At one point, Urbani even has to add a word to fit his chosen meter. Though his is the original setting of "Red, Red Rose", it is little known and rarely performed.<ref name="McCue"/>{{rp|72}}
+
+===Gow===
+[[File:Red Rose - Gow.jpg|thumb|Incipit of "A Red Red Rose" set to the tune of "Major Graham", Johnson's ''The Scots Musical Museum'', vol. V]]
+Burns specified the melody that he had in mind for "Red, Red Rose" in a letter to [[James Johnson (engraver)|James Johnson]], "The tune of this song is in [[Niel Gow]]'s first Collection & is called there 'Major Graham' – it is to be found page 6th of that Collection."<ref name="Davidson">Davidson Cook, [http://www.rbwf.org.uk/wp-content/uploads/2016/03/1934.pdf {{"'}}The Red, red rose' and its tunes"], ''Burns Chronicle, 9'' (1934): 63–67.</ref>{{rp|63}} Niel Gow's ''A collection of Strathspey Reels'' appeared in 1784. He later published two more collections. "Major Graham" is so similar to an earlier song called "Miss Admiral Gordon's Strathspey" that one writer referred to Gow's tune as a "palpable plagiarism".<ref>{{cite book|last=Glen|first=John|chapter=402. 'A Red Red Rose'|chapter-url=https://archive.org/details/earlyscottishme00glengoog/page/n206/mode/1up|title=Early Scottish Melodies|location=Edinburgh|publisher=J & R Glen|year=1900|page=185|via=[[Internet Archive]]}}</ref>
+
+Johnson dutifully set "A Red, Red Rose" to Gow's "Major Gordon" as per Burns' instructions and published it as song number 402 in the fifth volume of ''[[Scots Musical Museum]]'' in 1797. This tune bears striking similarities to the eventual melody which would make the song famous, and "Major Gordon" is often mislabeled as the source. Johnson also included an "Old Set" version of "Red, Red Rose" as song number 403.<ref>Johnson, James. [https://archive.org/details/scotishmusicalmu05john/page/n13/mode/1up ''The Scots Musical Museum''] Blackwood & Sons, 1839, 415–416.</ref> It has been suggested that it is the "Old Set" version which contains the actual melody Burns heard sung in the country.<ref name="Davidson" />{{rp|64}}
+
+Johnson's setting of "A Red, Red Rose" has been recorded by [[Jean Redpath]].
+
+===Marshall===
+George Thomson finally did get around to publishing "A Red, Red Rose" as song number 89 in the fourth volume of his ''Original Scottish Airs'', which appeared in 1799. Thomson attributes the melody to [[William Marshall (Scottish composer)|William Marshall]], calling it "Whishaw's Favorite".<ref>Thomson, George. [https://archive.org/details/Thomson20s14Compl/page/n204/mode/1up ''A Select Collection of Original Scottish Airs, Volumes 1–4'']. Preston, 1822.</ref> Marshall's tune is actually called "Mrs. Hamilton of Wishaw's Strathspey", and it was published in the composer's ''Early Scottish Melodies''.<ref>{{IMSLP|work=Marshall's Scottish Airs, Melodies, Strathspeys, Reels (Marshall of Fochabers, William)|cname=''Marshall's Scottish Airs, Melodies, Strathspeys, Reels''}}, [[William Marshall (Scottish composer)|William Marshall of Fochabers]], 1822</ref> Thomson's choice yielded similarly clumsy results as Urbani's, requiring alterations and additions to Burns' text to fit Marshall's melody.<ref name="Davidson" />{{rp|64}}
+
+===Traditional===
+[[File:Red Rose - Broom.jpg|thumb|Opening of "My Love is Like a Red, Red Rose" paired with "Low Down in the Broom" as it appears in Smith's ''The Scotish Minstrel'', vol. 3]]
+The version of "A Red, Red Rose" that is popularly known all over the world uses the tune of a traditional song called "Low Down in the Broom". The melody was widely anthologized, and Burns was familiar with it. In fact, he wrote to George Thomson in 1793, "Low down in the broom—In my opinion, deserves more properly a place among your lively and humorous Songs."<ref name="Davidson" />{{rp|66}}
+
+Burns' lyric was not paired with "Low Down in the Broom" until [[Robert Archibald Smith]] published the third volume of his ''Scotish Minstrel'' in [[1821 in music|1821]].<ref>[[Robert Archibald Smith|Smith, Robert Archibald]]. [https://archive.org/details/scotishminstrels34smit/page/n100/mode/1up ''The Scotish Minstrel : a selection from the vocal melodies of Scotland, ancient & modern'']. Edingburgh: Robt. Purdie, 1821. 85.</ref> Prior to this pairing, "A Red, Red Rose" was not widely published as sheet music.<ref name="Davidson" />{{rp|66}}
+
+"Low Down in the Broom" has several similarities to "Major Graham", which has given rise to the mistaken attribution to Gow as the composer of the song. Both begin with the same melodic contour, but Gow's tune is much more syncopated and harder to sing.<ref name="McCue" />{{rp|81}} "Major Graham" gives stress to the wrong syllables in Burns' text so much that the entire focus of the song shifts to the narrator away from his love.<ref name="McCue" />{{rp|75–76}}{{failed verification|date=May 2024}}
+
+===Other settings===
+[[Robert Schumann]] set Burns' poem in German as "Dem roten Röslein gleicht mein Lieb" for piano and voice in 1840. It is the second song in his ''Fünf Lieder und Gesänge'', Op. 27.<ref>Schumann, Robert. ''[https://imslp.org/wiki/Lieder_und_Ges%C3%A4nge%2C_Vol.I%2C_Op.27_(Schumann%2C_Robert) Fünf Lieder und Gesänge]'', Op. 27. [[Breitkopf & Härtel]], 1887. 3–4.</ref> Burns was a frequent source for Schumann's vocal compositions.<ref>Chwiałkowski, Jerzy. ''The Da Capo Catalog of Classical Music Compositions''. Da Capo, 1996. 1147–1154.</ref>
+
+[[Amy Beach]] created a version for piano and voice in 1889, "My luve is like a red, red rose".  It is Op. 12, no. 3 of her work.<ref>{{cite web |last=Beach |first=Amy |author-link=Amy Beach |url=https://lccn.loc.gov/2008561959 |title=My luve is like a red, red rose |website=Library of Congress |orig-date=1889 }}</ref>
+
+[[Jimmy Van Heusen]] composed a version of "My Love is Like a Red, Red Rose".<ref>Kibbey, Richard D. ''[https://books.google.com/books?id=SG8jweRlEUAC&dq=pat%20boone%20my%20love%20is%20like%20a%20red%2C%20red%20rose&pg=PA164 Pat Boone: The Hollywood Years]''. Tate Publishing, 2011. 164.</ref> [[Pat Boone]] sings Van Heusen's work in the [[Journey to the Center of the Earth (1959 film)|1959 film adaptation]] of ''[[Journey to the Center of the Earth]]''.<ref>[https://www.imdb.com/title/tt0052948/soundtrack/?ref_=tt_trv_snd ''Journey to the Center of the Earth''], Soundtracks. [[IMDb]].</ref>
+
+[[Carly Simon]] sings a setting of "A Red, Red Rose" composed by her sister [[Lucy Simon]] on the 1969 album ''[[The Simon Sisters Sing the Lobster Quadrille and Other Songs for Children]]''.
+
+[[Camera Obscura (band)|Camera Obscura]] wrote their own version of the song and included it as a B-side for their 2005 single "I Love My Jean".<ref>{{Discogs release|1444996|Camera Obscura – 'I Love My Jean'|type=single}}</ref> Burns' lyrics are included in the song "Final Breath" by the [[post rock]] band [[Pelican (band)|Pelican]] on their album ''[[What We All Come to Need]]''.<ref>Soderberg, Lane. [https://noisecreep.com/pelican-vocalist/ "Pelican 'Vocalist' Discusses His Involvement on ''What We All Come to Need''"], [[Noisecreep]]. 20 November 2009.</ref>
+
+The [[Mediæval Bæbes]] have recorded their version under the title "Till A' the Seas Gang Dry" on their 2008 album ''Illumination''.<ref>{{AllMusic|class=song|id=mt0050853569|title='Till A' the Seas Gang Dry' – Mediæval Bæbes}}</ref>
+
+==Legacy==
+A Swedish version of the poem, "{{ill|Min älskling|sv}} (du är som en ros)", was made famous by [[Evert Taube]] in his 1943 book ''Ballads in Bohuslän''. A free Chinese translation was made by [[Su Manshu]].<ref>{{Cite book|author=Shengqing Wu|date=4 November 2013|chapter=6. 'O My Love Is Like a Red Red Rose': Classical Form and Translation|pages=333–379|chapter-url=https://brill.com/display/book/9781684170722/BP000008.xml|title=Modern Archaics: Continuity and Innovation in the Chinese Lyric Tradition, 1900–1937|series=Harvard-Yenching Institute Monograph Series (vol. 88)|publisher=Harvard University Asia Center|isbn=9781684170722|jstor=j.ctt1dnn8v0.11|doi=10.1163/9781684170722_008}}</ref>
+
+In an ad campaign for [[HMV]], [[Bob Dylan]] said "A Red, Red Rose" was an inspiration for his creative life.<ref>Michaels, Sean. [https://www.theguardian.com/music/2008/oct/06/bob.dylan.robert.burns.inspiration "Bob Dylan: Robert Burns is my biggest inspiration"], ''[[The Guardian]]''. 6 October 2008.</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{wikisource-inline|The Poetical Works of Robert Burns/A red, red Rose|"A Red, Red Rose"|single=true}}
+
+{{Robert Burns}}
+{{Authority control}}
+
+{{DEFAULTSORT:Red Red Rose, A}}
+[[Category:Songs about flowers]]
+[[Category:18th-century songs]]
+[[Category:Scots-language works]]
+[[Category:Poetry by Robert Burns]]
+[[Category:Traditional ballads]]
+[[Category:Songs with lyrics by Robert Burns]]
+[[Category:1794 in Scotland]]
+[[Category:Scottish songs]]
+[[Category:Songs based on poems]]

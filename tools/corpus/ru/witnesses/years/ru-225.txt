@@ -1,0 +1,136 @@
+SOURCE: https://ru.wikisource.org/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_%28%D0%91%D0%BB%D0%BE%D0%BA%29/1
+FETCHED: 2026-12-23 (copied on this date from the repository cache tools/.cache, where the build chain had stored the page)
+
+[wikitext of the page]
+{{Отексте
+| АВТОР = [[Александр Александрович Блок]] (1880—1921)
+| НАЗВАНИЕ =  [[На поле Куликовом (Блок)|На поле Куликовом]]
+| ЧАСТЬ = Река раскинулась. Течет, грустит лениво…
+| ИЗЦИКЛА = [[Родина (Блок)|Родина]]
+| ИСТОЧНИК = {{Блок:Собрание сочинений, 1960—1963|том=3|страницы=249—250}}
+| ПРЕДЫДУЩИЙ = [[На поле Куликовом (Блок)|На поле Куликовом]]
+| СЛЕДУЮЩИЙ = [[../2|На поле Куликовом, 2 («Мы, сам-друг, над степью в полночь стали…»)]]
+| ДРУГОЕ = 
+| КАЧЕСТВО = 3
+}}
+
+{{f0|1|
+Река раскинулась. Течет, грустит лениво
+:::: И моет берега.
+Над скудной глиной желтого обрыва
+:::: В степи грустят стога.
+
+О, Русь моя! Жена моя! До боли
+:::: Нам ясен долгий путь!
+Наш путь — стрелой татарской древней воли
+:::: Пронзил нам грудь.
+
+Наш путь — степной, наш путь — в тоске безбрежной,
+:::: В твоей тоске, о, Русь!
+И даже мглы — ночной и зарубежной —
+:::: Я не боюсь.
+
+Пусть ночь. Домчимся. Озарим кострами
+:::: Степную даль.
+В степном дыму блеснет святое знамя
+:::: И ханской сабли сталь…
+
+И вечный бой! Покой нам только снится
+:::: Сквозь кровь и пыль…
+Летит, летит степная кобылица
+:::: И мнет ковыль…
+
+И нет конца! Мелькают версты, кручи…
+:::: Останови!
+Идут, идут испуганные тучи,
+:::: Закат в крови!
+
+Закат в крови! Из сердца кровь струится!
+:::: Плачь, сердце, плачь…
+Покоя нет! Степная кобылица
+:::: Несется вскачь!
+|7 июня 1908}}
+
+[[Категория:Родина (Блок)]]
+[[Категория:Поэзия Александра Александровича Блока]]
+[[Категория:Русская поэзия]]
+[[Категория:Стихотворения]]
+[[Категория:Поэзия 1908 года]]
+<div class="mw-content-ltr mw-parser-output" lang="ru" dir="ltr"><div class="ws-noexport" style="display:none"><span id="textquality" class="75%"></span></div><div id="headertemplate"><table id="title&#95;line" class="headertemplate notheme ws-noexport" style="clear:both"><tbody><tr><td class="header&#95;backlink searchaux"><span id="headerprevious">← <a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)" title="На поле Куликовом (Блок)">На поле Куликовом</a></span></td><td class="header&#95;title"><span id="header&#95;title&#95;text" style="font-weight:bold"><span id="ws-title"><a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)" title="На поле Куликовом (Блок)">На поле Куликовом</a></span><span id="ws-subtitle"></span></span><span id="header&#95;section&#95;text">&#160;— <span id="ws-chapter">Река раскинулась. Течет, грустит лениво…</span></span><br /><span id="header&#95;author&#95;text" style="font-style:italic"><span id="ws-author">автор <a href="/wiki/%D0%90%D0%B2%D1%82%D0%BE%D1%80:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%91%D0%BB%D0%BE%D0%BA" title="Автор:Александр Александрович Блок">Александр Александрович Блок</a> (1880—1921)</span></span></td><td class="header&#95;forelink searchaux"><span id="headernext"><a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)/2" title="На поле Куликовом (Блок)/2">На поле Куликовом, 2 («Мы, сам-друг, над степью в полночь стали…»)</a> →</span></td></tr></tbody></table><div id="sub&#95;nav"></div><table class="notheme header&#95;notes ws-noexport"><tbody><tr valign="top"><td><i>Из цикла «<span id="header&#95;cycle&#95;text"><a href="/wiki/%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0_(%D0%91%D0%BB%D0%BE%D0%BA)" title="Родина (Блок)">Родина</a></span>»</i>. Источник: <span class="ws-source"><span class="citation"><i>А.&#160;А.&#160;Блок</i>. Собрание сочинений в восьми томах. — М.—Л.: Государственное издательство художественной литературы, 1960. — Т. 3. Стихотворения и поэмы. 1907—1921. — С. 249—250.</span></span> </td></tr></tbody></table><div id="ws-footer" class="ws-noexport" style="display:none"><br clear="all" />
+<table class="headertemplate ws-noexport" style="margin-top:-1px"><tbody><tr style="line-height:120%"><td class="header&#95;backlink searchaux" style="overflow:hidden;text-align:left;width:30%">← <a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)" title="На поле Куликовом (Блок)">На поле Куликовом</a></td><td class="header&#95;title" style="font-size:90%;overflow:hidden;text-align:center;width:40%"><a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)" title="На поле Куликовом (Блок)">На поле Куликовом (Блок)</a></td><td class="header&#95;forelink searchaux" style="overflow:hidden;text-align:right;width:30%"><a href="/wiki/%D0%9D%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%BC_(%D0%91%D0%BB%D0%BE%D0%BA)/2" title="На поле Куликовом (Блок)/2">На поле Куликовом, 2 («Мы, сам-друг, над степью в полночь стали…»)</a> →</td></tr></tbody></table></div><br clear="all" /></div>
+<div class="drama text"><div class="title bold"><span style="text-transform:uppercase;display:inline-block;text-align:center;">1</span></div>
+<div class="poem f10">
+<p>Река раскинулась. Течет, грустит лениво<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> И моет берега.</span><br />
+Над скудной глиной желтого обрыва<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> В степи грустят стога.</span><br />
+<br />
+О, Русь моя! Жена моя! До боли<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Нам ясен долгий путь!</span><br />
+Наш путь — стрелой татарской древней воли<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Пронзил нам грудь.</span><br />
+<br />
+Наш путь — степной, наш путь — в тоске безбрежной,<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> В твоей тоске, о, Русь!</span><br />
+И даже мглы — ночной и зарубежной —<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Я не боюсь.</span><br />
+<br />
+Пусть ночь. Домчимся. Озарим кострами<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Степную даль.</span><br />
+В степном дыму блеснет святое знамя<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> И ханской сабли сталь…</span><br />
+<br />
+И вечный бой! Покой нам только снится<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Сквозь кровь и пыль…</span><br />
+Летит, летит степная кобылица<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> И мнет ковыль…</span><br />
+<br />
+И нет конца! Мелькают версты, кручи…<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Останови!</span><br />
+Идут, идут испуганные тучи,<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Закат в крови!</span><br />
+<br />
+Закат в крови! Из сердца кровь струится!<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Плачь, сердце, плачь…</span><br />
+Покоя нет! Степная кобылица<br />
+<span class="mw-poem-indented" style="display: inline-block; margin-inline-start: 4em;"> Несется вскачь!</span><br />
+<br />
+<i>7 июня 1908</i>
+</p>
+</div></div>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐5cdb59d77c‐8f2zd
+Cached time: 20261126001643
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [vary‐revision‐sha1]
+CPU time usage: 0.063 seconds
+Real time usage: 0.107 seconds
+Preprocessor visited node count: 185/1000000
+Revision size: 2547/2097152 bytes
+Post‐expand include size: 7974/2097152 bytes
+Template argument size: 4416/2097152 bytes
+Highest expansion depth: 12/100
+Expensive parser function count: 2/500
+Unstrip recursion depth: 1/20
+Unstrip post‐expand size: 3894/5000000 bytes
+Lua time usage: 0.036/10.000 seconds
+Lua memory usage: 1589429/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  100.702      1 -total
+ 93.79%   94.451      1 Шаблон:Отексте
+  6.10%    6.147      1 Шаблон:F0
+  4.67%    4.699      1 Шаблон:Блок:Собрание_сочинений,_1960—1963
+  4.36%    4.394      1 Шаблон:Poemx
+  3.49%    3.513      1 Шаблон:Книга
+-->
+
+<!-- Render ID a88136a8-e92e-11f1-b29e-6d9f6b93a432 -->
+
+<!-- Saved in parser cache with key ruwikisource:pcache:52924:|#|:idhash:canonical and timestamp 20261126001643 and revision id 4798456. Rendering was triggered because: unknown
+ -->
+</div>

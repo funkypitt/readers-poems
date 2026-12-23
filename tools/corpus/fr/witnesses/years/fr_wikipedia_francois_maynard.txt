@@ -1,0 +1,94 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Fran%C3%A7ois_Maynard&action=raw
+FETCHED: 2026-12-23
+{{voir homonymie|Maynard}}
+{{Infobox Écrivain
+ | nom                = François Maynard
+ | image              = François Maynard.jpg
+ | légende            = François Maynard
+ | nom de naissance   = 
+ | surnom             = 
+ | activités          = [[Poète]]<br />secrétaire de Marguerite de Navarre<br />président au [[présidial]] d'[[Aurillac]]<br />[[Conseiller d'État (France)|conseiller d'état]]<br />membre de l'[[Académie française]]
+ | date de naissance  = {{date|21|novembre|1582|en littérature}}
+ | lieu de naissance  = [[Toulouse]], [[France]]
+ | date de décès      = {{date de décès|28|12|1646|21|11|1582}}
+ | lieu de décès      = [[Aurillac]], [[France]]
+ | langue             = Français
+ | mouvement          = [[baroque]]
+ | genre              = [[sonnet]], [[épigramme]], [[ode]], [[chanson]], [[élégie]], [[stance]]
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = * ''Philandre'' (stances, [[1619]]).
+* ''Priapées'' (chansons à boire).
+* ''Œuvres'', (poèmes, [[1646]]).
+* ''Lettres'', (correspondance, [[1655]]).
+ | complément         = 
+ | signature          = 
+}}
+
+'''François Maynard''' (ou '''Mainard''' ou '''Menard''' ou '''Meinard'''), né à [[Toulouse]] le {{date|21|novembre|1582}} et mort à [[Aurillac]] le {{date|28|décembre|1646}}, est un poète français, membre de l'[[Académie française]].
+
+== Biographie ==
+Né le {{date|21|novembre|1582}} à [[Toulouse]] où son père [[Géraud de Maynard]] était conseiller au parlement, il devient avocat puis secrétaire de [[Marguerite de France (1553-1615)|Marguerite de Valois]] dont il fréquenta le cercle littéraire de l'[[hôtel de Sens]].
+
+En [[1606]]-[[1607]], il rencontre le poète [[François de Malherbe]], dont il devient l'élève et conquiert vite une réputation que consacre sa participation aux ''Délices de la poésie françoise'' de 1615.
+
+Il épouse le {{date|10|novembre|1611}} Gailharde de Boyer (-1643), devient président au [[présidial]] d'[[Aurillac]] (1611-1628) où son hôtel peut toujours être visité et séjourne habituellement dans son domaine de [[Saint-Céré]], mais effectue de nombreux séjours à [[Paris]] où il fréquente l'[[hôtel de Rambouillet]]. Il a pour amis des poètes tels que [[Honorat de Bueil de Racan]], [[Philippe Desportes]], [[Mathurin Régnier]], [[Théophile de Viau]], [[Marc-Antoine Girard de Saint-Amant]], [[Guillaume Colletet]] et Flotte{{qui}}.
+
+Il devient [[Conseiller d'État (France)|conseiller d'État]] et fut chargé de quelques missions diplomatiques. Assez en faveur auprès de quelques grands personnages qui devinrent ses protecteurs, Cramail, [[François de Bassompierre]] et [[Henri II de Montmorency]], il est dédaigné par le [[cardinal de Richelieu]] même s'il cherche sa protection. Il est tout de même anobli en [[1644]].
+
+[[Paul Pellisson]] donne son nom parmi les premiers académiciens, avant le {{date|13 mars 1634}} mais il semble ressortir d’une lettre de Maynard à Flotte qu’il ne fit partie de l’[[Académie française|Académie]] que plus tard : {{citation|Je vois bien que sur la fin de vos jours vous serez déclaré auteur et canonisé par messieurs de l’Académie. Si j’ai quelque jour l’honneur d’y entrer, je leur en ferai la proposition.}} Il semble même qu’il fut un de ceux qui attaquèrent l’Académie naissante, si l’on en juge par ce passage d’une autre lettre à Flotte : {{citation|Je serai bien aise que vous supprimiez l’épigramme de l’Académie, si vous croyez qu’il y ait quelque chose qui puisse être désagréable aux puissances supérieures.}} Quelle que soit l’époque à laquelle il y fut admis, il est certain qu’il fréquenta peu l’[[Académie française|Académie]] où il avait été élu au quatrième siège et fut dispensé de la résidence.
+
+Après la mort de Richelieu, il se retire à [[Saint-Céré]], où il aime à recevoir les visites de jeunes poètes tel [[Jean de La Fontaine]] et [[Paul Pellisson]]. En [[1646]], conscient de la valeur de son œuvre et peut-être mû par un pressentiment : {{citation|Je, François Mainard, misérable pécheur, averti par la commune condition des hommes et par l'âge de soixante ans, me prépare à quitter la vie…}}. Il fait publier un volume de ses poésies. Il meurt alors le {{date|28|décembre|1646}} à [[Aurillac]] et, selon son vœu testamentaire <ref>{{Ouvrage|langue=FR|auteur1=François Maynard|prénom1=|nom1=|préface=Gaston Garrisson|titre=Œuvres poétiques de François de Maynard|tome=1|date=1885-1888|pages totales=388|passage=355|lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k4802460/f417.item.texteImage|consulté le=2024-09-03}}</ref>, est inhumé dans l’[[église Sainte-Spérie de Saint-Céré]], dans la chapelle dédiée à la [[Marie (mère de Jésus)|Vierge]], où est placée une plaque.
+[[Fichier:00622 Aurillac hôtel Meynard.jpg|vignette|Hôtel de François Maynard à [[Aurillac]].]]
+
+== Œuvre ==
+Il pratiqua tous les genres de poésie de cette époque: [[sonnet]]s, [[épigramme]]s, [[ode]]s, [[chanson]]s, [[élégie]]s, [[stance]]s{{etc}} Ses vers harmonieux ont une mélancolie rêveuse, allant parfois jusqu'à la tristesse (« À La Belle Vieille », « En attendant la mort », « Alcippe, reviens dans nos bois… »{{etc}}). Il réussit le mieux dans l'[[épigramme]] et perfectionna la versification des [[stance]]s dont il établit la règle, dans les stances de dix vers, de la suspension après le {{4e}} et le {{7e|vers}}, et, dans celles de six, du repos du milieu. Il fut un poète sérieux proche des jésuites, même s'il écrivit également des poèmes libertins, voire blasphématoires ainsi que des chansons à boire.
+
+== Avis sur son œuvre ==
+* {{citation|C’est de ses vers qu’il a tiré sa plus grande gloire, comme il le prétendait bien aussi ; et véritablement il faut avouer qu’ils ont une facilité, une clarté, une élégance et un certain tour que peu de personnes sont capables d’imiter.}} ([[Paul Pellisson]]).
+* {{citation|Esprit sur tout autre éclatant, / Tes doctes vers qui valent tant, / À faire ne te coûtent guères : / Au lieu que nos Rimeurs vulgaires / Se mettent pour en faire un peu / La cervelle et la tête en feu…}} ([[Paul Scarron]])
+* {{citation|On peut le compter parmi ceux qui ont annoncé le siècle de Louis XIV. Il reste de lui un assez grand nombre de vers heureux.}} ([[Voltaire]]).
+* {{citation|François Maynard est un sous-[[Joachim du Bellay|du Bellay]] corrigé par [[François de Malherbe|Malherbe]] mais il a écrit quelques vers harmonieux et d’un ton déjà moderne.}}([[Georges Pompidou]], ''[[Anthologie de la poésie française (Georges Pompidou)|Anthologie de la poésie française]]'')
+
+== Œuvres ==
+* ''[[s:le Philandre|Le Philandre]]'', poème en cinq chants, en stances de six vers de huit syllabes publié en [[1619]] pour lequel les juges des Jeux Floraux de Toulouse lui décernèrent une Minerve en argent qu’ils ne lui donnèrent pas.
+* {{ouvrage | titre=Coq-à-l'asne sur le mariage d'un courtisan grotesque | éditeur= | date=1620 | lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k8539806 }}
+* {{Ouvrage|langue=fr|champ libre=[https://tolosana.univ-toulouse.fr/fr/notice/141457481 édition 1864]|titre=Les Priapées, recueil de textes libres (56 poèmes érotiques et libertins)|année=vers 1622|lire en ligne=}}{{Commentaire biblio SRL|Édition moderne  : {{ouvrage|titre=Priapées|champ libre= sous la direction de Guillaume Peureux|lieu= Paris|éditeur= Classiques Garnier|année= 2018 |collection=Bibliothèque du {{s-|XVII}}|numéro dans collection=26|ISBN=978-2-406-06267-7}}}}
+* {{ouvrage | titre=''Les Œuvres de Maynard'' | préface=[[Marin Le Roy de Gomberville]] | éditeur=chez Augustin Courbe | lieu=Paris | date=[[1646]] | lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k8725746t }}
+* ''Les Lettres'', recueil de sa correspondance publiée en [[1655]].
+* {{ouvrage  | titre=Le Caleçon des coquettes du jour, suivi des Priapées de Maynard | éditeur=Chez le successeur du Poulet Mal Assis | lieu=Bruxelles | date= | pages=104 | lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k141179j.image }}
+== Annexes ==
+{{Autres projets|commons=François Maynard|wikisource=François Maynard}}
+=== Bibliographie ===
+* ''Le Philandre, poème pastoral par Fr. de Maynard précédé d'une notice sur la vie de l'auteur par [[Guillaume Colletet]], complétée d'après de nouveaux documents par [[Prosper Blanchemain]]'' - Chez J. Gay et fils, Éditeurs, [[Genève]], 1867.
+* {{article | auteur=Gabriel Clavelier | titre=François Maynard, sa vie, ses œuvres, son temps | périodique=Revue des Pyrénées | date=1907 | tome=XIX | passage=309-335 | lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k10873151/f316.item }}, [https://gallica.bnf.fr/ark:/12148/bpt6k10873136/f68 1908, t. XX, {{p.|63-87}}]
+* {{article | auteur=Gabriel Clavelier | titre=Œuvres inédites de François Maynard | périodique=Annales du Midi | année=1908 | tome=20 | numéro=78 | passage=225-236 | lire en ligne=https://www.persee.fr/doc/anami_0003-4398_1908_num_20_78_6846 }}
+* {{ouvrage|auteur=Charles Drouhet|titre=Le Poète François Maynard (1583?-1646)|sous-titre=Étude critique d'histoire littéraire|lieu=Paris|éditeur= Champion|année= 1909|pages totales=575}}{{Commentaire biblio SRL|Compte rendu : {{article|auteur=Mathieu Augé-Chiquet|titre=Comptes rendus critiques|périodique=Annales du Midi|lire en ligne=https://www.persee.fr/doc/anami_0003-4398_1910_num_22_87_7753_t1_0377_0000_2 |année=1910|tome= 22|numéro=87|passage=377-382}}.}}
+
+=== Liens externes ===
+{{liens}}
+* [https://gallica.bnf.fr/Search?idArk=&n=10&p=1&lang=fr&adva=1&adv=1&reset=&urlReferer=%2Fadvancedsearch%3Flang%3Dfr&enreg=&ope1=MUST&catsel1=f_creator&cat1=Fran%C3%A7ois+Maynard&catpar1=tou&ope2=MUST&catsel2=f_title&cat2=&catpar2=tou&ope3=MUST&catsel3=f_content&cat3=&catpar3=tou&ope4=MUST&catsel4=f_tdm&cat4=&catpar4=tou&ope5=MUST&catsel5=f_metadata&cat5=&catpar5=tou&date=daEx&daFr=&toutesLangues=toutes&tousTypes=tous&toutTheme=Tous&allAccessType=Tous&allProvenances=Tous&sel_provenance_Part=toutPartenaires&sel_provenance_Edist=toutSNE&firstIndexationDateDebut=&firstIndexationDateFin=&tri= Ses poèmes sur Gallica]
+* [http://www.quercy.net/hommes/fmaynard.html Une biographie complète]
+* [https://www.remydegourmont.org/vupar/rub2/maynard/notice.htm Un article littéraire sur son œuvre]
+* [[Référence:Dictionnaire universel d'histoire et de géographie (Bouillet et Chassang)|Dictionnaire universel d'histoire et de géographie (Bouillet et Chassang)]]
+* [http://poesie.webnet.fr/auteurs/maynard.html Quelques poèmes sur le site Poésie française]
+
+== Notes et références ==
+{{Références}}
+
+{{Palette
+ |{{Palette Succession/Académie française|avant=Premier membre|Numéro=14|Période=1634-1646|après=[[Pierre Corneille]]}}
+}}
+{{Portail|poésie|classicisme|Académie française}}
+
+{{DEFAULTSORT:Maynard, Francois}}
+[[Catégorie:Poète français du XVIIe siècle]]
+[[Catégorie:Membre de l'Académie française]]
+[[Catégorie:Conseiller d'État français]]
+[[Catégorie:Écrivain auvergnat]]
+[[Catégorie:Personnalité liée à Toulouse]]
+[[Catégorie:Naissance en novembre 1582]]
+[[Catégorie:Naissance à Toulouse au XVIe siècle]]
+[[Catégorie:Décès en décembre 1646]]
+[[Catégorie:Décès à 64 ans]]
+[[Catégorie:Décès à Aurillac]]

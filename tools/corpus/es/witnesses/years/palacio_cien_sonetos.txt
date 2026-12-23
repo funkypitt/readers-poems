@@ -1,0 +1,20 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Manuel_del_Palacio&action=raw
+FETCHED: 2026-12-23
+NOTE: passage of the article
+
+Montevideo]] (1883-1886). En Uruguay, publicó su poema en prosa «Blanca» y algunas de sus poesías aparecieron en el periódico ''La Ilustración Uruguaya'' en 1883.<ref>[[Arturo Scarone]]. [http://autores.uy/obra/5146 Diccionario de seudónimos del Uruguay] {{Wayback|url=http://autores.uy/obra/5146 |date=20190130053209 }}. Ed. C. García & cía., 1942</ref>
+
+En el amplio interludio entre ambas misiones diplomáticas empezó a desengañarse con la revolución y se casó con una joven dama, Asunción Fontán (1870), el año en que publicó uno de sus libros más leídos: ''Cien sonetos políticos, filosóficos, biográficos, amorosos, tristes y alegres'', en el cual se destila ya bien claro el licor de la amargura. Publicó un poema de épica culta, ''La Creación'' (1872), y un ''Almanaque Cómico'' (1873), año este en que nació en [[Paniza]] su hijo también escritor, [[Eduardo Luis del Palacio]].<ref>Eduardo Luis del Palacio Fontán (Paniza, 1873-Madrid, 1969), es autor del poema escénico ''La española Cabarrús''. Preparó alguna edición 
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Amor_oculto&action=raw
+FETCHED: 2026-12-23
+NOTE: Wikisource page of the sonnet: transcluded from the scan of "Cien sonetos"
+
+<pages index="Cien sonetos.djvu" from="99" to="99"  header=1/>
+
+[[Categoría:Cien sonetos]]
+[[Categoría:ES-A]]
+[[Categoría:Sonetos de Manuel del Palacio]]
+[[Categoría:Sonetos]]

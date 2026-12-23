@@ -1,0 +1,12 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Remembrance_(Bront%C3%AB)&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Similar|Remembrance}}
+{{versions
+|title=Remembrance
+|author=Emily Brontë
+|notes={{center|''"Cold in the earth—and the deep snow piled above thee"''}}}}
+
+* "[[Poems by Currer, Ellis, and Acton Bell/Remembrance|Remembrance]]" in ''[[Poems by Currer, Ellis, and Acton Bell]]'' (1846)
+* "[[The Complete Poems of Emily Brontë/Remembrance|Remembrance]]" in ''[[The Complete Poems of Emily Brontë]]'' (1908)

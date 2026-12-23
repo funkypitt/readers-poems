@@ -1,0 +1,18 @@
+SOURCE: https://pt.wikipedia.org/wiki/Fagundes_Varella
+FETCHED: 2026-12-23
+
+[Excerpt: only the relevant paragraphs of the page are kept; omissions marked [...]]
+
+'''Luiz Nicolau Fagundes Varella''' ([[São João Marcos]], {{dtlink|lang=br|17|8|1841}} – [[Niterói]], {{dtlink|lang=br|18|2|1875}}) foi um [[poeta]] [[Brasileiros|brasileiro]], considerado um dos principais representantes da segunda geração do [[romantismo no Brasil]]. Seus poemas enquadravam-se na estética do [[mal do século]] e apresentavam um [[verso]] melódico e fluido. Escreveu, também, os primeiros poemas contra a [[escravidão no Brasil]].<ref name=":2">{{citar livro|título=Iniciação à literatura brasileira: resumo para principiantes|ultimo=CANDIDO|primeiro=Antonio|editora=Humanitas/ FFLCH/USP|ano=1999|local=São Paulo|páginas=44-45}}</ref> É o patrono da cadeira n. 11 da [[Academia Brasileira de Letras]], fundada por [[Lúcio de Mendonça]].<ref name=":0">{{Citar livro|url=https://books.google.com/books?id=2-8rAAAAYAAJ&newbks=0&printsec=frontcover&dq=%22Fagundes+Varela%22+%22cadeira+11%22&q=%22Fagundes+Varela%22+%22cadeira+11%22&hl=pt-BR|título=Carta': informe de distribuição restrita do Senador Darcy Ribeiro|editora=Gabinete do Senador Darcy Ribeiro, Senado Federal|ano=1993|local=Brasília|página=10}}</ref><ref name=":1">{{Citar livro|url=https://books.google.com/books?id=_Hc-EAAAQBAJ&newbks=0&printsec=frontcover&pg=PT251&dq=%22Fagundes+Varela%22+%22cadeira+11%22&hl=pt-BR|título=Enciclopédia 2020 Brasília e o seu 3° Milênio.|ultimo=Vasconcelos|primeiro=José Adirson de|editora=Editora Kelps|ano=2021|local=Brasília|página=251}}</ref>
+[...]
+==Obra==
+[...]
+*''Noturnas'' - 1860
+*''Vozes da América'' - 1864
+[...]
+*''Cantos e Fantasias'' - 1865
+*''Cantos Meridionais'' - 1869
+*''Cantos do Ermo e da Cidade'' - 1869
+*''Anchieta'' ou ''O Evangelho nas Selvas'' - 1875 (publicação póstuma)
+[...]
+*''Diário de Lázaro'' - 1880 (publicação póstuma)

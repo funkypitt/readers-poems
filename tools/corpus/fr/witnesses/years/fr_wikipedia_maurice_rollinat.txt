@@ -1,0 +1,143 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Maurice_Rollinat&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Rollinat}}
+{{Infobox Biographie2
+ | charte = poète
+ | genre = [[Poésie]]
+ | œuvres principales = * ''Dans les brandes'' (1877)
+* ''Les Névroses'' (1883)
+* ''L'Abîme'' (1886)
+}}
+'''Maurice Rollinat''', né le {{Date de naissance|29|décembre|1846}} à [[Châteauroux]] et mort le {{Date de décès|26|octobre|1903}} à [[Ivry-sur-Seine]], est un poète, musicien et interprète français.
+
+Rollinat est, aux côtés de [[Georges Rodenbach]], [[Tristan Corbière]], [[Charles Cros]], [[Jean Moréas]], [[Jules Laforgue]], [[Joris-Karl Huysmans]], [[Alfred Jarry]], et [[Laurent Tailhade]], un des principaux représentants du [[décadentisme]], l’école littéraire et philosophique devancière du [[Symbolisme (art)|symbolisme]]<ref name="Parole">{{Ouvrage|langue=fr|auteur1=France Farago|auteur2=Nicolas Kiès|auteur3=Christine Lamotte|champ libre=note 20|titre=La Parole|sous-titre=Prépas scientifiques - Programme 2012-2013|lieu=Paris|éditeur=[[Armand Colin]]|année=2012|pages totales=360|passage=312|isbn=978-2-20028-170-0|oclc=1411788884|lire en ligne={{Google Livres|page=PT312|Q-40BwAAQBAJ}}}}.</ref>.
+
+== Biographie ==
+Fils de [[François Rollinat]], député de l'Indre à l'[[Constitution française de 1848|Assemblée constituante]] en 1848 et grand ami de [[George Sand]], Rollinat est issu d'un milieu cultivé. Il se met très tôt au piano, pour lequel il semble avoir de grandes facilités. Dans les années 1870, il fait lire les premiers poèmes qu’il écrit à George Sand, qui l'encourage à tenter sa chance à [[Paris]]. Il y publie son premier recueil ''Dans les brandes'' (1876-1877), qu'il dédie à George Sand, mais qui ne connaît aucun succès {{#tag:ref|Dans sa lettre datée de Nohant, le 18 avril 1874, George Sand invite Maurice Rollinat à écrire des poèmes pour enfants avec la nature comme source d'inspiration, mais sans erreur scientifique : {{Citation|les homards ne sont pas rouges avant d'être cuits<ref name="Nohant">{{Ouvrage|langue=fr|auteur1=Georges Lubin (éd.)|auteur2=[[George Sand]]|titre=Correspondance de George Sand|tome={{pc|xxiv}}|lieu=Paris|éditeur=[[Éditions Bordas|Bordas]]|collection=Classiques Garnier|pages totales=1990|passage=26-29|lire en ligne={{Google Livres|page=|}}}}.</ref> !}}|group="alpha"}}.
+
+Il rejoint alors le groupe des [[Les Hydropathes|Hydropathes]], fondé par [[Émile Goudeau]], où se rassemblent de jeunes poètes décadents se voulant anticléricaux, antipolitiques et antibourgeois. Plusieurs soirs par semaine, la salle du ''[[Le Chat noir|Chat noir]]'', célèbre cabaret parisien dans laquelle on croise [[Adolphe Léon Willette|Willette]] ou [[Antonio de La Gandara]], se remplit pour écouter l'impressionnant Rollinat. Seul au piano, le jeune poète exécute ses poèmes en musique<ref group=alpha>Il a aussi mis en musique les poèmes de [[Charles Baudelaire|Baudelaire]].</ref>. Son visage blême, qui inspira de nombreux peintres, et son aspect névralgique, exercent une formidable emprise sur les spectateurs. De nombreuses personnes s'évanouissent, parmi lesquelles notamment [[Leconte de Lisle]] et [[Oscar Wilde]].
+
+Ses textes, allant du pastoral au macabre en passant par le fantastique, valent à Rollinat une brève consécration en 1883. Cette année-là, le poète publie ''Les Névroses'', qui laisse les avis partagés. Certains voient en lui un génie ; d'autres, comme [[Paul Verlaine|Verlaine]] dans ''Les Hommes d'aujourd'hui'', un « sous-Baudelaire », doutant ainsi de sa sincérité poétique. Cependant, les témoignages et les travaux biographiques montrent que Rollinat a été toute sa vie très tourmenté et atteint de névralgies<ref name="Lapaire">{{Ouvrage|langue=fr|auteur1=Hugues Lapaire|titre=Rollinat, poète et musicien|lieu=Paris|éditeur=Mellottée|année=1932|pages totales=267|format livre=in-16|passage=89|oclc=10060624|lire en ligne={{Google Livres|page=89|XKsMAQAAMAAJ}}}}.</ref>. Son ami [[Jules Barbey d'Aurevilly]] qualifie Baudelaire de « diable en velours » et Rollinat de « diable en acier aiguisé, qui coupe et fait froid en coupant<ref name="Barbey"/> » : {{Citation|Inférieur à Baudelaire pour la correction lucide et la patience de la lime qui le font irréprochable, Rollinat pourrait bien lui être supérieur ainsi qu’à Edgar Poë par la sincérité et la profondeur de son diabolisme<ref name="Barbey">{{Ouvrage|langue=fr|auteur1=[[Jules Barbey d'Aurevilly|Jules Barbey d’Aurevilly]]|titre=Les Poètes|lieu=Paris|éditeur=Alphonse Lemerre|année=1889|pages totales=360|format livre=in-8º|passage=328|oclc=10684292|lire en ligne={{Google Livres|page=328|nrU-AAAAIAAJ}}}}.</ref>}}.
+
+[[Fichier:Maurice Rollinat chantant au piano.jpg|vignette|Rollinat chantant au piano d'après une aquarelle de [[Gaston Béthune]].]]
+Séparé de son épouse, malade, fatigué, Rollinat refuse d'être transformé en institution littéraire. Pour continuer son œuvre, il se retire alors, en 1883, dans la Creuse, à [[Fresselines]], proche de [[école de Crozant|Crozant]], avec sa compagne l’actrice Cécile Pouettre, connue au [[Le Chat noir|Chat Noir]] sous le nom de scène de « Madame de Gournay »<ref name="Bourdelas">{{Ouvrage|langue=fr|auteur1=[[Laurent Bourdelas]]|titre=Du pays et de l'exil|sous-titre=un abécédaire de la littérature du Limousin|lieu=Limoges|éditeur=[[Les Ardents Éditeurs]]|année=2008|pages totales=223|format livre=in-8º|passage=20|isbn=978-2-91703-209-1|oclc=234041233|lire en ligne={{Google Livres|page=20|TAwsAQAAIAAJ}}}}.</ref>. Il s'y entoure d'amis avec lesquels il partagera les vingt dernières années de sa vie<ref group=alpha>Goncourt lui consacre quelques lignes dans son Journal, à la date du 18 février 1892 : {{Citation|le paysan qu'il est maintenant, vaguant toujours à travers les champs, … }}</ref>. Il publiera cinq livres de poèmes : l'''Abîme'' (1886), ''La Nature'' (1892), ''Le Livre de la Nature'' (1893), ''Les Apparitions'' (1896) et ''Paysages et Paysans'' (1899), ainsi qu'un recueil en prose : ''En errant'' (1903).
+
+Sa compagne mourante, il tente à plusieurs reprises de se suicider. Son ami le peintre [[Eugène Alluaud]] le veille et s'inquiète. Malade, probablement d'un cancer, le poète est transporté à la clinique du docteur Moreau à [[Ivry-sur-Seine|Ivry]] où il s’éteint, deux mois après sa compagne.
+
+Il en était venu à être oublié de ses contemporains. Un poète d'Issoudun, Albert Liger, qui assistait aux obsèques, demanda à un curieux qui était celui qu'on enterrait ; celui-ci répondit : « Il paraît que c'est un nommé Rollinat, un fameux pêcheur à la ligne dans la Creuse<ref name="Liger">{{Article|langue = français|auteur1 = Albert Liger|titre = L’Enterrement d'un grand poète|périodique = Revue du Berry|jour = 15|mois = mars|année = 1904|lire en ligne = |pages = pages 94 à 96}}</ref> ». Il repose au [[cimetière Saint-Denis de Châteauroux]]{{#tag:ref|Concession « Rollinat-Didion » division 25 nº 350<ref name="Landru">{{Lien web|langue=fr|auteur=|titre=Concession « Rollinat-Didion »|url=http://www.landrucimetieres.fr/spip/spip.php?article4122|date=|site=Cimetières de France et d'ailleurs|consulté le=2025-2-14}}]</ref>.|group="alpha"}}.
+
+== La poésie de Rollinat : de la Nature à la condition humaine ==
+=== ''Dans les brandes'' (1877) ===
+''Dans les brandes'' ouvre un étrange parcours poétique. Le mépris de la ville et des hommes qui y vivent fait encore davantage briller la Nature, blonde, lumineuse et conseillère. Rollinat y trouve une double perfection : celle des éléments qui la composent et celle du geste de l'homme qui l'habite. Très descriptif, Rollinat donne à voir dans ses poèmes animaliers (''L'écureuil'', ''La chèvre'') les personnalités différentes de chaque vivant. L'homme de la campagne, quant à lui, développe des mœurs particulières, dont la beauté rustique enchante le poète (''Le chasseur en soutane'', ''La fille aux pieds nus''). Quant à Rollinat lui-même, spectateur de la Nature et des hommes, il cherche en vain sa place (''Où vais-je ?''). Le réel, décrit par Rollinat à travers le prisme du monde rustique, regorge d'interrogations, de failles inexpliquées, auxquelles le poète va chercher à donner sens.
+
+=== ''Les Névroses'' (1883) ===
+[[Fichier:Rolllapouge.jpg|left|vignette|Rollinat à sa table de travail, La Pouge (Fresselines), en 1898.]]
+[[Fichier:AlluaudRoll.jpg|vignette|Rollinat dans son salon, La Pouge (Fresselines), en 1900.]]
+[[Fichier:Maurice Rollinat by Jean-Désiré Ringel.png|vignette|Masque en cire de Rollinat par [[Jean-Désiré Ringel d'Illzach]].]]
+Publié chez Charpentier en 1883, annoncé dès 1882, ce recueil est le plus célèbre de Rollinat. Davantage que ''Dans les brandes'', l'étrangeté et le macabre jouent un rôle capital. La Nature est alors transfigurée par le poète sous la pression d'un imaginaire de l'étrange qu'il fait se dégager du moindre évènement ''(La vache au taureau)''. ''Les Névroses'', ouvrage de la fascination par excellence, proche du symbolisme, démet le réel de toute son innocence et de sa virginité mythologique.
+
+Le diable, la mort, le mal, sont des thématiques omniprésentes qui percent le voile de la simple donnée naturelle. La réalité déborde alors de sens par le double recours à l'imaginaire et au nihilisme. Évacuant Dieu de sa réflexion poétique, Rollinat suppose le Diable comme s'infiltrant dans toutes les manifestations humaines et non humaines. Par ce biais négatif, il réhabilite ce qu'il y a de plus naturel et ancré dans l'humain : la luxure et la mort.
+
+Il consacre un poème à [[Honoré de Balzac]] (extrait) :
+{{Vers|texte=Balzac est parmi nous le grand poète en prose,
+Et jamais nul esprit sondeur du gouffre humain,
+N’a fouillé plus avant la moderne névrose,
+Ni gravi dans l’Art pur un plus âpre chemin<ref name="Les Névroses">Maurice Rollinat, ''Les Névroses, les âmes, les luxures, les refuges, les spectres, les ténèbres'', section : « les âmes », Charpentier, 1883, p. 38.</ref>.}}
+
+Et un à [[Edgar Allan Poe]] :
+{{Vers|texte=Edgar Poe fut démon, ne voulant pas être Ange.
+Au lieu du Rossignol, il chanta le Corbeau ;
+Et dans le diamant du Mal et de l’Étrange
+Il cisela son rêve effroyablement beau<ref name="Les Névroses"/>{{rp|35}}.}}
+
+=== ''L'Abîme'' (1886) ===
+Trois ans après son départ de Paris pour Fresselines, Rollinat publie ''L'Abîme'', qui est l'ouvrage du retrait. Ce recueil est aussi le plus synthétique de tous les ouvrages en vers de Rollinat. Le poète avait souhaité composer un livre sur la condition humaine. Dans ''L'Abîme'', Rollinat examine en grande partie les vices humains, à la manière des moralistes du {{s-|XVII}}. On trouve dans la réflexion de Rollinat des échos [[Blaise Pascal|pascaliens]] (''La chanson de l'Ermite'') quant à la place de l'homme dans l'univers, mais surtout une fascination pour l'intériorité humaine (''La genèse du crime'', ''Le faciès humain''), regorgeant de pouvoirs insoupçonnés, de pulsions et de projets souvent vains. ''L'Abîme'' offre un constat accablant de la nature humaine et de sa destinée. La vie, déplorable, ne sera pas, selon Rollinat, excusée par la mort. À la fin du recueil, notamment dans ''Requiescat in Pace'', le poète, cynique, fait de la mort un juge sans Dieu au sein de laquelle l'homme n'aura aucun droit au pardon.
+
+== Liens familiaux ==
+* Maurice Rollinat est l'oncle du peintre et historien d'art [[Maurice Sérullaz]]<ref> Dictionnaire Bénézit, ''Maurice Sérullaz'', Gründ, 1999, vol.12, {{p.|698}}.</ref>.
+
+== Distinction ==
+* Chevalier de la [[Ordre national de la Légion d'honneur|Légion d'honneur]]<ref>Décret du 16 juillet 1895.</ref>
+
+== Hommages ==
+* Bas-relief de [[Rodin]] à la mémoire de Rollinat, à [[Fresselines]]<ref>{{Article|titre=Le poète Rollinat et le sculpteur Rodin|périodique=L'Illustration|lien périodique=L'Illustration|numéro=3315|pages=162|date=1906-09-08|lire en ligne=https://gallica.bnf.fr/ark:/12148/bd6t51494990c/f14.item}}</ref>{{,}}<ref>{{Lien web |titre=Monument commémoratif à Maurice Rollinat : Dernière vision |url=https://pop.culture.gouv.fr/notice/palissy/PM23000380 |site=pop.culture.gouv.fr}}</ref>;
+* Collège Maurice Rollinat à [[Brive-la-Gaillarde]] ;
+* École primaire Maurice Rollinat à [[La Châtre]] ;
+* [[Lycée Rollinat d'Argenton-sur-Creuse|Lycée Rollinat]] à [[Argenton-sur-Creuse]].
+
+== Œuvres ==
+* Participation au recueil ''Dixains réalistes''
+* {{Ouvrage|langue=fr|titre=Dans les brandes, poèmes et rondels|lieu=Paris|éditeur=Charpentier|année=1883|pages totales=281|lire en ligne=https://fr.wikisource.org/wiki/Dans_les_brandes,_po%C3%A8mes_et_rondels}}.
+* {{Ouvrage|titre=Les Névroses|lieu=Paris|éditeur=[[Éditions Fasquelle|Fasquelle]]|année=1883|lire en ligne=https://fr.wikisource.org/wiki/Les_N%C3%A9vroses_(Rollinat)}}.
+* {{Ouvrage|titre=L’Abîme|lieu=Paris|éditeur=Charpentier|année=1886|lire en ligne=https://fr.wikisource.org/wiki/L%E2%80%99Ab%C3%AEme_(Rollinat)}}.
+* ''Dix mélodies nouvelles'', 1886.
+* ''La Nature'', 1892.
+* ''Le Livre de la nature'', choix de poésies, 1893.
+* ''Les Apparitions'', 1896.
+* ''Ce que dit la Vie et ce que dit la Mort'', 1898.
+* {{Ouvrage|langue=fr|titre=Paysages et paysans|lieu=Paris|éditeur=Fasquelle|année=1899|pages totales=332|lire en ligne=https://fr.wikisource.org/wiki/Paysages_et_paysans}}.
+* ''En errant, proses d'un solitaire'', 1903.
+* {{Ouvrage|langue=fr|titre=Poésies|sous-titre=Mademoiselle Squelette, La buveuse d'absinthe, Le monstre, Le fou, La ruine, Le rire|lieu=Paris|lire en ligne=http://www.miscellanees.com/r/rollinat.htm}}.
+
+=== Publications posthumes ===
+* ''Ruminations : proses d'un solitaire'', 1904.
+* ''Les Bêtes'', 1911.
+* ''Fin d'Œuvre'', 1919.
+* ''Le Cabinet secret : pièces érotiques et politiques inédites'', édition établie par Claire Le Guillou, Paris, Éditions du Sandre (2014.
+* ''Poèmes de jeunesse proposés par Catherine Réault-Crosnier et Régis Crosnier'' (Catherine Réault-Crosnier, 2015)
+
+=== Rééditions ===
+* ''Œuvres''. I. ''Dans les brandes''. II. ''Les Névroses'', éditées par R. Miannay, Paris, Lettres Modernes Minard (1971-1972).
+* ''Les Névroses'', édition de Philippe Martin-Lau, Paris, Éditions du Sandre (2010).
+* ''Poèmes choisis'', édition de Sébastien Robert, Paris, Edilivre (2012).
+* ''Ruminations, proses d'un solitaire'', Irène de Palacio (éd.), Éditions du {{date|26 octobre}} (2021).
+
+==== Filmographie ====
+* ''Dans l'œil de Rollinat'', film de Pascal Guilly, coproduction TGA Production et BIP TV. Documentaire, 52 min, 2019.
+
+== Notes et références ==
+=== Notes ===
+ {{Références|group=alpha|taille=30}}
+=== Références ===
+{{Références|taille=30}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Article|langue=fr|auteur=Paul Verlaine|lien auteur=Paul Verlaine|titre=Maurice Rollinat|périodique=Les Hommes d'aujourd'hui|lien périodique=Les Hommes d'aujourd'hui|lieu=Paris|numéro=303|date=1905|pages=353-359|issn=1147-677X|lire en ligne=https://fr.wikisource.org/wiki/Maurice_Rollinat_(Verlaine)|consulté le=2025-2-14}}.
+* [[Jean-Paul Dubray]], ''Maurice Rollinat intime,''  Marcel Seheur Éditeur, Paris, 1930.
+* {{Ouvrage|langue=fr|auteur1=Hugues Lapaire|titre=Rollinat, poète et musicien|lieu=Paris|éditeur=Mellottée|année=1932|pages totales=267|format livre=in-16|oclc=10060624|lire en ligne={{Google Livres|XKsMAQAAMAAJ}}}}.
+* Émile Vinchon, ''La Vie de Maurice Rollinat – Documents inédits'', Laboureur & {{Cie}}, imprimeurs-éditeurs, Issoudun, 1939.
+* Régis Miannay, ''Maurice Rollinat, poète et musicien du fantastique'', Badel, 1981.
+* Association des amis de M. Rollinat, ''Actes du colloque 1996'' (cent cinquantenaire de la naissance du poète), 2005.
+* Claire Le Guillou, ''Rollinat : ses amitiés artistiques'', Joca seria, 2004.
+* [[Christian Jamet]], ''Les Eaux semblantes'', roman, Éditions Demeter, 2005.
+* {{Ouvrage|langue=fr|auteur1=[[Laurent Bourdelas]]|titre=Du pays et de l'exil|sous-titre=un abécédaire de la littérature du Limousin|lieu=Limoges|éditeur=Les Ardents Éditeurs|année=2008|pages totales=223|format livre=in-8º|isbn=978-2-91703-209-1|oclc=234041233|lire en ligne={{Gallica|id=}}}}.
+* {{Lien web |langue=fr |auteur= |titre=Biographie et anthologie |url=http://www.cave-a-poemes.org/page.php?id=70 |date= |site= |consulté le=2025-2-14}}
+* {{Lien web|langue=fr|auteur=Sébastien Robert|titre=Rollinat et la recherche du sens|url=https://www.e-litterature.net/publier2/spip.php?article411|date=|site=|consulté le=2025-2-14}}
+* {{Lien web|langue=fr|auteur=Sébastien Robert|titre=Une lecture des'' Ruminations''|url=https://www.e-litterature.net/publier3/spip.php?article109|date=|site=|consulté le=2025-2-14}}.
+
+=== Articles connexes ===
+* [[La Gazette des enfants et des jeunes personnes]]
+
+=== Liens externes ===
+{{Autres projets|commons=Category:Maurice Rollinat|wikisource=Maurice Rollinat}}
+{{liens}}
+* {{Lien web |titre=Site de l'Association des Amis de Maurice Rollinat |url=http://www.lesamisdemauricerollinat.fr |site=lesamisdemauricerollinat.fr}}
+
+{{Portail|littérature française|musique|poésie|France au XIXe siècle|Indre|Creuse}}
+
+{{DEFAULTSORT:Rollinat, Maurice}}
+[[Catégorie:Écrivain français du XIXe siècle]]
+[[Catégorie:Écrivain français du XXe siècle]]
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Poète français du XXe siècle]]
+[[Catégorie:Montmartre]]
+[[Catégorie:Écrivain lié à la Creuse]]
+[[Catégorie:Hydropathe]]
+[[Catégorie:Personnalité inhumée à Châteauroux]]
+[[Catégorie:Naissance en décembre 1846]]
+[[Catégorie:Naissance à Châteauroux]]
+[[Catégorie:Décès en octobre 1903]]
+[[Catégorie:Décès à Ivry-sur-Seine]]
+[[Catégorie:Décès dans le département de la Seine]]
+[[Catégorie:Décès à 56 ans]]

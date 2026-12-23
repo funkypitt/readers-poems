@@ -1,0 +1,69 @@
+SOURCE: https://www.gutenberg.org/ebooks/28399
+FETCHED: 2026-12-23 (copied from the chain cache tools/corpus/pt/.cache/908bae49….cache)
+
+[Excerpts of A. F. G. Bell, Four Plays of Gil Vicente, 1920; line numbers of the cached text in brackets]
+
+[11-24]
+Title: Four Plays of Gil Vicente
+
+Author: Gil Vicente
+
+Editor: Aubrey F. G. Bell
+
+
+        
+Release date: March 24, 2009 [eBook #28399]
+                Most recently updated: March 14, 2025
+
+Language: English, Portuguese
+
+Other information and formats: www.gutenberg.org/ebooks/28399
+
+[958-966]
+describe his _autos_ as a new thing and he was now confronted by the
+formidable novelty of the hendecasyllabic metre introduced by Sá de
+Miranda from Italy. He felt that he had his back against the wall[83].
+He made a prodigious effort to vary the themes of his plays and to
+produce them with increasing frequency. The year 1527 is his _annus
+mirabilis_. The _Sumario da Historia de Deos_ and the _Dialogo sobre a
+Ressurreiçam_ are assigned, if not to this year, to the period
+1526-8[84]. The _Nao de Amores_ celebrated the entry of Queen Catharina
+into Lisbon in 1527, and before the autumn[85] three plays, the _Divisa
+
+[1724-1748]
+completely resembles the early farces, while the _Auto da Festa_ with
+its peasant scene and allegorical _Verdade_ is of the _Auto da Fé_ type
+but adds the theme of the old woman in search of a husband. The _Templo
+de Apolo_, composed for a special Court occasion, shows no development,
+but in the _Sumario_ we have a fuller religious play than he had
+hitherto written. It proves, like _Dom Duardos_, his power of
+concentration and his skill in seizing on and emphasizing essential
+points in a long action (the period here covered is from Adam to
+Christ[146]). It is closely moulded on the Bible and contains, besides
+an exquisite _vilancete_ (_Adorae montanhas_), passages of noble poetry
+and soaring fervour--Eve's invocation to Adam:
+
+        Ó como os ramos do nosso pomar
+        Ficam cubertos de celestes rosas (I. 314);
+
+Job's lament 'Man that is born of woman' (I. 324); the paraphrase or
+rather translation of 'I know that my Redeemer liveth' (I. 322). Nothing
+here, surely, to warrant the complaints of Sá de Miranda as to the
+desecration of the Scriptures. This play was followed by the _Dialogo
+sobre a Ressurreiçam_ by way of epilogue; it is a conversation between
+three Jews and is treated in the cynical manner that Browning brought to
+similar scenes. The _Sumario_ or _Auto da Historia de Deos_ was acted
+before the Court at Almeirim and must have won the sincere admiration of
+the devout João III. If the courtiers were less favourably impressed
+they were mollified by the splendid display of the _Nao de Amores_ with
+
+[11560-11568] chronological table
+                                         battle of Pavia.
+     -- (17 Nov.)                        Death of Queen Lianor (widow of
+                                         João II).
+     --                                  Birth of Joachim du Bellay.
+
+    1526 (Lisbon, Jan.)   _Templo de Apolo_ (29).
+    1526-8 (Almeirim)     _Sumario da Historia de Deos_ (30).
+     -- (Almeirim)        _Dialogo sobre a Ressurreiçam_ (31).
+    1526                                 Marriage of Emperor Charles V and

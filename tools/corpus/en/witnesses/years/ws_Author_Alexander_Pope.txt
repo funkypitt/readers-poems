@@ -1,0 +1,163 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Author:Alexander_Pope&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{author
+ | firstname    = Alexander
+ | lastname     = Pope
+ | last_initial = Po
+ | description  = English poet of the eighteenth century.
+ }}
+
+==Works==
+
+===Unsorted===
+* ''[[Pastorals (Pope)|Pastorals]]'' (1709)
+* ''[[An Essay on Criticism]]'' (1711)
+* ''[[The Rape of the Lock]]'' (1712 to 1717)
+* ''[[Against Barbarity to Animals]]'' (1713)
+* ''[[Windsor Forest (4th edition)/Windsor Forest|Windsor Forest]]'' (1713)
+* ''[[Cato, a Tragedy/Prologue|Prologue to Mr. Addison's Cato]]'' (1713)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 7/Imitation of Horace, Book II. Sat. 6|Imitation of Horace, Book II. Sat. 6]]'' (1714)
+* ''[[A Key to the Lock]]'' (1715)
+* ''[[The Temple of Fame: A Vision]]'' (1715)
+* ''[[The Works of Alexander Pope (1717)|The Works of Alexander Pope]]'' (1717) {{ssl|The Works of Alexander Pope (1717).djvu}}
+* ''[[The Works of Alexander Pope (1717)/Eloisa to Abelard, an Epistle|Eloisa to Abelard]]'' (1717)
+* ''[[The Works of Alexander Pope (1717)/Verses to the Memory of an Unfortunate Lady|Verses to the Memory of an Unfortunate Lady]]'' (1717)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Thoughts on Various Subjects|Thoughts on Various Subjects]]'' (published in Swift's Miscellanies) (1727)
+* ''[[The Dunciad]]'' (1728)
+* ''Moral Essays'' (1731 to 1735)
+:* ''[[An Epistle to the Right Honourable Richard, Earl of Burlington]]'' (1731), "Of False Taste" {{ssl|An Epistle to the Right Honourable Richard, Earl of Burlington - Pope (1731).djvu}}
+:* ''[[An Epistle to the Right Honourable Allen, Lord Bathurst]]'' (1733), "Of the Use of Riches" {{ssl|An Epistle to the Right Honourable Allen, Lord Bathurst - Pope (1733).djvu}}
+:* ''[[An Epistle to the Right Honourable Richard, Lord Viscount Cobham]]'' (1733), "Of the Knowledge and Characters of Men" {{ssl|An Epistle to the Right Honourable Richard, Lord Viscount Cobham - Pope (1733).djvu}}
+:* ''[[Of the Characters of Women: An Epistle to a Lady]]'' (1735), "Of the Characters of Women" {{ssl|Of the Characters of Women, An Epistle to a Lady - Pope (1735).djvu}}
+* ''[[An Essay on Man|Essay on Man]]'' (1734)
+* ''[[The Works of Alexander Pope (1717)/Ode for Musick on St. Cecilia's Day|Ode for Musick on St Cecilia's Day]]''
+* ''[[The Prologue to the Satires]]'' (see the ''[[Epistle to Dr Arbuthnot]]'') (1735)
+* ''[[Satires, Epistles, and Odes of Horace]]'' (1733 to 1738)
+* ''The First Epistle of the First Book of Horace Imitated'' (1737) {{ssl|The First Epistle of the First Book of Horace Imitated - Pope (1737).djvu}}
+* ''[[One Thousand Seven Hundred and Thirty Eight. A Dialogue Something Like Horace]]''  (1738)
+* ''[[One Thousand Seven Hundred and Thirty Eight. Dialogue II.]]''  (1738)
+* ''[[Solitude (Pope)|Solitude]]''
+* ''[[An Epistle from Mr. Pope to Dr. Arbuthnot]]'' (1735) {{ssl|An Epistle from Mr Pope to Dr Arbuthnot - Pope (1735).djvu}}
+* ''[[An Essay on Man/Chapter 7|The Universal Prayer]]'' (1738)
+* ''[[New Dunciad]]'' (1743)
+* [[The Dying Christian to his Soul]]
+* "[[An argosy of fables/English fables#281|Verbatim from Boileau]]" ''An argosy of fables'', 1921.
+* ''[[A Blind-Born's Song]]''
+
+===Satires===
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/An Account of the Poisoning of Edmund Curll|An Account of the Poisoning of Edmund Curll]]'' (1716)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Farther Account of the Condition of Edmund Curll|Farther Account of the Condition of Edmund Curll]]'' (1716)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Narrative of the Frenzy of John Dennis|Narrative of the Frenzy of John Dennis]]'' (1713)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Of the Circumcision of Edmund Curll|Of the Circumcision of Edmund Curll]]'' (1716)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Stradling Versus Stiles|Stradling Versus Stiles]]'' (c. 1727)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Testimonies Respecting the Character of Dr. Swift|Testimonies Respecting the Character of Dr. Swift]]''
+
+===Poems===
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Artemisia|Artemisia]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/The Alley; an Imitation of Spencer|The Alley; an Imitation of Spencer]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/The Balance of Europe|The Balance of Europe]]'' (c. 1714)
+* ''[[The Works of Alexander Pope (1717)/To Mr. Jervas, with Fresnoy's Art of Painting, translated by Mr. Dryden|Epistle to Jervas]]'' (1716) 
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epigram - Bishop John Hough|Epigram - Bishop John Hough]]'' (c. 1717)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epigram from the French|Epigram from the French]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epigram on Handel and Bononcini|Epigram on Handel and Bononcini]]'' (c. 1720)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epigram on the Toasts of the Kit-Cat Club|Epigram on the Toasts of the Kit-Cat Club]]'' (1716)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epigrams on Francis Chartres, &c.|Epigrams on Francis Chartres, &c.]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Epitaph - He’ll Ne'er Come Back|Epitaph - He’ll Ne'er Come Back]]''  (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/The Happy Life of a Country Parson|The Happy Life of a Country Parson]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Impromptu to Lady Winchelsea|Impromptu to Lady Winchelsea]]'' (c. 1714)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/The Lamentation of Glumdalclitch|The Lamentation of Glumdalclitch]]'' (c. 1726)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Macer|Macer]]'' (1713)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Mary Gulliver to Captain Lemuel Gulliver|Mary Gulliver to Captain Lemuel Gulliver]]'' (c. 1726)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Molly Mog|Molly Mog]]'' (1726)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/On a Certain Lady at Court|On a Certain Lady at Court]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/On Mrs. Tofts|On Mrs. Tofts]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/On the Countess of Burlington Cutting Paper|On the Countess of Burlington Cutting Paper]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Phryne|Phryne]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Prologue Designed for Mr. D'Urfy's Last Play|Prologue Designed for Mr. D'Urfy's Last Play]]'' (c. 1710-1723)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Prologue to Three Hours After Marriage|Prologue to Three Hours After Marriage]]'' (c. 1717)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Sandys's Ghost|Sandys's Ghost]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/A Tale of Chaucer|A Tale of Chaucer]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/To a Lady, with the Temple of Fame|To a Lady, with the Temple of Fame]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/To Mr. John Moore, Author of the Celebrated Worm Powder|To Mr. John Moore, Author of the Celebrated Worm Powder]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/To Mrs. Martha Blount, on Her Birthday|To Mrs. Martha Blount, on Her Birthday]]'' (c. 1710-1730)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/To Quinbus Flestrin|To Quinbus Flestrin]]'' (c. 1726)
+* ''[[The Works of the Rev. Jonathan Swift/Volume 17/Umbra|Umbra]]'' (c. 1710-1730)
+* ''[[One Thousand Seven Hundred and Forty]]'' (unfinished)
+
+Anthologized:
+*"[[Poems and Extracts/Ode on Solitude|On Solitude]]" in ''[[Poems and Extracts]]'' by William Wordsworth (1905)
+
+===Letters to Jonathan Swift===
+* [[The Works of the Rev. Jonathan Swift/Volume 11/From Alexander Pope to Jonathan Swift - 1|Letter From Alexander Pope to Jonathan Swift - 1]] (December 8, 1713)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 1|Letter From Alexander Pope to Jonathan Swift - 1]] (June 18, 1714)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 2|Letter From Alexander Pope to Jonathan Swift - 2]] (June 20, 1716)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 3|Letter From Alexander Pope to Jonathan Swift - 3]] (January 12, 1723)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 4|Letter From Alexander Pope to Jonathan Swift - 4]] (September 14, 1725)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 5|Letter From Alexander Pope to Jonathan Swift - 5]] (October 15, 1725)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 6|Letter From Alexander Pope to Jonathan Swift - 6]] (December 10, 1725)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 7|Letter From Alexander Pope to Jonathan Swift - 7]] (August 22, 1726)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 8|Letter From Alexander Pope to Jonathan Swift - 8]] (September 3, 1726)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 9|Letter From Alexander Pope to Jonathan Swift - 9]] (November 16, 1726)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 10|Letter From Alexander Pope to Jonathan Swift - 10]] (March 8, 1727)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 11|Letter From Alexander Pope to Jonathan Swift - 11]] (October 2, 1727)
+* [[The Works of the Rev. Jonathan Swift/Volume 12/From John Gay and Alexander Pope to Jonathan Swift - 1|Letter From John Gay and Alexander Pope to Jonathan Swift - 1]] (October 22, 1727)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: St John to Swift - 2|Letter From Henry St John and Alexander Pope to Jonathan Swift - 2]] (c. 1727-1728)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 12|Letter From Alexander Pope to Jonathan Swift - 12]] (March 23, 1728)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 13|Letter From Alexander Pope to Jonathan Swift - 13]] (June 28, 1728)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 14|Letter From Alexander Pope to Jonathan Swift - 14]] (November 12, 1728)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 15|Letter From Alexander Pope to Jonathan Swift - 15]] (October 9, 1729)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 16|Letter From Alexander Pope to Jonathan Swift - 16]] (November 28, 1729)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 17|Letter From Alexander Pope to Jonathan Swift - 17]] (April 12, 1730)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: St John to Swift - 5|Letter From Henry St John and Alexander Pope to Jonathan Swift - 5]] (March 29, 1731)
+* [[The Works of the Rev. Jonathan Swift/Volume 12/From John Gay and Alexander Pope to Jonathan Swift - 2|Letter From John Gay and Alexander Pope to Jonathan Swift - 2]] (December 1, 1731)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: St John to Swift - 6|Letter From Henry St John and Alexander Pope to Jonathan Swift - 6]] (c. 1731)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 18|Letter From Alexander Pope to Jonathan Swift - 18]] (December 5, 1732) (Announces the death of [[Author:John Gay|John Gay]])
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 19|Letter From Alexander Pope to Jonathan Swift - 19]] (February 16, 1733)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 20|Letter From Alexander Pope to Jonathan Swift - 20]] (April 2, 1733)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 21|Letter From Alexander Pope to Jonathan Swift - 21]] (May 28, 1733)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 22|Letter From Alexander Pope to Jonathan Swift - 22]] (September 1, 1733)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 23|Letter From Alexander Pope to Jonathan Swift - 23]] (January 6, 1734)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 24|Letter From Alexander Pope to Jonathan Swift - 24]] (September 15, 1734)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 25|Letter From Alexander Pope to Jonathan Swift - 25]] (December 19, 1734)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 26|Letter From Alexander Pope to Jonathan Swift - 26]] (1735)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 27|Letter From Alexander Pope to Jonathan Swift - 27]] (March 25, 1736)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 28|Letter From Alexander Pope to Jonathan Swift - 28]] (August 17, 1736)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 29|Letter From Alexander Pope to Jonathan Swift - 29]] (December 30, 1736)
+* [[The Works of the Rev. Jonathan Swift/Volume 14/Letter: Pope to Swift - 30|Letter From Alexander Pope to Jonathan Swift - 30]] (March 23, 1737)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to Jonathan Swift - 2|Letter From Alexander Pope to Jonathan Swift - 2]] (October 12, 1738)
+* [[The Works of the Rev. Jonathan Swift/Volume 19/From Alexander Pope to Jonathan Swift - 33|Letter From Alexander Pope to Jonathan Swift - 33]] (May 17, 1739)
+
+===Letters to others===
+* [[The Works of the Rev. Jonathan Swift/Volume 12/From Alexander Pope to Thomas Sheridan - 1|Letter From Alexander Pope to Thomas Sheridan - 1]] (September 6, 1727)
+* [[The Works of the Rev. Jonathan Swift/Volume 12/From Alexander Pope to Thomas Sheridan - 2|Letter From Alexander Pope to Thomas Sheridan - 2]] (1728)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to John Boyle - 1|Letter From Alexander Pope to John Boyle - 1]] (1737)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to John Boyle - 2|Letter From Alexander Pope to John Boyle - 2]] (July 12, 1737)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to John Boyle - 3|Letter From Alexander Pope to John Boyle - 3]] (April 2, 1738)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to John Boyle - 4|Letter From Alexander Pope to John Boyle - 4]] (November 7, 1738)
+* [[The Works of the Rev. Jonathan Swift/Volume 19/From Alexander Pope to Mr. Allen - 1|Letter From Alexander Pope to Mr. Allen - 1]] (c. 1739)
+* [[The Works of the Rev. Jonathan Swift/Volume 13/From Alexander Pope to Martha Whiteway - 1|Letter From Alexander Pope to Martha Whiteway - 1]] (June 18, 1740)
+
+===Translations===
+* ''[[The Iliad of Homer (Pope)|The Iliad of Homer]]'' (poetic interpretation)  (1715 to 1720), by [[Author:Homer|Homer]]
+* ''[[Odyssey (Pope)|The Odyssey of Homer]]'' (poetic interpretation)  (1725), by [[Author:Homer|Homer]]
+
+==Works about Pope==
+* [[The Lives of the Most Eminent English Poets/Volume 4/Pope|"Pope"]] in [[The Lives of the Most Eminent English Poets/Volume 4|''The Lives of the Most Eminent English Poets'']] (1783), by [[author:Samuel Johnson (1709-1784)|Samuel Johnson]],  pp.1-225.
+* ''[[Alexander Pope (Leslie)|Alexander Pope]]'' (1880), by [[Author:Leslie Stephen|Leslie Stephen]]
+* {{DNB link|Pope, Alexander (1688-1744)}}
+* "[[The Venture/The Genius of Pope|The Genius of Pope]]", by [[Author:Stephen Gwynn|Stephen Gwynn]], in ''[[The Venture]]'' (1903)
+* {{SBDEL link|Pope, Alexander}}
+* {{EB1911 link|Pope, Alexander}}
+* {{CE link|Alexander Pope}}
+* {{NSRW link|Pope, Alexander}}
+
+{{PD-old}}
+{{authority control}}
+
+[[Category:English authors]]
+[[Category:British authors]]
+[[Category:English poets]]
+[[Category:Early modern poets]]
+[[Category:Catholic authors]]

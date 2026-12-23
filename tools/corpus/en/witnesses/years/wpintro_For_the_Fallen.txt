@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=For%20the%20Fallen
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"For the Fallen" is a poem written by Laurence Binyon. It was first published in The Times in September 1914. It was also published in Binyon's book "The Winnowing Fan : Poems On The Great War" by Elkin Mathews, London, 1914.
+Over time, the third and fourth stanzas of the poem (usually now just the fourth) have been claimed as a tribute to all casualties of war, regardless of state. This selection of the poem is often taken as an ode that is often recited at Remembrance Day and ANZAC Day services, and is what the term "Ode of Remembrance" usually refers to.

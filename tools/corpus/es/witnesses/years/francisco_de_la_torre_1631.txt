@@ -1,0 +1,72 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Francisco_de_la_Torre_(poeta)&action=raw
+FETCHED: 2026-12-23
+
+{{Ficha de persona
+|nombre              = Francisco de la Torre
+|nombre_original     = 
+|imagen              = 
+|tamaño_imagen       = 
+|pie_imagen          = 
+|fecha_nacimiento    = {{circa|1534|nl}}
+|fecha_fallecimiento = {{circa|1594|nl}}
+|lugar_nacimiento    = Especulativo: [[Torrelaguna]], [[España]] o [[Nueva Granada]]
+|ocupación           = [[Poeta]]
+|nacionalidad        = Española
+|época               = [[Renacimiento]]
+|movimiento          = [[Escuela de Salamanca]]
+|notas               = Poeta del Renacimiento español, asociado con la Escuela de Salamanca; posible origen en Santa Fe de Bogotá, según [[Antonio Alatorre]].
+|referencias         = 
+}}
+
+'''Francisco de la Torre''', (¿1534 - 1594?), poeta español de la segunda fase del [[Renacimiento]], perteneciente a la [[Escuela de Salamanca]], que no hay que confundir con el poeta homónimo de la primera mitad del XVII.
+
+== Biografía ==
+Casi nada se sabe sobre su vida y sin duda es el poeta más misterioso del {{siglo|XVI||s}}.<ref>{{Cita web|url=https://torrelaguna.es/francisco-de-la-torre-el-poeta-misterioso-del-siglo-xvi/|título=Francisco de la Torre, poeta misterioso del siglo XVI}}</ref> Nada más que una suma de conjeturas extraídas de los débiles indicios que ofrecen sus versos es la biografía bosquejada por [[Aureliano Fernández-Guerra]] como discurso de entrada en la [[Real Academia Española]] en 1857. Según este autor, habría nacido en [[Torrelaguna]] hacia 1534, habría estudiado en [[Universidad de Alcalá (histórica)|Alcalá de Henares]] y seguido la carrera militar en Italia, para al final de su vida hacerse clérigo. 
+
+Un manuscrito<ref>{{Cita web|url=https://www.rae.es/archivo-digital/obras-del-bachiller-francisco-de-la-torre|título=Obras del bachiller Francisco de la Torre — Real Academia Española}}</ref> de sus poesías circulaba a principios del {{siglo|XVII||s}} con una ''Aprobación'' de [[Alonso de Ercilla]], que murió en 1594, y llamó la atención de [[Francisco de Quevedo|Quevedo]], quien lo compró y editó junto a las obras de fray [[Luis de León]] en 1631 para combatir con buenos ejemplos de poesía clásica los excesos del [[Culteranismo]]. Quevedo se preocupó de indagar sobre el autor del manuscrito, que el librero le vendió con desprecio, pero no pudo sacar nada en limpio; es más, en él estaba "en cinco partes borrado el nombre del autor con tanto cuidado, que se añadió humo a la tinta". Cuando en 1753 [[José Luis Velázquez]] reimprimió las obras de Francisco de la Torre en Madrid pensó que su autor era en realidad el propio Francisco de Quevedo, teoría que la crítica moderna rechaza con unanimidad desde [[Manuel José Quintana]] en el {{siglo|XIX||s}}. 
+
+Sus obras han sido editadas modernamente por [[Alonso Zamora Vicente]] en la colección ''Clásicos Castellanos'', en 1944, y hay otras posteriores no menos notables, por ejemplo la de María Luisa Cerrón Puga en Ediciones Cátedra, de 1984, que anota las fuentes italianas. 
+
+Muy influido por el [[Petrarquismo]],<ref>{{Cita web|url=https://cvc.cervantes.es/literatura/criticon/PDF/090/090_006.pdf|título=La poesía de Francisco de la Torre}}</ref> algunos de sus poemas son traducciones de escritores italianos, sobre todo [[Benedetto Varchi]], y construye su cancionero en torno a una tal Filis, que al retorno del amante de Italia encuentra casada con otro. Por modelos tiene a [[Garcilaso]] y [[Horacio]] dentro de una cosmovisión inmersa por completo en el [[Neoplatonismo]], pero le singulariza su finísima sensibilidad ante temas como la noche, la tórtola solitaria, el dolor por la ausencia de la amada, etcétera. En Francisco de la Torre la existencial melancolía garcilasiana se aquilata, depura y refina aún más hasta llegar casi a lo prerromántico; al igual que el poeta toledano, su actitud es paganizante por extremo. 
+
+La obra está dividida en tres libros: ''Libros primero y segundo de los versos líricos'', donde destacan algunos sonetos de extremada perfección formal y emoción, como los dedicados ''A la noche'' y a temas pastoriles, y ''Libro tercero de los versos adónicos'', así como ocho [[égloga]]s reunidas bajo el título de ''Bucólica del Tajo''. 
+
+Sus ''Canciones'' gozan de justa fama, en especial ''A la tórtola'' y ''A la cierva herida''. También hizo algunas aportaciones a la [[métrica]] española, como la llamada ''estrofa de La Torre'' o sáfico adónica, que fue seguramente el primero en cultivar, y escribió [[endecha]]s en [[heptasílabo]] suelto y en [[hexasílabo]]s:
+
+{|border="0" cellpadding="2"
+|- valign="top"
+|
+'''Endecha II'''<br />
+''El pastor más triste''<br />
+''que ha seguido el cielo,''<br />
+''dos fuentes sus ojos''<br />
+''y un fuego su pecho.''<br />
+|}
+{|border="0" cellpadding="2"
+|- valign="top"
+|
+'''Endecha IV'''<br />
+''Veneno sediento,''<br />
+''yerba y áspid hecho,''<br />
+''dentro de mi pecho,''<br />
+''crudo amor, te siento.''<br />
+|}
+
+== Posible origen neogranadino ==
+En un extenso ensayo publicado en la ''[[Nueva Revista de Filología Hispánica]]'' en 1999, el
+
+
+==========
+SOURCE: https://www.gutenberg.org/ebooks/41810
+FETCHED: 2026-12-23
+NOTE: J. D. M. Ford, A Spanish Anthology (1901), notes
+
+EL BACHILLER DE LA TORRE. In 1631 Quevedo published a small volume of
+poems, declaring them to be the work of a Bachiller Francisco de la
+Torre. L. J. Velázquez, who reprinted the poems at Madrid, 1753,
+maintained that they were Quevedo’s own. An Italian influence is clear
+in them, and it is probable that they were composed by the Francisco de
+la Torre to whom Quevedo ascribed them. Cf. Fernández-Guerra in vol. II,
+pp. 79-104 of the _Discursos_ of the Real Academia Española (Madrid,
+1861); Ticknor, II, 282 ff: Fitzmaurice-Kelly, _History of Spanish
+Literature_, 184 ff.

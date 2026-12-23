@@ -1,0 +1,102 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Corbeau_et_le_Renard&action=raw
+FETCHED: 2026-12-23
+{{Autre|le court-métrage|Le Corbeau et le Renard (court métrage)}}
+
+{{Confusion|Sur un arbre perché}}
+
+{{Infobox Livre
+ | titre              = Le Corbeau et le Renard
+ | auteur             = [[Jean de La Fontaine]]
+ | genre              = [[Fable]]
+ | pays               = {{Royaume de France}}
+ | lieuparution       = [[Paris]]
+ | éditeur            = Desaint & Saillant
+ | dateparution       = 1755-1759
+ | image              = Houghton WKR 11.3.1 - Le corbeau et le renard.jpg
+ | légende            = Le corbeau et le renard
+ | dessinateur        = [[Jean-Baptiste Oudry]] (gravure de [[Charles-Nicolas Cochin]])
+ | artiste_couverture = 
+ | série              = 
+ | collection         = 
+ | type_média         = 
+ | pages              = 
+ | isbn               = 
+ | précédent          = [[La Cigale et la Fourmi (La Fontaine)|La Cigale et la Fourmi]]
+ | suivant            = [[La Grenouille qui se veut faire aussi grosse que le bœuf]]
+ | langue             = 
+}}
+
+[[Fichier:Le-corbeau-et-le-renardOGGTHOM.ogg|vignette|Version oralisée de la fable.]]
+
+'''''Le Corbeau et le Renard''''' est la deuxième [[fable]] du [[Livre I des Fables de La Fontaine]] situé dans le premier recueil des ''[[Fables de La Fontaine|Fables]]'', édité pour la première fois en [[1668]]<ref>{{Lien web|titre=Le corbeau et le renard (La Fontaine) Jacques Charon|url=https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373128/0001A|site=Bibliothèques spécialisées de la Ville de Paris|consulté le=2018-01-30}}</ref>. Il existe deux sources à cette fable : la version d’[[Ésope]] (« Le Corbeau et le Renard ») et celle du fabuliste latin [[Phèdre (fabuliste)|Phèdre]] (Macédoine - 10 {{av JC}} - vers 54 {{ap JC}}, auteur de vingt-trois fables imitées d’Esope). La version de Phèdre (Livre I, 13) a été traduite en français une première fois au {{s-|XII}}<ref>{{Lien web |langue=fr-FR |titre=Fables |url=https://lesateliersactessud.fr/livre/fables/ |site=Les Ateliers d'Actes Sud |consulté le=2025-02-12}}</ref> par [[Marie de France (poétesse)|Marie de France]], et ensuite, par [[Louis-Isaac Lemaistre de Sacy|Sacy]] en 1647.
+
+Cette [[fable]], dont les personnages sont, respectivement, un [[corbeau]] et un [[renard]], était déjà présente chez [[Ésope]] et [[Phèdre (fabuliste)|Phèdre]] (I, 13<ref>{{Lien web |titre=I,13 |url=http://agoraclass.fltr.ucl.ac.be/concordances/Phedre_fablesI/lecture/3.htm |site=ucl.ac.be |consulté le=}}.</ref>). Elle apparaît également dans la [[s:Le_Roman_de_Renart#4|quatrième aventure]] du ''[[Roman de Renart]]'', où Tiecelin le Corbeau, qui avait dérobé un fromage à une vieille dame, s'en fait dépouiller par la ruse de Renart.
+
+== Texte de la fable ==
+{{vers | texte =
+Maître corbeau, sur un arbre perché,
+Tenait en son bec un fromage.
+Maître renard, par l’odeur alléché,
+Lui tint à peu près ce langage :
+{{citation|Hé ! bonjour, Monsieur du Corbeau.
+Que vous êtes joli ! que vous me semblez beau !
+Sans mentir, si votre ramage
+Se rapporte à votre plumage,
+Vous êtes le phénix des hôtes de ces bois.}}
+À ces mots, le corbeau ne se sent pas de joie ;
+Et pour montrer sa belle voix,
+Il ouvre un large bec, laisse tomber sa proie.
+Le renard s’en saisit, et dit : {{citation|Mon bon monsieur,
+Apprenez que tout flatteur
+Vit aux dépens de celui qui l’écoute.
+Cette leçon vaut bien un fromage sans doute.}}
+Le corbeau honteux et confus,
+Jura, mais un peu tard, qu’on ne l’y prendrait plus.
+|langue=fr
+|auteur = Jean de La Fontaine | ouvrage = Fables de La Fontaine | précision = Le Corbeau et le Renard, texte établi par Jean-Pierre Collinet, ''Fables, contes et nouvelles'', Gallimard, « Bibliothèque de la Pléiade », 1991, p. 32}}
+
+== Parodies, musique ==
+Cette fable a été mise en musique par [[Jacques Offenbach]] en 1842, [[Benjamin Godard]] en 1872, par [[Charles Lecocq (compositeur)|Charles Lecocq]] en 1885, par [[André Caplet]] en 1919, par [[Maurice Delage (compositeur)|Maurice Delage]] en 1931, par [[Xavier Benguerel i Godó]] en 1998. Elle a été parodiée sous de multiples formes, notamment par [[les Frères Jacques]] dans leur album ''Chantent La Fontaine'' en 1964. En 1987, [[Roger Dumas (acteur)|Roger Dumas]] et [[Jean-Jacques Debout]] s'en inspirent pour écrire et composer la chanson ''Mais, en attendant, Maître Renard'' enregistrée par [[Chantal Goya]] sur son album ''Le monde tourne à l'envers.'' En 2010, Jean-Jacques Debout met le poème en musique pour l'album de Chantal Goya et [[Roger Houzel]] ''Chantons les Fables de la Fontaine.'' En 1982, [[Dorothée (animatrice)|Dorothée]] en chante les huit premiers vers dans sa chanson ''Monsieur De La Fontaine'', écrite par son producteur [[Jean-Luc Azoulay]], co-composée par ce dernier et le musicien [[Gérard Salesses]], qui paraît sur son album ''Dorothée chante'' parfois également intitulé ''Hou ! La menteuse.'' 
+
+En 1982 également, [[Jean Poiret]] y fait allusion dans sa pièce de théâtre ''[[Joyeuses Pâques (pièce de théâtre)|Joyeuses Pâques]].'' En 1984, cette allusion est reprise par [[Georges Lautner]] dans [[Joyeuses Pâques (film, 1984)|son film du même nom]], adapté de la pièce de théâtre de Jean Poiret.
+
+== Illustrations ==
+<gallery>
+PL Jean de La Fontaine Bajki 1876 page009.png|Illustration de Gustave Doré (1876).
+BayeuxTapestryScene04.jpg|Sur la bordure inférieure de la [[tapisserie de Bayeux]] (scène 4) apparaissent deux fables : ''Le Corbeau et le Renard'' et ''[[Le Loup et l'Agneau|Le Loup et l’Agneau]]''.
+Fleur de vertu - BNF Fr1877 f36v ( corbeau et renard).jpg|"Fleur de vertu, le vice de la flatterie : le corbeau et le renard", enluminure d'un parchemin vers 1530 de [[Maître de François de Rohan]].
+Fox and crow Fables choisies Tokio.jpg|Illustration d'un artiste de Tokyo (1894).
+Hellé - Fables de La Fontaine - Le Corbeau et le Renard.jpg|Illustration d'[[André Hellé]] (1946).
+</gallery> 
+
+== Audio ==
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000373128/0001A Le corbeau et le renard] (78 tours numérisé / audio : 1 minute 01 seconde) lu par [[Jacques Charon]] (voix masculine) sur le site de la [[Médiathèque musicale de Paris|Médiathèque Musicale de Paris]]
+* [https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374973/0003B Le corbeau et le renard] (78 tours numérise / audio : 1 minute) lu par [[Berthe Bovy]] ou [[Gisèle Casadesus]] (voix féminine) sur le site de la Médiathèque Musicale de Paris
+*[https://gallica.bnf.fr/ark:/12148/bpt6k129680r?rk=1437775;2 La cigale et la fourmi et Le corbeau et le renard ; Le loup et l'agneau et La mort et le bûcheron] (audio : 2 minutes 13 secondes ; 3 minutes 06 secondes), fables lues par [[Andrée de Chauveron]] et M. Delbost sur le site de la [[Bibliothèque nationale de France|Bibliothèque Nationale de France]]
+
+== Notes et références ==
+{{références}}
+
+== Liens externes ==
+{{Autres projets
+|commons=Category:Le corbeau et le renard
+| wikisource = Le Corbeau et le Renard (La Fontaine)
+}}
+* [http://www.la-fontaine-ch-thierry.net/corbrena.htm  Le Corbeau et le Renard], [[Musée Jean-de-La-Fontaine|muséeJean-de-La-Fontaine]] à [[Château-Thierry]].
+{{Liens}}
+* Origines
+** https://archive.org/details/EsopeFablesEmileChambry/page/n195/mode/2up|site=archive.org
+** https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f99.item
+** https://gallica.bnf.fr/ark:/12148/bpt6k29830p/f98.item
+** http://fables-de-phedre.blogspot.com/2011/09/le-renard-et-le-corbeau.html
+
+{{Palette
+ |Fables de La Fontaine
+}}
+{{Portail|contes, fables, mythes et légendes|poésie|littérature française}}
+
+{{CLEDETRI:Corbeau et le Renard, Le}}
+[[Catégorie:Fable de La Fontaine]]
+[[Catégorie:Corbeau dans la culture]]
+[[Catégorie:Renard dans la culture]]
+[[Catégorie:Fromage dans la culture]]

@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=The%20World%20Is%20Too%20Much%20With%20Us
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"The World Is Too Much With Us" is a sonnet by the English Romantic poet William Wordsworth. In it, Wordsworth criticises the world of the First Industrial Revolution for being absorbed in materialism and distancing itself from nature. Composed circa 1802, the poem was first published in Poems, in Two Volumes (1807).

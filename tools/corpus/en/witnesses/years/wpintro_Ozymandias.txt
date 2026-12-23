@@ -1,0 +1,9 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Ozymandias
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Ozymandias" ( OZ-im-AN-dee-əs) is a sonnet written by the English Romantic poet Percy Bysshe Shelley, first published in the 11 January 1818 issue of The Examiner of London.
+The poem was the result of a friendly competition between Shelley and fellow poet Horace Smith, using the subject of Egyptian pharaoh Ramesses II, Ozymandias being the pharaoh's Greek name. Both Shelley's poem and Smith's "Ozymandias" explore the ravages of time to which the legacies of even the greatest are subject.
+Ozymandias was included the following year in Shelley's collection Rosalind and Helen, A Modern Eclogue; with Other Poems, and in the 1826 compilation Miscellaneous and Posthumous Poems of Percy Bysshe Shelley.
+
+

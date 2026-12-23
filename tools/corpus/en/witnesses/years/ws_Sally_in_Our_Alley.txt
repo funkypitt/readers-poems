@@ -1,0 +1,14 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Sally_in_Our_Alley&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title      = Sally in Our Alley
+ | author     = Henry Carey (1687-1743)
+ | notes      = "Sally" was written ''c.'' 1717 and is one of Carey's most popular songs. A 1902 musical by the same name and several films have been released, based on this song.{{pbr}}For further reading, see also ''The Origins and Early History of 'Sally in Our Alley{{'}}'', in "The Review of English Studies", New Series, Oxford University Press, Vol. 35, No. 138 (May, 1984), pp. 203-208 (6 pages).
+}}
+* "[[Sally in Our Alley (1729)|Sally in Our Alley]]", excerpted from ''[[Poems for Several Occasions (Henry Carey)|Poems for Several Occasions]]'' (3rd ed., 1729)
+* "[[Sally in Our Alley (1805)|Sally in Our Alley]]", broadside edition: Laurie & Whittle (1805)
+* "[[Sally in our Alley (1889)|Sally in our Alley]]", with illustrations by [[Author:Joseph Lauber|Joseph Lauber]]: White and Allen (1889)
+* "[[Oxford Book of English Verse 1250-1900/Sally in our Alley|Sally in our Alley]]" in the ''[[Oxford Book of English Verse 1250-1900]]'' (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1931)
+* "[[Oxford Book of English Verse 1250-1918/Sally in our Alley|Sally in our Alley]]" in the ''[[Oxford Book of English Verse 1250-1918]]'' (ed.) by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]] (1940)

@@ -1,0 +1,124 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=The_Prisoner_of_Chillon&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1816 poem by Lord Byron}}
+{{about||the 1834 painting by Eugène Delacroix|The Prisoner of Chillon (painting)}}
+{{Italic title}}
+{{Use dmy dates|date=December 2023}}
+{{Use British English|date=August 2012}}
+{{Infobox book
+| italic_title      = <!-- (see above) -->
+| name              = 
+| image             = The Prisoner of Chillon Lord Byron 1816.jpg
+| image_size        = 165
+| border            = 
+| alt               = 
+| caption           = 1816 first edition title page.
+| author            = [[Lord Byron]]
+| audio_read_by     = 
+| original_title    = ''The Prisoner of Chillon, and Other Poems''
+| orig_lang_code    = 
+| working_title     = 
+| translator        = 
+| illustrator       = 
+| cover_artist      = 
+| language          = English
+| series            = 
+| release_number    = 
+| subject           = 
+| genre             = Poetry, Literature
+| set_in            = <!-- or use set_on to change the label to "Set on" -->
+| publisher         = [[John Murray (publishing house)|John Murray]]
+| publisher2        = 
+| publication_date  = 1816
+| publication_place = London
+| english_publication_date = 
+| published         = 
+| media_type        = Book
+| pages             = 60
+}}
+
+'''''The Prisoner of Chillon''''' is the title poem of an 1816 collection by [[George Byron, 6th Baron Byron|Lord Byron]]. "The Prisoner of Chillon" is a 392-line [[narrative poetry|narrative poem]] that chronicles the imprisonment of [[Geneva|Genevois]] monk [[François Bonivard]] from 1532 to 1536.
+
+''The Prisoner of Chillon, and Other Poems'' was published in 1816 by [[John Murray (publisher, born 1778)|John Murray]] in London. The collection included "Sonnet on Chillon", "Sonnet", "Stanzas to —", "[[Darkness (poem)|Darkness]]", "Churchill's Grave", "[[The Dream (Byron poem)|The Dream]]", "The Incantation" (from ''[[Manfred (drama)|Manfred]]''), "[[Prometheus (Byron poem)|Prometheus]]", and explanatory notes.<ref name=Chillon>[[Lord Byron]]. ''[https://archive.org/details/prisonerofchillo55byro/page/n7/mode/2up The Prisoner of Chillon, and other poems]''. London: John Murray, 1816.</ref>  
+==Background==
+ {{multiple image
+|direction =vertical
+   | width     = 200
+   | footer    = '''[[Chillon Castle]] near [[Montreux]], [[Switzerland]].'''
+   | image1    = Schweiz Schloss Chillon Gesamtansicht.jpg
+   | alt1      = The castle dungeon is under [[Lake Geneva]].
+   | caption1  = The castle dungeon is under [[Lake Geneva]].
+   | image2    = Basement-of-chillon-castle.jpg
+   | alt2      = Prisoners were chained to the massive pillars in the dungeon.
+   | caption2  = Prisoners were chained to the massive pillars in the dungeon.
+  }}
+On 25 June 1816, Lord Byron and his friend [[Percy Bysshe Shelley]] sailed across [[Lake Geneva]] to visit the three mouths of the [[Rhône]] and [[Chillon Castle]]. The trip was partially inspired by Shelley's admiration of [[Jean-Jacques Rousseau]]'s ''[[Julie; or, The New Heloise]]'' and its vivid depictions of the lake.<ref>Peck, Walter Edwin. ''[https://www.google.com/books/edition/Shelly_His_Life_and_Work/YnicVnx3pB8C?hl=en&gbpv=1&pg=PA460 Shelley: His Life and Work]''. [[Houghton Mifflin]], 1927. 460f.</ref><ref>Cheeke, Stephen. ''Byron and Place: History, Translation, Nostalgia''. [[Palgrave Macmillan]], 2003. 80.</ref> 
+
+Byron and Shelley toured Chillon and etched their names in its stone walls.<ref>"[https://www.chillon.ch/en/take-on-the-10-chillon-challenges/ Take On the 10 Chillon Challenges]", ''Chillon.ch''. Accessed April 18, 2026.</ref><ref>Inglis, Henry David. ''[https://www.google.com/books/edition/Switzerland_the_South_of_France_and_the/SkoLAAAAYAAJ?hl=en&gbpv=1&pg=PA57 Switzerland, the South of France, and the Pyrenees]''. London: Whittaker & Co., 1840. 57.</ref> They also saw the dungeon where [[François Bonivard]] was imprisoned. The dungeon is carved out below [[Lake Geneva]]. In his [[History of a Six Weeks' Tour|travelogue]], Shelley recalled there was a mechanism that enabled the space to be flooded at a moment's notice.<ref name=6Weeks>[[Mary Shelley|Shelley, Mary Wollstonecraft Godwin]]. ''[https://www.google.com/books/edition/History_of_a_Six_Weeks_Tour/Kmg9AAAAcAAJ?hl=en&gbpv=1&pg=PA128 History of a Six Weeks' Tour]''. London: [[Thomas Hookham|T. Hookham]], 1817.</ref>{{rp|128–30}} 
+
+As they returned to [[Villa Diodati]] on the opposite end of Lake Geneva, a severe storm prevented sailing. Byron and Shelley spent 27–9 June at [https://commons.wikimedia.org/wiki/File:Hotel_de_L%27Ancre_%C3%A0_Ouchy_sous_Lausanne_(BM_1930,0130.28).jpg Hotel de l'Ancre] in [[Ouchy]], where Byron likely started drafting "The Prisoner of Chillon".<ref>Wolfe, Theodore Frelinghuysen. ''[https://www.google.com/books/edition/A_Literary_Pilgrimage_Among_the_Haunts_o/i3dOAQAAMAAJ?hl=en&gbpv=1&pg=PA232 A Literary Pilgrimage Among the Haunts of Famous British Authors]''. [[J. B. Lippincott & Co.]], 1896. 232.</ref><ref name=CPW4/>{{rp|449}} 
+
+Other manuscript evidence suggests Byron did not start the poem until after he left Ouchy. He seemed to have finished it by 2 July. Shelley took [[Claire Clairmont]]'s fair copy of the poetry collection back to England in August. [[John Murray (publishing house)|John Murray]] published 6,000 copies of ''The Prisoner of Chillon and Other Poems'' on 5 December 1816.<ref name=CPW4/>{{rp|449}}
+
+Byron was never more prolific than in the period after he left England. In addition to "The Prisoner of Chillon", he wrote the third canto of ''[[Childe Harold's Pilgrimage]]'' and the supernatural drama ''[[Manfred (drama)|Manfred]]''.<ref name=Cambridge>''[https://www.google.com/books/edition/The_Cambridge_History_of_English_Literat/eiogAQAAIAAJ?hl=en&gbpv=1&pg=PR3 The Cambridge History of English Literature. Volume XII: The Nineteenth Century, I]''. Edited by A.W. Ward and A.R. Waller. [[Cambridge University Press]], 1915.</ref>{{rp|34}} He later wrote an introduction to the poem that quoted [[Jean Senebier]]'s pocket biography of Bonnivard. This text first appeared in the 1832 edition of his collected works.<ref name=CPW4/>{{rp|451}}<ref>[[Jean Senebier|Senebier, Jean]]. ''[https://www.google.com/books/edition/Histoire_litt%C3%A9raire_de_Gen%C3%A8ve/JMoFAAAAQAAJ?hl=en&gbpv=1&pg=PA131 Histoire littéraire de Genève]''. Chez Barde, Manget & Compagnie, 1786. 131–9.</ref>
+
+==Title poem==
+[[File:Le Prisonnier de Chillon - Eugène Delacroix - Musée du Louvre Peintures RF 1660.jpg|thumb|''[[The Prisoner of Chillon (painting)|The Prisoner of Chillon]]'' by [[Eugène Delacroix]], 1834]]
+"The Prisoner of Chillon" is subtitled "A Fable". It contains 14 stanzas.<ref name=Marshall>Marshall, William Harvey. ''The Structure of Byron's Major Poems''. [[University of Pennsylvania Press]], 2015.</ref>{{rp|83}} Like ''[[Mazeppa (poem)|Mazeppa]]'' and ''The Island'', "The Prisoner of Chillon" is a romantic verse-tale.<ref name=Cambridge/>{{rp|45}} Shelley suggested [[Dante]]'s treatment of [[Ugolino della Gherardesca]] in ''[[Divine Comedy]]'' spurred Byron to write about Bonnivard.<ref>[[Thomas Medwin|Medwin, Thomas]]. ''[https://www.google.com/books/edition/The_Life_of_Percy_Bysshe_Shelley/T3gpAQAAIAAJ?hl=en&gbpv=1&pg=PA249 The Life of Percy Bysshe Shelley]''. [[Oxford University Press]], 1913. 249.</ref> In his commentary on Byron's collected works, [[Eugen Kölbing]] argued that the poem borrows from "[[Palamon and Arcite]]" in [[John Dryden]]'s ''[[Fables, Ancient and Modern]]''.<ref>Kölbing, Eugen. ''[https://www.google.com/books/edition/The_Prisoner_of_Chillon_and_Other_Poems/TNp_sZ93JP0C?hl=en&gbpv=1&pg=PA103&printsec=frontcover Lord Byron's Werke, Band II: The Prisoner of Chillon, and Other Poems]''. [[Weimar]]: Emil Felber, 1896. 103f.</ref> The protagonist of the poem is a typical Byronic victim-hero, an isolated sufferer with a strong will.<ref name=Dennis>Dennis, Ian. "[http://www.jstor.org/stable/30213082 'Making Death a Victory': Victimhood and Power in Byron's 'Prometheus' and 'The Prisoner of Chillon']", ''Keats-Shelley Journal'', vol. 50, 2001. 148, 161.</ref> [[François Bonivard]] bore little resemblance to Byron's hero.<ref>Amstel, A. van. "[https://www.proquest.com/historical-periodicals/true-story-prisoner-chillon/docview/2657849/se-2 The True Story of the Prisoner of Chillon]", ''[[The Nineteenth Century (periodical)|The Nineteenth Century: A Monthly Review]]'', vol. 47, no. 279. May 1900. 821f.</ref>
+
+The poem is told by the prisoner, who is old and grey. He recalls the tragic fate of his martyred family. His father and brother were burnt at the stake, and two more brothers died in battle. Chained to pillars in Chillon's dungeon, he is imprisoned with his remaining siblings who waste away in the harsh environment. The guards bury them in shallow graves in the dungeon floor. 
+
+After their deaths, the prisoner is disconsolate. A visiting bird rekindles his spirit. His jailers soon loose him from the pillar. When he is finally rescued, he sees no difference between prison and freedom.<ref name=Marshall/>{{rp|96}}
+
+===Artwork===
+[[George Cruikshank]] created several illustrations for George Clinton's 1825 biography and anthology of Lord Byron.<ref>Stephens, Frederic George and [[William Makepeace Thackeray]]. ''[https://www.google.com/books/edition/A_Memoir_of_George_Cruikshank/Ddo1AAAAMAAJ?hl=en&gbpv=1&pg=PA39 A Memoir of George Cruikshank]''. New York: Scribner and Welford, 1891. 39.</ref> His plate for "The Prisoner of Chillon" features the prisoner freed from his chains while the body of one of his brothers lies behind him.<ref>Clinton, George. ''[https://www.google.com/books/edition/Memoirs_of_the_life_and_writings_of_lord/YNbWojjnjjcC?hl=en&gbpv=1&pg=PA350-IA1 Memoirs of the Life and Writings of Lord Byron]''. London: James Robins and Co., 1827. 351.</ref> When [[Eugène Delacroix]] took up the subject a decade later, his composition is similar to Cruikshank's.<ref>[[George Heard Hamilton|Hamilton, George Heard]]. "[https://gallica.bnf.fr/ark:/12148/bd6t5377393c/f283.item Delacroix, Byron and the English Illustrators]", ''Gazette Des Beaux-Arts'', vol. 91, no. 36. July 1949. 271.</ref>
+
+==Other poems==
+{{Main|Darkness (poem)|Prometheus (Byron poem)|The Dream (Byron poem)}}
+"[[wikisource:Sonnet on Chillon|The Sonnet on Chillon]]" was most likely written after "The Prisoner of Chillon".<ref name=CPW4/>{{rp|449}}
+
+The "Sonnet" in the volume is anthologized as "Sonnet to Lake Leman". Byron wrote it in the bound manuscript that he sent to John Murray for publication.<ref name=CPW4/>{{rp|453f}} Byron adapts the French name for [[Lake Geneva]], which is Léman.<ref>Holmes, Burton. ''[https://www.google.com/books/edition/Egypt_Southern_Italy_Switzerland/-9GIsOvH-cYC?hl=en&gbpv=1&pg=PA312 Egypt. Southern Italy. Switzerland]''. Chicago: Travelogue Bureau, 1914. 312.</ref>
+
+"Stanzas to —" is anthologized as "Stanzas to [[Augusta Leigh|Augusta]]". It is another text where Byron deals with the end of his marriage.<ref name=CPW4/>{{rp|457f}}
+
+"Churchill's Grave, A Fact Literally Remembered" was written after visiting [[Charles Churchill (satirist)|Charles Churchill's]] burial site on April 24, 1816. Before his exile from England, Byron made the pilgrimage with his friend [[John Hobhouse, 1st Baron Broughton|John Hobhouse]].<ref>Lansdown, Richard. ''A Guide to Byron's Verse in Fifty Poems''. [[Oxford University Press]], 2025. 83f.</ref> Byron wrote a brief note explaining the poem's debt to [[William Wordsworth]], "of whom there can exist few greater admirers or deplorers than myself".<ref name=CPW4>[[Lord Byron|Byron, George Gordon Byron]]. ''The Complete Poetical Works'', Vol. 4. Edited by [[Jerome McGann]]. Clarendon, 1986.</ref><ref name=WLB>[[Lord Byron|Baron Byron, George Gordon]]. ''[https://www.google.com/books/edition/Poetry_edited_by_Ernest_Hartley_Coleridg/C4tJAAAAMAAJ?hl=en&gbpv=1&pg=PA45&printsec=frontcover The Works of Lord Byron, Poetry. Volume IV]''. Edited by [[Ernest Hartley Coleridge]]. [[John Murray (publishing house)|John Murray]], 1922.</ref>{{rp|46f}}
+
+Byron wrote the "Incantation" in the summer of 1816.<ref name=CPW4/>{{rp|460}} In ''The Prisoner of Chillon'', Byron prefaces the text, "The following Poem was a Chorus in an unfinished Witch drama, which was begun some years ago."<ref name=Chillon/>{{rp|46}} The implication that "Incantation" was written earlier than 1816 is supported by various manuscript evidence.<ref name=CPW4/>{{rp|463f}} In the manuscript of ''Manfred'', Byron instructed the publisher to simply insert the copy from ''The Prisoner of Chillon'' at the appropriate place in the drama. It occurs at the end of the first scene in Act I.<ref name=CPW4/>{{rp|471}} Its invective is directed at [[Lady Byron]].<ref>Chew, Samuel Claggett. ''[https://www.google.com/books/edition/The_Dramas_of_Lord_Byron/PzkMAAAAIAAJ?hl=en&gbpv=1&pg=PA59 The Dramas of Lord Byron: A Critical Study]''. Classic Textbooks, 1915. 59.</ref>
+
+"[[Prometheus (Byron poem)|Prometheus]]" was spurred by Shelley's translation that summer of [[Aeschylus]]' ''[[Prometheus Bound]]''. [[Mary Shelley]]'s ''[[Frankenstein]]'' was subtitled "the modern Prometheus". Shelley had dictated his translation to Mary. In 1820, he published his own treatment of the myth, ''[[Prometheus Unbound (Shelley)|Prometheus Unbound]]''. Byron often referred to the [[Titans|Titan]] in his work, but he depicts Prometheus as a fundamentally flawed figure.<ref>Robinson, Charles E. ''[https://archive.org/details/shelleybyronsnak0000robi/page/30/mode/1up Shelley and Byron: The Snake and Eagle Wreathed in Fight]''. [[Johns Hopkins University Press]], 1976. 30f.</ref><ref name=Dennis/>{{rp|149}} His portrait seems to be drawn from the work of [[August Wilhelm Schlegel]].<ref>Goslee, Nancy M. "[https://www.proquest.com/scholarly-journals/pure-stream-troubled-source/docview/1303301378/se-2 Pure Stream from A Troubled Source]", ''The Byron Journal'', vol. 10. 1982. 20.</ref>
+
+==Reception==
+In October 1816, [[Walter Scott]] wrote a lengthy piece about Lord Byron's work in ''[[Quarterly Review]]''.<ref name=WLB/>{{rp|6}}  He described "The Prisoner of Chillon" as "more powerful than pleasing" and the prison "like that of [[Ugolino_della_Gherardesca#Ugolino_in_Dante's_Inferno|Ugolino]], a subject too dismal for even the power of the painter or poet to counteract its horrors." He praised the dungeon's depiction, "it may rival any which Lord Byron has drawn, nor is it possible to read it without a sinking of the heart".<ref>([[Walter Scott]]). "[https://archive.org/details/sim_quarterly-review-1809_1816-10_16_31/page/203/mode/1up Article IX]", ''[[Quarterly Review]]''. October 1816. 203.</ref> [[Francis Jeffrey, Lord Jeffrey|Francis Jeffrey]], writing at similar length in the ''[[Edinburgh Review]]'', found the title poem the most amiable of the volume. Aside from "[[Darkness (poem)|Darkness]]", Jeffrey felt the remaining poems were too personal to be of use.<ref>([[Francis Jeffrey, Lord Jeffrey|Francis Jeffrey]]). "[https://babel.hathitrust.org/cgi/pt?id=uc1.31210005238322&seq=308 Article I]", ''[[Edinburgh Review]]''. December 1816. 308.</ref> 
+
+Most other reviews of the book were unfavorable.<ref name=WLB/>{{rp|6}} One critic lampooned the work as another forgery along the lines of ''Lord Byron's Pilgrimage to the Holy Land''.<ref>''The Romantics Reviewed: Contemporary Reviews of British Romantic Writers. Part B: Byron and Regency Society Poets - Volume V''. Edited by Donald H. Reiman. Taylor & Francis, 2016. 1977–82.</ref>
+
+== References ==
+{{Reflist}}
+
+==Sources==
+*Cochran, Peter, ed. ''The Manuscripts of the Younger Romantics. Lord Byron. Volume XIII. ''The Prisoner of Chillon'' and ''Don Juan'' Canto IX. A Facsimile of the Original Draft Manuscripts in the Beinecke Library of Yale University'' (New York and London: Garland Publishing, 1995), pp. xvi+189.
+*[http://www.newsteadabbeybyronsociety.org/works/downloads/prisoner_of_chillon.pdf Cochran, Peter, ed. "The Prisoner of Chillon". ''The Newstead Abbey Byron Society''. Retrieved 29 January 2026.]
+*Kędra-Kardela, Anna, and Aleksandra Kędzierska. "From the Profane to the Sacred: Prison-Space Transformations in GG Byron’s 'The Prisoner of Chillon' and O. Wilde’s 'The Ballad of Reading Gaol'." ''Roczniki Humanistyczne'' 66.11 (2019): 149-164.
+*Wood, Gerald C. "Nature and Narrative in Byron's 'The Prisoner of Chillon'." ''Keats-Shelley Journal'', Vol. 24 (1975), pp. 108-117.
+
+==Further reading==
+*Farivar, Marziyeh, et al. "[https://doi.org/10.5539/res.v5n4p61 From Consciousness toward Self-Consciousness: The Byronic Hero as the Hegelian Slave]." ''[https://www.ccsenet.org/journal/index.php/res Review of European Studies]'', vol. 5, no. 4, July 2013. [https://www.ccsenet.org/journal/index.php/res/article/view/27176 61–70].
+
+==External links==
+{{Wikisource|The Prisoner of Chillon}}
+* {{librivox book | title=The Prisoner of Chillon | author=George Gordon, Lord Byron}}
+*[https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t9r22576n;view=1up;seq=14 ''The Prisoner of Chillon''] at [[HathiTrust]].
+* [https://archive.org/details/chillo00prisonerofbyrorich/page/n3/mode/2up ''The Prisoner of Chillon with Selections from Childe Harold and Mazeppa'', New York and New Orleans: University Publishing Company, 1896. Archive.org.]
+*[https://www.chillon.ch/en/exposition/1816-2016-byron-is-back/ 2016 exhibit about Byron's visit] at [[Chillon Castle]].
+{{Byron}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Prisoner of Chillon, The}}
+[[Category:Poetry by Lord Byron]]
+[[Category:1816 poems]]
+[[Category:John Murray (publishing house) books]]
+[[Category:1816 works]]
+[[Category:Poetry collections]]

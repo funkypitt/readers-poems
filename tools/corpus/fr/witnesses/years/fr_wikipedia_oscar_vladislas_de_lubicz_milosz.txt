@@ -1,0 +1,185 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Oscar_Vladislas_de_Lubicz-Milosz&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Milosz}}
+{{Infobox Biographie2 
+ | charte = écrivain
+ | nom                = Oscar Vladislas de Lubicz Milosz
+ | image              = Oskar Miłosz - portrait.jpg
+ | légende            = 
+ | nom de naissance   = Oskaras Vladislovas Liubič-Miloš-Milašius<br/> Oskar Władysław Miłosz herbu Lubicz
+ | surnom             = O. V. de L. Milosz
+ | activités          = 
+ | date de naissance  = {{Date de naissance|28|mai|1877}}<ref> Jan Zielinski, "O. V. de L. Milosz  - Un poète polonais? Les prénoms et la vraie date de naissance d'Oscar Milosz", in: ''O. V. de L. Milosz. L'intouchable solitude d'un étranger'' Colloque international, Paris 2017, Textes réunis et présentés par Olivier Piveteau, Association Les Amis de Milosz, Paris, 2019, p. 61-74.</ref>
+ | lieu de naissance  = 
+ | date de décès      = {{Date de décès|2|mars|1939|27|mai|1877}}
+ | lieu de décès      = 
+ | langue             = [[Français]]
+ | mouvement          = 
+ | genre              = [[Poésie]], [[théâtre]], [[métaphysique]]
+ | distinctions       = [[Chevalier de la Légion d'Honneur]] 
+ | adjectifs dérivés  = 
+ | œuvres principales = ''Le Poème des Décadences, Les Sept Solitudes, Adramandoni, Miguel Mañara, Méphiboseth, l'Amoureuse Initiation, Cantique de la Connaissance, Contes et Fabliaux de la Vieille Lithuanie, Ars Magna, [[Les Arcanes]], Chefs-d'œuvre Lyriques du Nord''
+ | complément         = 
+[[Fichier:Herb Lubicz1.jpg|vignette|centré|Armoirie des Lubicz]]
+ | signature          = 
+}}
+
+'''Oscar Vladislas de Lubicz-Milosz''' ({{en langue|lt|Oskaras Milašius}}, {{en langue|pl|Oskar Władysław Miłosz}}), plus connu sous son nom de plume '''O. V. de L. Milosz''', né à {{Lien|langue=ru|trad=Черея|fr=Tchareïa|texte=Czéréia}} dans l'[[Empire russe]] le {{date|28 mai 1877}} et mort à [[Fontainebleau]] le {{Date|2|mars|1939}}, est un [[poète]] [[Lituaniens|lituanien]] de [[Français|langue française]]. Il fut également [[romancier]], [[dramaturge]], [[métaphysicien]], [[diplomate]] et [[Traduction|traducteur]].
+
+Sa [[poésie]] évoque le passage du temps, la souffrance, l'amour. La nostalgie de l'enfance et le souvenir retiennent le poète qui vers la fin de sa vie évolue vers la méditation religieuse.
+
+Ses ouvrages portent généralement le nom « O. V. de L. Milosz ». Pour le nom complet, plusieurs formes sont en concurrence. « '''Oskar Władysław de Lubicz Miłosz''' » est la forme internationale retenue par la [[Bibliothèque nationale de France|BNF]], dont le catalogue cite aussi « Oscar Vladislas de Lubicz Milosz », « Oscar Venceslas de Lubic.z Milosz », « Oscar Wladysław... », et la possibilité d'un trait d'union entre « Lubicz » et « Milosz ». Il est le grand-oncle du prix Nobel [[Czesław Miłosz]].
+
+== Biographie ==
+
+=== Jeunesse ===
+Fils de Vladislas de Lubicz-Milosz et de Marie Rosalie Rosenthal, Oscar Vladislas de Lubicz Milosz naît en « Lituanie historique » en 1877, aujourd’hui la [[Biélorussie]], territoire qui avait autrefois fait partie du [[grand-duché de Lituanie]]. Il est donc de nationalité russe à la naissance<ref>Jacques Buge, ''Milosz en quête du divin'', Paris, Nizet, 1963, {{p.|286}}.</ref>, citoyen lituanien en 1918 à la proclamation de la République de Lituanie et naturalisé français en {{date|mai 1931}}<ref>{{Ouvrage|auteur1=Gilbert Sigaux|titre=Dans sa préface du roman de Milosz, L'Amoureuse Initiation|lieu=Lausanne|éditeur=[[Éditions Rencontre|Editions Rencontre]]|année=1961|passage=7}}</ref>. Son enfance a lieu dans un domaine à Čareja (Czereïa)<ref>Alexandra Charbonnier, ''Milosz, l’étoile au front'', Paris, Dervy, 1993, {{p.|22}}.</ref>, maintenant localisée en Biélorussie. La demeure est décrite comme une « maison de bois en forme de U de la fin du {{S-|xviii}}<ref>''Ibid''., {{p.|22}}.</ref>». En 1889, le père de Milosz vient à Paris et inscrit son fils comme pensionnaire au [[Lycée Janson-de-Sailly]]. Il poursuivra ses études à l’[[École du Louvre]] (1889-1896) et l'École des Langues Orientales (1896-1899) qui lui permettent de fréquenter les milieux littéraires français. Ses premiers poèmes paraissent dans le recueil du ''Poème des Décadences'' en [[1899]].
+
+Le nom Lubicz est d'origine polonaise, nom dont les armoiries proviennent du roi [[Lech le Blanc]] de Pologne, légué à Budzilas Lubicz vers la fin du {{s|XII}}<ref>{{Lien web|langue=|auteur1=Janine Kohler|titre=Amis de Milosz|url=https://www.amisdemilosz.com/oscar-vladislas-de-lubicz-milosz/|site=amisdemilosz.com|périodique=|date=2005|consulté le=17 décembre 2019}}.</ref>. L'information provient du certificat de noblesse émis en 1825 pour le grand-père de Milosz, Arthur. Jacques Buge dans son ouvrage ''Milosz en quête du divin''<ref>Jacques Buge, ''Milosz en quête du divin'', Paris, Nizet, 1963, 319 p.</ref> reproduit la traduction de ce certificat par Milosz lui-même (datée du {{date|4 novembre 1910}} à Paris).
+
+=== Débuts de carrière ===
+Désormais, Oscar Vladislas de Lubicz-Milosz ne cessera plus d’écrire : poésie, roman, théâtre, traductions, essais politiques et métaphysiques. « Milosz, c’est le plus beau don que l’Europe ait fait à la France<ref name="a12">''Ibid''.</ref>», dira le poète français [[Paul Fort]]. [[Francis de Miomandre]] publie en 1902 la première étude consacrée au poète : « Un poète de l'évocation : O. W. Milosz » dans ''l'Ermitage''. Jacques Buge dans son étude ''Milosz en quête du divin'' ajoute qu'[[André Gide]] surnommait Miomandre « le parmentier de Milosz<ref>''Ibid''., {{p.|287}}.</ref>». Entre 1906 et 1914, Milosz voyage à travers toute l'Europe (Russie, Angleterre, Autriche, Pologne, Allemagne, Italie, Espagne, Tunisie et Maroc)<ref name="a12" />. Son premier et seul roman paraît en 1910 : ''L'Amoureuse Initiation'' chez [[Bernard Grasset (éditeur)|Bernard Grasset]]. En 1914, il perd la fortune héritée de son père, [[Noblesse polonaise|noble polonais]]<ref>Jusqu'en [[1904]] Milosz se considérait polonais: "Dans une lettre à Christian Gauss, il évoque en 1904 "sa patrie la Pologne". Julien Gueslin, "Milosz, la Pologne et la Lituanie (1916-1927)", in: ''O. V. de L. Milosz. L'intouchable solitude d'un étranger'' Colloque international, Paris 2017, Textes réunis et présentés par Olivier Piveteau, Association Les Amis de Milosz, Paris, 2019, {{p.|118}}.</ref>, et est mobilisé dans les divisions russes de l’[[Forces armées (France)|armée française]].
+
+=== Vie diplomatique ===
+En [[1919]], Oscar Vladislas de Lubicz-Milosz devient le premier représentant à [[Paris]] de la [[République de Lituanie (1918-1940)|Lituanie]] ayant retrouvé son indépendance. ''Venez, je vous conduirai en esprit vers une contrée étrange, vaporeuse, voilée, murmurante… C’est Lietuva, la Lituanie, la terre de [[Gedymin]] et [[Jagellon]].'' Conférence ou poème ? Les diplomates de l’[[entre-deux-guerres]] avaient vite remarqué ces rapports de la délégation lituanienne, rédigés dans un français remarquable.
+
+Ruiné par la [[révolution russe]] de 1917, Milosz travaillera à la Légation de [[Lituanie]]. Il apprend le lituanien, transcrit les contes et daïnos (poésie ou chanson populaire des [[pays baltes]]), se passionne pour la culture de son pays et se dépense sans compter pour le faire connaître. Le poste de vice-ministre des Affaires étrangères de Lituanie lui est offert en 1921, poste qu'il refuse<ref> "On m'offre le poste de Vice-Ministre des Affaires étrangères [à Kaunas]; mais, chère Natalie, devenu étranger physiquement à mon pays, j'y mourrais d'épouvante." Lettre du 26 septembre 1921, datée de Genève, à [[Natalie Clifford Barney]], in: ''Cahiers de l'Association Les Amis de Milosz'', Paris, 1976, n. 12, {{p.|14}}.</ref> en évoquant dans une correspondance le sentiment d'être étranger à la Lituanie qu'il ne connaît plus comme avant. Néanmoins, en novembre la même année, il devient Chargé d'Affaires de Lituanie à [[Bruxelles]] jusqu'en 1925. Son travail le fait déplacer à travers toute l'Europe pour des conférences, spécialement à partir de l'adhésion de la Lituanie à la [[Société des Nations]] en {{date|septembre 1921}}. Ses contributions lui valent en 1927 d'être fait membre de l'{{Lien|trad=Académie Diplomatique Internationale}}.
+
+=== Distinctions ===
+En 1928, Oscar Vladislas de Lubicz-Milosz est fait Grand-officier de l’[[Ordre de Gediminas|Ordre du Grand-duc Gediminas]], qui vient d'être créé. Plus tard, dans les années 1930, il découvre [[Fontainebleau]] et ses jardins. C’est là qu’il accueillera, durant l’été 1931, son petit-cousin [[Czeslaw Milosz]], futur [[Prix Nobel de littérature|nobélisé]] de littérature en 1980, qui dira de lui qu'il a ''« littéralement changé ma vie en me forçant à chercher une réponse aux questions que soulève sa méditation entourée de mystère, ce qui, pour lui, était l’essence même de la poésie''<ref>{{Lien web|langue=|auteur1=Janine Kohler|titre=Un voyage au pays de Milosz, la Lituanie|url=https://www.amisdemilosz.com/un-voyage-au-pays-de-milosz-la-lituanie/|site=|périodique=|date=|consulté le=}}.</ref>''.''»  
+
+En 1931, il reçoit la [[Légion d’honneur]], des mains de [[Philippe Berthelot]]. En mai de cette même année, il prend la nationalité française. En 1936, il est fait [[docteur honoris causa]] de l’université de [[Kaunas]], en Lituanie.
+
+=== Inclinations ésotériques ===
+Certains chercheurs émettent l'hypothèse selon laquelle entre 1917 et 1921, Oscar Vladislas de Lubicz-Milosz aurait intégré la Société de la Fraternité des Veilleurs<ref>Alexandra Charbonnier, ''Milosz, l'étoile au front'', Paris, Dervy, 1993, 466 p. et Jacques Buge, ''Milosz en quête du divin'', Paris, Nizet, 1963, 319 p.</ref>, une société secrète à caractère [[Esotérisme|ésotérique]]<ref>Emmanuel Dufour-Kowalski, ''La Fraternité des Veilleurs, une société secrète au XXe siècle'' (1917-1921), Archè Milano, 2017.</ref>. Cependant, Alexandra Charbonnier, dans ''Milosz l'étoile au front'', explore également la possibilité d'une adhésion à la filiation [[Rose-Croix|rosicrucienne]] de France. Elle se base sur des initiales (R.C) que Milosz laisse dans ses correspondances puis à un certain symbole de croix accompagnant sa signature. L'œuvre de Milosz est également traversé de maints symboles rosicruciens (en plus d'alchimiques, kabbalistiques et maçonniques).
+
+=== Mort ===
+En [[1938]], Oscar Vladislas de Lubicz-Milosz acquiert une modeste maison à Fontainebleau, non loin du parc où il apprivoisait les oiseaux en leur sifflant un air de [[Richard Wagner|Wagner]]. Il meurt brutalement le {{date|2 mars 1939}} à 10 heures du soir et repose au [[cimetière de Fontainebleau]]. Sur la pierre tombale figurent ces quelques mots de lui : « ''Nous entrons dans la seconde innocence, dans la joie, méritée, reconquise, consciente'' ».
+
+== Décorations ==
+* [[1928]] : [[Fichier:LTU Order of the Lithuanian Grand Duke Gediminas - Grand Cross BAR.png|60px]] Grand-croix de l'[[ordre du grand-duc Gediminas]] ({{Lituanie}})
+* [[1931]] : [[Fichier:Legion Honneur Chevalier ribbon.svg|60px]] Chevalier de la [[ordre national de la Légion d'honneur|Légion d'honneur]] ({{France}}). ({{date|1 mars}}), à titre de diplomate.
+
+== Œuvres ==
+
+=== Métaphysique ===
+[[Fichier:RR Simult3.png|vignette|Avant d'avoir lu les théories [[Albert Einstein|d'Einstein]] sur la [[relativité restreinte]] développées en 1914, Milosz arrive à des constats voisins en ce qui concerne la [[simultanéité]] de l'[[Espace-temps|espace-temps-matière]]. Il observe la science pour arriver au spirituel et non l'inverse. Son point de départ lui donne donc l'intuition que le temps et l'espace changent selon les référents et leur mobilité, mais que la distance et la durée restent invariables, et donc simultanées. Ces constatations le rapprochent ainsi du modèle galiléen où la simultanéité est envisageable, ce qui ne sera plus le cas chez Einstein qui fera des durées et des distances des données relatives. |alt=]]
+Les œuvres parfois dites métaphysiques de Oscar Vladislas de Lubicz-Milosz, ''Ars Magna'' (1924) et ''[[Les Arcanes]]'' (1927), sont placées dans la section « philosophie » de la collection d'André Silvaire et de la Librairie des Lettres. Cette même section regroupe également ''Les origines ibériques du peuple juif'' (1932), ''L'Apocalypse de Saint-Jean déchiffrée'' et la ''Clef de l'Apocalypse'' (1938).
+
+Toute la nouvelle physique de Milosz est révélée dans l' « Épître à Storge », rédigé et publié en 1917, qui deviendra le premier chapitre de l'<nowiki/>''Ars Magna'' quelques années plus tard''.'' Il ne s'agit pas encore de philosophie. L'<nowiki/>''Épître'' expose le fonctionnement de l'Univers sans mysticisme ni allégorie, d'ailleurs refuse-t-il que l'Épître soit associé à quelconque forme d'hermétisme : « Et gardons-nous, Storge, de perdre jamais de vue que ce qui nous occupe ici n'est ni le mystère spirituel des affinités, ni la vie mystique et sentimentale, ni l'inconnu au fond duquel tous nous devons, demain, tomber ; car nous nous entretenons seulement de la matière que nous sommes, de la matière qui nous environne, et de la matière que nous serons durant de longues, longues années, dans le tombeau<ref>Oscar V. de L. Milosz, « Épître à Storge », ''Ars Magna'', Paris, André Silvaire, 1961, p. 26.</ref>.» Ainsi, l'examen de la matière dans cette partie concerne une révélation d'ordre physique et non encore métaphysique. Celle-ci sera plutôt exposée dans les quatre chapitres suivant, rédigés de 1923 à 1924. « Memoria » introduit le Soleil de la Mémoire, « Nombres » déconstruit les nombres tels que la mathématique les conçoit et sont ici replacés dans le cadre d'une unité absolue : les nombres deviennent objets, « Turba Magna » récapitule la matière en six pages succinctes et enfin « Lumen », chapitre de 41 versets, expose dans un style très biblique, la finalité des révélations. ''Les Arcanes'' en sont la continuité avec leurs 107 versets et commentaires dits « exégétiques » dans lesquels Milosz revient sur les versets à la troisième personne, comme s'il s'agissait d'un autre « je ». Par exemple, la note exégétique du verset I se fait l'echo de l'''Épître'' toutefois en adoptant un ton plus théorique, voir plus philosophique : « Le jour n'est peut-être pas éloigné qui obligera la science à reconnaître l'existence d'un plan naturel où un phénoménisme supérieur, perceptible parfois pour les Plotin et les Pascal, se développe parallèlement aux opérations suprêmes de la pensée<ref>O.V de L. Milosz, ''Les Arcanes'', Paris, W. Egloff, 1948, p. 35.</ref>.»
+
+=== Le mouvement ===
+« Toute chose de ce monde naturel où nous sommes pour quelques jours se laisse ramener à une nécessité unique de situer<ref>Oscar V. de L. Milosz, ''Ars Magna'', Paris, André Silvaire, 1961, {{p.|13}}.</ref>.» L'acte de se situer dans l'espace et dans le temps est en soi un mouvement primitif auquel l'homme serait soumis. Toutefois, la seule constatation du mouvement et l'amour qu'il engendre est en soi la Pensée. Le besoin originel de l'homme de se situer pose donc la question du point de repère : se situer par rapport à quoi. Milosz affirme que l'univers tel qu'on se le représente, c'est-à-dire en trois dimensions de temps, d'espace et de matière, est une erreur, la faiblesse conséquente d'un oubli ancestral de la Vérité, de l'Unité absolue. Ainsi, le mouvement serait la manifestation simultanée de l'espace-temps-matière. Connaître ce mouvement, c'est donc connaître l'Univers dont la véritable nature, même si aujourd'hui oubliée, se manifeste comme antique souvenir à travers le sang : « L'espace, le temps et la matière te sont donnés dans l'instantanéité non pas seulement de la connaissance, mais même de la simple constatation, par l'universel Mouvement, lequel est fiat, c'est-à-dire projection de ton sang hors du Lieu<ref>Oscar V. de L. Milosz, ''Ars Magna'', Paris, André Silvaire, 1961, {{p.|51}}.</ref>. Le mouvement porte aussi vers la connaissance de soi, ou plus exactement la conscience de soi. Physiquement, l'homme est fait de mouvement : la pensée est un circuit neuronal et le sang est en activité perpétuelle. Il est indéniable que Milosz avait pris connaissance des référents galiléens et de sa fameuse phrase : « le mouvement est comme rien ».
+
+=== Publications ===
+{{colonnes|nombre=2|taille=30|
+* ''Le Poème des Décadences'', 1899
+* ''Les Sept Solitudes'', 1906
+* ''L'Amoureuse Initiation'', roman, 1910
+* ''Les Éléments'', 1911
+* ''Chefs-d’œuvre lyriques du Nord'', traductions, 1912, {{Gallica |id=bpt6k1073386k}}
+* ''[[Miguel Mañara]]. Mystère en six tableaux'', 1913
+* ''Mephiboseth'', théâtre, 1914
+* ''Saul de Tarse'', théâtre, 1914 
+* ''Symphonies, Nihumim'', 1915
+* ''Épître à Storge'', 1917
+* ''Adramandoni'', 1918, {{Gallica |id=bpt6k1073390g}}
+* ''L'emprise allemande sur la Russie, depuis le XIIe siècle jusqu'à nos jours'', 1920
+* ''La Confession de Lemuel'', 1922
+* ''Ars Magna'', 1924
+* ''[[Les Arcanes]]'', 1927, {{Gallica |id=bpt6k10733929}}
+* ''Poèmes 1895-1927'', 1929, [[J.-O. Fourcade]]
+* ''Contes et fabliaux de la vieille Lituanie'', 1930, [[J.-O. Fourcade]], {{Gallica |id=bpt6k1073388d}}
+* ''Les Origines ibériques du peuple juif'', 1932
+* ''Apocalypse de saint Jean déchiffrée'', 1933
+* ''Les Origines de la nation lituanienne'', 1936
+* ''Psaume de l’Étoile du matin'', 1936
+* ''La Clef de l’Apocalypse'', 1938
+}}
+Les Œuvres complètes d’O. V. de Lubicz-Milosz sont publiées en 13 volumes aux éditions [[André Silvaire]] à Paris<ref>Voir [http://www.cairn.info/revue-etudes-2005-10-page-375.htm ''« L’éditeur d’Oscar Milosz, Hommage à André Silvaire »''].</ref> (fonds repris par les [[éditions du Rocher]]). Tous les poèmes de Milosz sont réunis dans Poésies I et II.
+
+;Éditions posthumes chez le même éditeur :
+* ''Soixante-quinze lettres inédites'', présentation d'[[André Silvaire]], 1969.
+* ''Lettres inédites à Christian Gauss'', presentazione de Czesław Miłosz, 1976.
+* ''Le Revenant malgré lui'' (en collaboration avec Francis de Miomandre), présentation d'[[Yves-Alain Favre]], 1985.
+
+;Éditions récentes :
+* ''La Berline arrêtée dans la nuit'', Anthologie poétique, Poésie/Gallimard, Paris, 1999
+* ''L’Amoureuse Initiation'', collection de poche, Le serpent à plumes, 2004
+* ''Contes de Lituanie'', transcrits par Milosz, illustrés par Marc Daniau, le Seuil, 2005
+* ''Ars Magna – Nuit de Noël 1922 de L'Adepte et Psaume de la Réintégration'', Ed. Les Trois R, 2016.
+
+== Notes et références ==
+{{Références|taille=30}}
+
+== Annexes ==
+{{Autres projets|commons=Category:Oskaras Milašius|wikisource=Auteur:Oscar Venceslas de Lubicz-Milosz}}
+
+=== Bibliographie ===
+* René Prat [pseud. de [[Renée de Brimont]]], "Un précurseur: O. V. de L. Milosz", ''La Revue Européenne'', Paris, {{date|septembre 1925}}.
+* ''Hommage à O. V. de L. Milosz'', Revue ''Les Cahiers blancs'', Paris, 1939.
+* Geneviève-Irène Zidonis, ''O.V. Milosz, sa vie, son œuvre, son rayonnement'', Olivier Perrin, Paris 1951.
+* ''O. V. de L. Milosz (1877-1939)'', Revue ''Les Lettres'', Paris, 1959.
+* [[Armand Godoy]], ''Milosz le poète de l’amour'', A. Silvaire, Paris, 1960.
+* André Lebois, ''L’œuvre de Milosz'', [[Éditions Denoël|Denoël]], Paris, 1960.
+* Jacques Buge, ''Milosz en quête du divin'', Nizet, Paris, 1963.
+* Anne Richter, ''Milosz'', Éditions universitaires, Paris, 1965.
+*[[Jean Rousselot]], ''O. V. de L. Milosz'', [[Éditions Seghers]], Paris, 1972.
+* Jean Bellemin-Noël, ''La Poésie-philosophie de Milosz'', Klincksieck, Paris, 1977.
+* Florence de Lussy, ''O.V. de L. Milosz, Ténèbres et Lumières'', Bibliothèque Nationale, Paris, 1977.
+* ''Connaissez-vous Milosz ?'' Choix de textes par Jacques Buge, A. Silvaire, Paris, 1979.
+* [[Jean Richer (universitaire)|Jean Richer]], ''Aspect ésotérique de l'œuvre littéraire'', Dervy-Livres, Paris, 1980.
+* Oscar V. de L. Milosz, ''Wybór poezji'', wybór i opracowanie Maria Leśniewska, Wydawnictwo Literackie, Kraków – Wrocław 1983.
+* ''The Noble Traveller, O. V. de L. Milosz'', éd. Christopher Bamford, New-York, 1985.
+* Czesław Miłosz, ''La terre Ulro,'' traduit par Zofia Bobowicz, Albin Michel, Paris 1985.
+* Alexandra Charbonnier, ''Milosz, l’étoile au front'', Dervy, Paris, 1993.
+* Laimonas Tapinas, ''Septynios vienatvės Paryžiuje'' (Les sept solitudes à Paris), Spindulys, Kaunas, 1993.
+* Oskar Milosz'', Storge,'' przełożył i wstępem opatrzył Czesław Miłosz, Znak, Kraków 1993.
+* Revue ''Europe'', ''O. V. de L. Milosz'', Paris, 1995.
+* Alexandra Charbonnier, ''O. V. Milosz, le poète, le métaphysicien, le lituanien'', L'Âge d'Homme, Lausanne, 1996.
+* Czesław Miłosz, ''Szukanie ojczyzny'', Znak, Kraków, 1996.
+* Olivia-Jeanne Cohen, ''Lointains fanés et silencieux. La représentation de l'espace dans l'oeuvre poétique de O.V.de L. Milosz'' ({{1re}} édition : édition L'Harmattan, 1997. En cours de réédition, édition augmentée 2020-2021)
+* Elina Naujokaitiene, ''Oskaras Milašius, Mistikas ir hermetinis poetas'' (Oscar Milosz, poète mystique et hermétique), VDU Leidykla, Kaunas, 2001.
+* David Palmieri, « Milosz and Einstein : Milton and Galileo : the Cosmologic Poet and the Physicist », ''West Virginia University Philological Papers'', vol. 49, 2002, {{p.|4-11}}. [https://www.thefreelibrary.com/Milosz+and+Einstein%3B+Milton+and+Galileo%3A+the+cosmologic+poet+and+the...-a0103381698 lire en ligne].
+* Olivier Piveteau, ''Don Miguel Mañara frente al mito de Don Juan'', Seville, 2007.
+* Marylène Cossette, ''La quête mystique et la quête amoureuse comme traitement de la jouissance dans le récit initiatique chez Nerval, Milosz et Hesse'', thèse de doctorat, Université Laval, 2007. [https://corpus.ulaval.ca/jspui/handle/20.500.11794/18889?locale=fr lire en ligne].
+* Claude-Henri Rocquet, ''O. V. de L. Milosz et l'Amoureuse Initiation'', Paris, 2009.
+* ''Milosz un poète européen'', Revue ''Pierre d'Angle'', Aix-en-Provence, 2010.
+* Janine Kohler, « Milosz et l’Apocalypse : comment lire ses textes », ''Cahier de l’Association des Amis de Milosz,'' Paris, {{n°}}50, l’Harmattan, 2011, {{p.|60-70}}.
+* Emmanuel Dufour-Kowalski, ''La Fraternité des Veilleurs, une société secrète au XXe siècle'' (1917-1921), Archè Milano, 2017.
+* Zenowiusz Ponarski, ''Przyjaciel Litwy i ptaków. Wokół Oskara Milosza,'' Biblioteka Znad Wilii, Wilno, 2017.
+* [[Luc-Olivier d’Algange]], "Milosz ou la Profondeur du temps", ''Octagon, La recherche de perfection'', ([[Hans Thomas Hakl]] éditeur), Gaggenau, Scientia Nova, 2018, vol. 4, {{p.|169-173}}.
+* ''O. V. de L. Milosz. L'intouchable solitude d'un étranger'' Colloque international, Paris 2017,Textes réunis et présentés par Olivier Piveteau, Association Les Amis de Milosz, Paris, 2019. {{ISBN|978-2-9566841-0-7}}
+
+=== Liens externes ===
+{{Liens}}
+* {{Lien web|langue=fr|url=http://www.amisdemilosz.com |titre=Site de l'Association des Amis de Milosz|site=amisdemilosz.com}}.
+
+{{Portail|poésie|théâtre|littérature francophone|Lituanie|Fontainebleau}}
+
+{{DEFAULTSORT:Lubicz-Milosz, Oscar Vladislas de}}
+[[Catégorie:Dramaturge lituanien]]
+[[Catégorie:Dramaturge du XXe siècle]]
+[[Catégorie:Poète francophone]]
+[[Catégorie:Poète lituanien du XIXe siècle]]
+[[Catégorie:Poète lituanien du XXe siècle]]
+[[Catégorie:Romancier lituanien du XXe siècle]]
+[[Catégorie:Romancier francophone]]
+[[Catégorie:Auteur de roman érotique]]
+[[Catégorie:Écrivain diplomate]]
+[[Catégorie:Traducteur lituanien du XXe siècle]]
+[[Catégorie:Noblesse polonaise du XIXe siècle]]
+[[Catégorie:Noblesse polonaise du XXe siècle]]
+[[Catégorie:Noblesse lituanienne du XIXe siècle]]
+[[Catégorie:Noblesse lituanienne du XXe siècle]]
+[[Catégorie:Ésotériste]]
+[[Catégorie:Élève du lycée Janson-de-Sailly]]
+[[Catégorie:Élève de l'École du Louvre]]
+[[Catégorie:Chevalier de la Légion d'honneur]]
+[[Catégorie:Docteur honoris causa]]
+[[Catégorie:Naissance en mai 1877]]
+[[Catégorie:Naissance dans le gouvernement de Moguilev]]
+[[Catégorie:Décès en mars 1939]]
+[[Catégorie:Décès à Fontainebleau]]
+[[Catégorie:Décès à 61 ans]]
+[[Catégorie:Personnalité inhumée au cimetière de Fontainebleau]]

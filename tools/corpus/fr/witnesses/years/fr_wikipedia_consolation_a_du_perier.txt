@@ -1,0 +1,40 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Consolation_%C3%A0_Du_P%C3%A9rier&action=raw
+FETCHED: 2026-12-23
+{{Infobox Poème
+|image=Malherbe statue Louvre.jpg
+|légende=[[Statue]] de François de Malherbe sur une des façades du [[musée du Louvre]]}}
+
+La '''''Consolation à M. Du Périer''''' est un poème de [[François de Malherbe]], publié pour la première fois en 1599. Il s'agit d'une réécriture du poème de Malherbe ''La Consolation à Cléophon'', qu'il avait écrit en 1592. Selon Raymond Lebègue : {{citation|La ''Consolation à M. Du Périer'' est assurément le plus célèbre des poèmes qui ont paru en France entre les [[sonnets pour Hélène]] et les [[Fables de La Fontaine]]}}<ref>Raymond Lebègue, L'origine de la « Consolation à du Périer ». In: ''Comptes rendus des séances de l'Académie des inscriptions et belles-lettres'', {{86e|année}}, n° 4-6, 1942. pp. 225 [http://www.persee.fr/doc/crai_0065-0536_1942_num_86_4_85671 (Lire en ligne)]</ref>
+
+Le poème est dédié à un ami de Malherbe, le premier consul d'Aix : François du Périer (-1623), suite à la mort de sa fille Marguerite<ref>[https://www.google.fr/books/edition/Malherbe_et_la_po%C3%A9sie_fran%C3%A7aise_%C3%A0_la/uKNBAAAAYAAJ?hl=en&gbpv=1&pg=PA65&printsec=frontcover ''Malherbe et la poésie française à la fin du XVIe siècle, 1585-1600'' p.65], Gustave Allais  1892</ref>.
+
+On y trouve une morale stoïcienne d'acceptation des lois de la nature et de Dieu. C'est aussi l'un des rares poèmes où l'on trouve des accents personnels biographiques dans l'œuvre de Malherbe, avec la strophe : {{citation|De moi, déjà deux fois d’une pareille foudre / Je me suis vu perclus ; /Et deux fois la raison m’a si bien fait résoudre, /Qu’il ne m’en souvient plus.}}.
+
+Le poème contient également les célèbres vers :
+{{vers|texte=
+Et rose, elle a vécu ce que vivent les roses
+L’espace d’un matin.
+}}
+
+== Une réécriture d'un poème antérieur : ''La Consolation à Cléophon'' ==
+Ce poème constitue une réécriture de la ''Consolation à Cléophon'', écrite en 1592 à l'occasion de la mort de Rosette, la fille de Cléophon, son ami normand. À la mort de la petite Marguerite du Périer en 1598, alors qu'elle avait cinq ans, Malherbe a repris ce poème, supprimant certains archaïsmes et remaniant quelques rimes<ref>Roger Guichemerre, ''Quatre poètes du {{S-|XVII}}, Malherbe–Tristan l'Hermite–Saint-Amant–Boileau'', Sedes, Paris, ©1991, {{p.|28-30}}</ref>.
+Une légende<ref>...rapportée notamment par {{Ouvrage|auteur1=[[Camille Flammarion]]|titre=Astronomie populaire|volume=IV|titre volume=Les Mondes planétaires|lieu=Paris|éditeur=|année=1880}}, note 6.</ref> veut que ces deux vers célèbres soient dus à une erreur de lecture de l'imprimeur : initialement, Malherbe aurait écrit ''Rosette a vécu…'', et celui-ci aurait fait une erreur et lut ''Roselle a vécu…'', ce qui aurait donné la forme définitive: ''Et rose, elle a vécu...''<ref>[[s:Dictionnaire de l'argot des typographes 1883#Coquilles célèbres ou curieuses.5B9.5D|Dictionnaire de l'argot des typographes]], section Coquilles célèbres ou curieuses</ref>.
+Cependant, une variante de cette ''Consolation'', qui n'existe que sur feuille volante, tend à démentir cette rumeur :
+{{vers|texte=
+Et ne pouvait, Rosette, être mieux que les roses
+Qui ne vivent qu'un jour.}}
+Ainsi, le nom de Rosette semble davantage être le nom de la fille de Cléophon qu'un surnom accordé à Marguerite<ref>Malherbe, François de. ''Les Poésies'', édition de Jacques Lavaud, Paris, Société des textes français modernes, ©1999, {{p.|242-248}}</ref>.
+
+== Notes et références ==
+{{références}}
+
+== Liens internes ==
+{{Autres projets|wikisource=Consolation à M. du Perrier sur la mort de sa fille}}
+* [[Littérature française du XVIe siècle|Littérature française du {{s-|XVI}}]]
+* [[Consolation (littérature)]]
+* [[Hôtel du Périer]]
+
+{{Portail|poésie|France du Grand Siècle}}
+
+[[Catégorie:Poème français]]
+[[Catégorie:François de Malherbe]]

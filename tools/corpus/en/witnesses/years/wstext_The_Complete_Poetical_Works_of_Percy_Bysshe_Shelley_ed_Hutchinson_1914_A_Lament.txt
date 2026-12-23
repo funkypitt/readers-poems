@@ -1,0 +1,35 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=The%20Complete%20Poetical%20Works%20of%20Percy%20Bysshe%20Shelley%20%28ed.%20Hutchinson%2C%201914%29/A%20Lament
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed)
+
+For other versions of this work, see A Lament (O world! O life! O time!).
+
+←
+The Aziola
+
+The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)
+by Percy Bysshe ShelleyA Lament
+
+Remembrance
+→
+
+3735526The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914) — A LamentPercy Bysshe Shelley
+
+​
+A LAMENT
+
+[Published by Mrs. Shelley, Posthumous Poems, 1824]
+
+I
+O world! life! time!
+On whose last steps I climb.
+Trembling at that where I had stood before;
+When will return the glory of your prime?
+No more-Oh, never more! 5
+
+II
+Out of the day and night
+A joy has taken flight;
+ ​Fresh spring, and summer, and winter hoar,
+Move my faint heart with grief, but with delight
+No more—Oh, never more! 10

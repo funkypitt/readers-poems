@@ -1,0 +1,199 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Sonnet_d%27Arvers&action=raw
+FETCHED: 2026-12-23
+{{Infobox Ouvrage
+|image=Douze poëmes 94219.jpg
+|légende=''Le Sonnet'' illustré par [[Eugène Auger]].}}
+Le '''Sonnet d'Arvers''', paru en [[1833 en littérature|1833]] dans le recueil poétique ''[[Mes heures perdues]]'' de [[Félix Arvers]], est l'un des [[sonnets]] les plus populaires du {{s-|XIX|e}}.
+
+== Sonnet ==
+{{citation bloc|
+Mon âme a  son secret, ma vie a son mystère : <br />
+Un amour éternel en un moment conçu. <br />
+Le mal est sans espoir, aussi j'ai dû le taire, <br />
+Et celle qui l'a fait n'en a jamais rien su.
+
+Hélas ! j'aurai passé près d'elle inaperçu, <br />
+Toujours à ses côtés, et pourtant solitaire, <br />
+Et j'aurai jusqu'au bout fait mon temps sur la terre, <br />
+N'osant rien demander et n'ayant rien reçu.
+
+Pour elle, quoique Dieu l'ait faite douce et tendre, <br />
+Elle ira son chemin, distraite, et sans entendre <br />
+Ce murmure d'amour élevé sur ses pas ;
+
+À l'austère devoir pieusement fidèle, <br />
+Elle dira, lisant ces vers tout remplis d'elle : <br />
+« Quelle est donc cette femme ? » et ne comprendra pas.}}
+
+=== Historique ===
+Félix Arvers était reçu aux soirées de l'[[Cénacle de l'Arsenal|Arsenal]] organisées par [[Charles Nodier]], et c'est sur le cahier de sa fille [[Marie Mennessier-Nodier|Marie]], devenue madame Mennessier, qu'il écrivit les quatorze vers qui devaient assurer sa gloire.
+
+== Le mystère de la dédicataire ==
+
+L'auteur est aujourd'hui peu connu mais au {{s-|XIX|e}}, ce poème était célèbre et l'identité de la destinataire sujette à de nombreuses suppositions; fallait-il, selon Blaze de Bury, n’y voir qu’une allégorie pure et simple ? Il écrit à ce sujet {{citation|Le sonnet d'Arvers ne vise pas telle ou telle personne de la société ; il vise la femme, être essentiellement réfractaire aux choses de la poésie quand son amour-propre n'y est pas intéressé, et qui ne comprend vos vers et vos hommages que le jour où votre gloire les lui renvoie et que vous avez ''fait d'elle une Elvire''}} ; d'autres croient reconnaitre Marie Nodier, ou madame [[Victor Hugo]].
+
+[[Théodore de Banville]], quant à lui, trouve sacrilège une telle quête : {{citation|Comme elle n'a pas deviné l'amour chaste et résigné du poète, comme elle ne lui a donné ni une consolation ni un sourire, il faut aussi qu'elle ne marche jamais sur le tapis triomphal qu'il avait étendu devant ses pieds dédaigneux.}}
+
+Un tel avertissement ne découragea pas les chercheurs. Les uns estimaient que la femme n'existait pas réellement et qu'il ne s'agissait que d'un badinage ; l'édition imprimée ne portait-elle pas la mention {{citation|Traduit de l'italien}} ? [[Charles Augustin Sainte-Beuve|Sainte-Beuve]] inclinait pour cette solution mais ne donnait aucune référence et des décennies de recherche n'ont pas permis de retrouver l'original. D'autres voyaient dans cette mention un stratagème, destiné à égarer les soupçons d'un mari jaloux : ne présentait-on pas la femme comme restant {{citation|À l'austère devoir pieusement fidèle}} ?
+
+Et l'on cherchait cette mystérieuse créature. Charles Glinel<ref>{{Lien web |titre=Le fonds Glinel |url=http://www.dumaspere.com/pages/societe/glinel.html |site=dumaspere.com |consulté le=}}.</ref>, auteur de la première biographie un peu détaillée d'Arvers, penchait pour {{Mme}} Mennessier : {{citation|Une personne, digne de toute créance m'a redit une confidence que l'éditeur [[Pierre-Jules Hetzel|Hetzel]] lui avait faite comme la tenant d'Arvers lui-même, c'est que le poète, en composant son fameux sonnet, avait pensé à Marie Nodier.}} Un poète franc-comtois, [[Édouard Grenier]], confirme l'explication et Adolphe Racot ajoute que la précision {{citation|Traduit de l'italien}} ne figurait pas sur le cahier de {{Mme|Mennessier}} qu'il a eu en main. Ne serait-ce pas qu'elle savait parfaitement à quoi s'en tenir ?
+
+Abel d'Avrecourt proteste contre une pareille solution<ref>Arvers, ''Poésies. Mes heures perdues. Pièces inédites. Introduction par Abel d'Avrecourt'' H. Floury, Paris 1900</ref> : {{citation|Rien de plus naturel - le sonnet était alors dans toutes les bouches - que la femme lettrée ait demandé à l'ami d'en inscrire sur ses tablettes une copie durable de sa main. D'ailleurs, pourrait-on croire qu'un homme, épris d'une femme dont l'honnêteté est au-dessus de toute atteinte, ait choisi son propre album pour y déposer un hommage indiscret dans sa discrétion ?}} Et un certain Poullain, légataire universel d'Arvers partage cet avis.
+
+Des esprits fins ont remarqué que l'inconnue pourrait bien être madame Victor Hugo, et ils s'appuient sur deux rimes du dernier [[tercet]] : {{citation|fidèle}} et {{citation|d'elle}} qui feraient écho au prénom Adèle. C'était l'opinion du [[Paul Arvers|général Arvers]], cousin du poète, qui répétait l'explication que son père lui avait donnée plusieurs fois<ref>Ludovic O'Followell, ''La vie manquée de Félix Arvers'', Éditions Humbert et fils, Largentière (Ardèche)</ref>.
+
+Une autre explication peut être trouvée dans le livre de Jean-Pierre Fontaine ''Les nouveaux mystères de l'Yonne'' (Ed. [[De Borée]] 2007) où il est dit que l'amour caché d'Arvers aurait été une jeune fille de sa ville natale, rencontrée alors qu'ils étaient tous deux adolescents, qu'il ne put ni épouser ni courtiser, et qui mourut très jeune ; leurs tombeaux se trouveraient dans le même cimetière.
+
+Malgré cette notoriété, Félix Arvers est inconnu du [[Référence:Grand Dictionnaire universel du XIXe siècle|Grand Dictionnaire Universel]] de [[Pierre Larousse]], pourtant contemporain. [[Le Nouveau Larousse]] illustré donne intégralement le fameux sonnet, mais en intervertissant{{citation|ma vie}} et {{citation|mon âme}} dans le premier vers. L'ordre y fut rétabli en 1914.
+
+== Pastiches et reprises ==
+
+Quoi qu'il en soit, le triomphe de ce sonnet fut, bien sûr, de se voir pasticher<ref>{{Dr}} O'Followell. ''Le sonnet d'Arvers et ses pastiches''. (Éditions Humbert, 1948)</ref> au-delà du possible. Il y eut des réponses de la femme :
+{{citation bloc|
+Ami, pourquoi nous dire, avec tant de mystère, <br />
+Que l'amour éternel en votre âme conçu, <br />
+Est un mal sans espoir un secret qu'il faut taire, <br />
+Et comment supposer qu'Elle n'en ait rien su ?
+
+Non, vous ne pouviez point passer inaperçu, <br />
+Et vous n'auriez pas dû vous croire solitaire. <br />
+Parfois les plus aimés font leur temps sur la terre, <br />
+N'osant rien demander et n'ayant rien reçu.
+
+Pourtant Dieu mit en nous un cœur sensible et tendre, <br />
+Toutes dans le chemin, nous trouvons doux d'entendre <br />
+Un murmure d'amour élevé sur nos pas.
+
+Celle qui veut rester à son devoir fidèle <br />
+Est émue en lisant ces vers tout remplis d'elle, <br />
+Elle avait bien compris... mais ne le disait pas.}}
+
+Une autre, plus dévergondée, n’hésitait pas à dire :
+{{citation bloc|
+Mon cher, vous m'amusez quand vous faites mystère <br />
+De votre immense amour en un moment conçu. <br />
+Vous êtes bien naïf d'avoir voulu le taire, <br />
+Avant qu'il ne fût né je crois que je l'ai su.
+
+Pouviez-vous, m'adorant, passer inaperçu, <br />
+Et, vivant près de moi, vous sentir solitaire ? <br />
+De vous il dépendait d'être heureux sur la terre : <br />
+Il fallait demander et vous auriez reçu.
+
+Apprenez qu'une femme au cœur épris et tendre <br />
+Souffre de suivre ainsi son chemin, sans entendre <br />
+L'ami qu'elle espérait trouver à chaque pas.
+
+Forcément au devoir on reste alors fidèle ! <br />
+J'ai compris, vous voyez, « ces vers tout remplis d'elle. » <br />
+C'est vous, mon pauvre ami, qui ne compreniez pas.}}
+
+Une [[demi-mondaine]] n’y allait pas par quatre chemins :
+{{citation bloc|
+Montre enfin au grand jour, loin d’en faire mystère, <br />
+Ce désir d’être aimé par tout homme conçu ! <br />
+Mal d’amour, mon chéri, ne devrait pas se taire : <br />
+Pouvais-je le guérir avant de l’avoir su ?
+
+Jamais un beau garçon ne passe inaperçu… <br />
+Tu n’es pas né pour vivre et languir solitaire. <br />
+Viens trouver dans mes bras le bonheur sur la terre, <br />
+Et ne t’en prends qu’à toi si tu n’as rien reçu.
+
+Tu verras que je suis bien faite, ardente et tendre, <br />
+Ni prude, ni bégueule et prête à tout entendre, <br />
+Sachant par le menu ce que c’est qu’un faux pas.
+
+Elle ne jure point de te rester fidèle, <br />
+Cette folle amoureuse ! Un jour, tu diras d’elle : <br />
+« Quelle fille c’était ! »… mais ne l’oublieras pas !}}
+
+Et un séducteur, beaucoup plus sûr de lui, affirmait tranquillement :
+{{citation bloc|
+Je n’aurai pas longtemps laissé dans le mystère <br />
+Mon amour insensé subitement conçu. <br />
+Plein de désir, d’espoir, je ne pouvais me taire ; <br />
+Celle dont je suis fou du premier jour l’a su.
+
+Jamais je n’ai passé près d’elle inaperçu. <br />
+À ses côtés comment se croire solitaire ? <br />
+Pour moi j’aurai goûté le bonheur sur la terre, <br />
+Osant tout demander, d’avoir beaucoup reçu.
+
+Dieu ne l’avait pas faite en vain jolie et tendre. <br />
+Elle a dans son chemin trouvé très doux d’entendre <br />
+Les aveux qu’un amant murmurait sur ses pas.
+
+À l’austère devoir, j’en conviens, peu fidèle, <br />
+Elle saura, lisant ces vers tout remplis d’elle, <br />
+Le nom de cette femme… et ne le dira pas.}}
+
+[[Maurice Donnay]] a donné ce pastiche dans ''Autour du Chat Noir'' (1926) :
+
+::::::::SONNET
+::::::::::<small>''J’ai refait le sonnet d’Arvers''</small>
+::::::::::::<small>''À l’envers.''</small>
+{{citation bloc|
+
+Mon âme est sans secret, ma vie est sans mystère,<br />
+Un déplorable amour en un moment conçu ;<br />
+Mon malheur est public, je n’ai pas pu le taire :<br />
+Quand elle m'a trompé, tout le monde l'a su<br />
+
+Aucun homme à ses yeux ne passe inaperçu ;<br />
+Son cœur par-dessus tout craint d’être solitaire ;<br />
+Puisqu’il faut être deux pour le bonheur sur terre,<br />
+Le troisième par elle est toujours bien reçu.<br />
+
+Seigneur, vous l’avez faite altruiste et si tendre<br />
+Que, sans se donner toute, elle ne peut entendre<br />
+Le plus discret désir murmuré sous ses pas.<br />
+
+Et, ﬁdèle miroir d’une chère inﬁdèle,<br />
+Elle dira, lisant ces vers tout remplis d'elle :<br />
+« Je connais cette femme »… et n'insistera pas.}}
+
+Dans la deuxième moitié du {{s-|XX|e}} le sonnet d’Arvers eut encore les honneurs de [[Roland Bacri]], ce collaborateur du ''[[Canard enchaîné]]'' qui parlait si naturellement en vers que ses amis furent obligés de lui offrir un ''Dictionnaire des mots qui ne riment pas''. Cette fois-ci le soupirant appartenait à un sexe surnuméraire et - faut-il le dire ? - il n'était pas amoureux d'une dame puisque le poème s'appelait ''Le garçonnet d’Arvers'' (ou ''d'à revers'', suivant les éditions). Après nous avoir appris que {{citation|Le mâle est sans espoir…}}. Le sonnet se terminait, comme on devine, par cette chute (de reins) : {{citation|Quel est donc cet infâme ? et ne comprendra pas.}}
+
+L'[[Oulipo|oulipien]] [[Jacques Bens]], dans ''Le Voyage d'Arvers''<ref>[[La Bibliothèque oulipienne|Bibliothèque oulipienne]], fascicule 112, 1999. Repris dans : Georges Perec / Oulipo, ''[[Le Voyage d'hiver (nouvelle)|Le Voyage d'hiver]] et ses suites'', Seuil, {{coll.}} « Librairie du {{s-|XXI}} », {{ISBN|978-2-02112732-4}}</ref> a réécrit le ''Sonnet'', à la gloire de sa cave à vin :
+
+{{Citation bloc|Ma cave a son secret, mon cellier son mystère :<br>
+Le code de mes crus, spécialement conçu.<br>
+Chaque vin a sa clé, qu'il me convient de taire.<br>
+Aucun de mes amis n'en a jamais rien su.<br>
+[...]}}
+
+D'autres pasticheurs, enfin, oubliaient complètement le thème et ne voyaient plus dans le poème qu'un prétexte à bouts-rimés. [[Jean Goudezki]] écrit :
+{{citation bloc|
+Mon cadre a son secret, ma toile a son mystère : <br />
+Paysage éternel en un moment conçu, <br />
+Suis-je un pré ? suis-je un lac ? Hélas je dois le taire <br />
+Car celui qui m'a fait n'en a jamais rien su. 
+
+Hélas, j'aurai passé sur terre inaperçu, <br />
+Toujours assez coté mais pourtant solitaire, <br />
+Et mon auteur ira jusqu'au bout de la Terre <br />
+Attendant la médaille et n'ayant rien reçu.
+
+Le public, quoique Dieu l'ait fait gobeur et tendre, <br />
+Passera devant moi, rapide, sans entendre, <br />
+Malgré mon ton criard mes appels sur ses pas.
+
+Au buffet du salon pieusement fidèle, <br />
+Il va dire, en buvant son verre rempli d’''ale'' : <br />
+« Quels sont ces épinards ? » et ne comprendra pas.}}
+
+=== Adaptations musicales ===
+Le poème a été mis en musique par [[Charles-Marie Widor]], [[Martial Caillebotte]], [[Émile Pessard]], [[Joseph Darcier]], [[Georges Bizet]] en 1868, sous le titre ''Ma vie a son secret''<ref>{{en}} [http://imslp.org/wiki/Ma_vie_a_son_secret_%28Bizet,_Georges%29 ''Ma vie a son secret (Bizet, Georges)'', {{lang|en|International Music Score Library Project}}]</ref>, [[Jean-Baptiste Faure]] (1878)<ref>{{Lien web |titre=Faure Jean Baptiste |url=https://www.artlyriquefr.fr/personnages/Faure%20Jean%20Baptiste.html |site=artlyriquefr.fr |consulté le=11-12-2023 |brisé le=18 octobre 2026 |archive-url=https://web.archive.org/web/20240220214119/http://www.artlyriquefr.fr/personnages/Faure%20Jean%20Baptiste.html |archive-date=20 février 2024}}.</ref> et par [[Serge Gainsbourg]] au début des années 1960 sous le titre ''Le Sonnet d'Arvers''. [[Private Pepper]] a également revisité le poème sur son EP « After the hit » en 2013.
+
+== Liens externes ==
+Le numéro 4597 daté {{date-|11 avril 1931}} du magazine ''[[L'Illustration]]'' consacre un article de quatre pages illustrées du Sonnet d'Arvers, dont une comprenant un [[fac-similé]] du manuscrit extrait de l'album de [[Marie Mennessier-Nodier|Marie Nodier]]<ref>{{Lien web |langue=fr |auteur1=Albéric Cahuet |titre=Le centenaire du Sonnet d'Arvers|url=https://revue.lillustration.com/index.php?subpage=search&q_type=simp&q_search=4597+%22Sonnet+d%27Arvers%22&x=0&y=0&q_except=&q_periods=&q_periode=&pid= |site=revue.lillustration.com |périodique=L'Illustration |date=11 avril 1931 |consulté le=29 avril 2026 |page=437-440 }}.</ref>.
+
+== Notes et références ==
+{{Références}}
+
+{{Portail|France au XIXe siècle|littérature|poésie}}
+
+[[Catégorie:Poème français]]
+[[Catégorie:Sonnet]]
+[[Catégorie:1833 en littérature]]

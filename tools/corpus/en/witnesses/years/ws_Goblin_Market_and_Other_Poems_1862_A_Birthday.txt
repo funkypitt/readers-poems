@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Goblin_Market_and_Other_Poems_(1862)/A_Birthday&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|A Birthday}}
+{{header
+ | title    = [[../|Goblin Market and Other Poems]]
+ | author   = Christina Georgina Rossetti
+ | section  = A Birthday
+ | previous = [[../The Lambs of Grasmere, 1860/]]
+ | next     = [[../Remember/]]
+ | notes    = 
+}}
+
+<pages index="Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu" from=72 to=73 />

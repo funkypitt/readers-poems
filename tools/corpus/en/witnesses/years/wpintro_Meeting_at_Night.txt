@@ -1,0 +1,8 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Meeting%20at%20Night
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Meeting at Night" is a Victorian English love poem by Robert Browning. The original poem appeared in Dramatic Romances and Lyrics (1845) in which "Night" and "Morning" were two sections. In 1849, the poet separated them into the two poems "Meeting at Night" and "Parting at Morning". In the poem, the speaker is in urgency to meet his beloved and for this he has to travel through the sea at night to reach the beach where his lover is waiting.
+The poem (like others of the 1845 collection) was written during the courtship period of Browning with his future wife Elizabeth Barrett. Kennedy and Hair describe the poem as the "most sensual poem" he had written up to that time.
+
+

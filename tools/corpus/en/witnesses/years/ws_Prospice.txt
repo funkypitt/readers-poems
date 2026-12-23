@@ -1,0 +1,12 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Prospice&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title      = Prospice
+ | author     = Robert Browning
+ | portal     = 
+ | notes      = 
+}}
+* "[[Dramatis Personæ/Prospice|Prospice]]", in ''[[Dramatis Personæ]]'' (1864)
+* "[[Poems That Every Child Should Know/Prospice|Prospice]]", in ''[[Poems That Every Child Should Know]]'' (1904), edited by [[Author:Mary Elizabeth Burt|Mary Elizabeth Burt]]

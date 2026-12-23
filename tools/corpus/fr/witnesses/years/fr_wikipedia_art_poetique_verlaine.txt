@@ -1,0 +1,84 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Art_po%C3%A9tique_%28Verlaine%29&action=raw
+FETCHED: 2026-12-23
+{{Titre en italique}}
+{{Voir homonymes|Art poétique (homonymie)}}
+{{Infobox Poème}}
+
+'''''Art poétique''''' est un [[Poésie|poème]] de [[Paul Verlaine]] écrit en {{date|avril 1874}} et publié postérieurement chez l'éditeur [[Léon Vanier]], en 1882, dans la revue littéraire et artistique ''Paris moderne''<ref>{{Lien web |langue=fr |titre=Paris moderne : revue littéraire et artistique |url=https://gallica.bnf.fr/ark:/12148/bpt6k61059537/f155.item |site=Gallica |date=1882 |consulté le=2020-07-03}}.</ref>, puis en 1884 dans le recueil ''[[Jadis et Naguère]]''<ref>{{Ouvrage |langue=fr |titre=Jadis et naguère |sous-titre=poésies… : Paul Verlaine |année=1884 |lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k15164479/f31.image |consulté le=2020-07-03}}.</ref>.
+
+== Texte ==
+{{Vers|texte=ART POÉTIQUE
+
+De la musique avant toute chose,
+Et pour cela préfère l’Impair
+Plus vague et plus soluble dans l’air,
+Sans rien en lui qui pèse ou qui pose.
+
+Il faut aussi que tu n’ailles point
+Choisir tes mots sans quelque méprise :
+Rien de plus cher que la chanson grise
+Où l’Indécis au Précis se joint.
+
+C’est des beaux yeux derrière des voiles,
+C’est le grand jour tremblant de midi,
+C’est, par un ciel d’automne attiédi,
+Le bleu fouillis des claires étoiles !
+
+Car nous voulons la Nuance encor,
+Pas la Couleur, rien que la nuance !
+Oh ! la nuance seule fiance
+Le rêve au rêve et la flûte au cor !
+
+Fuis du plus loin la Pointe assassine,
+L’Esprit cruel et le Rire impur,
+Qui font pleurer les yeux de l’Azur,
+Et tout cet ail de basse cuisine !
+
+Prends l’éloquence et tords-lui son cou !
+Tu feras bien, en train d’énergie,
+De rendre un peu la Rime assagie.
+Si l’on n’y veille, elle ira jusqu’où ?
+
+Ô qui dira les torts de la Rime ?
+Quel enfant sourd ou quel nègre fou
+Nous a forgé ce bijou d’un sou
+Qui sonne creux et faux sous la lime ?
+
+De la musique encore et toujours !
+Que ton vers soit la chose envolée
+Qu’on sent qui fuit d’une âme en allée
+Vers d’autres cieux à d’autres amours.
+
+Que ton vers soit la bonne aventure
+Éparse au vent crispé du matin
+Qui va fleurant la menthe et le thym…
+Et tout le reste est littérature.
+}}
+
+== Forme et propos ==
+Le poème, dédié à [[Charles Morice]] dans son édition dans le recueil ''Jadis et Naguère'', est composé de neuf [[Quatrain|quatrains]] à rimes embrassées d'[[Ennéasyllabe|ennéasyllabes]], des [[vers]] de neuf [[Syllabe|syllabes]], conformément à l'injonction « Et pour cela préfère l'Impair ».
+
+Comparé par Verlaine à une simple « chanson »<ref>{{Article |langue=fr |prénom=Alain |nom=Baudot |titre=Poésie et musique chez Verlaine : forme et signification |périodique=Études françaises |volume=4 |numéro=1 |date=1968 |issn=0014-2085 |issn2=1492-1405 |doi=https://doi.org/10.7202/036301ar |lire en ligne=https://www.erudit.org/fr/revues/etudfr/1968-v4-n1-etudfr1743/036301ar/ |consulté le=2020-07-03 |pages=32}}.</ref>, il est pourtant perçu à l'époque comme une sorte de manifeste du [[Symbolisme (art)|symbolisme]]<ref>{{Ouvrage |langue=fr |titre=Notes sur le symbolisme |sous-titre=Étienne Bellot |lieu=Paris |éditeur=L. Linard |année=1908 |pages totales=64 |lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k4221606p |consulté le=2020-07-03}}.</ref>{{,}}<ref name=":0">{{Article |langue=fr |prénom1=Pierre |nom1=Popovic |titre=Les deux « arts poétiques » de Paul Verlaine |périodique=Études françaises |volume=29 |numéro=3 |date=1993 |issn=0014-2085 |issn2=1492-1405 |doi=https://doi.org/10.7202/035921ar |lire en ligne=https://www.erudit.org/fr/revues/etudfr/1993-v29-n3-etudfr1074/035921ar/ |consulté le=2020-07-03 |pages=103-121}}.</ref>, en particulier pour sa [[strophe]] consacrée à la « nuance », même si cet aspect est discuté par les commentateurs contemporains<ref>{{Article |langue=fr |prénom1=Michel |nom1=Grimaud |titre=''Art poétique'' de Verlaine, ou de la rhétorique du double-jeu |périodique=Romance Notes |volume=20 |numéro=2 |date=1979 |issn=0035-7995 |lire en ligne=http://www.jstor.org/stable/43801609 |consulté le=2020-07-03 |pages=195-201}}.</ref>{{,}}<ref name=":0" />, qui s'accordent néanmoins à reconnaître un ensemble de lignes de forces en matière de [[Versification française|versification]] : assouplissement de la [[Rime en français|rime]], préférence pour les [[Métrique (poésie)|mètres]] courts et impairs, recherche de la musicalité et goût de la nuance<ref>{{Ouvrage |langue=fr |prénom1=Didier |nom1=Fournet |titre=Verlaine, "Poèmes saturniens", "Romances sans paroles" |éditeur=[[Éditions Bréal|Editions Bréal]] |année=2000 |pages totales=126 |isbn=978-2-84291-703-6 |lire en ligne=https://books.google.fr/books?id=D-VOUt4VVOQC&dq=verlaine+et+enn%C3%A9asyllabe |consulté le=2020-07-03}}.</ref>.
+
+== Adaptations ==
+[[Léo Ferré]] a mis le poème en musique dans le cadre de son double-album ''[[Verlaine et Rimbaud]]'', paru en 1964<ref>{{Lien web |langue=fr |titre=Verlaine : de la musique avant toute chose / Invité : John Greaves |url=https://www.francemusique.fr/emissions/easy-tempo/verlaine-de-la-musique-avant-toute-chose-invite-john-greaves-12714 |site=France Musique |consulté le=2020-07-03}}.</ref>.
+
+== Notes et références ==
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+ | wikisource  = Art poétique (Verlaine)
+}}
+=== Articles connexes ===
+* [[Art poétique]]
+* [[Mise en musique des poèmes de Paul Verlaine]]
+* [[Liste des poètes chantés par Léo Ferré]]
+
+{{Palette Paul Verlaine}}
+{{Portail|littérature française|poésie}}
+
+[[Catégorie:Poème de Paul Verlaine]]
+[[Catégorie:Poésie du XIXe siècle]]
+[[Catégorie:1884 en littérature]]
+[[Catégorie:Poème mis en musique par Léo Ferré]]

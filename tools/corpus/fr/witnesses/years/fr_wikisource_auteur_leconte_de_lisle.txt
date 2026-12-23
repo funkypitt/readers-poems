@@ -1,0 +1,192 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3ALeconte_de_Lisle&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+|contenu=
+
+== Œuvres ==
+
+=== Poésie ===
+L’ensemble des poèmes se trouve dans [[Poèmes de Leconte de Lisle]].
+
+Les éditions des différents recueils disponibles ci-dessous peuvent comporter des versions différentes des poèmes :
+* {{L2s|Poëmes antiques|Leconte de Lisle - Poëmes antiques, 1852.djvu}}, édition originale, Marc Ducloux, 1852 {{4/4}}
+* {{Livre2Scanné|Poèmes antiques|Leconte de Lisle - Œuvres, Poèmes antiques.djvu}}, Lemerre, 1891. (1852)
+* {{Livre2Scanné|Poèmes et Poésies (Leconte de Lisle, 1855)|Leconte de Lisle - Poëmes et Poésies, 1855.djvu|Poèmes et Poésies}}, 1855.
+* [[Poésies complètes de Leconte de Lisle]], Poulet-Malassis et de Broise, 1858.
+* {{Livre2Scanné|Poèmes barbares|Leconte de Lisle - Poèmes barbares.djvu}}, Lemerre, 1900 [1862}.
+* {{Livre2Scanné|Le Sacre de Paris (1871)|Leconte de Lisle - Le Sacre de Paris, 1871.djvu|Le Sacre de Paris}}, Lemerre, 1871.
+* {{Livre2Scanné|Le Soir d’une bataille (1871)|Leconte de Lisle - Le Soir d’une Bataille, 1871.djvu|Le Soir d’une Bataille}}, Lemerre, 1871.
+* {{Livre2Scanné|Poèmes tragiques|Leconte de Lisle - Œuvres, Poèmes tragiques.djvu}}, 2{{ème}} édition, Lemerre, 1886. (1884)
+* {{Livre2Scanné|Derniers Poèmes|Leconte de Lisle - Derniers Poèmes, 1895.djvu}} (posthume), Lemerre, 1895.
+* {{Livre2Scanné|Premières Poésies et Lettres intimes|Leconte de Lisle - Premières Poésies et Lettres intimes, 1902.djvu}} (posthume), Charpentier — Eugène Fasquelle, 1902.
+* {{L2s|« Soleils ! Poussière d’or »|Œuvres de Leconte de Lisle ; derniers poèmes, 1899.djvu}} {{validé}} {{export|« Soleils ! Poussière d’or »}} 
+
+Certains poèmes ont fait l’objet de publication dans des revues, tels que :
+* [[Poèmes divers (Leconte de Lisle)|Poèmes divers]]
+
+Certains poèmes figurent dans des anthologies importantes, telles que :
+{{qpd/Crépet4}}
+{{qpd/Parnasse1}} : [[Le Parnasse contemporain/1866/Le Rêve du jaguar|Le Rêve du jaguar]], [[Le Parnasse contemporain/1866/La Vérandah|La Vérandah]], [[Le Parnasse contemporain/1866/La Tristesse du diable|La Tristesse du Diable]], [[Le Parnasse contemporain/1866/Les Spectres|Les Spectres]], [[Le Parnasse contemporain/1866/Les Larmes de l’Ours|Les Larmes de l’Ours]], [[Le Parnasse contemporain/1866/Le Cœur de Hialmar|Le Cœur de Hialmar]], [[Le Parnasse contemporain/1866/Ekhidna|Ekhidna]], [[Le Parnasse contemporain/1866/Prière védique pour les morts|Prière védique pour les morts]], [[Le Parnasse contemporain/1866/La Dernière Vision|La Dernière Vision]]
+{{qpd/Parnasse2}} : [[Le Parnasse contemporain/1869/Kaïn|Kaïn]]
+{{qpd/Parnasse3}} : [[Le Parnasse contemporain/1876/L’Épopée du moine|L’Épopée du moine]]
+{{qpd/Lemerre2}}
+{{qpd/Walch1}} [[Anthologie des poètes français contemporains/Leconte de Lisle|p. 76-97]]
+
+=== Théâtre ===
+* {{L2s|Poèmes antiques/Hélène|Leconte de Lisle - Œuvres, Poèmes antiques.djvu|Hélène}}, dans [[Poèmes antiques]] ;
+* {{L2s|Les Érinnyes/Texte entier|Leconte de Lisle - Œuvres, Poèmes tragiques.djvu|Les Érinnyes}}, dans [[Poèmes tragiques]] ;
+* L’Apollonide
+** version théâtrale (1888) : {{L2s|L’Apollonide|Leconte de Lisle - Derniers Poèmes, 1895.djvu}}, dans le recueil posthume [[Derniers Poèmes]].
+** drame musical (1899) : [[L’Apollonide (livret du drame musical, Leconte de Lisle et Franz Servais)/Texte entier]]
+
+=== Histoire, articles et prose ===
+
+* {{L2s|Hoffmann. De la satire fantastique|La Variété, revue littéraire, 1840-1841.djvu}}, 1840. {{validé}} {{export|Hoffmann. De la satire fantastique}}
+* {{L2s|George Sand — Cosima (Leconte de Lisle)|La Variété, revue littéraire, 1840-1841.djvu|George Sand — Cosima}}, 1840. {{validé}} {{export|George Sand — Cosima}}
+* {{L2s|Sheridan. De l’art comique en Angleterre|La Variété, revue littéraire, 1840-1841.djvu}}, 1840. {{validé}} {{export|Sheridan. De l’art comique en Angleterre}}
+* {{L2s|André Chénier. De la poésie lyrique à la fin du XVIIIe siècle|La Variété, revue littéraire, 1840-1841.djvu|André Chénier. De la poésie lyrique à la fin du {{s|xviii}}}}, 1840.
+* {{L2s|Toussaint-Louverture - Romans et nouvelles - Poésies. Une revue critique|La Variété, revue littéraire, 1840-1841.djvu}}, 1840. {{validé}} {{export|Toussaint-Louverture - Romans et nouvelles - Poésies. Une revue critique}}
+* {{L2s|Revue parisienne - Romans - Poésie de Lacenaire - M. Alexandre Dumas|La Variété, revue littéraire, 1840-1841.djvu}} , 1840.
+* {{L2s|Revue dramatique, 21 juillet 1846 (Leconte de Lisle)|Leconte de Lisle - Revue dramatique, paru dans La Démocratie pacifique, 20-21 juillet 1846.djvu|Revue dramatique}} [[Revue dramatique, 21 juillet 1846 (Leconte de Lisle)|Vaudeville. ''Les Fleurs animées''. — Gymnase. ''Les Quatre Reines''. — Palais-Royal. ''Mon Voisin d’omnibus'']], 1846. {{validé}} {{export|Revue dramatique, 21 juillet 1846 (Leconte de Lisle)}}
+* {{L2s|Les Femmes de Byron (Leconte de Lisle)|La Phalange, tome 4, 1846.djvu|Les Femmes de Byron}}, 1846 {{validé}} {{export|Les Femmes de Byron (Leconte de Lisle)}}
+* {{L2s|De Courcelles (Leconte de Lisle)|La Phalange, tome 4, 1846.djvu|''Don Guzman'', ou ''La Journée d’un séducteur'', comédie d’Adrien de Courcelles - critique littéraire}}, 1846 {{validé}} {{export|De Courcelles (Leconte de Lisle)}}
+* {{L2s|La Justice et le Droit (Leconte de Lisle)|Leconte de Lisle - La Justice et le Droit, paru dans La Démocratie pacifique, 25 octobre 1846.djvu|La Justice et le Droit}}, 1846. {{export|La Justice et le Droit (Leconte de Lisle)}} {{validé}}
+*{{L2s|Un dernier attentat contre la Pologne ! (Leconte de Lisle)|Leconte de Lisle (extrait Un dernier attentat contre la pologne), 1971.djvu|Un dernier attentat contre la Pologne !}}, 1846.
+* {{L2s|L’Oppression et l’Indigence (Leconte de Lisle)|Leconte de Lisle - L’Oppression et l’Indigence, paru dans La Démocratie pacifique, 29 novembre 1846.djvu|L’Oppression et l’Indigence}}, 1846. {{validé}} {{export|L’Oppression et l’Indigence (Leconte de Lisle)}}
+* Les Poètes contemporains
+** {{L2s|Charles Baudelaire (Leconte de Lisle)|Leconte de Lisle - Derniers Poèmes, 1895.djvu|Charles Baudelaire}}
+** {{L2s|Les Poètes contemporains|Leconte de Lisle - Derniers Poèmes, 1895.djvu|I. Béranger, II. Lamartine, III. Victor Hugo, IV. Alfred de Vigny, V. Auguste Barbier}}
+* {{L2s|Catéchisme populaire républicain|Leconte de Lisle - Catéchisme populaire républicain, 1871.djvu}}, 1871.
+* {{L2s|Histoire populaire de la Révolution française|Leconte de Lisle - Histoire populaire de la Révolution française, 1871.djvu}}, 1871. {{Validé}} {{export|Histoire populaire de la Révolution française}}
+* {{L2s|Histoire populaire du Christianisme|Leconte de Lisle - Histoire populaire du Christianisme, 1871.djvu}}, 1871.
+* {{L2s|Histoire du Moyen-Âge (Leconte de Lisle)|Gosset - Histoire du Moyen-Âge, 1876.djvu|Histoire du Moyen-Âge}}, 1876.
+* [[L’Inde française (Leconte de Lisle)|L’Inde française]], 1857.
+*  Contes en prose :
+** {{Livre2Scanné|Contes en prose|Leconte de Lisle - Contes en prose, 1910.djvu}} Édition posthume, 1910 : [[Mon premier amour en prose]], 1840 ; [[Une peau de tigre]], 1841 ; [[Le Songe d’Hermann]], 1846 ; [[La Mélodie incarnée]], 1846 ; [[Le Prince Ménalcas]], 1846 ; [[Sacatove]], 1846 ; [[Dianora]], 1847 ; [[Marcie]], 1847 ; [[La Rivière des songes]], 1847 ; [[La Princesse Yaso’da]], 1847. 
+** {{L2s|Phalya-Mani|Leconte de Lisle - Phalya-Mani, 1876, RDL.djvu}}, conte sanscrit, 1876. {{validé}} {{epub|Phalya-Mani}}
+* Notices :
+** {{L2s|Notice sur Victor Hugo (Leconte de Lisle)|Lemerre - Anthologie des poètes français du XIXème siècle, t1, 1887.djvu|Notice sur Victor Hugo}}, 1887
+** {{L2s|Notice sur Auguste Barbier (Leconte de Lisle)|Lemerre - Anthologie des poètes français du XIXème siècle, t1, 1887.djvu|Notice sur Auguste Barbier}}, 1887,
+** {{L2s|Notice sur Edmond Haraucourt (Leconte de Lisle)|Lemerre - Anthologie des poètes français du XIXème siècle, t4, 1888.djvu|Notice sur Edmond Haraucourt}}, 1888
+
+=== Discours ===
+* {{Livre2Scanné|Discours de réception à l’Académie française de Charles Leconte de Lisle|Leconte de Lisle - Discours, 1887.djvu}}, 1887.
+**[[Réponse de M. Alexandre Dumas au discours de M. Leconte de Lisle]]
+*{{L2s|Discours prononcé aux funérailles de Victor Hugo (Leconte de Lisle)|Hugo - Actes et paroles - volume 8.djvu|Discours prononcé aux funérailles de Victor Hugo}}, Le Panthéon, Paris, 1{{er}} juin 1885
+
+=== Traductions ===
+
+* [[Auteur:Homère|Homère]]
+** {{Livre2Scanné|Iliade (trad. Leconte de Lisle)|Homère - Iliade, trad. Leconte de Lisle.djvu|Iliade}}, 1866 {{4/4}}
+** {{Livre2Scanné|L’Odyssée/Traduction Leconte de Lisle|Homère - Odyssée, traduction Leconte de Lisle, 1893.djvu|L’Odyssée}}, 1868 {{4/4}}
+** {{L2s|Hymnes homériques|Homère - Odyssée, traduction Leconte de Lisle, 1893.djvu}} {{4/4}}
+* {{L2s|Idylles de Théocrite et Odes anacréontiques|Idylles de Théocrite et Odes anacréontiques.djvu}}, 1861
+** Idylles de Théocrite
+** [[Épigrammes (Théocrite, traduction Leconte de Lisle 1861)|Épigrammes de Théocrite]]
+** [[Odes d’Anacréon (traduction de Leconte de Lisle)|Odes anacréontiques]]
+* {{L2s|Hésiode, Hymnes orphiques, Théocrite, Biôn, Moskhos, Tyrtée, Odes anacréontiques|Leconte de Lisle - Hésiode.djvu}}, 1869.
+**Hésiode
+*** [[La Théogonie (traduction Leconte de Lisle)|La Théogonie]], p. [[Page:Leconte de Lisle - Hésiode.djvu/7|{{Corr|5|3}}]]
+*** [[Le Bouclier de Hèraklès (Hésiode, traduction Leconte de Lisle)|Le Bouclier de Hèraklès]], p. [[Page:Leconte de Lisle - Hésiode.djvu/43|39]]
+*** [[Les Travaux et les Jours (Hésiode, traduction Leconte de Lisle)|Les Travaux et les Jours]], p. [[Page:Leconte de Lisle - Hésiode.djvu/61|57]]
+** [[Hymnes orphiques (traduction Leconte de Lisle)|Hymnes orphiques]], p. [[Page:Leconte de Lisle - Hésiode.djvu/91|87]]
+**Théocrite
+***[[Idylles (Théocrite, traduction Leconte de Lisle 1869)|Idylles]]
+***[[Épigrammes (Théocrite, traduction Leconte de Lisle 1869)|Épigrammes]]
+** Biôn, [[Idylles (Bion, Leconte de Lisle)|Idylles]], p. [[Page:Leconte de Lisle - Hésiode.djvu/295|291]]
+** Moskhos, [[Idylles (Moskhos, traduction Leconte de Lisle)|Idylles]] p. [[Page:Leconte de Lisle - Hésiode.djvu/309|305]]
+** [[Tyrtée (trad. Leconte de Lisle)|Tyrtée]], p. [[Page:Leconte de Lisle - Hésiode.djvu/329|325]]
+** [[Odes anacréontiques (trad. Leconte de Lisle, 1869)|Odes anacréontiques]], p. [[Page:Leconte de Lisle - Hésiode.djvu/337|333]]
+* Tragiques grecs
+** {{L2s|Eschyle|Leconte de Lisle - Eschyle (Lemerre, 1872).djvu}} : [[Promètheus enchaîné (Eschyle, Leconte de Lisle)|Promètheus enchaîné]], [[Les Suppliantes (Eschyle, Leconte de Lisle)|Les Suppliantes]], [[Les Sept contre Thèba (Eschyle, Leconte de Lisle)|Les Sept contre Thèba]], [[Agamemnon (Eschyle, Leconte de Lisle)|Agamemnôn]], [[Les Khoèphores (Eschyle, Leconte de Lisle)|Les Khoèphores]], [[Les Euménides (Eschyle, Leconte de Lisle)|Les Euménides]], [[Les Perses (Eschyle, Leconte de Lisle)|Les Perses]]
+** {{L2s|Sophocle|Sophocle, trad. Leconte de Lisle, 1877.djvu}} : [[Les Trakhiniennes]], [[Oidipous-Roi]], [[Oidipous à Kolônos]], [[Antigonè]], [[Philoktètès]], [[Aias]], [[Élektra]] {{4/4}}
+** Euripide {{L2s|I|Euripide, trad. Leconte de Lisle, I, 1884.djvu}}, {{L2s|II|Euripide, trad. Leconte de Lisle, II, 1884.djvu}}
+* [[Auteur:Horace|Horace]], en deux tomes
+** {{L2s|I|Horace - Œuvres, trad. Leconte de Lisle, I.djvu}}. — Odes, épodes (sauf VIII et XII), chant séculaire, épitre aux Pisons (art poétique)
+** {{L2s|II|Horace - Œuvres, trad. Leconte de Lisle, II.djvu}}. — Satires, épitres
+
+=== Interviews ===
+* [[Auteur:Jules Huret|Jules Huret]], ''Enquête sur l’évolution littéraire'', 1891, chapitre « Les Parnassiens », article « {{L2s|Enquête sur l’évolution littéraire/Les Parnassiens/M. Leconte de Lisle|Huret - Enquête sur l’évolution littéraire, 1891.djvu|M. Leconte de Lisle}} »
+
+== {{RDDM}} ==
+* [[La Paix des Dieux - Le Lac - L'Aigu Bruissement - Sur le Piton des Neiges - La Joie de Siva]] 
+* [[Le Dernier des Maourys]] 
+* [[Les Raisons du Saint-Père]] 
+* [[Poésie - Hymnes orphiques]] 
+* [[Les Yeux d’or de la nuit ; l’Enlèvement d’Européa]] 
+* [[La Mort du Moine]] 
+* [[Poésies (Leconte de Lisle)]] 1855
+
+=== Voir aussi ===
+* [[Leconte de Lisle (Concordance)]]
+* [[Auteur:Leconte de Lisle/Liste des poèmes|Liste des poèmes]]
+
+== Sur Leconte de Lisle ==
+La liste suivante ne constitue pas une bibliographie générale de Leconte de Lisle, mais porte sur les documents présents sur wikisource et, sauf exception, uniquement sur ceux-là, indépendamment de leur importance littéraire ou historique. Voir aussi la [[:Catégorie:Leconte de Lisle]].
+<div class="titre" >
+<div style="font-family : Times new roman" >
+
+* [[Auteur:Jules Barbey d’Aurevilly|Barbey d’Aurevilly]]
+** ''M. le Conte de l’Isle'',  [[Page:Barbey d’Aurevilly - Les Poètes, 1862.djvu/244|ch. XII de Les Œuvres et les Hommes, 3ème partie, les Poètes, 1862]].
+** ''M. le Conte de Lisle'', dans [[Articles sur le Parnasse contemporain (Barbey d’Aurevilly, 1866)#Article 2 (7 novembre 1866)|Les Trente-sept Médaillonnets du Parnasse contemporain, 7 novembre 1866]]
+* [[Auteur:Léon Barracand|Léon Barracand]]
+** ''[[Leconte de Lisle (Léon Barracand, 1894)|Leconte de Lisle]]'', Revue bleue, 28 juillet 1894, p. 97-101.
+**''[[Souvenirs d'un homme de lettres (Léon Barracand)|Souvenirs d'un homme de lettres]]'', 1937.
+* [[Auteur:Louis Barthou|Louis Barthou]], ''[[Leconte de Lisle et Jean Marras. Documents inédits]]'', 1933.
+* [[Auteur:Charles Baudelaire|Charles Baudelaire]], ''[[L’Art romantique/Réflexions sur quelques-uns de mes contemporains/Leconte de Lisle|Leconte de Lisle]]'', ''in'' [[L’Art romantique/Réflexions sur quelques-uns de mes contemporains|Réflexions sur quelques-uns de mes contemporains]], ''[[L’Art romantique]]'', {{éd.}} 1885.
+* [[Auteur:Camille Bellaigue|Camille Bellaigue]], rubrique « Revue musicale » (Théâtre de l’Odéon : ''les Érinnyes'', tragédie antique de M. Leconte de Lisle, musique de M. Massenet), [[Page:Revue des Deux Mondes - 1889 - tome 92.djvu/698|RDDM, {{1er}} avril 1889, tome 92, pp. 692]]-694.
+* [[Auteur:André Bellessort|André Bellesort]], ''[[Leconte de Lisle (André Bellessort, 1929)|Leconte de Lisle]]'', Journal des Débats, mercredi 10 juillet 1929, rubrique « La Vie littéraire ».
+* [[Auteur:Paul Bourget|Paul Bourget]], ''[[M. Leconte de Lisle (Paul Bourget, 1886)|M. Leconte de Lisle]]'', ch. II des [[Livre:Bourget - Nouveaux Essais de psychologie contemporaine, 1886.djvu|Nouveaux Essais de psychologie contemporaine]], 1886
+* [[Auteur:Ferdinand Brunetière|Ferdinand Brunetière]]
+** ''L’Évolution de la poésie lyrique en France au dix-neuvième siècle'', t2, 1906, 13{{e}} leçon (datée du 17 mai 1893), [[Page:Brunetière - L’Évolution de la poésie lyrique en France au dix-neuvième siècle, t2, 1906.djvu/161|''M. Leconte de Lisle'', p. 153]]-186
+** Nouveaux essais sur la littérature contemporaine, Calmann Lévy, 1895, ch. VI, ''Leconte de Lisle'', [[Page:Brunetière - Nouveaux essais sur la littérature contemporaine, 1897.djvu/167|éd. 1897, p. 157]]-189.
+* [[Auteur:Fernand Calmettes|Fernand Calmettes]], {{l2s|Leconte de Lisle et ses amis|Calmettes - Leconte de Lisle et ses amis, 1902.djvu}}
+* [[Auteur:Paul Desjardins|Paul Desjardins]], ''Esquisses et Impressions'', H. Lecène et H. Oudin, éditeurs, 1889, « Réceptions d’académiciens, MM. Leconte de Lisle et Alexandre Dumas fils », [[Page:Desjardins - Esquisses et Impressions, 1889.djvu/91|p. 77]]-89
+* [[Auteur:Jean Dornis|Jean Dornis]]
+** ''Leconte de Lisle intime'', [[Page:Revue des Deux Mondes - 1895 - tome 129.djvu/328|version 1, RDM, 15 mai 1895]] ; [[Leconte de Lisle intime (Jean Dornis, 1895)|version 2, éd. Lemerre, 1895]]
+** [[Livre:Dornis - Essai sur Leconte de Lisle, 1909.djvu|''Essai sur Leconte de Lisle'']], 1909
+* [[Auteur:René Doumic|René Doumic]]
+** [[Page:Doumic - La Poésie lyrique en France au dix-neuvième siècle, 1898.djvu/85|''Alfred de Vigny, Théophile Gautier, Leconte de Lisle, Victor Hugo après 1852'']], quatrième conférence de La Poésie lyrique en France au dix-neuvième siècle, 1898.
+** ''Les derniers travaux sur Leconte de Lisle'', [[Page:Revue des Deux Mondes - 1909 - tome 52.djvu/439|RDDM, {{1er}} juillet 1909, p. 433]]-444.
+* [[Auteur:Alexandre Dumas fils|Alexandre Dumas fils]], ''[[Réponse de M. Alexandre Dumas au discours de M. Leconte de Lisle]] de réception à l’Académie française.
+* [[Auteur:Henryk Elzenberg|Henri Elzenberg]], [[Livre:Elzenberg - Le Sentiment religieux chez Leconte de Lisle, 1909.djvu|''Le Sentiment religieux chez Leconte de Lisle'']], Henri Jouve, éditeur, 1909.
+* [[Auteur:Jean Ernest-Charles|Jean Ernest-Charles]], ''Le Théâtre des poètes 1850-1910'', Librairie P. Ollendorff, s.d. (1910), [[Page:Ernest-Charles - Le Théâtre des poètes, SLA.djvu/87|chapitre IV, Leconte de Lisle]].
+* [[Auteur:Emmanuel des Essarts|Emmanuel des Essarts]], « ''Leconte de Lisle'' », in [[Page:Des Essarts - Les Voyages de l’esprit, 1869.djvu/158|Les Voyages de l’esprit, p. 149]]-159
+* [[Auteur:Edmond Estève|Edmond Estève]], [[Livre:Estève - Leconte de Lisle, Boivin.djvu|''Leconte de Lisle — L’Homme et l’œuvre'']], Boivin et {{Cie}}, s.d.
+* [[Auteur:Anatole France|Anatole France]], [[La Vie littéraire/1/M. Leconte de Lisle à l’Académie francaise|''M. Leconte de Lisle à l’Académie française'']], Le Temps, 1887 ; rééd. 1921.
+* [[Auteur:Théophile Gautier|Théophile Gautier]], ''[[Les Progrès de la poésie française depuis 1830]]'', dans [[Livre:Gautier - Histoire du romantisme, 1874.djvu|Histoire du romantisme]], 1874, p. 330-337.
+* Michel Jouffret, [[Livre:Jouffret - De Hugo à Mistral, 1902.djvu|''De Hugo à Mistral, leçons sur la poésie française contemporaine'']], Leipzig, B.G. Teubner, 1902 ; quatrième leçon, Leconte de Lisle et l’école parnassienne, [[Page:Jouffret - De Hugo à Mistral, 1902.djvu/55|p. 39]]-50.
+* [[Auteur:Marius-Ary Leblond|Marius-Ary Leblond]], [[Leconte de Lisle (Marius-Ary Leblond, éd. 2, 1906)|''Leconte de Lisle'', éd. 2]], 1906
+* Charles Leconte, [[Livre:Leconte - La Jeunesse de Leconte de Lisle, 1909, AB, t24.djvu|''La Jeunesse de Leconte de Lisle'', 1909]]
+* [[Auteur:Jules Lemaître|Jules Lemaître]], ''[[Leconte de Lisle (Jules Lemaître)|Leconte de Lisle]]'', 1891.
+* [[Auteur:Jules Massenet|Jules Massenet]], [[Mes souvenirs (Massenet)/09|''Mes souvenirs'', ch. {{rom-maj|IX|9}}. — Au lendemain de la guerre]], 1912.  
+* [[Auteur:René Pichon|René Pichon]], ''Pour le centenaire de Leconte de Lisle'', [[Page:Revue des Deux Mondes - 1918 - tome 47.djvu/848|RDDM, 15 octobre 1918, p. 844]]-860
+* [[Auteur:Eugène Rambert|Eugène Rambert]], [[Livre:Rambert - Études littéraires, t2, 1890.djvu|''Études littéraires'', vol. 2, F. Rouge, 1890]], p. 273-310.
+* [[Auteur:Charles Augustin Sainte-Beuve|Sainte-Beuve]], ''De la poésie et des poëtes en 1852, 9 février 1852'', in [[Livre:Sainte-Beuve - Causeries du lundi, V, 3e éd.djvu|Causeries du lundi, vol. {{rom-maj|V|5}}]], p. [[Page:Sainte-Beuve - Causeries du lundi, V, 3e éd.djvu/406|396]]-398
+* [[Auteur:Louis Tiercelin|Louis Tiercelin]] :
+** [[La Jeunesse de Leconte de Lisle (Louis Tiercelin, 1898)|''La Jeunesse de Leconte de Lisle'']], Revue des deux mondes, 1898
+** ''[[Bretons de Lettres]]'', 1905.
+* [[Auteur:Joseph Vianey|Joseph Vianey]] :
+** [[Livre:Vianey - Les Sources de Leconte de Lisle, 1907.djvu|''Les Sources de Leconte de Lisle'', 1907]]
+** [[Livre:Vianey - Les Poèmes barbares de Leconte de Lisle, 1933.djvu|''Les Poèmes barbares de Leconte de Lisle'']].
+* [[Auteur:Henri Welschinger|Henri Welschinger]], [[Leconte de Lisle bibliothécaire (Henri Welschinger)|''Leconte de Lisle bibliothécaire'']], Journal des Débats, 16 août 1910
+
+== Bibliographies anciennes ==
+{{Thieme|L#LECONTE DE LISLE}}
+* [[Auteur:Gustave Lanson|Gustave Lanson]], [[Manuel bibliographique de la littérature française moderne/IV/Section II/Chapitre XI|''Manuel bibliographique de la littérature française moderne'', 1925, {{rom-maj|IV|4}} (''Révolution et {{s|XIX}}''), section {{rom-maj|II|2}} (''Le dix-neuvième siècle (1815-1900)''), chapitre {{rom-maj|XI|11}}]] (''Du romantisme au Parnasse'').
+
+</div></div>
+
+}}
+
+[[Catégorie:Membres de l’Académie française]]
+[[Catégorie:Princes des poètes]]
+[[Catégorie:Auteurs-Parnasse]]
+[[Catégorie:Leconte de Lisle| ]]
+[[Catégorie:Auteurs de la Démocratie pacifique]]
+[[Catégorie:Auteurs de la Phalange]]
+[[Catégorie:Auteurs de la Revue contemporaine]]
+[[Catégorie:Auteurs de La Revue des revues]]
+[[Catégorie:Auteurs de La Variété]]
+[[Catégorie:Auteurs du Présent (Revue)]]
+[[Catégorie:Auteurs de la Revue française]]

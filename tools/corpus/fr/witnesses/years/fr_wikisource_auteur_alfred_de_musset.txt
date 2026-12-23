@@ -1,0 +1,179 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3AAlfred_de_Musset&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+ |cle=Musset, Alfred
+ |contenu=
+
+== Œuvres ==
+=== Œuvres complètes ===
+Charpentier et Fasquelle, 1888 :
+{{Musset - Œuvres complètes - Charpentier - 1888}}
+
+=== Poésie ===
+
+==== Poèmes ====
+Voir [[:Catégorie:Poèmes d’Alfred de Musset|Poèmes d’Alfred de Musset]]
+
+* [[Le Diable à Paris/Série 2/Conseils à une Parisienne|Conseils à une Parisienne]] poème paru dans [[Le Diable à Paris]], 1868
+
+==== Recueils ====
+* 1830 : [[Contes d’Espagne et d’Italie]]
+* 1840 : Poésies complètes
+* ''Premières Poésies'' :
+** 1852 : {{Livre2Scanné|Premières Poésies|Musset - Premières Poésies Charpentier 1887.djvu}} — 1829-1835
+* ''Poésies nouvelles'' :
+** 1850 : Poésies nouvelles — 1840-1849
+** 1852 : {{L2s|Poésies nouvelles|Musset - Poésies nouvelles (Charpentier 1857).djvu}} — 1836-1852
+* ''Poésies posthumes'' :
+** 1888 : [[Poésies posthumes (Musset)|Poésies posthumes]]
+
+=== Théâtre ===
+:<small>''voir [[:Catégorie:Théâtre d’Alfred de Musset|Théâtre d’Alfred de Musset]]''</small>
+
+* La Quittance du Diable
+* [[La Nuit vénitienne ou les Noces de Laurette]], 1830
+* ''Un Spectacle dans un fauteuil'', 1832
+**[[La Coupe et les Lèvres]] ~ {{Livre2Scanné|Dédicace|Musset - Sélection, 1895.djvu}}
+**[[À quoi rêvent les jeunes filles]]
+**[[Namouna]]
+* {{Livre2Scanné|Lorenzaccio|Musset - Œuvres complètes, tome quatrième.djvu}}, 1833 {{validé}} {{Export|Lorenzaccio}}
+* [[Les Caprices de Marianne]], 1833
+* [[André del Sarto]], 1833
+* {{Livre2Scanné|On ne badine pas avec l’amour|Musset - On ne badine pas avec l'amour, 1884.djvu}}, 1834 {{4/4}} {{Export|On ne badine pas avec l’amour}}
+* [[Fantasio]], 1833
+* [[Le Chandelier]], 1835
+* {{Livre2Scanné|Il ne faut jurer de rien|Musset - Œuvres complètes, tome quatrième.djvu}}, 1836 {{validé}} {{Export|Il ne faut jurer de rien}}
+* {{Livre2Scanné|Barberine|Musset - Œuvres complètes d’Alfred de Musset. Comédies I.djvu}}, 1835 {{4/4}} {{Export|Barberine}}
+* [[Un caprice]], 1837  
+* [[Il faut qu’une porte soit ouverte ou fermée]], 1845
+** {{Livre2Scanné|Il faut qu’une porte soit ouverte ou fermée (RDDM, 1845)|Revue des Deux Mondes - 1845 - tome 12.djvu|Il faut qu’une porte soit ouverte ou fermée}}, {{RDDM2|12|1845}} {{validé}}
+** {{Livre2Scanné|Il faut qu’une porte soit ouverte ou fermée (Charpentier, 1888)|Musset - Œuvres complètes d’Alfred de Musset. Comédies III.djvu|Il faut qu’une porte soit ouverte ou fermée}}, {{validé}} {{export|Il faut qu’une porte soit ouverte ou fermée (Charpentier, 1888)}} Charpentier, 1888
+* {{Livre2Scanné|Louison|Musset - Œuvres complètes d’Alfred de Musset. Comédies III.djvu}}, 1849 {{validé}} {{Export|Louison}} 
+* {{Livre2Scanné|On ne saurait penser à tout|Musset - Œuvres complètes d’Alfred de Musset. Comédies III.djvu}}, 1849 {{4/4}} {{Export|On ne saurait penser à tout}} 
+* {{Livre2Scanné|Bettine|Musset - Œuvres complètes d’Alfred de Musset. Comédies III.djvu}}, 1851 {{4/4}} {{Export|Bettine}} 
+* {{Livre2Scanné|L’Habit vert (Augier et Musset)|Augier - Théatre complet, tome 5, 1890.djvu|L’Habit vert}}, avec [[Auteur:Émile Augier|Émile Augier]], 1849 {{4/4}} {{export|L’Habit vert (Augier et Musset)}}
+* {{Livre2Scanné|Carmosine|Musset - Œuvres complètes d’Alfred de Musset. Comédies III.djvu}}, 1850 {{4/4}} {{Export|Carmosine}}
+
+=== Nouvelles et contes ===
+:<small>''voir [[:Catégorie:Nouvelles d’Alfred de Musset|Nouvelles d’Alfred de Musset]]''</small>
+{{l2S|Nouvelles et Contes (Musset)|Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes I.djvu|Nouvelles et Contes}} {{4/4}} {{export|Nouvelles et Contes (Musset)}}
+{{liste documents début}}
+{{document|date= 1833|éditions=[[Gamiani (éditions)|Gamiani ou Deux nuits d’excès]] | livre=|avancement=}}
+{{document|date= 1837|éditions=Emmeline}}
+{{document|date= 1837|éditions=Les Deux Maîtresses}}
+{{document|date= 1838|éditions=Frédéric et Bernerette}}
+{{document|date= 1838|éditions=Le Fils du Titien}}
+{{document|date= 1838|éditions=Margot (Alfred de Musset)}}
+{{document|date= 1839|éditions=Croisilles}}
+{{document|date= 1842|titre=[[Nouvelles et Contes (Musset)/Histoire d’un merle blanc|Histoire d’un merle blanc]]|livre=Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes II.djvu| avancement=4}}
+{{document|date=1844 |titre=[[Nouvelles et Contes (Musset)/Pierre et Camille|Pierre et Camille]]|livre=Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes II.djvu| avancement=4}}
+{{document|date= 1844|titre=[[Nouvelles et Contes (Musset)/Le Secret de Javotte|Le Secret de Javotte]]|livre=Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes II.djvu| avancement=4}}
+{{document|date=1845 |titre=[[Nouvelles et Contes (Musset)/Mimi Pinson|Mimi Pinson]] |livre=Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes II.djvu| avancement=5}}
+{{document|date= 1853|titre=[[Nouvelles et Contes (Musset)/La Mouche|La Mouche]] |livre=Musset - Œuvres complètes d’Alfred de Musset. Nouvelles et Contes II.djvu| avancement=4}}
+{{liste documents fin}}
+
+* [[Le Diable à Paris/Série 1/Mademoiselle Mimi Pinson|Mademoiselle Mimi Pinson]] nouvelle parue dans [[Le Diable à Paris]], 1868
+
+=== Roman ===
+* [[La Confession d’un enfant du siècle]], 1836 {{3/4}}, nouvelle édition 1840 {{1/4}}
+
+=== Traduction ===
+* L’Anglais mangeur d’opium, [[Auteur:Thomas de Quincey|Thomas de Quincey]], 1828
+
+=== {{RDDM}} ===
+* <!--2|1833-->[[André del Sarto (RDDM)|André del Sarto]]
+* <!--2|1833--> [[Les Caprices de Marianne (RDDM)|Les Caprices de Marianne, comédie]]
+* <!--3|1833-->[[Rolla (RDDM)|Rolla]], poème
+* <!--3|1833-->[[Un mot sur l’art moderne]]
+* <!--1|1834-->[[Fantasio (RDDM)|Fantasio]], comédie
+* <!--3|1834-->[[On ne badine pas avec l’amour (RDDM)|On ne badine pas avec l’amour, proverbe]]
+* <!--1|1835-->[[Une bonne fortune (Musset)|Une bonne Fortune]]
+* <!--2|1835-->[[Lucie (RDDM)|Lucie, élégie]]
+* <!--2|1835-->[[La Nuit de mai (RDDM)|La nuit de mai]], poème
+* <!--3|1835-->[[La Quenouille de Barberine]]
+* <!--3|1835-->[[La Loi de la Presse|La Loi sur la presse]]
+* <!--3|1835-->[[Fragment d’un livre à publier (Alfred de Musset)|Fragment d’un livre à publier (''La Confession d’un enfant du siècle'')]]
+* <!--4|1835-->[[Le Chandelier (RDDM)|Le Chandelier, proverbe]]
+* <!--4|1835-->[[La Nuit de décembre - RDDM|La Nuit de décembre]], poème  {{validé}}
+* <!--5|1836-->[[Lettre à M. de Lamartine (Musset, RDDM)|Lettre à M. de Lamartine]]
+* <!--6|1836-->[[Le Salon de 1836|Salon de 1836]]
+* <!--7|1836-->[[Il ne faut jurer de rien, proverbe|Il ne faut jurer de rien. Proverbe]] 
+* <!--7|1836-->[[La Nuit d’août (RDDM)|La Nuit d’août]], poème
+* [[Lettres de deux habitans de la Ferté-sous-Jouarre]] :
+** <!--7|1836-->[[Lettres de deux habitans de la Ferté-sous-Jouarre/01|I. — Sur l’abus qu’on fait des adjectifs]]
+** <!--8|1836-->[[Lettres de deux habitans de la Ferté-sous-Jouarre/02|II. — Les humanitaires]]
+** <!--9|1837-->[[Lettres de deux habitans de la Ferté-sous-Jouarre/03|III. — Les journaux]]
+** <!--10|1837-->[[Lettres de deux habitans de la Ferté-sous-Jouarre/04|IV. — Les exagérés]]
+* <!--8|1836-->[[À la Malibran (RDDM)|À la Malibran, Stances]]
+* <!--10|1837-->[[Un Caprice (RDDM)|Un Caprice]], proverbe
+* <!--11|1837-->[[Emmeline (RDDM)|Emmeline]]
+* <!--12|1837-->[[La Nuit d’octobre (RDDM)|La Nuit d’octobre]]
+* <!--12|1837-->[[Les Deux Maîtresses (RDDM)|Les deux maîtresses]]
+* <!--13|1838-->[[Frédéric et Bernerette (RDDM)|Frédéric et Bernerette]]
+* <!--13|1838-->[[L’espoir en Dieu]]
+* <!--13|1838-->[[À la mi-carême (RDDM)|À la mi-Carême]]
+* <!--14|1838-->[[Le Fils du Titien (prose)|Le fils du Titien]]
+* <!--15|1838-->[[Dupont et Durand, idylle de Mlle Athénaïs Dupuis, filleule de M. Cotonet|Dupont et Durand, idylle de {{Mlle|Athénaïs}} Dupuis, filleule de M. Cotonet]], dialogue fantaisiste en vers
+* <!--15|1838-->[[Sur la naissance du comte de Paris (RDDM)|Sur la naissance du comte de Paris]]
+* <!--16|1838-->[[Margot (Musset - RDDM)|Margot]]
+* <!--16|1838-->[[La tragédie à propos des débuts de Mlle Rachel|De la tragédie à propos des débuts de {{Mlle|Rachel}}]]
+* <!--16|1838-->[[Théâtre-Français - Bajazet - Mademoiselle Rachel|Théâtre-Français. — Reprise de ''Bajazet''. — {{Mlle|Rachel}}]]
+* <!--17|1839-->[[Concert de Mademoiselle Garcia]]
+* <!--17|1839-->[[Croisilles (RDDM)|Croisilles]]
+* <!--20|1839-->[[Idylle (Musset - rddm)|Idylle]]
+* <!--20|1839-->[[Revue musicale — 1 novembre 1839|Théâtre-Italien. — Débuts de {{Mlle|Pauline}} Garcia]]
+* <!--21|1840-->[[Silvia (RDDM)|Silvia]]
+* <!--23|1840-->[[Une soirée perdue (RDDM, 1840)|Une soirée perdue]] 
+* <!--24|1840-->[[Simone]]
+* <!--25|1841-->[[Souvenir (Musset, 1841)|Souvenir]]
+* <!--28|1841-->[[Poésies (Musset, RDDM)|Poésies (1)]]
+* <!--29|1842-->[[Sur la paresse (RDDM, 1842)|Sur la paresse]]
+* <!--32|1842-->[[Sur une morte (RDDM)|Sur une morte]]
+* <!--32|1842-->[[Après une lecture (RDDM)|Après une lecture]]
+* <!--1|1843-->[[Jamais, Rondeau, Sonnet, Adieu|Poésies (2)]]
+* <!--3|1843-->[[Réponse à M. Charles Nodier|Poésie. — Réponse à M. Charles Nodier]]
+* <!--4|1843-->[[Le mie Prigioni (RDDM) ]]
+* <!--6|1844-->[[À mon Frère revenant d’Italie|À mon frère revenant d’Italie]]
+* <!--12|1845-->[[Il faut qu’une porte soit ouverte ou fermée (RDDM, 1845)|Il faut qu’une porte soit ouverte ou fermée]], proverbe
+* <!--18|1847-->[[Poésies (Musset)|Poésies (3)]]
+* <!--1|1849-->[[Sur trois marches de marbre rose]]
+
+
+*[[Souvenirs des Alpes]], 1852 
+** La Table de nuit par Paul de Musset
+** Laurzun, par Paul de Musset
+* [[Théâtre-Français - Bajazet - Mademoiselle Rachel]]  
+** Le Bracelet par Paul de Musset  
+* [[Simone (RDDM)]] 
+* [[Après la lecture d'Indiana]] 
+* [[Bettine]] 
+
+{{qpd/Crépet4}}
+{{qpd/Souvenirs poétiques de l’école romantique}}
+{{qpd/Lemerre1}}
+
+=== Correspondance ===
+* {{L2S|Lettres (Musset)|Musset - Œuvres complètes d’Alfred de Musset. Œuvres posthumes.djvu|Lettres}} (en particulier à son frère et à sa marraine)
+* Voir [[Auteur:Caroline Jaubert|Caroline Jaubert]]
+* Correspondance de George Sand et d’Alfred de Musset, publiée intégralement et pour la première fois d’après les documents originaux par Félix Decori, 1904
+* Lettres d’amour à Aimée d’Alton (Mme Paul de Musset), avec une introd. et des notes par [[Auteur:Léon Séché|Léon Séché]], 1910
+
+== Bibliographie ==
+* {{L2s|Revue des Romans/Alfred de Musset|Revue des Romans (1839).djvu|Revue des Romans}} par [[Auteur:Eusèbe Girault de Saint-Fargeau|Eusèbe G*****]], analyse raisonnée des principaux romans. (1839)
+* [[La Confession d’un enfant du siècle de M. Alfred de Musset]], par [[Auteur:Charles Augustin Sainte-Beuve|Sainte-Beuve]], 1836
+* {{Livre2Scanné|Bibliographie des œuvres d’Alfred de Musset|Clouard - Bibliographie des œuvres d’Alfred de Musset, 1883.djvu|Bibliographie des œuvres d’Alfred de Musset}} par [[Auteur:Maurice Clouard|Maurice Clouard]] (1883)
+{{Thieme|M#MUSSET A}}
+
+== Voir aussi ==
+* [[Poètes et romanciers modernes de la France/Alfred de Musset|Poètes et romanciers modernes de la France, — VI. M. Alfred de Musset]], article de [[Auteur:Charles Augustin Sainte-Beuve|Sainte-Beuve]], {{RDDM2|1|1833}}
+* [[Un spectacle dans un fauteuil, d'Alfred de Musset|''Un Spectacle dans un fauteuil'']], article de M. [[Auteur:Hippolyte Fortoul| Hippolyte Fortoul]], {{RDDM2|3|1834}}
+* [[La Confession d’un enfant du siècle de M. Alfred de Musset|''La Confession d’un enfant du siècle'']], article de [[Auteur:Charles Augustin Sainte-Beuve|Sainte-Beuve]], {{RDDM2|5|1836}}
+
+* Catégorie « [[:Catégorie:Alfred de Musset|Alfred de Musset]] »
+
+{{Portail|Poésie|Littérature française du XIXe siècle}}
+}}
+
+[[Catégorie:Auteurs romantiques]]
+[[Catégorie:Membres de l’Académie française]]
+[[Catégorie:Alfred de Musset| ]]

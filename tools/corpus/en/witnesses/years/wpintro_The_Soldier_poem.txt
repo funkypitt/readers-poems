@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=The%20Soldier%20%28poem%29
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"The Soldier" is a poem written by the English poet Rupert Brooke. It is the fifth and final sonnet in the sequence 1914, published posthumously in 1915 in the collection 1914 and Other Poems.
+The manuscript is located at King's College, Cambridge.

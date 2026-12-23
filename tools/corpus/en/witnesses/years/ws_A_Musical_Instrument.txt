@@ -1,0 +1,15 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=A_Musical_Instrument&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title      = A Musical Instrument
+ | author     = Elizabeth Barrett Browning
+ | portal     = 
+ | notes      = {{c|"''What was he doing, the great god Pan,<br/ >Down in the reeds by the river?''"}}
+}}
+* "[[Last Poems (Browning)/A Musical Instrument|A Musical Instrument]]", in ''[[Last Poems (Browning)|Last Poems]]'' (1862)
+* "[[The Hundred Best Poems (lyrical) in the English language - second series/A Musical Instrument|A Musical Instrument]]", in ''[[The Hundred Best Poems (lyrical) in the English language - second series|The Hundred Best Poems (Lyrical) in the English Language (Second Series)]]'' (1904), edited by [[Author:Adam Luke Gowans|Adam Luke Gowans]]
+* "[[Poems That Every Child Should Know/A Musical Instrument|A Musical Instrument]]", in ''[[Poems That Every Child Should Know]]'' (1904), edited by [[Author:Mary Elizabeth Burt|Mary Elizabeth Burt]]
+* "[[Oxford Book of English Verse 1250-1900/A Musical Instrument|A Musical Instrument]]" in the ''[[Oxford Book of English Verse 1250-1900]]'' (1931), edited by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]]
+* "[[Oxford Book of English Verse 1250-1918/A Musical Instrument|A Musical Instrument]]" in the ''[[Oxford Book of English Verse 1250-1918]]'' (1940), edited by [[Author:Arthur Quiller-Couch|Arthur Quiller-Couch]]

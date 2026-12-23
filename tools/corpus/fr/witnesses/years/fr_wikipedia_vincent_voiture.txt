@@ -1,0 +1,145 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Vincent_Voiture&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Voiture (homonymie)}}
+{{Infobox
+ |charte = écrivain 
+ | légende            = ''Portrait anonyme du {{s-|XVII|e}}<br />([[Le Mans]], musée de Tessé).''
+ | nom de naissance   = Vincent Voiture
+ | surnom             = Le poète d'autrefois<br>El Rey Chiquito<ref name="Ubicini">{{Ouvrage|auteur1=J. H. A. Ubicini|titre=Œuvres de Vincent VOITURE|volume=I|titre volume=Lettres et poésies|lieu=Paris|éditeur=Charpentier|année=1855|passage=177}}.</ref>
+ | œuvres principales = *''[[Sonnets pour la Belle matineuse|La Belle matineuse]]'' (1635)
+*''[[Lettre sur la prise de Corbie]]'' (1636)
+}}
+
+'''Vincent Voiture''', né le {{Date de naissance|24|février|1597|en littérature}} à [[Amiens]] et mort le {{Date de décès|26|mai|1648|23|février|1597|en littérature}} à [[Paris]]<ref group=Note>Dates répertoriées sur le site biographique de la Bibliothèque Nationale de France.</ref>, est un [[poète]] et [[Prose|prosateur]] [[France|français]].
+
+== Biographie ==
+=== Un protégé de Gaston d'Orléans ===
+Fils d’un marchand de vins<ref name="Moreri1">Cette origine roturière lui fut souvent rappelée. Cf. la scène des gardes ivres chez le duc d'Orléans : {{Ouvrage | langue=fr | auteur1=[[Louis Moréri]] | titre=Le Grand Dictionnaire Historique | sous-titre=ou le mélange curieux du Sacré et Profane | volume=8 | titre volume=T-Z | lieu=Paris | éditeur=J.-Baptiste Coignard | année=1749 | passage=320 | titre chapitre=Voiture}}.</ref> qui suivait la cour, il fait ses études à Paris<ref name="etudes">On le voit en 1610 étudiant du [[Collège de Calvy]], sous un régent nommé Louis Liger. Cf. Moreri, {{opcit}}</ref> et gagne la protection de [[Gaston de France|Gaston d'Orléans]], frère du roi, en lui adressant une pièce de vers<ref name="Laudatio">''Laudatio funebris pia et felici memoria Henrici Magni dedicata'' (Paris, 1710).</ref> à l’âge de {{unité|16|ans}}. Ce prince le nomme contrôleur général de sa maison, puis [[introducteur des ambassadeurs]]. Le comte d’Avaux, dont il a été le condisciple, le met en relation avec plusieurs personnes de la haute société<ref name="Moreri2">Cf. Moreri, {{opcit}}</ref>.
+
+=== Un habitué de l'Hôtel de Rambouillet ===
+[[Claude d'Urre|Chaudebonne]] l’introduit à l’[[hôtel de Rambouillet]]. Il enseigne le beau langage et les belles manières aux habitués de cet hôtel dont il est le héros galant et badin, comme [[Jean-Louis Guez de Balzac|Guez de Balzac]] en est le héros sérieux. Quand il accompagne le duc d’Orléans, après la [[Journée des Dupes]], en [[Lorraine]], puis dans le [[Languedoc]], les épîtres qu’il envoie sont un événement dans le monde des beaux-esprits dont l’a séparé la politique. Il en écrit aussi d’[[Espagne]], où le prince l’a chargé d’une mission.
+
+=== Un protégé de Richelieu ===
+De retour à Paris, il est, en 1634, un des premiers membres de l’[[Académie française]], et se concilie tout à fait le cardinal de [[Armand Jean du Plessis de Richelieu|Richelieu]] par une [[lettre sur la prise de Corbie|lettre]] sur la [[Siège de Corbie|prise de Corbie]]<ref name="Moreri2"/>, qui est son {{nobr|chef-d’œuvre (1636)}}. Envoyé vers le grand-duc de Toscane en 1638 pour lui notifier la naissance du dauphin, il va jusqu’à [[Rome]], où il s’occupe d’un procès où se trouve [[Catherine de Rambouillet|Catherine de Vivonne, marquise de Rambouillet]]<ref name="Krajewska">Au sujet de la succession d'un Strozzi, qui avait institué Julie d'Angennes comme son héritière. Cf. à ce sujet {{Ouvrage|auteur1=Barbara Krajewska|titre=Les salons littéraires: De l'hôtel de Rambouillet... sans précaution|éditeur=[[éditions Jourdan]]|année=2018|pages totales=366|isbn=9782390093121}}.</ref>, et est élu membre de l’[[Accademia degli Umoristi|Académie des Humoristes]]<ref name="Moreri2"/>.
+
+Maître d’hôtel du roi en 1639, premier commis du comte d’Avaux en 1642, aux appointements de {{unité|4000|livres}}, il a encore une pension de {{unité|1000|écus}} que lui fait accorder la reine. Son revenu finit par monter à {{unité|18000|livres}}.
+
+=== Un Précieux ===
+[[Fichier:Vincent Voiture - Versailles MV 2892.png|vignette|Portrait posthume (huile sur toile ; vers 1685, coll. de l'Académie française).]]
+Il reste jusqu’à la fin de sa vie frivole et galant, n’ayant qu’une passion sérieuse : le jeu<ref name="Landon">D'après {{Ouvrage|nom1=Charles Paul Landon|lien auteur1=Charles Paul Landon|titre=Galerie historique des hommes les plus célèbres de tous les siècles|volume=II|éditeur=Treuttel et Würtz, pour l'Imprimerie des Annales du Musée|année=1805 (an III)|titre chapitre=Voiture}}.</ref>. Par son caractère, comme par son talent, Voiture est tout à fait propre à s’attirer la faveur des salons et à briller dans la société des beaux esprits de son époque qu’il emplit de sa renommée. Ses lettres y sont les oracles du goût et y font la mode de la prose.
+
+Ce [[courtisan]], à la poésie faite de recherche, de [[maniérisme]] et de galanterie, qui ne veut pas publier ses œuvres de son vivant, est considéré comme très habile dans les genres poétiques mineurs. Quant aux vers de bien, ils soulèvent des querelles et des partis puissants qui semblent près de faire à son sujet une [[Fronde (histoire)|Fronde]] littéraire. Son ''Sonnet à Uranie'', opposé à celui de ''Job'' par [[Isaac de Benserade|Benserade]], divise le monde en ''jobelins'' et ''uranistes'' lors de la [[querelle des jobelins et des uranistes]], qui montre sous un nouveau jour l’humeur belliqueuse d'[[Anne-Geneviève de Bourbon-Condé]], qui est à la tête de ses partisans.
+
+Son sonnet de ''[[Sonnets pour la Belle matineuse|la Belle Matineuse]]'', opposé à celui de [[Claude Malleville|Malleville]] sur le même sujet, comme un diamant à une perle, est un échantillon de l’une de ses manières :
+''<poem>
+{{début citation}}Des portes du matin l’amante de Céphale
+Ses roses épandait dans le milieu des airs,
+Et jetait sur les cieux nouvellement ouverts
+Ces traits d’or et d’azur qu’en naissant elle étale,
+
+Quand la nymphe divine, à mon repos fatale,
+Apparut, et brilla de tant d’attraits divers
+Qu’il semblait qu’elle seule éclairait l’univers
+Et remplissait de feu la rive orientale.
+
+Le soleil, se hâtant pour la gloire des cieux,
+Vint opposer sa flamme à l’éclat de ses yeux,
+Et prit tous les rayons dont l’Olympe se dore.
+
+L’onde, la terre et l’air s’allumaient alentour,
+Mais auprès de Philis on le prit pour l’aurore,
+Et l’on crut que Philis était l’astre du jour.{{fin citation}}
+</poem>''
+Voiture, dont les écrits sont représentatifs de la [[préciosité]], prend volontiers un ton moins pompeux. Ce n’est souvent qu’un rimeur de ruelles, un mondain pour qui la littérature n’est qu’un passe-temps, mais dont toute la cour répète les chansonnettes, ses ''Lanturlu'' et ses ''Landriry'' :
+''<poem>
+{{début citation}}L’on jugerait par la blancheur
+De Bourbon, et par sa fraîcheur,
+:Landrirette,
+Qu’elle a pris naissance des lys,
+:Landriry.{{fin citation}}
+</poem>''
+Mais c’est dans le [[Rondeau (poésie)|rondeau]] que Voiture, en tant que poète, excelle. On cite celui qui a pour [[Refrain (poésie)|refrain]] ou [[clausule]] : « Ma foi, c’est fait », et qui donne à la fois la règle et l’exemple du genre :
+
+''<poem>
+{{début citation}}Ma foi, c’est fait de moi, car Isabeau
+M’a conjuré de lui faire un rondeau.
+Cela me met en une peine extrême.
+Quoi ! treize vers, huit en eau, cinq en ême
+Je lui ferais aussitôt un bateau.
+
+En voila cinq pourtant en un monceau.
+Faisons-en sept en invoquant Brodeau,
+Et puis mettons, par quelque stratagème :
+::Ma foi, c’est fait.
+
+Si je pouvais encor de mon cerveau
+Tirer cinq vers, l’ouvrage serait beau ;
+Mais cependant je suis dedans l’onzième,
+Et ci je crois que je fais le douzième ;
+En voilà treize ajustés au niveau.
+::Ma foi, c’est fait.{{fin citation}}
+</poem>''
+
+Assez prétentieux de sa nature, les aristocrates qu’il côtoie ne se font pas faute de le remettre, à l’occasion, à sa place en lui rappelant sa condition de fils de marchand de vins<ref name="Moreri1"/>. On cite ainsi le mot de [[Marie Bruneau des Loges|{{Mme}} des Loges]] à propos d’un de ses [[proverbe]]s : « Celui-là ne vaut rien, ''percez''-nous en d’un autre<ref name="Pellisson">Cf. [[Paul Pellisson]], ''Histoire de l'Académie'' ; anecdote citée par Voltaire dans ''Le Temple du Goût''.</ref> ».
+
+== Postérité de son œuvre ==
+La réputation de Voiture lui survit et, jusqu’à la fin du {{s-|XVII}}, va encore jusqu’à l’engouement. La querelle de [[Paul Thomas de Girac|Girac]] et de [[Pierre Costar|Costar]] à son sujet a un long retentissement. [[Nicolas Boileau|Boileau]] parle de lui plus d’une fois d’un ton élogieux qui contraste avec sa sévérité ordinaire. [[Madame de Sévigné]] dit : « Tant pis pour ceux qui ne l’entendent pas ! » Le difficile est en effet d’entendre Voiture, avec ses [[Pointe (littérature)|pointes]], ses [[Jeu de mots|jeux de mots]], ses [[équivoque]]s, son [[Citation (littérature)|usage de la citation]]<ref>{{Article|auteur1=Pierre Lyraud|titre=Liaison et chaleur. Résistances de la rhétorique de la citation au XVIIe siècle|périodique=[[Études françaises (revue)|Études françaises]]|volume=61|numéro=1|pages=48 ''sqq.''|date=2025|lire en ligne=https://www.erudit.org/fr/revues/etudfr/2025-v61-n1-etudfr010297/1120551ar/}}</ref>, et ses continuels efforts d’esprit. Ce que les lettres de son époque trouvent chez lui ingénieux, joli et charmant, peut échapper ou choquer.
+
+Voiture a néanmoins une influence notable sur la poésie française. Tandis que Guez de Balzac la corrige par la rhétorique et la noblesse, Voiture l’assouplit et commence à lui donner la légèreté des tours, la facilité de l’expression.
+
+Les ''Œuvres'' de Voiture ne sont réunies qu’après sa mort (Paris, 1650, [[in-quarto|in-4°]]) et seront fréquemment rééditées jusqu’en 1745.
+
+== Œuvres ==
+* ''Poème La Belle Matineuse'' ([[1635]])
+* ''[[Lettre sur la prise de Corbie]]'' ([[1636]])
+* ''Lettre de la carpe au brochet'' ([[1643]])
+* ''Épître à Monseigneur le Prince sur son retour d'Allemagne'' ([[1645]]-[[1648]])
+* ''Sonnet d'Uranie'' ([[1647]])
+* ''Poésies de M. de Voiture'' (posthume, [[1650]])
+* ''Les œuvres de M. de Voiture'' (posthume, A. Courbé Paris 1650)<ref>[http://cataloguelabs.bnf.fr/ark:/12148/cb31600371w Consulter ''Les œuvres de M. de Voiture''] sur le site de la [[Bibliothèque nationale de France|BnF]].</ref>
+* ''Lettres de Voiture'' (posthume, [[1729]])
+* ''Lettres et poésies'' (édition posthume établie par [[Abdolonyme Ubicini]], [[1855]])
+* ''Poésies'' (2 volumes, édition posthume établie par H. Lafay, [[1971]])
+*''Lettres (1625-1648)'' édition établie et commentée par Sophie Rollin, Paris, Honoré Champion, 2013.
+*''Entretiens'' (avec [[Pierre Costar]]), Éditrice scientifique Cécile Tardy, Paris, Classiques Garnier, 2013.
+
+== Notes et références ==
+
+=== Notes ===
+{{Références|groupe=Note|taille=30}}
+
+=== Références ===
+{{Références|taille=30|références=}}
+
+== Annexes ==
+{{Autres projets|commons=Category:Vincent Voiture}}
+{{Autres projets|wikisource = Vincent Voiture}}
+
+=== Bibliographie ===
+* ''Vincent Voiture de l'Académie française'', dans [[Charles Perrault]], ''Les Hommes illustres qui ont paru en France pendant ce siècle'', chez Antoine Dezallier, 1697, tome 1, {{p.|73-74}} [https://gallica.bnf.fr/ark:/12148/bpt6k96422473/f169.item.zoom (''lire en ligne'')]
+* [[Gustave Vapereau]], ''Dictionnaire universel des littératures'', Paris, Hachette, 1876, {{p.|2047-8}}
+* {{article |auteur=Bertrand Cuvelier |titre=Sur les pas de l'Amiénois Vincent Voiture |périodique=Histoire et traditions du Pays des Coudriers |numéro=35 |date=novembre 2007 |lire en ligne=http://www.coudriers.info/auteurs_31_40.html |consulté le=}}
+* [http://www.facealauteur.com/auteurs/desBrosses02/desbrosses02.htm Daniel des Brosses]
+
+=== Liens externes ===
+{{Liens}}
+
+{{Palette
+ |{{Palette Succession/Académie française|avant=Premier membre|Numéro=33|Période=1634-1648|après=[[Eudes de Mézeray]]}}
+}}
+{{Portail|littérature française|Poésie|Académie française|France du Grand Siècle}}
+
+{{DEFAULTSORT:Voiture, Vincent}}
+[[Catégorie:Étudiant de l'université de Paris]]
+[[Catégorie:Écrivain français du XVIIe siècle]]
+[[Catégorie:Préciosité]]
+[[Catégorie:Membre de l'Académie française]]
+[[Catégorie:Membre de l'Accademia degli Umoristi]]
+[[Catégorie:Naissance en février 1597]]
+[[Catégorie:Naissance à Amiens]]
+[[Catégorie:Décès en mai 1648]]
+[[Catégorie:Décès à Paris]]
+[[Catégorie:Décès à 51 ans]]
+[[Catégorie:Éponyme d'un objet céleste]]
+[[Catégorie:Écrivain picard]]
+[[Catégorie:Personnalité inhumée dans l'église Saint-Eustache de Paris]]

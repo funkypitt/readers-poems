@@ -1,0 +1,31 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=The%20Vicar%20of%20Wakefield
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed)
+
+←
+
+The Vicar of Wakefield (1766)
+by Oliver Goldsmith
+
+→
+
+sister projects: Wikipedia article, Wikidata item
+
+First published anonymously in 1766, in two volumes; this transcription is of the first edition.
+
+4732312The Vicar of Wakefield1766Oliver Goldsmith
+
+Volumes (not listed in original)
+
+Volume I.
+
+Volume II.
+
+This work was published before January 1, 1931, and is in the public domain worldwide because the author died at least 100 years ago.
+
+Public domainPublic domainfalsefalse
+
+Authority control
+Wikidata item: Q134979002
+
+English Wikisource: 4732312

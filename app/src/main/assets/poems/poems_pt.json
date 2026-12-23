@@ -114,13 +114,14 @@
     "author": "António Ferreira",
     "authorBirth": 1528,
     "authorDeath": 1569,
-    "year": null,
-    "collection": "",
+    "year": 1598,
+    "collection": "Poemas Lusitanos",
     "era": "renascimento_maneirismo",
     "style": "ode_hino",
     "text": "A vós só canto, espritos bem-nascidos,\nA vós e às Musas ofereço a lira;\nAo Amor meus ais e meus gemidos,\nCompostos do seu fogo e da sua ira.\n\nEm vossos peitos sãos, limpos ouvidos\nCaiam meus versos quais me Febo inspira!\nEu desta glória só fico contente:\nQue a minha terra amei e a minha gente!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-008",
@@ -361,13 +362,14 @@
     "author": "Manuel Maria Barbosa du Bocage",
     "authorBirth": 1765,
     "authorDeath": 1805,
-    "year": null,
+    "year": 1791,
     "collection": "Poesias",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Importuna Razão, não me persigas;\nCesse a ríspida voz que em vão murmura,\nSe a lei de Amor, se a força da ternura\nNem domas, nem contrastas, nem mitigas:\n\nSe acusas os mortais e os não abrigas,\nSe, conhecendo o mal, não dás a cura,\nDeixa-me apreciar minha loucura;\nImportuna Razão, não me persigas.\n\nÉ teu fim, teu projeto encher de pejo\nEsta alma, frágil vítima daquela\nQue, injusta e vária, noutros laços vejo:\n\nQueres que fuja de Marília bela,\nQue a maldiga, a desdenhe; e o meu desejo\nÉ carpir, delirar, morrer por ela.",
     "source": "https://archive.org/download/poesias00bocagoog/poesias00bocagoog_djvu.txt",
-    "sourceYear": 1853
+    "sourceYear": 1853,
+    "yearCirca": true
   },
   {
     "id": "pt-023",
@@ -462,13 +464,14 @@
     "author": "António Nobre",
     "authorBirth": 1867,
     "authorDeath": 1900,
-    "year": null,
+    "year": 1898,
     "collection": "",
     "era": "simbolismo_decadentismo",
     "style": "soneto",
     "text": "Pudessem suas mãos cobrir meu rosto,\nFechar-me os olhos e compor-me o leito,\nQuando, sequinho, as mãos em cruz no peito,\nEu me for viajar para o Sol-posto.\n\nDe modo que me faça bom encosto,\nO travesseiro comporá com jeito.\nE eu tão feliz! — Por não estar afeito,\nHei de sorrir, Senhor, quase com gosto.\n\nAté com gosto, sim! Que faz quem vive\nÓrfão de mimos, viúvo de esperanças,\nSolteiro de venturas que não tive?\n\nAssim irei dormir com as crianças,\nQuase como elas, quase sem pecados…\nE acabarão enfim os meus cuidados.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-029",
@@ -562,13 +565,14 @@
     "author": "Nicolau Tolentino",
     "authorBirth": 1740,
     "authorDeath": 1811,
-    "year": null,
-    "collection": "",
+    "year": 1801,
+    "collection": "Obras Poéticas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Vai, mísero cavalo lazarento,\nPastar longas campinas livremente!\nNão percas tempo enquanto to consente\nDe magros cães faminto ajuntamento!\n\nEsta sela, teu único ornamento,\nPara sinal de minha dor veemente,\nDe torto prego ficará pendente —\nDespojo inútil do inconstante vento.\n\nMorre em paz! que em havendo algum dinheiro\nHei de mandar, em honra de teu nome,\nAbrir em negra pedra este letreiro:\n\n«Aqui piedoso entulho os ossos come\nDo mais fiel, mais rápido sendeiro,\nQue fora eterno… a não morrer de fome.»",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-035",
@@ -896,8 +900,8 @@
     "author": "Gonçalves Crespo",
     "authorBirth": 1846,
     "authorDeath": 1883,
-    "year": null,
-    "collection": "",
+    "year": 1882,
+    "collection": "Noturnos",
     "era": "realismo_parnasianismo",
     "style": "soneto",
     "text": "Quando se fez ao largo a nave escura,\nNa praia essa mulher ficou chorando,\nNo doloroso aspeto figurando\nA lacrimosa estátua da amargura.\n\nDos céus a curva era tranquila e pura;\nDos gementes alcíones o bando\nVia-se ao longe, em círculo, voando\nDos mares sobre a cérula planura.\n\nNas ondas se atufara o sol radioso,\nE a lua sucedera, astro mavioso,\nDe alvor banhando os alcantis das fragas…\n\nE aquela pobre mãe, não dando conta\nQue o sol morrera, e que o luar desponta,\nA vista embebe na amplidão das vagas…",
@@ -1322,8 +1326,8 @@
     "author": "Almeida Garrett",
     "authorBirth": 1799,
     "authorDeath": 1854,
-    "year": null,
-    "collection": "",
+    "year": 1853,
+    "collection": "Folhas Caídas",
     "era": "romantismo",
     "style": "cancao_redondilha",
     "text": "Era assim; tinha esse olhar,\nA mesma graça, o mesmo ar;\nCorava da mesma cor\nAquela visão que eu vi\nQuando eu sonhava de amor,\nQuando em sonhos me perdi.\n\nToda assim: o porte altivo,\nO semblante pensativo,\nE uma suave tristeza\nQue por toda ela descia\nComo um véu que lhe envolvia,\nQue lhe adoçava a beleza.\n\nEra assim: o seu falar\n(Ingénuo e quase vulgar)\nTinha o poder da razão\nQue penetra, não seduz;\nNão era fogo, era luz\nQue mandava ao coração.\n\nNos olhos tinha esse lume,\nNo seio o mesmo perfume,\nUm cheiro a rosas celestes,\nRosas brancas, puras, finas,\nViçosas como boninas,\nSingelas sem ser agrestes.\n\nMas não és tu… ai! não és!\nToda a ilusão se desfez.\nNão és aquela que eu vi,\nNão és a mesma visão…\nQue essa… tinha coração!\nTinha, que eu bem lho senti!",
@@ -1339,13 +1343,14 @@
     "author": "Nicolau Tolentino",
     "authorBirth": 1740,
     "authorDeath": 1811,
-    "year": null,
-    "collection": "",
+    "year": 1801,
+    "collection": "Obras Poéticas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Chaves na mão, melena desgrenhada,\nBatendo o pé na casa, a mãe ordena\nQue o furtado colchão, fofo e de pena,\nA filha o ponha ali, ou a criada.\n\nA filha, moça esbelta e aperaltada,\nLhe diz co’a doce voz que o ar serena:\n«Sumiu-se-lhe um colchão: é forte pena!\nOlhe não fique a casa arruinada!»\n\n«Tu respondes-me assim? Tu zombas disto?\nTu cuidas que, por ter pai embarcado,\nJá a mãe não tem mãos?» E, dizendo isto,\n\nArremete-lhe à cara e ao penteado;\nEis senão quando — caso nunca visto! —\nSai-lhe o colchão de dentro do toucado!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-081",
@@ -1439,13 +1444,14 @@
     "author": "Gonçalves Crespo",
     "authorBirth": 1846,
     "authorDeath": 1883,
-    "year": null,
+    "year": 1871,
     "collection": "",
     "era": "realismo_parnasianismo",
     "style": "elegia",
     "text": "Para alguém sou o lírio entre os abrolhos,\nE tenho as formas ideais do Cristo;\nPara alguém sou a vida e a luz dos olhos,\nE, se na terra existe, é porque existo.\n\nEsse alguém, que prefere ao namorado\nCantar das aves minha rude voz,\nNão és tu, anjo meu idolatrado!\nNem, meus amigos, é nenhum de vós!\n\nQuando alta noite me reclino e deito,\nMelancólico, triste e fatigado,\nEsse alguém abre as asas no meu leito —\nE o meu sono desliza perfumado.\n\nChovam bênçãos de Deus sobre a que chora\nPor mim além dos mares! Esse alguém\nÉ de meus dias a esplendente aurora:\nÉs tu, doce velhinha, ó minha Mãe!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-087",
@@ -1634,7 +1640,7 @@
     "author": "Alexandre Herculano",
     "authorBirth": 1810,
     "authorDeath": 1877,
-    "year": null,
+    "year": 1838,
     "collection": "Poesias",
     "era": "romantismo",
     "style": "ode_hino",
@@ -1668,14 +1674,15 @@
     "author": "Airas Nunes",
     "authorBirth": 1230,
     "authorDeath": 1293,
-    "year": null,
+    "year": 1284,
     "collection": "",
     "era": "trovadorismo",
     "style": "cancao_redondilha",
     "text": "Bailemos nos ja todas, todas, ai amigas,\nso aquestas avelaneiras frolidas,\ne quen for velida como nos velidas,\nse amigo amar,\nso aquestas avelaneiras frolidas\nverrá bailar.\n\nBailemos nos ja todas, todas, ai irmanas,\nso aqueste ramo destas avelanas,\ne quen for louçana como nos louçanas,\nse amigo amar,\nso aqueste ramo destas avelanas\nverrá bailar.\n\nPor Deus, ai amigas, mentr’al non fazemos,\nso aqueste ramo frolido bailemos,\ne quen ben parecer como nos parecemos,\nse amigo amar,\nso aqueste ramo so que nos bailamos\nverrá bailar.",
     "source": "https://archive.org/download/oxfordbookofport0000aubr/oxfordbookofport0000aubr_djvu.txt",
     "sourceYear": 1925,
-    "medievalEdition": true
+    "medievalEdition": true,
+    "yearCirca": true
   },
   {
     "id": "pt-101",
@@ -1815,13 +1822,14 @@
     "author": "Diogo Bernardes",
     "authorBirth": 1530,
     "authorDeath": 1605,
-    "year": null,
+    "year": 1596,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "Horas breves de meu contentamento,\nNunca me pareceu, quando vos tinha,\nQue vos visse tornadas tão asinha\nEm tão compridos dias de tormento.\n\nAquelas torres que fundei no vento,\nO vento mas levou, que as sostinha;\nDo mal que me ficou a culpa é minha,\nPois sobre cousas vãs fiz fundamento.\n\nAmor com brandas mostras aparece,\nTudo possível faz, tudo assegura,\nMas logo no melhor desaparece.\n\nÓ cegueira tamanha! ó desventura!\nPor um pequeno bem que desfalece\nAventurar um bem que sempre dura!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-110",
@@ -2014,8 +2022,8 @@
     "author": "D. Francisco Manuel de Melo",
     "authorBirth": 1608,
     "authorDeath": 1666,
-    "year": null,
-    "collection": "",
+    "year": 1665,
+    "collection": "Obras Métricas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Vi eu um dia a Morte andar folgando\nPor um campo de vivos que a não viam;\nOs velhos, sem saber o que faziam,\nA cada passo nela iam topando.\n\nNa mocidade os moços confiando,\nIgnorantes da morte, a não temiam:\nTodos cegos, nenhuns se lhe desviam;\nEla a todos com o dedo os vai contando.\n\nEntão quis disparar, e os olhos cerra;\nTirou, e errou. Eu, vendo seus empregos\nTão sem ordem, bradei: «Tem-te, homicida!»\n\nVoltou-se e respondeu: «Tal vai de guerra:\nSe vós todos andais comigo cegos,\nQue esperais que convosco ande advertida?»",
@@ -2065,13 +2073,14 @@
     "author": "Manuel Maria Barbosa du Bocage",
     "authorBirth": 1765,
     "authorDeath": 1805,
-    "year": null,
+    "year": 1797,
     "collection": "",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Em sórdida masmorra aferrolhado,\nDe cadeias aspérrimas cingido,\nPor ferozes contrários perseguido,\nPor línguas impostoras criminado;\n\nOs membros quase nus, o aspeto honrado\nPor vil boca e vil mão roto e cuspido,\nSem ver um só mortal compadecido\nDe seu funesto, rigoroso estado;\n\nO penetrante e bárbaro instrumento\nDe atroz, violenta, inevitável morte\nOlhando já na mão do algoz cruento:\n\nInda assim não maldiz a iníqua sorte,\nInda assim tem prazer, sossego, alento\nO sábio verdadeiro, o justo, o forte.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-125",
@@ -2115,13 +2124,14 @@
     "author": "Pedro António Correia Garção",
     "authorBirth": 1724,
     "authorDeath": 1772,
-    "year": null,
+    "year": 1778,
     "collection": "",
     "era": "barroco_arcadismo",
     "style": "ode_hino",
     "text": "Já no roxo oriente branqueando\nAs prenhes velas da troiana frota\nEntre as vagas azuis do mar dourado\nSobre as asas dos ventos se escondiam.\nA misérrima Dido\nPelos paços reais vaga ululando,\nCo’os turvos olhos inda em vão procura\nO fugitivo Eneias.\nSó ermas ruas, só desertas praças\nA recente Cartago lhe apresenta:\nCom medonho fragor na praia nua\nFremem de noite as solitárias ondas;\nE nas douradas grimpas\nDas cúpulas soberbas\nPiam noturnas agoureiras aves.\nDo marmóreo sepulcro\nAtónita imagina\nQue mil vezes ouvia as frias cinzas\nDo defunto Siqueu com débeis vozes,\nSuspirando chamar: «Elisa, Elisa!»\nD’Orco aos tremendos Numes\nSacrifícios prepara;\nMas viu esmorecida\nEm torno dos turícremos altares\nNegra escuma ferver nas ricas taças,\nE o derramado vinho\nEm pélagos de sangue converter-se.\n\nFrenética delira:\nPálido o rosto lindo,\nA madeixa subtil desentrançada,\nJá com trémulo pé entra sem tino\nNo ditoso aposento,\nOnde do infido amante\nOuviu enternecida\nMagoados suspiros, brandas queixas.\nAli as cruéis Parcas lhe mostraram\nAs ilíacas roupas, que pendentes\nDo tálamo dourado descobriam\nO lustroso pavês, a teucra espada.\nCom a convulsa mão súbito arranca\nA lâmina fulgente da bainha,\nE sobre o duro ferro penetrante\nArroja o tenro cristalino peito;\nE em borbotões de espuma murmurando\nO quente sangue da ferida salta;\nDe roxas espadanas rociadas\nTremem da sala as dóricas colunas.\n\nTrês vezes tenta erguer-se,\nTrês vezes desmaiada sobre o leito\nO corpo revolvendo, ao céu levanta\nOs macerados olhos.\nDepois, atenta na lustrosa malha\nDo prófugo Dardânio,\nEstas últimas vozes repetia,\nE os lastimosos lúgubres acentos\nPelas áureas abóbadas voando\nLongo tempo depois gemer se ouviram:\n\n«Doces despojos\nTão bem logrados\nDos olhos meus,\nEnquanto os fados,\nEnquanto Deus\nO consentiam,\nDa triste Dido\nA alma aceitai!\nDestes cuidados\nMe libertai!\nDido infelice\nAssaz viveu:\nD’alta Cartago\nO muro ergueu.\nAgora nua,\nJá de Caronte,\nA sombra sua\nNa barca feia,\nDe Flegetonte\nA negra veia\nSurcando vai.»",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-128",
@@ -2249,14 +2259,15 @@
     "author": "Dom Dinis",
     "authorBirth": 1261,
     "authorDeath": 1325,
-    "year": null,
+    "year": 1279,
     "collection": "",
     "era": "trovadorismo",
     "style": "cancao_redondilha",
     "text": "Quer’eu en maneyra de proençal\nFazer agora um cantar d’amor,\nE querrey muyt’y loar minha senhor,\nA quen prez, nen fremosura non fal,\nNen bondade, e mays vos direy en\nTanto a fez deos conprida de ben\nQue mays que todas las do mundo val\n\nCa minha senhor quiso deos fazer tal,\nQuando a fez, que a fez sabedor\nDe todo ben, e de muy gram valor,\nE con todest’é muy comunal\nAly hu deve; er deu lhi bon sen,\nE desy non lhi fez pouco de ben,\nQuando non quis que lh’outra foss’igual.\n\nCa en minha senhor nunca deos pos mal,\nMays pos hi prez e beldad’e loor,\nE falar mui ben, e rijr melhor\nQue outra mulher, desy é leal\nMuyto, e por esto non sey oj’eu quen\nPossa conpridamente no seu ben\nFalar, ca non a, tra lo seu ben, al.",
     "source": "https://archive.org/download/cancioneirodelre00dini/cancioneirodelre00dini_djvu.txt",
     "sourceYear": 1847,
-    "medievalEdition": true
+    "medievalEdition": true,
+    "yearCirca": true
   },
   {
     "id": "pt-136",
@@ -2495,13 +2506,14 @@
     "author": "Francisco Rodrigues Lobo",
     "authorBirth": 1580,
     "authorDeath": 1621,
-    "year": null,
+    "year": 1601,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "Formoso Tejo meu, quão diferente\nTe vejo e vi, me vês agora e viste:\nTurvo te vejo a ti, tu a mim triste,\nClaro te vi eu já, tu a mim contente.\n\nA ti foi-te trocando a grossa enchente\nA quem teu largo campo não resiste;\nA mim trocou-me a vista em que consiste\nO meu viver contente ou descontente!\n\nJá que somos no mal participantes,\nSejamo-lo no bem. Oh quem me dera\nQue fôssemos em tudo semelhantes!\n\nLá virá então a fresca primavera:\nTu tornarás a ser quem eras dantes,\nEu não sei se serei quem dantes era.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-151",
@@ -2545,13 +2557,14 @@
     "author": "Manuel Maria Barbosa du Bocage",
     "authorBirth": 1765,
     "authorDeath": 1805,
-    "year": null,
-    "collection": "",
+    "year": 1791,
+    "collection": "Rimas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Camões, grande Camões, quão semelhante\nAcho teu fado ao meu, quando os cotejo!\nIgual causa nos fez, perdendo o Tejo,\nArrostar co’o sacrílego gigante:\n\nComo tu, junto ao Ganges sussurrante,\nDa penúria cruel no horror me vejo;\nComo tu, gostos vãos, que em vão desejo,\nTambém carpindo estou, saudoso amante.\n\nLudíbrio, como tu, da sorte dura,\nMeu fim demando ao Céu, pela certeza\nDe que só terei paz na sepultura.\n\nModelo meu tu és… Mas, ó tristeza!…\nSe te imito nos trances da ventura,\nNão te imito nos dons da Natureza!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-154",
@@ -2612,13 +2625,14 @@
     "author": "José Simões Dias",
     "authorBirth": 1844,
     "authorDeath": 1899,
-    "year": null,
+    "year": 1877,
     "collection": "",
     "era": "romantismo",
     "style": "elegia",
     "text": "Um dia frei Manuel das Bentas Chagas\nLimpava às sujas mangas da batina\nDo seu teimoso pranto as grossas bagas,\nSentado à sombra de uma velha ruína.\n\nRuíra, há muitos anos o convento,\nOnde ledo passara a mocidade,\nE vinha agora ali, por seu tormento\nCurtir as agras dores da saudade.\n\n«Frei Manuel, (lhe pergunto) que pesares\nTurvam teu rosto que em tal pranto lavas?\nTens culpa que ruíssem os altares\nDo templo, onde ao Deus vivo celebravas?\n\nNão tens culpa, bem sei, choras os danos\nDa santa religião, pois viste um dia\nO que fora trabalho de mil anos\nCair às mãos da ignara hipocrisia?»\n\nFrei Manuel me responde: — Esse tão belo\nTempo da vida asceta não lamento;\nChoro, sim, mas por ver o carmatelo\nNão respeitar a adega do convento.",
     "source": "https://www.gutenberg.org/ebooks/70764",
-    "sourceYear": 1877
+    "sourceYear": 1877,
+    "yearCirca": true
   },
   {
     "id": "pt-158",
@@ -2759,13 +2773,15 @@
     "author": "Francisco de Sá de Miranda",
     "authorBirth": 1481,
     "authorDeath": 1558,
-    "year": null,
+    "year": 1595,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
     "text": "Saudade minha,\nQuando vos veria?\n\nPor terra já assim\nTudo, em tal mudança!\nQue faz ainda aqui\nMinha esperança?\nA minha lembrança?\nA minha porfia,\nQue mais aporfia?\n\nQue faz um desejo\nTão desenganado?\nQue faz o sobejo\nDeste meu cuidado,\nComigo apartado\nQuando anoitecia,\nQuando amanhecia?\n\nSaudade e suspeitas\nA torto e a direito!\nNão sereis desfeitas\nQuando eu for desfeito!\nInda frio o peito,\nInda a língua fria,\nPor vós bradaria.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-166",
@@ -2873,14 +2889,15 @@
     "author": "Dom Dinis",
     "authorBirth": 1261,
     "authorDeath": 1325,
-    "year": null,
+    "year": 1279,
     "collection": "",
     "era": "trovadorismo",
     "style": "cancao_redondilha",
     "text": "Ai flores, ai flores do verde pino,\nse sabedes novas do meu amigo!\nAi Deus, e u é?\n\nAi flores, ai flores do verde ramo,\nse sabedes novas do meu amado!\nAi Deus, e u é?\n\nSe sabedes novas do meu amigo,\naquel que mentio do que pos comigo?\nAi Deus, e u é?\n\nSe sabedes novas do meu amado,\naquel que mentio do que m’a jurado?\nAi Deus, e u é?\n\nVos preguntades polo voss’amigo,\ne eu ben vos digo que é san’e vivo.\nAi Deus, e u é?\n\nVos preguntades polo voss’amado,\ne eu ben vos digo que é viv’e sano.\nAi Deus, e u é?\n\nE eu ben vos digo que é san’e vivo,\ne será vosc’ant’o prazo saido.\nAi Deus, e u é?\n\nE eu ben vos digo que é viv’e sano,\ne será vosc’ant’o prazo passado.\nAi Deus, e u é?",
     "source": "https://archive.org/download/oxfordbookofport0000aubr/oxfordbookofport0000aubr_djvu.txt",
     "sourceYear": 1925,
-    "medievalEdition": true
+    "medievalEdition": true,
+    "yearCirca": true
   },
   {
     "id": "pt-173",
@@ -3024,8 +3041,8 @@
     "author": "Narcisa Amália",
     "authorBirth": 1852,
     "authorDeath": 1924,
-    "year": null,
-    "collection": "",
+    "year": 1872,
+    "collection": "Nebulosas",
     "era": "romantismo",
     "style": "elegia",
     "text": "Minh’alma é como a rola gemedora\nQue delira, palpita, arqueja e chora,\nNa folhagem sombria da mangueira;\nComo um cisne gentil de argênteas plumas,\nQue falece de amor sobre as espumas\nA soluçar a queixa derradeira.\n\nMeu coração é o lótus do Oriente,\nQue desmaia aos langores do ocidente,\nImplorando do orvalho as lácteas pérolas;\nE na penumbra pálida se inclina,\nE murmura rolando na campina:\n— Ó brisa, me transporta às plagas cérulas.\n\nAi, quero nos jardins da adolescência\nEsquecer-me das urzes da existência,\nNectarizar o fel de acerbas dores!\nDepois… remontarei ao paraíso,\nNos lábios tendo os lírios do sorriso,\nSobre as asas dos místicos amores.",
@@ -3139,13 +3156,14 @@
     "author": "Manuel Maria Barbosa du Bocage",
     "authorBirth": 1765,
     "authorDeath": 1805,
-    "year": null,
-    "collection": "",
+    "year": 1791,
+    "collection": "Rimas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Magro, de olhos azuis, carão moreno,\nBem servido de pés, meão na altura,\nTriste de facha, o mesmo de figura,\nNariz alto no meio, e não pequeno;\n\nIncapaz de assistir num só terreno,\nMais propenso ao furor do que à ternura,\nBebendo em níveas mãos por taça escura\nDe zelos infernais letal veneno;\n\nDevoto incensador de mil deidades\n(Digo, de moças mil) num só momento,\nE somente no altar amando os frades:\n\nEis Bocage, em quem luz algum talento;\nSaíram dele mesmo estas verdades\nNum dia em que se achou mais pachorrento.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-189",
@@ -3253,13 +3271,14 @@
     "author": "Gil Vicente",
     "authorBirth": 1465,
     "authorDeath": 1536,
-    "year": null,
-    "collection": "",
+    "year": 1526,
+    "collection": "Breve Sumário da História de Deus",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
     "text": "Adorai, montanhas,\nO Deus das alturas!\nTambém as verduras!\n\nAdorai, desertos\nE serras floridas,\nO Deus dos secretos,\nO Senhor das vidas!\nRibeiras crescidas,\nLouvai nas alturas\nDeus das criaturas!\n\nLouvai, arvoredos\nDe fruto prezado!\nDigam os penedos:\nDeus seja louvado!\nE louve meu gado\nNestas verduras\nO Deus das alturas!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-196",
@@ -3352,13 +3371,15 @@
     "author": "Luís de Camões",
     "authorBirth": 1524,
     "authorDeath": 1580,
-    "year": null,
+    "year": 1595,
     "collection": "Rimas",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "Um mover d’olhos, brando e piedoso,\nSem ver de quê; um riso brando e honesto,\nQuase forçado; um doce e humilde gesto,\nDe qualquer alegria duvidoso;\n\nUm despejo quieto e vergonhoso;\nUm repouso gravíssimo e modesto;\nUma pura bondade, manifesto\nIndício da alma, limpo e gracioso;\n\nUm encolhido ousar; uma brandura;\nUm medo sem ter culpa; um ar sereno;\nUm longo e obediente sofrimento:\n\nEsta foi a celeste formosura\nDa minha Circe, e o mágico veneno\nQue pôde transformar meu pensamento.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-202",
@@ -3451,7 +3472,7 @@
     "author": "Gil Vicente",
     "authorBirth": 1465,
     "authorDeath": 1536,
-    "year": null,
+    "year": 1527,
     "collection": "Auto da Serra da Estrela",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
@@ -3763,8 +3784,8 @@
     "author": "Gil Vicente",
     "authorBirth": 1465,
     "authorDeath": 1536,
-    "year": null,
-    "collection": "",
+    "year": 1518,
+    "collection": "Auto da Barca do Purgatório",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
     "text": "Remando vão remadores\nBarca de grande alegria;\nO patrão que a guiava\nFilho de Deus se dizia;\nAnjos eram os remeiros,\nQue remavam à porfia.\n\nEstandarte, d’esperança:\nÓ quão bem que parecia!\nO masto da fortaleza\nComo cristal reluzia;\nA vela, com fé cosida,\nTodo o mundo esclarecia.\nA ribeira mui serena,\nQue nenhum vento bolia!",
@@ -4148,13 +4169,14 @@
     "author": "Francisco Rodrigues Lobo",
     "authorBirth": 1580,
     "authorDeath": 1621,
-    "year": null,
+    "year": 1601,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
     "text": "Descalça vai para a fonte\nLianor pela verdura!\nVai formosa, e não segura.\n\nA talha leva pedrada,\nPucarinho de feição,\nSaia de cor de limão,\nBeatilha soqueixada.\nCantando de madrugada,\nPisa as flores na verdura:\nVai formosa, e não segura.\n\nLeva na mão a rodilha,\nFeita da sua toalha;\nCom uma sustenta a talha,\nErgue com outra a fraldilha.\nMostra os pés por maravilha,\nQue a neve deixam escura:\nVai formosa, e não segura.\n\nAs flores por onde passa,\nSe o pé lhe acerta de pôr,\nFicam de inveja sem cor\nE de vergonha com graça.\nQualquer pegada que faça\nFaz florescer a verdura:\nVai formosa, e não segura.\n\nNão na ver o sol lhe val\nPor não ter novo inimigo;\nMas ela corre perigo\nSe na fonte se vê tal.\nDescuidada deste mal,\nSe vai ver na fonte pura:\nVai formosa, e não segura!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-250",
@@ -4230,13 +4252,15 @@
     "author": "Francisco de Sá de Miranda",
     "authorBirth": 1481,
     "authorDeath": 1558,
-    "year": null,
+    "year": 1595,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "O sol é grande, caem co’a calma as aves\nDo tempo em tal sazão que sói de ser fria:\nEsta água, que d’alto cai, acordar-me-ia\nDo sono não, mas de cuidados graves.\n\nÓ coisas todas vãs, todas mudáves,\nQual é o coração que em vós confia?\nPassando um dia vai, passa outro dia,\nIncertos todos mais que ao vento as naves!\n\nEu vi já por aqui sombras e flores,\nVi águas e vi fontes e vi verdura,\nAs aves vi cantar todas d’amores.\n\nMudo e seco é já tudo e de mistura! —\nTambém fazendo m’eu fui d’outras cores;\nE tudo o mais renova, isto é sem cura!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-255",
@@ -4380,13 +4404,14 @@
     "author": "Tobias Barreto",
     "authorBirth": 1839,
     "authorDeath": 1889,
-    "year": null,
+    "year": 1881,
     "collection": "Dias e Noites",
     "era": "romantismo",
     "style": "ode_hino",
     "text": "Livro de luz, em que o Senhor medita,\nE às mãos dos anjos não é dado abrir,\nOnde as estrelas aprenderam juntas\nCom as rosas puras a chorar e a rir;\nAlma que dá-se em alimento às flores,\nDe cuja essência a criação trescala,\nIngênua e cândida, escutando em sonhos\nA voz da santa, que do céu vos fala…\n\nVós sois na terra a encarnação brilhante\nDo sacro amor que a vossos pais adita,\nRútila estrofe de um poema d’ouro,\nLivro de luz em que o Senhor medita…\nLágrima d’alva, que no seio cálido\nDa nuvem rubra vos deixou cair,\nPágina alvíssima em que Deus escreve,\nE às mãos dos anjos não é dado abrir.\n\nVirgem serena, a cujos olhos tímidos\nA lua gosta de fazer perguntas,\nBíblia celeste de mistérios castos,\nOnde as estrelas aprenderam juntas,\nCom as brisas tênues, a dizer as queixas\nD’alguma dor que só Deus pode ouvir,\nCom as ondas cérulas, com as auroras pálidas,\nCom as rosas puras a chorar e a rir;\n\nFronte em que passam doutro mundo as cismas,\nRosto banhado em matinais albores,\nPeito onde arquejam do infinito as vagas,\nAlma que dá-se em alimento às flores;\nMimo do sol, que vos atrai os raios\nE as vossas graças pelo céu propala,\nVós sois a alvura dos eternos lírios,\nDe cuja essência a criação trescala.\n\nE quão piedosas não serão as preces\nDos vossos lábios divinais, risonhos!\nTranças esparsas, joelhada, extática,\nIngênua e cândida, escutando em sonhos,\nPor entre os cantos das esferas lúcidas,\nE os ais sentidos que o universo exala,\nE os sons melífluos do saltério angélico,\nA voz da santa, que do céu vos fala!",
     "source": "https://archive.org/download/poetasbrasileir00moragoog/poetasbrasileir00moragoog_djvu.txt",
-    "sourceYear": 1903
+    "sourceYear": 1903,
+    "yearCirca": true
   },
   {
     "id": "pt-264",
@@ -4461,13 +4486,15 @@
     "author": "Bernardim Ribeiro",
     "authorBirth": 1482,
     "authorDeath": 1552,
-    "year": null,
+    "year": 1554,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "romance_narrativo",
     "text": "Pela ribeira de um rio\nQue leva as águas ao mar\nVai o triste de Avalor;\nNão sabe se há de tornar.\nAs águas levam seu bem!\nEle… leva o seu pesar.\n\nSó vai e sem companhia,\nQue os seus fora ele deixar;\nQue quem não leva descanso,\nDescansa em só caminhar.\n\nDescontra onde ia a barca\nSe ia o sol abaixar;\nIndo-se abaixando o sol,\nEscurecia-se o ar;\nTudo se fazia triste\nQuanto havia de ficar.\n\nDa barca levantam remos\nE ao som do remar\nComeçaram os remeiros\nDos bancos este cantar:\n«Que frias eram as águas!\nQuem as haverá de passar?»\n\nDos outros bancos respondem:\n«Quem as haverá de passar,\nSenão quem a vontade pôs\nOnde a não pode tirar?»\n\nTrá-la barca lhe vão olhos\nQuanto o dia dá lugar.\nNão durou muito, que o bem\nNão pode muito durar.\n\nVendo o sol posto, contr’ele\nSoltou os olhos ao chorar;\nSoltou rédeas ao cavalo\nD’à beira do rio andar.\n\nA noite era calada\nPara mais o magoar,\nQue ao compasso dos remos\nEra o seu suspirar.\nQuerer contar suas mágoas\nSeria areias contar!\n\nQuanto mais se ia alongando,\nSe ia alongando o soar:\nDos ouvidos e dos olhos\nA tristeza foi igual.\n\nAssim como ia a cavalo\nFoi pela água dentro entrar;\nE dando um longo suspiro\nOuvia longe falar:\n«Onde mágoas levam alma,\nVão também corpo levar.»\n\nE indo assim, por acerto\nFoi c’um barco n’água dar,\nQue estava amarrado à terra\nE seu dono era a folgar.\n\nSaltou assim como ia dentro\nE foi a amarra cortar:\nA corrente e a maré\nAcertaram-no a ajudar.\n\nNão sabem mais que foi dele,\nNem novas se podem achar.\nSuspeitou-se que era morto,\nMas não é para afirmar!\n\nMais são as mágoas d’amor\nDo que se pode cuidar.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-269",
@@ -4896,13 +4923,15 @@
     "author": "Francisco de Sá de Miranda",
     "authorBirth": 1481,
     "authorDeath": 1558,
-    "year": null,
+    "year": 1595,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "cancao_redondilha",
     "text": "Naquela serra quero ir a morar;\nQuem me bem quiser, lá me irá buscar.\n\nI\n\nNestes povoados\nTudo são requestas.\nDeixai-me os cuidados,\nQue eu vos deixo as festas!\nDaquelas florestas\nVerei longe o mar:\nPôr-me-ei a cuidar.\n\nII\n\nSombras e águas frias,\nCantar de aves, bem!\nQuando as tardes vêm,\nPor cá bradarias!\nVês que pressa os dias\nLevam sem cansar!\nNunca hão de voltar!\n\nI\n\nNão julgue ninguém\nNunca outrem por si!\nMais dum bem que vi,\nA vida não tem.\nNão deixa este bem\n(Onde se ele achar)\nMais que desejar!\n\nII\n\nDeixa as vaidades!\nQue da mão à boca\nO sabor se troca;\nTrocam-se as vontades.\nSão essas saudades\nArmadas no ar;\nNão podem durar.\n\nI\n\nNaquela espessura\nMe hei de ir esconder.\nVenha o que vier,\nAchar-me-ei segura.\nSe tal bem não dura,\nAo seu passar\nTudo há de acabar!",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-295",
@@ -4961,13 +4990,14 @@
     "author": "António Ferreira",
     "authorBirth": 1528,
     "authorDeath": 1569,
-    "year": null,
-    "collection": "",
+    "year": 1598,
+    "collection": "Poemas Lusitanos",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "Aquele claro sol que me mostrava\nO caminho do céu mais chão, mais certo,\nE com seu novo raio ao longe e ao perto\nToda a sombra mortal m’afugentava,\n\nDeixou a prisão triste em que cá estava:\nEu fiquei cego e só, com passo incerto,\nPerdido peregrino no deserto\nA que faltou a guia que o levava.\n\nAssim co’o esprito triste, o juízo escuro,\nSuas santas pisadas vou buscando\nPor vales e por campos e por montes.\n\nEm toda a parte a vejo e a figuro:\nEla me toma a mão e vai guiando,\nE meus olhos a seguem, feitos fontes.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "posthumousPre1931": true
   },
   {
     "id": "pt-299",
@@ -5182,8 +5212,8 @@
     "author": "D. Francisco Manuel de Melo",
     "authorBirth": 1608,
     "authorDeath": 1666,
-    "year": null,
-    "collection": "",
+    "year": 1665,
+    "collection": "Obras Métricas",
     "era": "barroco_arcadismo",
     "style": "soneto",
     "text": "Casinha desprezível, mal forrada;\nFurna lá dentro mais que inferno escura;\nFresta pequena, grade bem segura;\nPorta só para entrar, logo fechada;\n\nCama que é potro; mesa destroncada;\nPulga que por picar faz matadura;\nCão só para agourar; rato que fura;\nCandeia nem co’os dedos atiçada;\n\nGrilhão que vos assusta eternamente;\nNegro boçal, e mais boçal ratinho,\nQue mais vos leva que vos traz da praça;\n\nSem amor, sem amigo, sem parente;\nQuem mais se dói de vós diz: «Coitadinho!»\nTal vida levo. — Santa prol me faça!",
@@ -5199,7 +5229,7 @@
     "author": "Fagundes Varela",
     "authorBirth": 1841,
     "authorDeath": 1875,
-    "year": null,
+    "year": 1869,
     "collection": "Obras Completas",
     "era": "romantismo",
     "style": "cancao_redondilha",
@@ -5787,13 +5817,14 @@
     "author": "Diogo Bernardes",
     "authorBirth": 1530,
     "authorDeath": 1605,
-    "year": null,
+    "year": 1596,
     "collection": "",
     "era": "renascimento_maneirismo",
     "style": "soneto",
     "text": "Já do Mondego as águas aparecem\nA meus olhos — não meus, antes alheios,\nQue d’outras diferentes vindo cheios,\nNa sua branda vista inda mais crescem.\n\nParece que também forçadas descem,\nSegundo se detêm em seus rodeios.\nTriste! por quantos modos, quantos meios\nAs minhas saudades me entristecem!\n\nVida de tantos males salteada,\nAmor a põe em termos que duvida\nDe poder ver o fim desta jornada.\n\nAntes se dá de todo por perdida,\nVendo que não vai d’alma acompanhada,\nQue se deixou ficar onde tem vida.",
     "source": "https://archive.org/download/cemmelhorespoesi00vascuoft/cemmelhorespoesi00vascuoft_djvu.txt",
-    "sourceYear": 1910
+    "sourceYear": 1910,
+    "yearCirca": true
   },
   {
     "id": "pt-349",
@@ -5870,8 +5901,8 @@
     "author": "Raimundo de Bulhão Pato",
     "authorBirth": 1828,
     "authorDeath": 1912,
-    "year": null,
-    "collection": "",
+    "year": 1847,
+    "collection": "Versos",
     "era": "romantismo",
     "style": "cancao_redondilha",
     "text": "Tu queres que eu conte um sonho que tive,\nNão sei se acordado, não sei se a dormir:\nFoi todo singelo, foi todo inocente,\nTu coras — sorris-te; tens medo de ouvir?\n\nNão cores, escuta; não fujas de mim,\nQue o sonho foi sonho de casta invenção;\nJá crês — não duvidas — verás como é lindo\nO sonho inocente do meu coração.\n\nEu via em teus lábios um meigo sorriso,\nEm teus olhos negros um terno mirar,\nTeu seio de neve a arfar docemente,\nSentia nas faces o teu respirar.\n\nE tu não falavas, mas eu entendia,\nE tu não falavas, — mas eu bem ouvi\nAmor! — na minh’alma a voz me dizia,\nE um beijo na fronte não sei se o senti.\n\nJá vês, o meu sonho é sonho inocente,\nO resto eu te conto; como hás de gostar!\nÉ todo singelo — de amores somente,\nVerás que ao ouvi-lo não hás de corar.\n\nDepois apertando teu corpo ligeiro,\nCingindo teu colo no braço a tremer,\nOuvi uma fala — e o que ela dizia\nAgora acordado não posso dizer.\n\nNão posso contar-ta, só pude senti-la,\nNão posso contar-ta senão a sonhar\nNo sonho inocente — no sonho de amores\nQue tu, duvidosa, julgavas corar:\n\nNão posso contar-ta, nem sei se acordado\nO que ela dizia se pode entender;\nEu sei que sonhando pensei que era sonho,\nE agora acordado a não posso esquecer.\n\nMas tu porque escondes a face corada?\nNão tem nada o sonho que faça corar?\nÉ todo singelo — é todo inocente,\nQue importa um abraço, se é dado a sonhar?\n\nMas tu não te escondas, que eu fico calado,\nNão quero ofender-te a casta isenção,\nNão torno a contar-te depois de acordado\nO sonho inocente do meu coração.",

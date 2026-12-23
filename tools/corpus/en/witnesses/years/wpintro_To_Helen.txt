@@ -1,0 +1,7 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=To%20Helen
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"To Helen" is the first of two poems to carry that name written by Edgar Allan Poe. The 15-line poem was written in honor of Jane Stanard, the mother of a childhood friend. It was first published in the 1831 collection Poems of Edgar A. Poe. It was subsequently reprinted in the March 1836 issue of the Southern Literary Messenger. The final, revised version appeared in the 1845 collection The Raven and Other Poems.
+
+

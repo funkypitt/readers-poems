@@ -1,0 +1,92 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=On_First_Looking_into_Chapman's_Homer&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1816 sonnet by John Keats}}
+{{Use dmy dates|date=September 2020}}
+
+"'''On First Looking into Chapman's Homer'''" is a [[sonnet]] written by the English [[Romanticism|Romantic]] poet [[John Keats]]. Written in October 1816, it tells of Keats' sense of wonder and amazement upon first reading [[Odyssey (George Chapman translation)|the translation]] of the ''[[Odyssey]]'' by [[Elizabethan era|Elizabethan]] playwright [[George Chapman]]. The poem has become an oft-quoted classic that is cited to demonstrate the emotional power of a great work of art and its ability to evoke an [[epiphany (feeling)|epiphany]] in its beholder.
+
+[[File:On First Looking into Chapman's Homer.png|thumb|Autograph manuscript of an early draft of the poem ([[Harvard Library]])]]
+
+==Background==
+Keats's generation was familiar enough with the polished literary translation of [[Alexander Pope]] in [[heroic couplet]]s, of which both [[Charles Cowden Clarke]] and John Keats had a scrappy awareness.<ref name=":5">{{Citation |title=John Keats ON FIRST LOOKING INTO CHAPMAN'S HOMER analysis {{!}} POEM BACKGROUND & ROMANTICISM CONTEXT |url=https://www.youtube.com/watch?v=EP7LRPgUZuY |access-date=2023-09-30 |language=en}}</ref> Chapman's vigorous and earthy paraphrase (1616) was put before Keats by Clarke, a friend from his days as a pupil at a boarding school in [[Enfield Town]]<ref>{{cite web |url=http://englishhistory.net/keats/describe.html#5 |title=John Keats: Contemporary Descriptions: The poet described by those who knew him best |publisher=englishhistory.net |access-date=2010-07-22}}</ref> who was integral in Keats’s poetic education.<ref name=":5" /> Charles Cowden Clarke had been lent a copy of Chapman's Homer that was circulating around friends of [[Leigh Hunt]],.<ref name=":5" /> They sat up together till daylight to read it, "Keats shouting with delight as some passage of especial energy struck his imagination. At ten o'clock the next morning, Mr. Clarke found the sonnet on his breakfast-table."<ref>''The Poetical Works of John Keats'', ed. Francis Palgrave, Macmillan and Co. 1884, [https://www.google.co.uk/books/edition/The_Poetical_Works_of_John_Keats/3R4_AAAAYAAJ?hl=en&gbpv=1&dq=%22Keats+shouting+with+delight+as+some+passage+of+especial+energy%22&pg=PA265&printsec=frontcover p. 265, note 40]</ref>
+
+==Poem==
+[[File:On-First-Looking-Into-Chapman’s-Homer-LibriVox-Vorbis.ogg|thumb|Leonard Wilson’s LibriVox reading of the poem]]
+
+{{Poem quote|
+Much have I travell'd in the realms of gold,
+    And many goodly states and kingdoms seen;
+    Round many western islands have I been
+Which bards in fealty to [[Apollo]] hold.
+Oft of one wide expanse had I been told
+    That deep-brow'd [[Homer]] ruled as his demesne;
+    Yet did I never breathe its pure serene
+Till I heard Chapman speak out loud and bold:
+Then felt I like some watcher of the skies
+    When a new planet swims into his ken;
+Or like stout [[Hernán Cortés|Cortez]] when with eagle eyes
+    He stared at the Pacific—and all his men
+Look'd at each other with a wild surmise—
+    Silent, upon a peak in [[Darién Gap|Darien]].}}
+
+==Composition==
+This poem is a [[Petrarchan sonnet]] in form,<ref name=":5" /> the first eight lines (the [[octave]]) describing the poet's state before his encounter with Chapman's version of Homer and the final six (the [[sestet]]) his subsequent sense of discovery afterwards. This he compares to [[William Herschel]]'s [[Uranus#History|discovery of the new planet Uranus]] in 1781, and to the first sight of the Pacific by a Spanish [[Conquistador]] in 1513, both important advances in human knowledge about which he had read while at school.<ref>Dometa Wiegland Brothers, ''The Romantic Imagination and Astronomy'', Palgrave Macmillan 2015, [https://www.google.co.uk/books/edition/The_Romantic_Imagination_and_Astronomy/wqGGDAAAQBAJ?hl=en&gbpv=1&dq=Herschel+%22on+first+looking+into+chapman%27s+homer%22&pg=PA94&printsec=frontcover pp. 92-95]</ref> Now he draws a parallel in the poem between the extension of his knowledge through books and its more immediate expansion through reading the night before.
+
+The sonnet was first published in ''[[The Examiner (1808–1886)|The Examiner]]'' on 1 December 1816. It was later published in a collection called ''Poems'' in 1817.<ref>{{Cite web |date=2023-03-09 |title=On First Looking into Chapman's Homer {{!}} poem by Keats {{!}} Britannica |url=https://www.britannica.com/topic/On-First-Looking-into-Chapmans-Homer |access-date=2023-10-01 |archive-url=https://web.archive.org/web/20230309181337/https://www.britannica.com/topic/On-First-Looking-into-Chapmans-Homer |archive-date=9 March 2023 }}</ref> But there were a number of changes made by Keats in versions sent to friends and later to the publisher. Most notably, Homer had at first been described as "low-brow'd" rather than "deep-brow'd"; the seventh line had originally read "Yet could I never judge what Men could mean" and was only changed to "Yet did I never breathe its pure serene" upon book publication; and "eagle eyes" was substituted for the "wondr'ing eyes" of Cortez.<ref>''The Complete Works of John Keats'', ed. H. Buxton Forman, London 1900, [https://www.google.co.uk/books/edition/The_complete_works_of_John_Keats/tc-thJ-X6MEC?hl=en&gbpv=1&dq=%22Yet+could+I+never+judge+what+Men+could+mean%22&pg=PA46&printsec=frontcover pp. 46-47]</ref>
+
+==Analysis==
+{{more citations needed section|date=August 2026}}
+[[File:Vasco Núñez de Balboa (E. Pérez) 01.jpg|thumb|Statue in [[Madrid]] of [[Vasco Núñez de Balboa]] reaching forward; he led the first Europeans to see the [[Pacific Ocean]].]]
+
+The "realms of gold" in the opening line seem to imply worldly riches until the name of [[Homer]] appears, then they are recognised as literary and cultural realms.{{citation needed|date=August 2026}} The gold in this case refers to the intellectual and emotional rewards of literature.<ref name=":0">{{Cite web |title=LitCharts |url=https://www.litcharts.com/poetry/john-keats/on-first-looking-into-chapman-s-homer |access-date=2023-09-30 |website=LitCharts |language=en}}</ref> Of the many deities worshipped in the cultures of the [[Aegean Sea|Aegean]], the god to whom the bards owe the most in fealty is [[Apollo]], the leader of the inspiring [[Muses]] and Greek god of poetry and music.<ref>{{Cite web |title=APOLLO - Greek God of Music, Prophecy & Healing |url=https://www.theoi.com/Olympios/Apollon.html |access-date=2023-09-30 |website=Theoi Greek Mythology |language=en}}</ref> The Western islands is a reference to the Western Canon.<ref name=":0" /> [[Delos]] is the sacred island that was Apollo's birthplace.{{citation needed|date=August 2026}}
+
+The second quatrain introduces "one wide expanse" that was ruled by Homer, but Keats had only “been told” of it as he could not read the original Greek<ref>{{Cite web |date=2022-09-28 |title=Keats Notes |url=https://www2.latech.edu/~bmagee/211/keats/keats_notes.htm |access-date=2023-09-30 |archive-url=https://web.archive.org/web/20220928183423/https://www2.latech.edu/~bmagee/211/keats/keats_notes.htm |archive-date=28 September 2022 }}</ref> (most cultured Englishmen of the time were only familiar with Latin).{{citation needed|date=August 2026}} The "wide expanse" might have been a horizon of land or sea, but in Keats's ”pure serene”, it is sensed as encompassing the whole atmosphere.{{citation needed|date=August 2026}} Chapman's voice then rings out.{{original research inline|date=August 2026}} This sense of fresh discovery brings the reader to the [[Volta (literature)|volta]]: "Then felt I...".{{citation needed|date=August 2026}}
+
+The reference to a "new planet" would have been important to Keats’s contemporary readers because of the recent discovery of [[Uranus]] with a telescope in 1781 by [[William Herschel]], Court Astronomer to [[George III of the United Kingdom|George III]]. News of Herschel's discovery was sensational, as it was the first "new" planet to be discovered since [[Ancient history|antiquity]].<ref name=":1">{{Cite web |date=2021-07-25 |title=Planet Uranus {{!}} Royal Museums Greenwich |url=https://www.rmg.co.uk/stories/topics/planet-uranus |access-date=2023-09-30 |archive-url=https://web.archive.org/web/20210725121105/https://www.rmg.co.uk/stories/topics/planet-uranus |archive-date=25 July 2021 }}</ref>
+
+Herschel was not the first person to have seen Uranus, but he was the person to have it recognised by the world as a planet.<ref name=":1" /> Keats may have read about Herschel’s discovery in the last chapter<ref>{{Cite book |last=Bonnycastle |first=John |url=https://books.google.com/books?id=SPBYAAAAYAAJ&q=Uranus&pg=PA392 |title=An Introduction to Astronomy: In a Series of Letters from a Preceptor to His Pupil. In which the Most Useful and Interesting Parts of the Science are Clearly and Familiarly Explained. Illustrated with Copper-plates |date=1786 |publisher=J. Johnson |language=en}}</ref> of a book he won while at Enfield Academy,<ref>{{Cite web |date=2023-03-21 |title=Mapping Keats's Progress: 1803-1811: Clarke's Academy in Enfield, Keats's Education, & the Headmaster's Son |url=https://johnkeats.uvic.ca/1803.html |access-date=2023-09-30 |archive-url=https://web.archive.org/web/20230321002749/https://johnkeats.uvic.ca/1803.html |archive-date=21 March 2023 }}</ref> an Introduction to Astronomy by Johnny Bonnycastle (published 1807). The author compares reading Homer's poetry through Chapman's translation to discovering a new world through a telescope. The translation helps Keats appreciate the significance of Homer's poetry. Through Chapman's translation, Homer's preservation of the ancient Greek world comes to life with patience and perseverance<ref name=":0" /> in reading. Keats was thrilled by the gift of discovery,<ref name=":3" /> similar to Herschel.
+
+Members of [[Vasco Núñez de Balboa]]'s expedition were the first Europeans to see the eastern shore of the Pacific (1513), but Keats chose to use [[Hernán Cortés]]. "Darien" refers to [[Darién Province]], in [[Panama]]. Keats had read [[William Robertson (historian)|William Robertson]]'s ''History of America''<ref name=":3">{{Cite web |date=2022-05-21 |title=On First Looking Into Chapman's Homer by John Keats - Scottish Poetry Library |url=https://www.scottishpoetrylibrary.org.uk/poem/first-looking-chapmans-homer/ |access-date=2023-09-30 |archive-url=https://web.archive.org/web/20220521062234/https://www.scottishpoetrylibrary.org.uk/poem/first-looking-chapmans-homer/ |archive-date=21 May 2022 }}</ref> as a library book from Enfield Academy,<ref name=":5" /> and apparently conflated two scenes that it describes: Balboa's view of the Pacific and Cortés's first view of the [[Tenochtitlán|Valley of Mexico]] (1519).{{citation needed|date=August 2026}}
+
+The Balboa passage: "At length the [[Indians of the American South|Indians]] assured them, that from the top of the next mountain they should discover the ocean which was the object of their wishes. When, with infinite toil, they had climbed up the greater part of the steep ascent, Balboa commanded his men to halt, and advanced alone to the summit, that he might be the first who should enjoy a spectacle which he had so long desired. As soon as he beheld the [[South Seas|South Sea]] stretching in endless prospect below him, he fell on his knees, and lifting up his hands to Heaven, returned thanks to God, who had conducted him to a discovery so beneficial to his country, and so honourable to himself. His followers, observing his transports of joy, rushed forward to join in his wonder, exultation, and gratitude" (Vol. III).{{citation needed|date=August 2026}}
+
+In retrospect, Keats's use of Cortés rather than Balboa as the person to introduce the Pacific Ocean to the wider world may have been serendipitously insightful.{{Original research inline|date=August 2026}} This is because the first translation of Homer into English was done by Arthur Hall in 1581.<ref name=":2" /> However, Hall’s translation, while earlier, like Balboa’s sighting of the Pacific that was earlier than Cortés’s, did not have as renowned and impactful a reception as Chapman’s later translation did.<ref name=":2">{{Cite news |date=2002-06-20 |title=Chapmania |language=en-GB |work=The Guardian |url=https://www.theguardian.com/books/2002/jun/20/homer |access-date=2023-09-30 |issn=0261-3077}}</ref>
+
+Before Cortés's 1519–21 [[conquest of the Aztec Empire]], Cortés had been a colonist, administrator and conquistador in [[Hispaniola]] (from 1504) and Cuba (from 1511). Cortés never traveled to Darién but may have seen the Pacific after his conquest of the [[Aztec Empire]] or during his 1524–1526 visit to Honduras. Later during his governorship of Mexico, Cortés was a major explorer of the Pacific coast of [[Mexico]]<ref name=":4">{{Cite web |date=2023-03-30 |title=Hernán Cortés - Facts, Quotes & Route |url=https://www.biography.com/history-culture/hernan-cortes |access-date=2023-09-30 |archive-url=https://web.archive.org/web/20230330084951/https://www.biography.com/history-culture/hernan-cortes |archive-date=30 March 2023 }}</ref> and [[Baja California]].<ref name=":4" />
+
+Since Cortés was never in Darién, Keats made a historical error. The standard critical view is that Keats simply remembered the grand but separate images of Cortés and of Darien, rather than their historical contexts. In retrospect, Keats's historical error does not diminish from the poem’s literary impact, and likewise suggests that Chapman’s inaccuracies (Chapman gets details wrong, adds entire lines and has his own interpretation<ref name=":2" />) do not diminish the poetic impact of Chapman’s Homer.{{citation needed|date=August 2026}}
+
+Homer's "pure serene" has prepared the reader for the ''Pacific'' and so the analogy now expressed in the [[simile]] that identifies the wide expanse of Homer's [[demesne]] with the vast Pacific, which stuns its discoverers into silence, is felt to be the more just.{{Original research inline|date=August 2026}}
+
+The [[Pacific Ocean|Pacific]] is the largest and deepest ocean on Earth. It represents a vast and deep new frontier that has an all-encompassing influence on the islands (Homer is the original influence for other poets) and facilitates connection and cultural exchange between communities. Cortés wonders at the ocean’s significance and beauty, and his understanding of the world is transformed by contemplating the encounter.{{Original research inline|date=August 2026}}
+
+Keats felt amazed by the beauty and meaning of Homer’s poetry when he read Chapman's translation.{{citation needed|date=August 2026}} He compared it to discovering the Pacific, due to its vastness (large cast of characters in a 10-year war who span the emotional palette), depth (in the sense that literature rewards [[close reading]], in the depth of motivations and emotions, the depth to which the themes of mortality, destiny, morality, identity inform the [[human condition]]), and Homer's influence as the first and  greatest written poet in the [[Western canon|Western Canon]].<ref name=":2" /> He enjoyed (particularly with [[Charles Cowden Clarke|Clarke]], with whom the poem was first commemorated before being extended to the public) how poetry can connect people in shared wonder and contemplation.{{citation needed|date=August 2026}}
+
+Keats’s poetry engages the old (Uranus, the Pacific, Homer) poems with new perspective. It emphasises a sense of wonder, inspiration, joy, excitement, adventure and possibility at discovering the amazing believed to be made accessible in Herschel’s and Cortés’s findings and Chapman’s English.
+
+==Cultural references==
+{{prose|section|date=August 2026}}
+
+*[[Edgar Allan Poe]] was inspired by Keats's writing about the discovery of Uranus when he wrote his early poem "[[Al Aaraaf]]" (1829).<ref>Meyers, Jeffrey. ''Edgar Allan Poe: His Life and Legacy''. New York: Cooper Square Press, 1992: 45–46. {{ISBN|0-8154-1038-7}}</ref>
+*[[Frances Power Cobbe]] analysed the poem in her essay "The Peak in Darien: the riddle of death" in ''The Peak in Darien with some other inquiries touching concerns of the soul and the body: an octave of essays'', Boston. 1882.<ref>{{cite book |author=Cobbe, Frances Power |title=The peak in Darien with some other inquiries touching concerns of the soul and the body: an octave of essays |publisher=Geo. H. Ellis |location=Boston |year=1882 |isbn=0-7905-7329-6 }}<br>{{cite web |url=http://lms01.harvard.edu/F/JQQH42CHSQ7I395Q4GF21VPENYQQBPMP4CQEQXFQC34IBJL5G2-31928?func=direct&doc_number=002465469 |title=HOLLIS Classic FULL CATALOG - Full View of Record |publisher=Harvard University Library |access-date=2009-07-03 }}{{Dead link|date=August 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Wikisource|On First Looking into Chapman's Homer}}
+* {{StandardEbooks|Standard Ebooks URL=https://standardebooks.org/ebooks/john-keats/poetry|Display Name=An omnibus collection of Keats's poetry|noitalics=true}}
+* [http://englishhistory.net/keats/poetry/chapmanshomer.html Discusses the creation of the poem, and also shows the original manuscript.]
+*[https://archive.org/details/iliadandodyssey00homegoog Chapman's Homer: The Iliads and The Odysseys]
+
+{{John Keats}}
+{{Odyssey navbox}}
+{{Iliad navbox}}
+
+{{DEFAULTSORT:On First Looking Into Chapman's Homer}}
+[[Category:Poetry by John Keats]]
+[[Category:Sonnets]]
+[[Category:1816 poems]]
+[[Category:Cultural depictions of Homer]]

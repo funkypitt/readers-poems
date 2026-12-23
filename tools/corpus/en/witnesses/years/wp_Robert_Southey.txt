@@ -1,0 +1,57 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Robert_Southey&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{Short description|English romantic poet (1774–1843)}}
+{{For|the chairman of the Australian Ballet|Robert Southey (businessman)}}
+{{Use British English|date=October 2013}}
+{{Use dmy dates|date=January 2024}}
+{{Infobox officeholder
+|name        = Robert Southey
+|image       = Robert Southey (1774–1843), Aged 31 John Opie (1761–1807) Keswick Museum.jpg
+|caption     = ''[[Portrait of Robert Southey]]'' by [[John Opie]], 1806
+|office      = [[Poet Laureate of the United Kingdom]]
+|monarch     = [[George III]]<br/>[[George IV]]<br/>[[William IV]]<br/>[[Queen Victoria|Victoria]]
+|term_start  = 12 August 1813
+|term_end    = 21 March 1843
+|predecessor = [[Henry James Pye]]
+|successor   = [[William Wordsworth]]
+|birth_date  = {{birth date|1774|08|12|df=y}}
+|birth_place = [[Bristol]], England
+|death_date  = {{death date and age|1843|03|21|1774|08|12|df=y}}
+|death_place = [[London]], England
+|spouse      = {{ubl|Edith Fricker (1795–1838; her death)|[[Caroline Anne Southey|Caroline Anne Bowles]] (1839–1843; his death)}}
+|occupation  = Poet, historian, biographer and essayist
+|education   = [[Balliol College, Oxford]]
+}}
+
+'''Robert Southey''' ({{IPAc-en|ˈ|s|aʊ|ð|i|,_|ˈ|s|ʌ|ð|i}};{{efn|Southey's biographer comment: "There should be no doubt as to the proper pronunciation of the name: 'Sowthey'. The poet himself complained that people in the North would call him 'Mr Suthy{{'"}} (Jack Simmons: ''Southey'' (London: Collins, 1945), p. 9). Byron rhymed Southey with "mouthy" (''Don Juan'' Canto
+
+[...]
+
+ new translations.
+
+Southey was elected a member of the [[American Antiquarian Society]] in 1822.<ref>[http://www.americanantiquarian.org/memberlists American Antiquarian Society Members Directory].</ref> He was also a member of the [[Royal Spanish Academy]].
+
+==In popular culture==
+*In the video game ''Book of Hours'', released in 2023 by [[Alexis Kennedy|Weather Factory]], the Southey family are good friends with the fictional Baroness Eva Dewulf, and there are rumours that they adopted her illegitimate child as Abra Southey and presented her as the younger sister to Robert.
+
+==Partial list of works==
+*''Harold, or, The Castle of Morford'' (an unpublished Robin Hood novel that Southey wrote in 1791).<ref>Bodleian MS. Eng. Misc. e. 121</ref>
+*''[[The Fall of Robespierre]]'' (1794) (with [[Samuel Taylor Coleridge]])
+*''Poems: Containing the Retrospect, Odes, Elegies, Sonnets, &c.'' (with [[Robert Lovell]])
+*''[[Joan of Arc (poem)|Joan of Arc]]'' (1796)
+*''Icelandic Poetry, or The Edda of Sæmund'' (contributing an introductory epistle to A. S. Cottle's translations, 1797)
+*''Letters Written During a Short Residence in Spain and Portugal'' (1797)
+*''St. Patrick's Purgatory'' (1798)
+*''[[After Blenheim]]'' (1798)
+*''The Amatory Poems of Abel Shufflebottom'', (1799)<ref>{{Cite book|chapter=From The Amatory Poems of Abel Shufflebottom, Robert Southey (1799)|author= Robert Southey|title=
+Parodies of the Romantic Age|volume= 2|edition=first|date=1998|publisher=Routledge|isbn=9780429348297}}</ref>
+*[https://web.archive.org/web/19991215150755/http://www.rc.umd.edu/editions/shelley/devil/devil.stc1799.html ''The Devil's Thoughts'' (1799)]. Revised ed. pub. in 1827 as "The Devil's Walk". (with Samuel Taylor Coleridge)
+*[http://spenserians.cath.vt.edu/TextRecord.php?&action=GET&textsid=35422 ''English Eclogues'' (1799)] {{Webarchive|url=https://web.archive.org/web/20160912220754/http://spenserians.cath.vt.edu/TextRecord.php?&action=GET&textsid=35422 |date=12 September 2016 }}
+*[http://www.poetryfoundation.org/poem/174448 ''The Old Man's Comforts and How He Gained Them'' (1799)]
+*{{wikisource-inline|Poems (Southey)|Poems, vols. I & II|single=true}} (1799)
+*''[[Thalaba the Destroyer]]'' (1801)
+*''[[The Inchcape Rock]]'' (1802)
+*''[[Madoc (poem)|Madoc]]'' (1805)
+*[http://catalog.hathitrust.org/Record/100731164 ''Letters from England: By Don Manuel Alvarez Espriella'' (1807)], the observations of a fic

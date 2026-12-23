@@ -1,0 +1,84 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Mary_Morison&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{other people|Mary Morrison}}
+{{Use dmy dates|date=September 2015}}
+{{Use British English|date=September 2015}}
+{{Infobox person
+| name        = Mary Morison
+| image       = Mary Morison's Grave, Mauchline.JPG
+| caption     = The gravestone of Mary Morison at Mauchline
+| birth_date  = 1771
+| birth_place = [[Mauchline]], [[Scotland]]
+| death_date  = {{death date and age|1791|6|29|1771|df=y}}
+| death_place = [[Mauchline]], Scotland
+| occupation  = 
+}}
+
+'''Mary Morison''' or '''Mary Morrison''' (1771 &ndash; 29 June 1791),<ref name=A>[http://www.robertburns.org/encyclopedia/MorisonMary177115191.651.shtml Burns Encyclopedia] Retrieved : 2012-03-11</ref> may have been the ''"lovely Mary Morison"'', whom the poet [[Robert Burns]] admired as a girl of sixteen. She was the daughter of [[Adjutant]] John Morison of [[Mauchline]].
+
+Her tombstone carries the inscription - ''"In memory of Adjutant John Morison, etc., etc.; also his daughter - the poet's bonnie Mary Morison - who died 29th June, 1791, aged 20; and his second spouse etc."''.<ref name=MM>[http://www.worldburnsclub.com/expert/the_lassies_who_inspired_burns.htm World Burns Club] {{webarchive|url=https://web.archive.org/web/20111217072915/http://www.worldburnsclub.com/expert/the_lassies_who_inspired_burns.htm |date=17 December 2011 }} retrieved : 2012-03-11</ref>
+
+==Life and character==
+Morison died young, at the age of 20, being a victim of [[Tuberculosis|consumption]] in 1791.<ref>Hecht, Page 58</ref> She is buried in Mauchline churchyard.<ref name=A/> Hunter records that she had a foot amputated after a horse-riding accident, therefore the cause of death may actually have been septicaemia.<ref name=b/>
+
+She either lived at 'Brownlea' at the east side of Castle Street where it met with 'the Knowe', and the other is 'The Place', which was a tenement that stood to the east side of the Cross.<ref name=b/>
+   
+===Association with Robert Burns===
+[[File:PG 1063Burns Naysmith.jpg|thumb|Full view of the Naysmith portrait of 1787, [[Scottish National Portrait Gallery]]]]
+[[File:Mary Morison's grave - back.JPG|thumb|200px|left|Reverse side inscription showing that the gravestone was erected many years after Mary and her father's deaths.]] 
+Mary's tombstone in the Mauchline churchyard, as stated, records that she was the daughter of Adjutant John Morison of the 104th Regiment and that she was Robert Burns's 'bonnie Mary' in his famous song 'Mary Morison'. In 1825 A. N. Carmichael erected the present tombstone in his aunt's memory, many years after her death.<ref>Mackay, Page 85</ref>
+
+Local tradition however records that she was not an intimate of the poet and may have actually met him only once during tea at a friend’s house.<ref name=b>Hunter, Page 169</ref><ref>Hill, Page 25</ref> The Rev Dr Edgar of Mauchline is recorded to have said that Morison's sister thought that identity of the 'Mary' of the poem 'Mary Morison' was indeed her sibling. Most authorities feel that the name was used by Burns for [[Alison Begbie]] as he called the song 'one of my juvenile works', which he was unlikely to say about a song written in 1784/5 when the Mary would have been a girl of about fourteen and twelve years younger than Burns himself.<ref name=A/>
+
+Gilbert, the poet's brother, related that [[Alison Begbie]], Peggy Alison and Mary Morison were, all one and the same person, Alison Begbie.<ref name=MM/> The poet, having had difficult in getting Alison Begbie's name to pair in rhyme had at first used the name 'Peggy Alison'.
+
+'Mary Morison' was the finest of his early songs, written prior to The Kilmarnock Volume, but not included and only sent to George Thomson on 20 March 1793.<ref>[http://www.robertburns.plus.com/marymorison.htm Mary Morison] Retrieved : 2012-03-11</ref>
+
+{| border="0"
+|-
+| <div class="toccolours spoilercontents">
+:''"O Mary, at thy window be,''
+:''It is the wish'd, the trysted hour!''
+:''Those smiles and glances let me see,''
+:''That make the miser's treasure poor''.
+:''How blythely wad I bide the stoure,''
+:''A weary slave frae sun to sun,''
+:''Could I the rich reward secure,''
+:''The lovely Mary Morison.''
+</div>
+|}
+
+==See also==
+*[[Jean Armour]]
+*[[Alison Begbie]]
+*[[May Cameron]]
+*[[Jean Gardner]]
+*[[Nelly Kilpatrick]]
+*[[Peggy Thompson]]
+*[[Jenny Clow]]
+
+==References==
+;Notes
+{{Refbegin}}
+{{Reflist}}
+{{Refend}}
+
+;Sources
+{{Refbegin}}
+#Hecht, Hans (1936). ''Robert Burns. The Man and His Work.'' London : William Hodge.
+#Hill, John C. Rev. (1961). ''The Love Songs and Heroines of Robert Burns.'' London : J. M. Dent.
+#Hunter, Douglas & McQueen, Colin Hunter. (2009). ''Hunter's Illustrated History of the Family, Friends, and Contemporaries of Robert Burns''. Published by the authors. ISBN 978-0-9559732 -0-8.
+{{Refend}}
+
+==External links==
+*[http://burns.scran.ac.uk/database/record.php?usi=000-000-135-688-C Photograph of Betty Park or Burns]
+
+{{authority control}}
+
+{{DEFAULTSORT:Morison, Mary}}
+[[Category:Robert Burns]]
+[[Category:18th-century Scottish women]]
+[[Category:1771 births]]
+[[Category:1791 deaths]]

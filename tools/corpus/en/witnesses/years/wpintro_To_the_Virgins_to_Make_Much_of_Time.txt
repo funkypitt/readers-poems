@@ -1,0 +1,5 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=To%20the%20Virgins%2C%20to%20Make%20Much%20of%20Time
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"To the Virgins, to Make Much of Time" is a 1648 poem by the English Cavalier poet Robert Herrick. The poem was first published as number 208 in the verse collection Hesperides. It is directed to young women, urging them, since time is fleeting, to find love and joy in life while they are still young. Benjamin Brawley described it as having a "wistfulness" which "endeared [Herrick] to all later lovers of the beautiful." The first line, "Gather ye Rose-buds while ye may," has been described as amongst the most famous opening lines in English poetry.

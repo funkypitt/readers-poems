@@ -1,0 +1,14 @@
+SOURCE: https://de.wikipedia.org/w/index.php?title=Um_Mitternacht_(Mörike)&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article (wikitext)
+
+[[Datei:Eduard Mörike.jpg|miniatur|hochkant|Eduard Mörike]]
+'''Um Mitternacht''' ist der Titel eines Gedichts von [[Eduard Mörike]] (1804–1875), das am 23. Mai 1828 im [[Morgenblatt für gebildete Stände]] veröffentlicht wurde.
+
+Das Werk gehört zu seinen bekanntesten Gedichten, findet sich in zahlreichen Lyrik-Anthologien wie dem [[Der Große Conrady|„Conrady“]] oder dem [[Der Ewige Brunnen|„Ewigen Brunnen“]] und wurde von [[Hugo Wolf]] in seinen Mörike-Liedern sowie von [[Hugo Distler]] in seinem Mörike-Chorliederbuch und von [[Josef Gabriel Rheinberger]] als eines der ''Fünf Lieder'' op. 31 vertont.
+
+Mörike, der mit seiner [[Dinggedicht|Dinglyrik]] (''An eine Äolsharfe'', ''Auf eine Lampe'') [[Neue Gedichte (Rilke)|Rainer Maria Rilke]] beeinflusste, verzichtete hier auf jegliche [[Lyrisches Ich|lyrische]] Perspektivierung des betrachtenden Ichs.
+Die Verse standen am Ende der ersten Gedichtausgabe und stellten so mit dem Eröffnungsgedicht ''An einem Wintermorgen, vor Sonnenaufgang'' sein lyrisches Werk in den Rahmen eines [[Tageszeit|Tagesablaufs]].<ref>Ulrich Kittstein, in: ''Mörike-Handbuch, Leben - Werk - Wirkung'', Hrsg. Inge und Reiner Wild, Metzler, Stuttgart / Weimar 2004, S. 111</ref>
+
+== Form und Inhalt ==
+Die [[Verslehre|metrische]] Struktur des aus zwei [[Strophe]]n bestehenden Gedichts ist auffällig. Der erste Teil besteht aus jeweils zwei vier- und zwei fünfhebigen [[Vers]]en mit [[Kadenz (Verslehre)|männlichen]] [[Jambus|jambischen]] [[Reim#Paarreim|Paarreimen]], während der zweite aus rhythmisch bewegteren [[Daktylus|Daktylen]] gebildet wird; zunächst zwei vie

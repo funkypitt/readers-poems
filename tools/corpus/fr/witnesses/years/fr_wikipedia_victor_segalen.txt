@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Victor_Segalen&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+{{Article détaillé|Victor Segalen et la poésie du Cycle chinois}}
+[[Fichier:Couverture René Leys 1922.jpg|vignette|Couverture de l'édition de 1922 de ''René Leys'', illustrée par G.-D. de Monfreid.]]
+* {{Ouvrage|langue=fr|titre=[[Stèles]]|lieu=Pékin|éditeur=Pei-t’ang|année=1912|pages totales=82|oclc=6271395}}
+** {{Ouvrage|langue=fr|titre=Stèles|lieu=Paris|éditeur=[[Georges Crès]] et Cie|collection=Collection coréenne|année=1914|oclc=462736927|wikisource=Stèles|lire en ligne=http://www.steles.net/}}
+* {{Ouvrage|langue=fr|titre=[[Peintures (Segalen)|Peintures]]|lieu=Paris|éditeur=Georges Crès et Cie|collection=Les Proses|année=1916|pages totales=207|oclc=5590774|wikisource=Peintures (Segalen)|lire en ligne=https://openlibrary.org/works/OL15707739W/Peintures}}

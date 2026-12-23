@@ -1,0 +1,40 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3AAntoinette_Des_Houli%C3%A8res&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+|cle =Des Houlières, Antoinette
+|contenu=
+
+== Œuvres ==
+=== Poésie ===
+{{liste documents début|}}
+{{document|date=1672 |titre=Lettre de Gas, épagneul de Madame Des-houlieres|genre=Épitre|scan=&nbsp;|livre=in Mercure de France - 1672 - Tome 1.djvu|divers=Mercure galant, tome I}}
+{{document|date=1680 |titre=[[Genséric]]|genre=Tragédie|scan={{Gallica|bd6t53702544}} ; {{Google|ngwrqDqXLvkC}} p. 81| avancement=}}
+{{document|date=1688 |titre=La Mort de Cochon|genre=Théâtre|livre=Œuvres de Madame des Houlieres, tome 2, 1798.djvu|scan=&nbsp;| avancement=}}
+{{document|date=1688|titre=[[Poésies de Madame Deshoulières (1688)|Poësies de Madame Deshoulières]]|genre=Poésies|scan={{Gallica|bpt6k8711158f}} ou {{Gallica|bpt6k575095}}| avancement=|divers=chez la veuve de Sébastien Mabre-Cramoisy}}
+{{document|date=1695|titre=[[Poésies de Madame Deshoulières (1695)|Poësies de Madame Deshoulières]]|genre=Poésies|scan={{Gallica|bpt6k57510c}} v2| avancement=|divers=chez Jean Villette}}
+{{document|date=1725|titre=Poësies de Madame Deshoulières|scan={{Gallica|bpt6k4226798t}}|genre=&nbsp;|divers=augmentées dans cette dernière édition d’une infinité de pièces qui ont été trouvées chez ses amis, Paris, chez Jean Villette}}
+{{document|date=1798|titre=[[Œuvres_de_Madame_des_Houlières_(Desray_1798)|Œuvres de Madame des Houlières]]|livre=Œuvres de Madame des Houlières, tome 1, 1798.djvu|genre=&nbsp;|scan=&nbsp;|avancement=|divers=2 volumes, Paris, Desray}}
+{{document|date=1824|titre=Poésies de Madame Deshoulières|livre=Poésies de Madame Deshoulières 1824.djvu|avancement=5|export=Poésies de Madame Deshoulières|scan=&nbsp;|genre=Poésies|divers=Paris, Théophile Berquet}}
+{{document|date=1856|titre=[[Idylles (Des Houlières)|Idylles — Stances sur la fragilité de la beauté]]|livre=Femmes-poëtes de la France, éd. Blanvalet, 1856.djvu|avancement=5|genre=&nbsp;|export=Femmes-Poëtes de la France|divers=in ''Femmes-Poëtes de la France''|scan=&nbsp;}}
+{{document|date=1810|titre=Œuvres de Madame et de Mademoiselle Deshoulières|genre=&nbsp;|scan={{Gallica|bpt6k205590d}}|divers=Paris, chez H. Nicolle}}
+{{document|date=1853|titre=Œuvres de madame et mademoiselle Deshoulières|genre=&nbsp;|scan={{Google|G04NtAMkSN0C}}, {{Google|ngwrqDqXLvkC}}| avancement=|divers=Paris, chez Brocas & Aumont Libraires}}
+{{document|date=1882|titre=Œuvres choisies de Mme Des Houllières|genre=&nbsp;|scan={{Gallica|bpt6k2037024}}|divers=avec une préface de M. de Lescure, Paris, Librairie des bibliophiles}}
+{{liste documents fin}}
+
+{{qpd/Crépet3}}
+{{qpd/Les Muses françaises, 1}}
+
+== Voir aussi ==
+* sa fille [[Auteur :Antoinette-Thérèse Des Houlières|Antoinette-Thérèse Des Houlières]]
+
+{{liste documents début}}
+{{document|date=1769|titre=[[Histoire littéraire des femmes françoises/1/25|Histoire littéraire des femmes françoises — Lettre 25]]|livre=Histoire litteraire des femmes francoises tome 1.djvu|auteur=Société de Gens de Lettres|avancement=1|divers=}}
+{{document|date=1803|titre=[[Œuvres de Madame des Houlières (Desray 1798)/Éloge historique de madame et de mademoiselle des Houlières|Éloge historique de madame et de mademoiselle des Houlières]]| avancement=}}
+{{document|date=1804|titre=[[Dictionnaire historique littéraire et bibliographie des françaises et des étrangères naturalisées en France/Antoinette du Ligier de La Garde, dame Deshoulières|Dictionnaire historique littéraire et bibliographie des françaises et des étrangères naturalisées en France]]|livre=Briquet - Dictionnaire historique littéraire et bibliographie des francaises.pdf|auteur=Fortunée Briquet| avancement=3}}
+{{document|date=1820 |titre=[[Année des dames/1/17 février|Année des dames]]|livre=Paban - Année des dames — tome 1.pdf|auteur=Gabrielle de Paban| avancement=}}
+{{document|date=1871 |titre=De la correspondance de Fléchier avec Mme Des Houlières et sa fille|auteur=Antonin Fabre|genre=thèse|scan={{Gallica|bd6t53320331}}}}
+{{document|date=1883 |titre=Les Quarante de la Comédie française|auteur=Georges Monval| avancement=|divers=dans [[Le Figaro]]}}
+{{document|date=1924|titre=[[Page :Lachèvre - Les Derniers Libertins, 1924.djvu/49|Les Derniers Libertins]]|auteur=[[Auteur :Frédéric Lachèvre|Frédéric Lachèvre]] | avancement=}}
+{{liste documents fin}}
+}}
+[[Catégorie:Académie des Ricovrati]]

@@ -1,0 +1,16 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Poems,_%26c._Upon_Several_Occasions/Sonnets/Sonnet_19&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{header
+ | title    = {{auto parents}}
+ | author   = John Milton
+ | translator =
+ | section  = Sonnet XIX.
+ | previous = [[../Sonnet 18|Sonnet XVIII.]]
+ | next     = 
+ | notes    = {{c|"''Methought I saw my late espoused Saint''"}}
+}}
+<pages index="Poems, etc. upon several occasions - Milton - 1673.djvu" from=77 fromsection="s2" to=77 tosection="s2"  />
+
+[[Category:Sonnets]]

@@ -1,0 +1,21 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Delight_in_Disorder&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{versions
+ | title      = Delight in Disorder
+ | author     = Robert Herrick
+ | section    = 
+ | wikipedia  = 
+ | commonscat = 
+ | wikidata   = 
+ | portal     = 
+ | notes      = "Delight in Disorder" was first published in Robert Herrick's collection ''Hesperides'' in 1648.
+}}
+
+
+* [[The Hesperides & Noble Numbers/Hesperides/Delight in Disorder|Delight in Disorder]].  Alfred Pollard, ed. 1898. ''The Hesperides & Noble Numbers.''
+* [[Oxford Book of English Verse 1250-1900/Delight in Disorder|Delight in Disorder]].  Arthur Quiller-Couch, ed. 1919. ''The Oxford Book of English Verse: 1250–1900.''
+
+
+[[Category:Love poetry]]

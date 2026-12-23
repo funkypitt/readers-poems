@@ -1,0 +1,49 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Po%C3%A8mes_divers_%28Leconte_de_Lisle%29&action=raw
+FETCHED: 2026-12-23
+__DISAMBIG__
+<div class="text">
+{{Titre|Poèmes divers|[[Auteur:Leconte de Lisle|Leconte de Lisle]]|}}
+
+
+
+
+'''Poèmes parus dans ''[[La Phalange]]''''' (1845-1846) :
+* {{L2s|Hélène, II (Leconte de Lisle)|La Phalange,  tome 2, 1845.djvu|Hélène}} {{validé}} {{export|Hélène, II (Leconte de Lisle)}}
+* {{L2s|Architecture|La Phalange,  tome 2, 1845.djvu}} {{validé}} {{export|Architecture}}
+* {{L2s|Les Épis|La Phalange,  tome 2, 1845.djvu}} {{validé}} {{export|Les Épis}}
+* {{L2s|La Recherche de Dieu|La Phalange, tome 3, 1846.djvu}} {{validé}} {{export|La Recherche de Dieu}}
+* {{L2s|Les Sandales d’Empédocle|La Phalange, tome 3, 1846.djvu}} {{validé}} {{export|Les Sandales d’Empédocle}}
+* {{L2s|Tantale|La Phalange, tome 3, 1846.djvu}} {{validé}} {{export|Tantale}}
+* {{L2s|Le Voile d’Isis (Leconte de Lisle)|La Phalange, tome 4, 1846.djvu|Le Voile d’Isis}} {{validé}} {{export|Le Voile d’Isis (Leconte de Lisle)}}
+
+
+'''Poème paru dans la ''Revue indépendante''''' (1846) :
+*{{L2s|Les Ascètes (Leconte de Lisle, première version)|La Revue indépendante - 1846 - année 6, série 2, tome 5.djvu|Les Ascètes}}
+
+
+'''Poèmes parus dans la ''[[La Revue française|Revue française]]''''' (1855-1859)
+* {{L2s|Le Manchy (1857)|Revue Française - 1857 - tome X.djvu|Le Manchy}}
+* {{L2s|Le Sommeil du Condor (1857)|Revue Française - 1857 - tome X.djvu|Le Sommeil du Condor}}
+
+
+'''Poèmes parus dans les ''Poésies complètes''''', et non repris (1858) :
+*{{L2s|La Passion (Leconte de Lisle)|Leconte de Lisle - Derniers Poèmes, 1895.djvu|La Passion}}
+*{{L2s|Tre fila d’oro|Leconte de Lisle - Poésies complètes, 1858.djvu}}
+
+
+'''Poèmes parus dans la ''Revue contemporaine''''' (1864) :
+*{{L2s|Les Planètes damnées|Revue Contemporaine, série 2, tome 39, 1864.djvu}}
+*{{L2s|Les Étoiles mortelles (Leconte de Lisle, première version)|Revue Contemporaine, série 2, tome 39, 1864.djvu|Les Étoiles mortelles}}
+
+
+'''Poèmes de jeunesse''' :
+* {{L2s|Le Palmier (Leconte de Lisle)|La Revue des revues de 1890 à 1900, 1899, T3.djvu|Le Palmier}}, paru dans [[La Revue des revues]] en 1899 {{validé}} {{export|Le Palmier (Leconte de Lisle)}}
+
+
+
+
+</div>
+<br />
+[[Catégorie:Poésie]]
+[[Catégorie:XIXe siècle]]
+[[Catégorie:Œuvres de Leconte de Lisle]]

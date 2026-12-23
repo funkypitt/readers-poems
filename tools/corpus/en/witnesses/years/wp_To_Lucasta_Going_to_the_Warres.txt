@@ -1,0 +1,40 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=To_Lucasta,_Going_to_the_Warres&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Use dmy dates|date=April 2022}}
+"'''To Lucasta, Going to the Warres'''" is a 1649 poem by [[Richard Lovelace (poet)|Richard Lovelace]]. It was published in the collection ''Lucasta'' by Lovelace of that year. The initial poems were addressed to Lucasta, not clearly identified with any real-life woman, under the titles "Going beyond the Seas" and "Going to the Warres", on a chivalrous note.<ref>{{ODNBweb|id=17056|title=Lovelace, Richard|first= Raymond A.|last=Anselment}}</ref>
+
+==Text==
+{{blockquote|<poem>
+Tell me not, (sweet,) I am unkinde,
+    That from the nunnerie
+Of thy chaste breast and quiet minde
+    To warre and armes I flie.
+
+True: a new Mistresse now I chase,
+    The first foe in the field;
+And with a stronger faith imbrace
+    A sword, a horse, a shield.
+
+Yet this inconstancy is such,
+    As you too shall adore;
+I could not love thee, dear, so much,
+    Lov'd I not Honour more.<ref>{{cite book |last1=Lovelace |first1=Richard |title=Lucasta; poems with an introductory note by William Lyon Phelps |volume=1 |date=1921 |publisher=Caxton Club |location=Chicago |page=29 |url=https://archive.org/details/lucastapoemswith00loveuoft/page/28}}</ref></poem>}}
+
+==See also==
+* [[To Althea, from Prison]]
+* [[1640 in poetry]], the year ''Lucasta'' was written
+* [[1649 in poetry]], the year the poem was published
+
+==Notes==
+{{reflist}}
+
+==External links==
+{{wikisource|To Lucasta, Going to the Wars}}
+* {{librivox book | title=Lucasta| author=Lovelace}}
+[[Category:1649 poems]]
+[[Category:English poems]]
+
+
+{{poem-stub}}

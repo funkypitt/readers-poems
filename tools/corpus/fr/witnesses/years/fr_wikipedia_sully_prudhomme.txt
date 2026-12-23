@@ -1,0 +1,322 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Sully_Prudhomme&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Prudhomme|Prud'homme}}
+{{Infobox Biographie2
+ | charte = poète
+ | mouvement          = [[Parnasse (poésie)|Parnasse]]<br>[[Réalisme (littérature)|Réalisme]]
+}}
+<!--{{Infobox Écrivain
+ | nom                = Sully Prudhomme
+ | image              = Sully Prudhomme, René-François-Armand, BNF Gallica.jpg
+ | légende            = Sully Prudhomme dans les années 1880.
+ | nom de naissance   = René Armand François Prudhomme
+ | surnom             = 
+ | activités          = [[Écrivain]]
+ | date de naissance  = {{date de naissance|16|mars|1839}}
+ | lieu de naissance  = [[Paris]]
+ | date de décès      = {{date de décès|6|septembre|1907|16|mars|1839}}
+ | lieu de décès      = [[Châtenay-Malabry]] ([[Seine (département)|Seine]])
+ | langue             = [[Français]]
+ | mouvement          = [[Réalisme (littérature)|Réalisme]]
+ | genre              = [[Poésie]]
+ | distinctions       = [[Prix Nobel de littérature]]<br />Membre de l'[[Académie française]]<br />[[Prix Vitet]] (1877)
+ | adjectifs dérivés  = 
+ | œuvres principales = 
+ | complément         = 
+ | signature          = 
+}}-->
+
+[[Fichier:Sully-Prudhomme.jpg|thumb|Sully Prudhomme.]]
+
+'''Sully Prudhomme''' (orthographié parfois '''Sully-Prudhomme'''<ref>[https://www.atramenta.net/images/work_covers/936big.jpg couverture avec l'orthographe ''Sully-Prudhomme''] ou Pierre Flottes, ''Sully-Prudhomme et sa pensée'', Librairie académique Perrin, 1930.</ref>), né ''René Armand François Prudhomme'' le {{date|16|mars|1839}} à [[Paris]] et mort le {{date|6|septembre|1907}} à [[Châtenay-Malabry]], est un [[poète]] [[France|français]], premier lauréat du [[prix Nobel de littérature]] en 1901.
+
+== Biographie ==
+Né au [[Rue du Faubourg-Poissonnière|34 rue du Faubourg Poissonnière]], d'un employé de commerce mort alors qu'il était encore enfant, René Armand Prudhomme fait ses études au [[Lycée Condorcet|lycée Bonaparte]] (devenu Condorcet) avec l'intention d'être ingénieur, mais une crise d'[[ophtalmie]] le contraint à les interrompre. Après avoir travaillé au [[Le Creusot|Creusot]], dans les [[Schneider (société)|usines Schneider]], de 1858 à 1860<ref>« Centenaire de Sully-Prudhomme », article de Lucien Taupenot paru dans la revue « Images de Saône-et-Loire » n° 152 de décembre 2007, pages 22 et 23.</ref> (il était ami d'[[Henri Schneider]], avec qui il avait fait ses études au lycée Bonaparte<ref>« Sully-Prudhomme au Creusot (1858-1859) », article de Lucien Taupenot paru dans la revue « Images de Saône-et-Loire » n° 108 de décembre 1996, page 2.</ref>), il se tourne vers le droit et travaille chez un notaire. L'accueil fait à ses premiers poèmes au sein de la Conférence La Bruyère, société étudiante dont il est membre, l'encourage dans ces débuts littéraires.
+
+Son premier recueil, ''Stances et Poèmes'' ([[1865]]), est loué par [[Charles-Augustin Sainte-Beuve|Sainte-Beuve]] et lance sa carrière. Il renferme son poème le plus célèbre, ''Le Vase brisé'', élégante métaphore du cœur brisé par un chagrin d'amour<ref>{{Ouvrage|prénom1=Gilles|nom1=Schlesser|titre=Le Grand Carnet d'adresses de la Littérature à Paris|éditeur=Seguier Editions|date=2023|isbn=978-2-84049-921-3|consulté le=2026-06-02}}</ref>.
+
+Au fil de sa carrière, Sully Prudhomme se détourne progressivement du genre sentimental de ce premier recueil — qu'on retrouvera encore dans ''Les Épreuves'' ([[1866]]) et ''Les Solitudes'' ([[1869]]) — pour adopter un style plus personnel alliant une recherche formelle qui le rattache au Parnasse (il contribue au ''[[Le Parnasse contemporain|Parnasse contemporain]]'' de [[Leconte de Lisle]]) avec un intérêt pour les sujets scientifiques et philosophiques. Il donne notamment une traduction en vers du premier chant du ''[[De rerum natura|De Natura Rerum]]'' de [[Lucrèce]] ([[1878]]-79). Son ambition philosophique s'exprime dans des poèmes comme ''La Justice'' ([[1878]]) et ''Le Bonheur'' ([[1888]]). Il est élu membre de l'[[Académie française]] en [[1881]].
+
+Son éditeur, [[Alphonse Lemerre]], commande au peintre [[Paul Chabas]] (1869-1937), une vaste composition peinte représentant tous les poètes du [[Parnasse (poésie)|Parnasse]] que Lemerre édite. Ce tableau, ''Chez Alphonse Lemerre, à Ville D'Avray'' a été exposé au salon de 1895 et représente, autour de Sully-Prudhomme, [[Paul Bourget]], [[Alphonse Daudet]], [[Leconte de Lisle]], [[Jules Breton]] ou Daniel Lesueur (nom de plume de [[Jeanne Loiseau]]). La toile a pour cadre le jardin de la propriété que l'éditeur a achetée au père de [[Camille Corot]] en 1875.
+
+Après ''Le Bonheur'', Sully Prudhomme délaisse la poésie pour s'intéresser exclusivement à l'[[esthétique]] et à la [[philosophie]]. Il publie deux essais d'esthétique : ''L'Expression dans les beaux-arts'' ([[1884]]) et ''Réflexions sur l'art des vers'' ([[1892]]), une suite d'articles sur [[Blaise Pascal]] dans la ''[[Revue des deux Mondes]]'' ([[1890]]), ''Le Problème des causes finales'' en collaboration avec [[Charles Richet]] ([[1902]]), un article sur « La Psychologie du Libre-Arbitre » dans la ''Revue de métaphysique et de morale'' ([[1906]]).
+
+En {{date|novembre 1891}}, [[Edmond de Goncourt|Goncourt]] fait dans son ''Journal'' une description de Sully Prudhomme en une vingtaine de lignes dont les dernières sont celles-ci : {{citation|Au fond, un homme d'un commerce doux, onctueux, d'une sociabilité presque prêtreuse}}<ref>{{Ouvrage|auteur1=Edmond de Goncourt|titre=Journal : mémoires de la vie littéraire. Tome 3 : 1887-1896|passage=637|éditeur=R. Laffont (coll. Bouquins)|date=1989|pages totales=1466}}</ref>.
+
+Premier écrivain à recevoir le [[prix Nobel de littérature]], le {{date|10|décembre|1901}}<ref name = Lefigaro10121901GD>''[[Le Figaro]]'', G. D., mardi 10 décembre 1901, ''Le Prix Nobel et M. Sully-Prudhomme'', pages 1 et 2.</ref>{{,}}<ref name = Lefigaro10121901MS>''[[Le Figaro]]'', [[Albert-Émile Sorel|M. Sorel]], 10 décembre 1901, ''C'est à la France que revient, dit-on, le prix Nobel littéraire…'', page 2.</ref>{{,}}<ref name = Lefigaro12121901>''[[Le Figaro]]'', 12 décembre 1901, ''Revue des Journaux - M. Sully-Prudhomme lauréat'', page 2.</ref>, il consacre l'essentiel de la somme reçue à cette occasion à fonder un prix de poésie décerné par la [[Société des gens de lettres]]. Il crée par ailleurs, en [[1902]], la [[Société des poètes français]] avec [[José-Maria de Heredia]] et [[Léon Dierx]]. Il est partisan de [[Affaire Dreyfus|Dreyfus]]<ref>Sur son engagement dans l'affaire Dreyfus, voir sa notice du ''Dictionnaire biographique et géographique de l'affaire Dreyfus'' {https://dicoaffairedreyfus.com/index.php/2020/01/09/sully-prudhomme/}</ref>.
+
+Sa santé avait été durablement ébranlée par la [[Guerre franco-allemande de 1870|guerre de 1870]]. Sur la fin de sa vie, elle le contraignit à vivre une forme de réclusion à [[Châtenay-Malabry]], souffrant d'attaques de paralysie et travaillant à ''La Vraie Religion selon Pascal'' ([[1905]]).
+
+Mort subitement le {{date|6 septembre 1907}}, il est inhumé au [[cimetière du Père-Lachaise]] ({{44e|division}})<ref name=Moiroux/> à [[Paris]].
+
+Resté célibataire, il avait fait de son neveu, [[Henry Gerbault]], son légataire universel.
+
+== Œuvres ==
+[[Fichier:Sully Prudhomme - Science et Poésie.jpg|thumb|Manuscrit autographe de « Science et poésie » paru dans la ''Nouvelle Revue internationale'' en 1898, puis dans ''Épaves'' en 1908.]]
+=== Poésie ===
+* ''Stances et Poèmes'', 1865
+* ''Les Épreuves'', 1866
+* ''Les Solitudes'', 1869
+* ''Les Destins'', 1872
+* ''La France'', 1874
+* ''Les Vaines tendresses'', 1875 <small>[https://gallica.bnf.fr/ark:/12148/bpt6k549264.r=Sully+Prudhomme.langFR Texte en ligne]</small>
+* ''Le Zénith'', poème, 1876 (aux victimes de l'ascension du ballon [[Zénith (ballon)|Le Zénith]])
+* ''La Justice'', 1878
+* ''Poésie'', 1865-1888
+* ''Le Prisme, poésies diverses'', 1886
+* ''Le Bonheur'', 1888
+* ''Épaves'', 1908
+
+=== Philosophie ===
+* ''Le problème des causes finales'', avec [[Charles Richet]], Paris, [[Félix Alcan|F. Alcan]], [[Bibliothèque de philosophie contemporaine]], 1902
+* ''La Vraie Religion selon [[Blaise Pascal|Pascal]] : recherche de l'ordonnance purement logique de ses Pensées relatives à la religion : suivie d'une analyse du [[Discours sur les passions de l'amour]]'', Paris, [[Félix Alcan|F. Alcan]], [[Bibliothèque de philosophie contemporaine]], 1905 <small>[https://gallica.bnf.fr/ark:/12148/bpt6k215328n.pdf Texte en ligne]</small>
+
+=== Proses diverses ===
+* « La tour Eiffel, discours de M. Sully Prudhomme » in [[Revue scientifique (France)|Revue scientifique]], {{date|20 avril 1889}}
+* « Les autographes de « la nature » : M. Sully Prudhomme » in [[La Nature]], {{numéro|887}} - {{date|31 mai 1890}}
+* « Sur l'origine de la vie terrestre » in ''Revue de Métaphysique et de Morale'', t. 1, 1893, {{p.|324-345}}
+* « Le scepticisme politique » in [https://gallica.bnf.fr/ark:/12148/bpt6k119397k/f248.item.r=%22Sully%20Prudhomme%22.zoom Nouvelle Revue Internationale Européenne], 1er Juillet 1897, {{p.|240-241}}
+* « L’esprit scientifique et la théorie des causes finales » in [[Revue scientifique (France)|Revue scientifique]], {{date|28 janvier 1899}}
+* « L’anthropomorphisme et les causes finales » in [[Revue scientifique (France)|Revue scientifique]], {{date|4 mars 1899}}
+* « Le darwinisme et les causes finales — Réponse à [[Charles Richet]] » in [[Revue scientifique (France)|Revue scientifique]], {{date|15 avril 1899}}
+* « Méthodes expérimentales et causes finales — Réponse à [[Charles Richet]] » in [[Revue scientifique (France)|Revue scientifique]], {{date|20 mai 1899}}
+* « Critique du principe finaliste et de ses applications à la science » in [[Revue scientifique (France)|Revue scientifique]], {{date|12 août 1899}}
+* « Le libre arbitre devant la science positive » in [[Revue scientifique (France)|Revue scientifique]], {{date|9 décembre 1899}}
+* « Les causes finales - Septième et dernière lettre à M. [[Charles Richet]] » in [[Revue scientifique (France)|Revue scientifique]], {{numéro|17}} - {{date|25 avril 1902}}
+* ''Journal intime: lettres-pensée'', 1922
+
+== Distinctions ==
+* {{Déco GOLH}} (1900) ; commandeur (1895) ; officier (1888) ; chevalier (1878)<ref>{{Lien web |auteur institutionnel=[[Archives Nationales (France)]] |titre=Légion d'Honneur |url=https://web.archive.org/web/20211105042127/http://www2.culture.gouv.fr/LH/LH184/PG/FRDAFAN83_OL2236001V001.htm |site=culture.gouv.fr via [[Internet Archive]] |consulté le=05 novembre 2021 |archive-date=5 novembre 2021}}.</ref> ;
+* Prix Nobel de Littérature en 1901 (premier lauréat).
+
+== Postérité ==
+=== Poèmes ===
+[[Paul Verlaine]] consacre à Sully-Prudhomme une de ses 27 monographies : ''Sully-Prudhomme''<ref>Monographie publiée dans la revue ''[[Les Hommes d'aujourd'hui]]'', {{numéro|284}} ([[s:Sully-Prudhomme (Verlaine)|texte sur wikisource]])</ref>.
+
+=== Poèmes mis en musique ===
+* « Soupir », poème du recueil ''Les solitudes'', mélodie d'[[Henri Duparc (compositeur)|Henri Duparc]]. 1869
+
+* « Au bord de l'eau », poème du recueil ''Les vaines tendresses''<ref>{{Lien web |langue=en |titre=Au bord de l'eau (Sully-Prudhomme, set by Gabriel Fauré, Émile Paladilhe, Jenő Hubay, Paul Viardot, Maude Valérie White,  Théodore Dubois) (The LiederNet Archive : Texts and Translations to Lieder, mélodies, canzoni, and other classical vocal music) |url=http://www.lieder.net/lieder/get_text.html?TextId=15474 |site=www.lieder.net |consulté le=2017-05-10}}</ref>, et « Ici-bas ! », des ''Stances''<ref>{{Lien web |langue=en |titre=Ici-bas tous les lilas meurent (Sully-Prudhomme, set by César Antonovich Cui, Gabriel Fauré, Ernest Lavigne, Lucien Hillemacher, Paul Hillemacher, Pauline Viardot-García, Ottorino Respighi, Maude Valérie White, Jenő Hubay, Glauco Velasquez, Eduard, Freiherr von Seldeneck, Émile Naoumoff, Fernand Le Borne, Paul Viardot, Arnold D. Volpé, John Parsons Beach, Jules Laurent Anacharsis Duprato, Victor Massé, Edmond de Polignac, prince) (The LiederNet Archive : Texts and Translations to Lieder, mélodies, canzoni, and other classical vocal music) |url=http://www.lieder.net/lieder/get_text.html?TextId=15482 |site=www.lieder.net |consulté le=2017-05-10}}</ref>, mélodies de [[Gabriel Fauré]] (op. 8, ''3 Pièces''<ref>{{Lien web |langue=en |titre=3 Songs, Op.8 (Fauré, Gabriel) - IMSLP/Petrucci Music Library : Free Public Domain Sheet Music |url=https://imslp.org/wiki/3_Songs,_Op.8_(Faur%C3%A9,_Gabriel) |site=imslp.org |consulté le=2017-05-10}}</ref>).
+
+* « Le Long des quais », poème du recueil ''Stances et poèmes'' (1865) mis en musique par [[Gabriel Fauré]] (1879) sous le titre : ''Les Berceaux''.
+
+* Pièce N° 45 de Pertuit Patrice (2016) : Chant et guitare d'après le poème <nowiki>''</nowiki>Midi au village<nowiki>''</nowiki> de René-François Sully Prudhomme<ref>{{Lien web|titre=http://viaf.org/processed/BNF%7C17090120|url=http://viaf.org/processed/BNF%7C17090120|date=}}</ref>.
+
+=== Iconographie ===
+* ''Sully Prudhomme'', buste en terre cuite de [[Carrier-Belleuse]], entre 1860-1870, collection du [[Centre national des arts plastiques]]<ref>{{Lien web |auteur=Centre national des arts plastiques |titre=Centre national des arts plastiques |url=https://www.cnap.fr/collection-en-ligne/#/artwork/140000000029418 |site=Navigart.fr |date=03-06-2026 |consulté le=}}.</ref>.
+* ''Portrait de Sully Prudhomme'', plaquette en bronze de [[Jules Chaplain]], 1907.
+* Monument à ''Sully Prudhomme'', [[place Bellevue]] à Lyon. Inauguré le {{date|19 juillet 1914}}. C'est l’œuvre du sculpteur [[Marius Cladel|Marius Léon Cladel]] et de l'architecte [[Charles Meysson]]<ref>{{Ouvrage|auteur1=André Pelletier|titre=Grande encyclopédie de Lyon|éditeur=Horvath|année=1983|passage=123|isbn=978-2-7171-0273-4}}</ref>.
+[[Fichier:Lyon Bellevue Sully Prud'homme.JPG|thumb|Sully Prudhomme, place Bellevue.]]
+
+=== Timbre à son effigie ===
+Le premier timbre français honorant Sully Prudhomme a été émis les 15 et {{date|16 septembre 2007}} avec mention {{Citation|premier jour}} à Paris et à [[Ollans]] (Doubs, lieu de villégiature du poète), sans mention {{Citation|premier jour}} à [[Châtenay-Malabry]].
+
+== Notes et références ==
+{{Références|références=
+<ref name=Moiroux>{{ouvrage |prénom1=Jules |nom1=Moiroux |titre=Le cimetière du Père Lachaise |lieu=Paris |éditeur=S. Mercadier |année=1908 |lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k6423517n/f329 |passage=319}}.</ref>
+}}
+
+== Liens externes ==
+{{Autres projets
+|commons=Category:Sully Prudhomme
+|wikisource=Auteur:Sully Prudhomme
+|wikiquote=Sully Prudhomme
+}}
+* Choix de poèmes : [https://www.poesies.net/prudhome.html] et [https://www.poesies.net/poeme0.html]
+* [http://www.inlibroveritas.net/lire/oeuvre15140.html Les vaines tendresses] en version HTML et PDF sur le site [http://www.inlibroveritas.net In Libro Veritas]
+* {{Site Fondation Nobel |https://www.nobelprize.org/prizes/literature/1901/prudhomme/biographical/ |Biographie }}
+
+=== Bases de données et dictionnaires ===
+{{Liens}}
+
+{{Palette
+ |{{Palette Succession/Académie française| avant = [[Prosper Duvergier de Hauranne]]|Numéro=24|Période=1881-1907| après = [[Henri Poincaré]]
+ }}
+ |{{Palette Composition Académie française
+|jour=election
+|date=8 décembre 1881
+|précédent=Jules Dufaure#deces
+|suivant=Louis Pasteur#election
+|fauteuil1=Émile Augier
+|fauteuil2=Alexandre Dumas fils|nom_fauteuil2=Alexandre Dumas ''fils''
+|fauteuil3=Victor Cherbuliez
+|fauteuil4=Franz de Champagny
+|fauteuil5=Edmond Rousse
+|fauteuil6=Louis de Viel-Castel
+|fauteuil7=Émile Ollivier (homme politique)|nom_fauteuil7=Émile Ollivier
+|fauteuil8=Jules Simon
+|fauteuil9=Victorien Sardou
+|fauteuil10=Victor de Laprade
+|fauteuil11=Jules Sandeau
+|fauteuil12=Charles Blanc
+|fauteuil13=Octave Feuillet
+|fauteuil14=Victor Hugo
+|fauteuil15=Eugène Labiche
+|fauteuil16=Gaston d'Audiffret-Pasquier|nom_fauteuil16=G. d’Audiffret-Pasquier
+|fauteuil17=Louis Pasteur
+|fauteuil18=Albert de Broglie
+|fauteuil19=Paul de Noailles
+|fauteuil20=François-Auguste Mignet|nom_fauteuil20=F. A. Mignet
+|fauteuil21=Henri d'Orléans (1822-1897)|nom_fauteuil21=Henri d’Aumale
+|fauteuil22=Joseph d’Haussonville
+|fauteuil23=Alfred Mézières
+|fauteuil24=Sully Prudhomme
+|fauteuil25=Hippolyte Taine
+|fauteuil26=Gaston Boissier
+|fauteuil27=Elme-Marie Caro
+|fauteuil28=John Lemoinne
+|fauteuil29=Ernest Renan
+|fauteuil30=Ernest Legouvé
+|fauteuil31=Xavier Marmier
+|fauteuil32=Camille Doucet
+|fauteuil33=Maxime Du Camp
+|fauteuil34=Alfred de Falloux
+|fauteuil35=Alfred-Auguste Cuvillier-Fleury|nom_fauteuil35=A. A. Cuvillier-Fleury
+|fauteuil36=Auguste Barbier
+|fauteuil37=Camille Rousset
+|fauteuil38=Henri Martin (historien)|nom_fauteuil38=Henri Martin
+|fauteuil39=Désiré Nisard
+|fauteuil40=Jean-Baptiste Dumas (homme politique, 1800-1884)|nom_fauteuil40=Jean-Baptiste Dumas
+|date1=1836|membre1=François-Auguste Mignet
+|date2=1841|membre2=Victor Hugo
+|date3=1849|membre3=Paul de Noailles
+|date4=1850|membre4=Désiré Nisard
+|date5=1855|membre5=Ernest Legouvé
+|date6=1856|membre6=Alfred de Falloux
+|date7=1857|membre7=Émile Augier
+|date8=1858|membre8=Victor de Laprade
+|date9=1858|membre9=Jules Sandeau
+|date10=1862|membre10=Albert de Broglie
+|date11=1862|membre11=Octave Feuillet
+|date12=1865|membre12=Camille Doucet
+|date13=1866|membre13=Alfred-Auguste Cuvillier-Fleury
+|date14=1869|membre14=Franz de Champagny
+|date15=1869|membre15=Joseph d’Haussonville
+|date16=1869|membre16=Auguste Barbier
+|date17=1870|membre17=Émile Ollivier (homme politique)|nom_membre17=Émile Ollivier
+|date18=1870|membre18=Xavier Marmier
+|date19=1871|membre19=Camille Rousset
+|date20=1871|membre20=Henri d'Orléans (1822-1897)|nom_membre20=Henri d’Orléans Aumale
+|date21=1873|membre21=Louis de Viel-Castel
+|date22=1874|membre22=Elme-Marie Caro
+|date23=1874|membre23=Alfred Mézières
+|date24=1874|membre24=Alexandre Dumas fils|nom_membre24=Alexandre Dumas ''fils''
+|date25=1875|membre25=John Lemoinne
+|date26=1875|membre26=Jules Simon
+|date27=1875|membre27=Jean-Baptiste Dumas (homme politique, 1800-1884)|nom_membre27=Jean-Baptiste Dumas
+|date28=1876|membre28=Charles Blanc
+|date29=1876|membre29=Gaston Boissier
+|date30=1877|membre30=Victorien Sardou
+|date31=1878|membre31=Ernest Renan
+|date32=1878|membre32=Henri Martin (historien)|nom_membre32=Henri Martin
+|date33=1878|membre33=Hippolyte Taine
+|date34=1878|membre34=Gaston d'Audiffret-Pasquier
+|date35=1880|membre35=Maxime Du Camp
+|date36=1880|membre36=Eugène Labiche
+|date37=1880|membre37=Edmond Rousse
+|date38=1881|membre38=Sully Prudhomme
+|date39=1881|membre39=Louis Pasteur
+|date40=1881|membre40=Victor Cherbuliez
+ }}
+ |{{Palette Composition Académie française
+|jour=deces
+|date=6 septembre 1907
+|précédent=Henri Barboux#election
+|suivant=Francis Charmes#election
+|fauteuil1=Charles de Freycinet
+|fauteuil3=Émile Faguet
+|fauteuil4=Maurice Barrès
+|fauteuil5=Pierre de Ségur
+|fauteuil6=Ernest Lavisse
+|fauteuil7=Émile Ollivier (homme politique)|nom_fauteuil7=Émile Ollivier
+|fauteuil8=Albert de Mun
+|fauteuil9=Victorien Sardou
+|fauteuil10=François Coppée
+|fauteuil11=Albert Vandal
+|fauteuil12=Paul Hervieu
+|fauteuil13=Pierre Loti
+|fauteuil14=Henry Houssaye
+|fauteuil15=Henri Lavedan
+|fauteuil16=Alexandre Ribot
+|fauteuil17=Frédéric Masson
+|fauteuil18=Melchior de Vogüé (archéologue)|nom_fauteuil18=Melchior de Vogüé
+|fauteuil19=Paul Deschanel
+|fauteuil20=Jules Lemaître
+|fauteuil21=Étienne Lamy
+|fauteuil22=Ludovic Halévy
+|fauteuil23=Alfred Mézières
+|fauteuil24=Sully Prudhomme
+|fauteuil25=Maurice Donnay
+|fauteuil26=Gaston Boissier
+|fauteuil27=Paul-Gabriel d’Haussonville|nom_fauteuil27=P. G. d’Haussonville
+|fauteuil28=Henri Barboux
+|fauteuil29=Gabriel Hanotaux
+|fauteuil30=René Bazin
+|fauteuil31=Edmond Rostand
+|fauteuil32=Charles-Albert Costa de Beauregard|nom_fauteuil32=Costa de Beauregard
+|fauteuil33=Paul Bourget
+|fauteuil34=Émile Gebhart
+|fauteuil35=Jules Claretie
+|fauteuil36=François-Désiré Mathieu
+|fauteuil37=Paul Thureau-Dangin
+|fauteuil38=Anatole France
+|fauteuil39=Eugène-Melchior de Vogüé|nom_fauteuil39=E. M. de Vogüé
+|date1=1870|membre1=Émile Ollivier (homme politique)|nom_membre1=Émile Ollivier
+|date2=1874|membre2=Alfred Mézières
+|date3=1876|membre3=Gaston Boissier
+|date4=1877|membre4=Victorien Sardou
+|date5=1881|membre5=Sully Prudhomme
+|date6=1884|membre6=François Coppée
+|date7=1884|membre7=Ludovic Halévy
+|date8=1888|membre8=Paul-Gabriel d’Haussonville
+|date9=1888|membre9=Jules Claretie
+|date10=1888|membre10=Eugène-Melchior de Vogüé
+|date11=1890|membre11=Charles de Freycinet
+|date12=1891|membre12=Pierre Loti
+|date13=1892|membre13=Ernest Lavisse
+|date14=1893|membre14=Paul Thureau-Dangin
+|date15=1894|membre15=Paul Bourget
+|date16=1894|membre16=Henry Houssaye
+|date17=1895|membre17=Jules Lemaître
+|date18=1896|membre18=Anatole France
+|date19=1896|membre19=Charles-Albert Costa de Beauregard
+|date20=1896|membre20=Albert Vandal
+|date21=1897|membre21=Albert de Mun
+|date22=1897|membre22=Gabriel Hanotaux
+|date23=1898|membre23=Henri Lavedan
+|date24=1899|membre24=Paul Deschanel
+|date25=1900|membre25=Paul Hervieu
+|date26=1900|membre26=Émile Faguet
+|date27=1901|membre27=Melchior de Vogüé (archéologue)|nom_membre27=Melchior de Vogüé
+|date28=1901|membre28=Edmond Rostand
+|date29=1903|membre29=Frédéric Masson
+|date30=1903|membre30=René Bazin
+|date31=1904|membre31=Émile Gebhart
+|date32=1905|membre32=Étienne Lamy
+|date33=1906|membre33=Alexandre Ribot
+|date34=1906|membre34=Maurice Barrès
+|date35=1906|membre35=François-Désiré Mathieu
+|date36=1907|membre36=Maurice Donnay
+|date37=1907|membre37=Pierre de Ségur
+|date38=1907|membre38=Henri Barboux
+ }}
+ |Prix Nobel de littérature|Prix Nobel français
+}}
+{{Portail|littérature française|France au XIXe siècle|poésie|Académie française|prix Nobel}}
+
+{{DEFAULTSORT:Sully Prudhomme}}
+[[Catégorie:Poète français du XIXe siècle]]
+[[Catégorie:Poète parnassien]]
+[[Catégorie:Auteur français de journal intime]]
+[[Catégorie:Membre de l'Académie française]]
+[[Catégorie:Lauréat du prix Nobel de littérature]]
+[[Catégorie:Lauréat français du prix Nobel]]
+[[Catégorie:Élève du lycée Condorcet]]
+[[Catégorie:Naissance en mars 1839]]
+[[Catégorie:Naissance dans le 10e arrondissement de Paris]]
+[[Catégorie:Décès en septembre 1907]]
+[[Catégorie:Décès dans le département de la Seine]]
+[[Catégorie:Décès à Châtenay-Malabry]]
+[[Catégorie:Décès à 68 ans]]
+[[Catégorie:Commandeur de la Légion d'honneur promu en 1895]]
+[[Catégorie:Personnalité inhumée au cimetière du Père-Lachaise (division 44)]]

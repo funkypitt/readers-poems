@@ -1,0 +1,22 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=To_Daffodils&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{similar|Daffodils}}
+{{versions
+ | title      = To Daffodils
+ | author     = Robert Herrick (1591-1674)
+ | section    = 
+ | wikipedia  = 
+ | commonscat = 
+ | wikidata   = 
+ | portal     = 
+ | notes      = "To Daffodils" was first published in Robert Herrick's collection ''Hesperides'' in 1648.
+}}
+
+
+* [[The Hesperides & Noble Numbers/Hesperides/To Daffodils|To Daffodils]].  Alfred Pollard, ed. 1898. ''The Hesperides & Noble Numbers.''
+* [[Oxford Book of English Verse 1250-1900/To Daffodils‎|To Daffodils]].  Arthur Quiller-Couch, ed. 1919. ''The Oxford Book of English Verse: 1250–1900.''
+
+[[Category:Death and loss poetry]]
+[[Category:Flowers in poetry]]

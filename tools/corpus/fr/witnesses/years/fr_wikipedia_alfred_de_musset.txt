@@ -1,0 +1,9 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Alfred_de_Musset&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+* ''Sur la paresse'' (1842)
+* ''Après une lecture'' (1842)
+* ''Poésies nouvelles'' (1850)
+* ''[[Adieu (Alfred de Musset)|Adieu]]'' (1850)
+* ''Faustine'' (1851)

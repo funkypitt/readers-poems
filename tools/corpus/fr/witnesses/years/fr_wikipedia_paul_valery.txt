@@ -1,0 +1,15 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Paul_Val%C3%A9ry&action=raw
+FETCHED: 2026-12-23
+NOTE: extract of the page (lines around the quoted passages); the full page is at SOURCE.
+[...]
+* ''[[La Soirée avec monsieur Teste]]'' (1896)
+* ''La Jeune Parque'' (1917)
+* ''Charmes'' (1922)
+* ''Degas, Danse, Dessin'' (1938)
+ | complément        = 
+[...]
+* ''Album de vers anciens'' (1920)
+* ''[[s:Eupalinos ou l’Architecte|Eupalinos ou l'Architecte]]'' (1921)
+* ''Charmes'' (1922)
+* ''L'Âme et la Danse'' (1923), illustrations de [[Joseph Bernard (sculpteur)|Joseph Bernard]]
+* ''Variété I'' (1924)

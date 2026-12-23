@@ -1,0 +1,63 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Cancionero_general&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article (wikitext)
+
+{{Ficha de libro
+|nombre =Cancionero general
+|titulo_orig =Cancionero general de muchos y diversos autores.
+|imagen            = [[Imagen:Cancionero general.jpg|100px]]
+|texto_imagen = Cancionero general de muchos y diversos autores.
+|autor             =[[Hernando del Castillo]]
+|artista_cubierta  = 
+|país              ={{ESP}}
+|lengua            =[[idioma español|español]]
+|tema= [[Lírica cancioneril|antología lírica]]
+|editorial         =
+|fecha_publicación =1511
+|páginas           =
+|isbn              =
+|precedido_por =		 
+|seguido_por       = 
+}}
+El '''''Cancionero general''''' o '''''Cancionero general de Hernando del Castillo''''' es una [[Lírica cancioneril|antología lírica]] de poesía en castellano de la tardía Edad Media y del [[Prerrenacimiento|temprano Renacimiento]], principalmente de los reinados en Castilla y León de [[Enrique IV de Castilla|Enrique IV]] y de los [[Reyes Católicos]]. Fue recopilada por [[Hernando del Castillo]] a partir de 1490 e impresa por primera vez en 1511, con el nombre de ''Cancionero general de muchos y diversos autores''. Tuvo un gran éxito en la época. Era una amplia muestra de la poesía del {{siglo|XV||s}}, de la [[lírica cancioneril]] que convivía con la novedosa italianizante, una poesía de entretenimiento compuesta para ser recitada en la Corte.
+
+== Contenido ==
+En sus páginas aparece un repertorio metafórico y estilístico de imágenes poéticas que emplearán escritores posteriores de la talla de San [[Juan de la Cruz]], por ejemplo, entre otros del [[Siglo de Oro]]. Hernando del Castillo era un librero del reino de Castilla, posiblemente avecindado en [[Segovia]], pero que en las décadas iniciales del {{siglo|XVI||s}}, se estableció en Valencia. En el prólogo a la edición de 1511 nos dice que pasó veinte años recopilando los poemas en castellano, su lengua materna, que circulaban por España a finales del {{siglo|XV||s}}, hasta que encontró a un mecenas, el conde de Oliva, Serafín de Centelles; a un impresor, Cristóbal Cofman; y a un financiero, el italiano Lorenzo Gavot o Gavoto, dispuestos a invertir dinero y tiempo en la edición de una compilación de poemas y coplas no publicadas hasta entonces, o cuando  menos, muy poco difundidas. El ''Cancionero general'' fue un auténtico ''best seller'' en el Siglo de Oro, con nueve ediciones hasta 1573, pero más tarde cayó en el olvido y no volvió a editarse hasta 1882, en parte porque la [[censura]] orilló sus obras más procaces, blasfemas y, en algunos casos, críticas con los estamentos sociales superiores,<ref>{{cita web|título=Adiós a un ilustre medievalista ‘sahagun
+
+
+==========
+SOURCE: https://es.wikipedia.org/w/index.php?title=Comendador_Escrivá&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article
+
+{{Ficha de persona}}
+Con el nombre de '''Comendador Escrivá''' se conoce a un poeta valenciano no claramente identificado de principios del {{siglo|XVI||s}}.
+
+Se publicaron diversas coplas suyas en el [[Cancionero General]], de [[Hernando del Castillo]] y también aparecen algunas en el [[Cancionero de Elvas]]. De ellas, una muy conocida es esta, glosada por [[Lope de Vega]] y por [[Miguel de Cervantes|Cervantes]], en el Quijote:
+{{cita|
+<poem>
+Ven, muerte, tan escondida,
+que no te sienta venir,
+porque el placer del morir
+no me torne a dar la vida
+</poem>
+}}
+
+== Discusión sobre su identidad ==
+Hacia el {{siglo|XIX||s}}, [[Milá y Fontanals]], [[Marcelino Menéndez y Pelayo|Menéndez y Pelayo]] y
+
+
+==========
+SOURCE: https://www.gutenberg.org/ebooks/41810
+FETCHED: 2026-12-23
+NOTE: J. D. M. Ford, A Spanish Anthology (1901), notes; cached primary source of the poem
+
+EL COMENDADOR ESCRIBÁ. These exquisitely mournful verses are attributed
+in the _Cancionero General_ to a Comendador Escribá (or Escrivá). They
+appealed strongly to the great writers of the _siglo de oro_, for
+Calderón cited the first stanza (with some variation) in his dramas _El
+mayor monstruo los celos_ and _Manos blancas no ofenden_, Cervantes
+repeated it in _Don Quijote_, II, ch. 38, and Lope de Vega wrote a gloss
+upon the poem. Cf. Ticknor, I, 246 f. and II, 386, note. Both Longfellow
+(Riverside ed. VI, p. 218) and Archdeacon Churton have made poetical
+versions of it.

@@ -1,0 +1,166 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Jean_de_Sponde&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Sponde}}
+{{Autre|son frère, l'ecclésiastique et historien|Henri de Sponde}}
+{{Autre|son fils, l'évêque|Jean de Sponde (évêque)}}
+
+{{Infobox Écrivain
+ | nom                = Jean de Sponde
+ | image              = Joanes Ezponda - Jean de Sponde.jpg
+ | légende            = Plaque à Mauléon
+ | nom de naissance   = Joanes Ezponda
+ | surnom             = 
+ | activités          = [[Poète]], [[Traduction|traducteur]]
+ | date de naissance  = vers [[1557]]
+ | lieu de naissance  = [[Mauléon-Licharre]], [[Soule (province)|Soule]], {{Royaume de Navarre}}
+ | date de décès      = {{date|18|mars|1595}}
+ | lieu de décès      = [[Bordeaux]], [[Histoire de l'Aquitaine|Aquitaine]], {{France (1364-1638)}}
+ | ascendants         =
+ | conjoint           =
+ | descendants        = [[Jean de Sponde (évêque)]], fils
+ | famille            = [[Henri de Sponde]], frère
+ | langue             = [[français]]
+ | mouvement          = 
+ | genre              = 
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = *''Méditations sur les Pseaumes'' (1588)
+*''[[:s:Essai de quelques poèmes chrétiens|Essai de quelques poèmes chrétiens]]'' (1588)
+ | complément         = 
+ | signature          = 
+}}
+
+'''Jean de Sponde''' (''Joanes Ezponda'', en [[basque]]), né en 1557 à [[Mauléon-Licharre|Mauléon-sur-Soule]]<ref name=deMauléon/> et mort le {{Date-|18|mars|1595}} à [[Bordeaux]], est un [[littérature baroque|poète baroque]] [[Basques|basque]] [[France|français]].
+
+== Biographie ==
+
+Jean de Sponde est le fils d'Inigo de Sponde, [[Protestantisme en France|réformé]] calviniste d'origine basque espagnole, et de sa seconde femme. Il est également le frère d'[[Henri de Sponde]]. Lié à la cour de [[Basse-Navarre|Navarre]], et élevé dans un milieu [[protestant]] et austère, brillant élève, il reçoit une bourse d'études de [[Jeanne d'Albret]], la mère d'{{Dynaste|Henri IV (roi de France)}} auprès de laquelle travaille son père. De 1570 à 1579, il va au [[Lycée Jacques-Monod|collège de Lescar]], où se dispense un enseignement anti-aristotélicien{{sfn|Lardon|p=174}}. Il acquiert une parfaite connaissance du [[grec ancien|grec]], de sa littérature, de la psychologie et de la dialectique platonicienne. Il y apprend en outre la [[théologie]] calviniste{{sfn|Boase|p=21}}.
+
+A peine âgé de vingt ans, il entreprend en 1577 une traduction latine et commentée soigneusement des textes d'[[Homère]]<ref name=":0">{{Ouvrage |prénom=Albert-Marie |nom=Schmidt |titre=Poètes du {{s-|XVI}}, texte établi et présenté |éditeur=[[Éditions Gallimard|Gallimard]] |année=1959 |oclc=88111214 |lire en ligne=https://worldcat.org/oclc/88111214|consulté le=2021-04-28}}.</ref>.
+
+Au moyen de sa bourse de voyage, accordée par Henri de Navarre en 1580, il quitte  le Béarn et [[Grand Tour|se met à sillonner]] l'Europe humaniste. Il étudie à l'[[Université de Bâle]], où il rencontre [[François Hotman]]{{sfn|Musée|texte=Musée du protestantisme}}. Son maître est alors [[Théodore de Bèze]]. Impliqué dans la vie intellectuelle locale, il étudie l'alchimie.
+
+Parallèlement, il s'intéresse particulièrement à la musique de [[Paschal de L'Estocart]], sa première œuvre poétique connue étant un [[sonnet]] liminaire aux ''[[Octonaire]]s sur la vanité du monde'' d'[[Antoine de Chandieu|Antoine de La Roche-Chandieu]], mis en musique par L'Estocart{{sfn|Boase|p=22–23}}{{,}}<ref>Toujours en musique, selon [[Gallica]], de Sponde a contribué aux ''Second livre des Meslanges de [[Claude Le Jeune|Cl. Le Jeune]]'', 1612.</ref>.
+
+L'année 1582 le voit accepter le titre de [[maître des requêtes]], qu'Henri de Navarre lui décerne.
+
+La même année, il rédige une préface en latin aux six traités de l'''[[Organon]]'' d'Aristote, dédiée<!-- adressée ? --> à l'éditeur {{Lien|lang=de|trad=Nicolaus Episcopius|texte=Episcopius}}, dans laquelle il fait la louange du philosophe grec. Aristote était bien connu de [[Theodor Zwinger (l'Ancien)|Théodore Zwinger]], un de ses professeurs à Bâle, qui venait de faire éditer les [[Politique (Aristote)|''Politiques'']] avec des commentaires. Sponde et Zwinger ont entretenu une correspondance, dont ont été conservées huit lettres.
+
+Ces lettres {{Incise|sept de 1582}} traduisent la variété des préoccupations de Sponde : musique de L'Estocart, auteurs grecs, alchimie. Dans l'une d'entre elles, il affirme à Zwinger avoir obtenu de l'or transmuté d'un [[marc (unité)|marc]] d'argent{{sfn|Boase|p=26–28}}.
+
+Encore en 1582, il lit les [[Livre des Psaumes|Psaumes]] et en est profondément marqué. Sa vie prend une orientation religieuse et il rédige ses œuvres majeures : ''Meditations sur les pseaumes''<ref name="orthographeNonModernisée" /> et ''Essay de quelques poemes chrestiens''.Il termine son édition d'[[Homère]] en 1583.
+
+Rentré en Navarre, il se marie en 1583. Les ''Stances sur la Cene'', et ''Autres poemes sur le meme sujet,'' traduisent ses réflexions théologiques quant au débat calviniste sur la doctrine de la Cène.
+
+Dès 1585, il travaille comme agent politique pour le futur {{Dynaste|Henri IV (roi de France)}}, qu'il accompagnera dans sa carrière. Il est emprisonné par les Ligueurs à Paris en 1589, puis libéré : on le retrouve à Tours, probablement en mission auprès du parlement de Paris qui y tient ses assises après avoir été chassé de la capitale par les émeutes. Il accède la même année à la place de lieutenant-général de la sénéchaussée à [[La Rochelle]], charge fastidieuse qui l'oblige à restreindre les libertés des citoyens locaux, et laisse peu de temps à ses occupations d'helléniste. Il quitte la ville blanche, en 1593, plein d'amertume. Étonnamment, le roi de Navarre, jusque-là bienveillant à son égard, reste sourd aux suppliques que le poète lui adresse à sa sortie<ref name=":0" />. Il se rend alors à Tours une nouvelle fois.
+
+Jean de Sponde se lie plus tard avec le cardinal [[Jacques Davy du Perron|du Perron]], lui aussi poète, se rapprochant ainsi du catholicisme romain, puis il est emprisonné de nouveau à [[Tours]]. Libéré, il assiste à la conversion nouvelle d'{{Dynaste-|Henri IV}} en {{Date |juillet 1593}}, qu'il imite en {{Date  |septembre 1593-}}, ce qui lui vaut la haine des protestants ; [[Théodore Agrippa d'Aubigné|Agrippa d'Aubigné]] devient un virulent ennemi personnel. Il perd paradoxalement et de façon définitive la bienveillance d'{{Dynaste-|Henri IV}}, car celui-ci veut voir se maintenir un parti huguenot. Il publie alors des écrits de controverse pour défendre sa conversion. Mettant au service de sa confession renouvelée son expérience de la théologie, il s'attache à réfuter les thèses de [[Théodore de Bèze|Bèze]]. Son père est tué par des partisans catholiques en 1594, pour sa fidélité à la Réforme<ref name=":0" />.
+
+L'auteur meurt d'une pleurésie le 18 mars 1595, à Bordeaux, dans la pauvreté, privé de moyen de chauffage. Dans son ''Essay de quelques poemes chrestiens'', paru en 1588, il évoquait la mort, à l'œuvre dans le monde :
+
+{{Vers|texte={{Citation bloc|Mais si faut-il mourir, et la vie orgueilleuse,
+Qui brave de la mort, sentira ses fureurs,
+Les Soleils haleront ces journalieres fleurs,
+Et le temps crevera ceste ampoule venteuse.
+
+Ce beau flambeau qui lance une flamme fumeuse,
+Sur le verd de la cire eseindra ses ardeurs ;
+L'huyle de ce Tableau ternira ses couleurs,
+Et ces flots se rompront à la rive escumeuse.}}}}
+
+Ses livres seront détruits par les protestants par haine de leur auteur ; marqués par le [[calvinisme]], ils seront rejetés par les catholiques. Son œuvre manque donc de disparaître. Trois siècles plus tard, elle est redécouverte. [[Marcel Arland]] écrit la préface de l'''Œuvre poétique'' de Sponde en 1945 et {{Lien |Alan Martin Boase |texte=Alan Boase}} (1902–1982)<ref name=BoaseGlasgow/>, de l'[[université de Glasgow]], par ses études et ses éditions, rend à la littérature un grand poète.
+
+== Thèmes de l'œuvre et écriture ==
+
+On trouve dans son œuvre les principaux thèmes de la [[littérature baroque]] : l'inconstance, les masques et l'apparence, la mort. La mort au sein de la vie exprime l'aspiration vers l'[[au-delà]], et suscite le besoin d'en appeler à Dieu.
+
+Son écriture cherche à peindre l'épaisseur du monde, les complications du destin de l'homme, son obscurité. Cette sensibilité baroque est exprimée par la recherche du déséquilibre, de la {{citation|perle irrégulière<ref>C'est le sens du mot portugais « barroco ». Voir par exemple {{Ouvrage|langue=fr|auteur1=[[Eugenio d'Ors]]|titre=Du baroque|lieu=Paris|éditeur=Idées/Arts — Gallimard|année=1968|pages totales=221|passage=18 (chapitre : Le Wildermann)}}.</ref>}}, de l'étrange et de la richesse excessive des formes, que le [[Stylistique|style]] de Sponde rend palpables.
+
+== Œuvres ==
+=== Poésie ===
+==== Par date de première publication ====
+* [https://gallica.bnf.fr/ark:/12148/bpt6k8572804 ''Méditations sur les {{nobr|pseaumes XIIII.}} ou LIII., XLVIII., L. et LXII , avec un Essay de quelques poèmes chrestiens''], 1588 — Sur [[Gallica]]
+* [[:s:Essai de quelques poèmes chrétiens|''Essai de quelques poèmes chrestiens avec les Stances et sonnets de la mort'']], 1588 — Sur [[Wikisource]]
+* ''Sonnets d'amour'', 1595<ref>Guillaume Fortin-Gréhal, [http://www.weblettres.net/spip/articlesponde.pdf « Les ''Sonnets d’Amour'' de Jean de Sponde, publiés post mortem en 1597 »], © WebLettres, 2004.</ref>{{,}}<ref>En anglais : ''Sonnets of love and death'', trad. David R. Slavitt, Northwestern University Press, 2001 {{ISBN|0810118408|9780810118409}}.</ref>
+* [[:s:Les Amours (Jean de Sponde)|''Les Amours'']], 1597 — Sur Wikisource
+
+==== Éditions contemporaines ====
+* ''Œuvre poétique, pour la première fois réunie en un volume'', préf. Marcel Arland, Delamain et Boutelleau, 1945, {{nb p.|154}}
+* ''Stances et sonnets de la mort'', édité par Alan Martin Boase, Paris, J. Corti, 1982, ©194
+* ''Méditations'', édité par Alan Martin Boase, Paris, J. Corti, 1954
+* ''Poésies'', édité par {{lien|lang=de|François Ruchon}} et Alan Martin Boase, {{coll.|Les trésors de la littérature française}}, {{numéro|48}}, Genève, Pierre Cailler, 1949
+* ''Œuvres littéraires suivies d'Écrits apologétiques avec des Juvénilia'', édité, avec introduction et notes, par Alan Boase, Genève, Droz, 1978. — [https://books.google.com/books?id=ms9LxEt450QC&pg=PA5 Extraits], sur [[Google Livres]]
+* ''D'amour et de mort'', poésies complètes présentées par [[James Sacré]], [[Éditions de la Différence]], {{coll.|Orphée}}, Paris, 1989
+* ''Poésies complètes'', éditées par Christiane Deloince-Louette et Sabine Lardon, Paris, Classiques Garnier, coll. « Textes de la Renaissance », 2022
+
+==== Poèmes choisis ====
+* [http://www.florilege.free.fr/florilege/sponde/ Poèmes choisis], © ChristianTanguy
+
+==== En recueil ====
+* Raphaël du Petit Val<ref name=PetitVal/> (éd.), [https://gallica.bnf.fr/ark:/12148/btv1b86233195/f9 ''Premier recueil de diverses poésies tant du feu sieur de Sponde que des sieurs Du Perron, de Bertaud, de Porchères et autres''], Rouen, Du Petit Val, 1604 — [[Jacques du Perron]], [[Jean Bertaud|Jean de Bertaud]], [[François d'Arbaud de Porchères]].
+
+=== Politique et polémique ===
+* ''Avertissement au roi'', 1589{{commentaire biblio SRL|{{citation|Il tente de convaincre Henri IV qu’« il n’est pas bienséant de changer de religion{{sfn|Musée|texte=Musée du protestantisme}} »}}.}}
+* Jacques de Faye d'Espeisses (auteur), [[Guy du Faur de Pibrac]] (auteur) et Jean de Sponde (éd.), [http://documents.univ-toulouse.fr/150NDG/PPN07557022X.pdf ''Recueil des remonstrances faites en la cour de Parlement de Paris aux ouvertures des plaidoiries, par Feu M. Jaques Faye, … Plus adjouté à la fin les Remonstrances du Seigneur de Pybrac, le tout reveu & corrigé de nouveau''], Toulouse, 1594.
+* ''[https://gallica.bnf.fr/ark:/12148/bpt6k83230t Déclaration des principaux motifs qui induisent le sieur de Sponde, conseiller et maistre des requestes du Roy, à s'unir à l'Église catholique apostolique et romaine, adressée à ceux qui en sont séparez ...], le tout reveü et augmenté de nouveau par ledict sieur de Sponde. Au roy de France et de Navarre {{abréviation|Henry IIII. de ce nom|Henri, quatrième de ce nom}}'', Paris, A. L'Angelier, 1595.
+* [https://gallica.bnf.fr/ark:/12148/bpt6k832315 ''Response du feu sieur de Sponde, … au'' Traicté des marques de l'Église'' faict par Th. de Bèze''], Bordeaux , [[Simon Millanges]], 1595. — Il s'agit du [https://gallica.bnf.fr/ark:/12148/bpt6k655970 ''Traicté des vrayes, essencielles et visibles marques de la vraye Église catholique''], de Théodore de Bèze, La Rochelle, H. Haultin, 1592.
+* ''La response d'un catholique'', Giuseppe Antonio Brunelli (éd.), Catane, Castorina, 1967.
+
+=== Édition ===
+* {{la}} [http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10138706-7 ''Homeri qvæ extant omnia'' Ilias, Odyssea, Batrachomyomachia, Hymni, Poematia'' aliquot Cum Latina uersione omnium quae circumferuntur emendatiss … Perpetuis item iustisque in'' Iliada ''simul et ''Odysseam''. Pindari quinetiam Thebani Epitome Iliados Latinis uersib. et Daretis Phrygij de bello Troiano libri, à Corn. Nepote eleganter latino uersi carmine''], avec des commentaires de Jean de Sponde, Bâle, Episcopius, 1583. — Édition d'Homère et d'autres auteurs, avec {{citation|des index très complets d'Homère et des commentaires}}.
+** [http://digital.slub-dresden.de/werkansicht/dlf/59064/7/ ''Graecorum poëtarum principis Homeri qvae extant omnia : cum versione latina […&#93; Pindari quinetiam Thebani Epitome Iliados latinis versib[us&#93; et Daretis Phrygij de bello Troiano libri, a Corn[elio&#93; Nepote eleganter latino versi carmine''], Bâle, 1686.
+
+== Bibliographie ==
+* {{Ancre|Musée}}[http://www.museeprotestant.org/notice/jean-de-sponde-1557-1595/ « Jean de Sponde (1557–1595) »], site du Musée virtuel du Protestantisme. — Court article.
+* {{Ouvrage|langue=fr|prénom1=Alan|nom1=Boase|titre=Vie de Jean de Sponde|lieu=Genève|éditeur=[[Librairie Droz|Droz]]|année=1977|pages totales=144|bnf=34708084x|id=Boase|plume=oui}}
+* Christiane Deloince-Louette, « La piété : poésie et politique dans les préfaces à l'''Homère'' de Sponde », dans Isabelle Cogitore et Francis Goyet, ''Devenir roi : essais sur la littérature adressée au prince'', Ellug, 2001, {{p.|147}}. — [https://books.google.com/books?id=rVBcfdb3WWsC&pg=PA147 Extraits], sur Google Livres.
+* Véronique Duché, Sabine Lardon et Guylaine Pineau (sous la dir. de), ''Jean de Sponde (1557-1595). Un humaniste dans la tourmente'', Paris, Classiques Garnier, 2012.
+* Audrey Duru, [https://hal.archives-ouvertes.fr/hal-00816937/document « Un héritage disputé. Une anthologie poétique spondienne par André Mage de Fiefmelin (1601) »], dernière modification : 2017
+* [[Gérard Genette]], « Hyperboles », dans ''{{nobr|Figures I}}'', Paris, [[Éditions du Seuil|Seuil]], {{coll.|Tel Quel}}, 1966, {{p.|245–252}}.
+* Sabine Lardon, '' L’Écriture de la méditation chez Jean de Sponde'', Paris, Classiques Garnier, 1998.
+* Jacques Pineaux, ''La poésie des protestants de langue française (1559–1598)'', Paris, Klincksieck, 1971.
+* {{it}} Mario Richter, ''Jean de Sponde et la lingua poetica dei protestanti nel cinque cento'', Milan, Cisalpino-Goliardica, 1973.{{Commentaire biblio|Sur : Jean de Sponde, [[Philippe Duplessis-Mornay]], [[Théodore de Bèze]] et {{lien|lang=it|trad=Giulio Cesare Pascali}}.}}{{Commentaire biblio|Voir en particulier : « Aspetti e orientamenti della poetica protestante francese nel secolo XVI », {{p.|165–202}}.}}
+** ''Jean de Sponde et la langue poétique des protestants'', {{trad.}}Yvonne Bellenger et François Roudaut, Paris, Garnier, 2001
+*** {{Ancre|Lardon}}Sabine Lardon, [https://www.jstor.org/stable/43446506 « ''Jean de Sponde et la langue poétique des protestants'' by Mario Richter, Y. Bellenger, F. Roudaut »], dans ''Renaissance and Reformation / Renaissance et Réforme'', {{vol.|35}}, {{numéro|2}}, {{p.|173–176}}. — Recension.
+* Josiane Rieu, ''Jean de Sponde ou la cohérence intérieure'', Paris, [[Éditions Slatkine|Slatkine]], 1988
+* François Ruchon et Alan Boase, ''La vie et l'œuvre de Jean de Sponde'', Genève, Éditions Pierre Cailler, 1949
+* [[Albert-Marie Schmidt]] (éd.), ''Poètes du {{s-|XVI}}'', Paris, Gallimard, coll. « Bibliothèque de la Pléiade », 1953 {{ISBN|2-07-010455-9}}
+
+== Notes et références ==
+{{références
+ | références =
+    <ref name=BoaseGlasgow>[http://www.universitystory.gla.ac.uk/biography/?id=WH2299&type=P « Alan Boase »], site de l'université de Glasgow. Voir aussi notre article en allemand.</ref>
+    <ref name=deMauléon>Il le rappelle lui-même dans son édition d'Homère en signant {{citation étrangère|lang=la|Io. Spondani Mauleonensis commentariis}} : {{Citation|[avec] des commentaires de J. de Sponde, de Mauléon}}.</ref>
+    <ref name=orthographeNonModernisée>En général, dans cet article, nous ne modernisons pas l'orthographe, ni française, ni latine.</ref>
+    <ref name =PetitVal>Sur ce personnage, voir la [http://data.bnf.fr/13011113/raphael_du_petit_val/ fiche] de ''data.bnf.fr''.</ref>
+}}
+
+== Voir aussi ==
+{{Autres projets|wikisource = Jean de Sponde}}
+
+=== Articles connexes ===
+* Chronologie de la littérature française : [[Littérature française du Moyen Âge]] - [[Littérature du XVIe siècle|{{s-|XVI|e}}]] – [[Littérature française du XVIIe siècle|{{s-|XVII|e}}]] - [[Littérature française du XVIIIe siècle|{{s-|XVIII|e}}]] - [[Littérature française du XIXe siècle|{{s-|XIX|e}}]] - [[Littérature française du XXe siècle|{{s-|XX|e}}]] - [[Littérature du XXIe siècle|{{s-|XXI|e}}]]
+* [[Poésie française du XVIe siècle|Poésie française du {{s-|XVI}}]]
+* [[Liste d'écrivains de langue française par ordre chronologique]]
+
+=== Liens externes ===
+{{Liens}}
+
+{{Portail|littérature française|poésie|édition|catholicisme|Renaissance|Grèce antique|Baroque|Royaume de France|Pays basque|Pyrénées-Atlantiques}}
+
+{{DEFAULTSORT:Sponde, Jean de}}
+[[Catégorie:Essayiste français du XVIe siècle]]
+[[Catégorie:Poète français du XVIe siècle]]
+[[Catégorie:Poète catholique français]]
+[[Catégorie:Poète baroque]]
+[[Catégorie:Traducteur français du XVIe siècle]]
+[[Catégorie:Traducteur depuis le grec ancien vers le français]]
+[[Catégorie:Traducteur d'œuvres littéraires d'Homère]]
+[[Catégorie:Personnalité française du protestantisme]]
+[[Catégorie:Naissance en 1557]]
+[[Catégorie:Décès en mars 1595]]
+[[Catégorie:Naissance à Mauléon-Licharre au XVIe siècle]]
+[[Catégorie:Décès à Bordeaux]]
+[[Catégorie:Protestantisme dans les Pyrénées-Atlantiques]]
+[[Catégorie:Écrivain basque]]
+[[Catégorie:Naissance dans les Pyrénées-Atlantiques dans les années 1550]]

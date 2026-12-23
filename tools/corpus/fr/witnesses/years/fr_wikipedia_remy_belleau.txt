@@ -1,0 +1,119 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=R%C3%A9my_Belleau&action=raw
+FETCHED: 2026-12-23
+{{voir homonymes|Belleau}}
+{{À sourcer|date=octobre 2016}}
+{{Infobox Biographie2 |charte = écrivain
+ | nom                = Rémy Belleau
+ | image              = Rémy Belleau Oeuvres compltes 01 .jpg
+ | légende            = 
+ | nom de naissance   = 
+ | surnom             = « Le Peintre de la nature »
+ | activités          = Poète, traducteur
+ | date de naissance  = {{Date de naissance|||1528|}}
+ | lieu de naissance  = [[Nogent-le-Rotrou|Nogent au Perche]]<ref>{{harvsp|Remy Belleau|A. Wechel|1556|p=1|id=Anac}}.</ref>,<br>{{France (1364-1638)}}
+ | date de décès      = {{date de décès|6|mars|1577}}
+ | lieu de décès      = [[Paris]],<br>{{France (1364-1638)}}
+ | langue             = [[Moyen français]], [[Français]], [[Latin]]
+ | mouvement          = La [[Pléiade (XVIe siècle)|Pléiade]], [[Renaissance]]
+ | genre              = Poésie
+ | distinctions       = 
+ | adjectifs dérivés  = 
+ | œuvres principales = 
+*''La bergerie (1565)''
+ | complément         = 
+ | signature          = 
+}}
+
+'''Rémy Belleau''', né à [[Nogent-le-Rotrou]] en [[1528]], mort à [[Paris]] le {{date de décès|6|mars|1577}}<ref>{{Lien web |auteur=BnF - Data |titre=Rémi Belleau (1528?-1577) |url=https://data.bnf.fr/fr/11891041/remi_belleau/ |site=data.bnf.fr |date=20 janvier 2023}}.</ref>, est un [[poète]] [[France|français]] de la [[Pléiade (XVIe siècle)|Pléiade]].
+
+== Biographie ==
+[[Fichier:RemyBelleauHouse.jpg|gauche|vignette|redresse|La maison de Rémy Belleau à Nogent-le-Rotrou (illustration de 1900).]]
+
+Belleau a commencé ses études chez les moines de l’abbaye Saint-Denis à Nogent-le-Rotrou avant de les poursuivre, vers [[1553]], à [[Paris]] où il complète une formation dominée par l’amour de la poésie grecque. Intelligent sans surcharge d’[[érudition]], il était avant tout un homme qui plaisait{{refnec}}.
+
+Il rejoint bientôt le groupe du [[collège de Coqueret]] ([[Pierre de Ronsard]], [[Jean-Antoine de Baïf|Antoine de Baïf]], [[Joachim du Bellay]]), puis la [[Pléiade (XVIe siècle)|Pléiade]] en [[1554 en littérature|1554]], avec les futurs membres de laquelle il avait participé à la [[Pompe du bouc]] en {{date|février 1553}}. Il publie en [[1556 en littérature|1556]] une traduction des ''Odes'' d’[[Anacréon]] : le succès de ce [[lyrisme]] léger est considérable. Bien qu’un peu sèche selon Ronsard, cette traduction vient enrichir la « Brigade » d’un nouveau style ; elle a pour elle la fidélité et l’exactitude qui en firent le succès{{refnec}}. On lui doit également la traduction du ''Cantique des Cantiques'' et de ''l’Ode à l’Aimée'' de [[Sappho]]. De fait, Belleau est le premier traducteur français de la poétesse de [[Lesbos]].
+
+La même année, Belleau célèbre dans les ''Petites Inventions'' fleurs, fruits, pierres précieuses, animaux et feront plus tard écho à la rage de l’expression de [[Francis Ponge]].
+
+Ses poèmes personnels manquaient encore d’originalité{{refnec}} et il fallut attendre [[1565]] pour découvrir sa ''Bergerie'', chef-d’œuvre de la poésie pastorale dont l’Avril dévoile un érotisme à fleur de sein.
+
+De {{date|décembre 1556}} à {{date|octobre 1557}}, il participe à l'expédition de Naples à la suite du duc de Guise<ref>{{Ouvrage|langue=Français|auteur1=Henri Chamard|titre=Histoire de la Pléiade|passage=p.53 (vol.3)|lieu=Paris|éditeur=Henri Didier|date=1941|pages totales=|isbn=|présentation en ligne=https://rodolphe-gauthier.blogspot.com/2019/08/la-vie-militaire-de-remy-belleau.html}}.</ref>. Y ayant connu le marquis d'Elbeuf, il devient, en 1563, le précepteur de son fils, Charles d'Elbeuf, alors âgé de 7 ans.
+
+En [[1576]], paraissent Les ''Amours et Nouveaux Échanges des pierres précieuses, vertus et propriétés d’icelles''. Cette œuvre, décrite comme une « épopée minérale » par R. Sabatier, raconte les propriétés des pierres, leur histoire, le mythe de leur origine en associant la symbolique des pierres aux interprétations philosophiques et scientifiques.
+
+Selon certains le moins lyrique des 7 poètes de la Pléiade, le plus pudique aux dires d’autres, Rémy Belleau ne déborde pas d’imagination et il imita plus qu’il ne créa, mais il demeure un orfèvre du verbe{{refnec}}. Son talent élégant et facile le fit surnommer par ses contemporains ''le gentil Belleau''.
+
+Après avoir initialement penché pour la [[Réforme protestante|Réforme]], l’auteur se rallie au parti des [[Maison de Guise|Guise]], ses protecteurs, notamment [[René II d'Elbeuf|René II de Lorraine-Guise]].
+Précepteur à Paris de [[Charles Ier de Guise|Charles de Lorraine]], il résidera jusqu’à sa mort ([[1577]]) à l’hôtel de Guise. [[Pierre de Ronsard]] qui faisait grand cas de Belleau, et l’appelait le ''Peintre de la nature'', a rédigé son [[épitaphe]] :
+
+:''Ne taillez, mains industrieuses
+:''Des pierres pour couvrir Belleau,''
+:''Lui-même a basti son tombeau''
+:''Dedans ses Pierres Précieuses.''
+
+== Œuvre ==
+=== Œuvres poétiques ===
+[[Fichier:Belleau La Bergerie p 1.jpg|vignette|redresse|Page de titre de La bergerie, Paris, G. Gilles, 1565, 127 p. ; {{in-8o}}.]]
+Il a publié en [[1565 en littérature|1565]] un poème, ''la bergerie'', dans le [[Poésie pastorale|genre pastoral]] et ''les Amours et nouveaux échanges de pierres précieuses'' en [[1576 en littérature|1576]], un recueil qui associe la symbolique des pierres aux interprétations philosophiques et scientifiques. Certains de ses poèmes furent mis en musique par [[Pierre Cléreau]]. Ses ''Œuvres'' ont été réunies à [[Rouen]] en [[1604 en littérature|1604]], 2 volumes in-12 :
+<!---Classer par ordre chronologique de date de publication ---> 
+* {{Ouvrage|langue=fr|prénom1=Rémy|nom1=Belleau|titre=Chant pastoral de la paix|lieu=Paris|éditeur=A. Wechel|année=1559|format livre=10 f. in-4|bnf=30079763t}}<br>{{Gallica|n=bpt6k72442x|t=Chant pastoral de la paix}} ;
+
+* {{Ouvrage|langue=fr|prénom1=Rémy|nom1=Belleau|titre=[[Épithalame]] sur le mariage de Monseigneur le duc de Lorraine et de Madame Claude, fille du roy, chanté par les nymphes de Seine et de Meuse|lieu=Paris|éditeur=A. Wechel|année=1559|format livre=15 p. in-4|bnf=300797645}}<br>{{Gallica|n=bpt6k713025|t=Épithalame sur le mariage de Monseigneur le duc de Lorraine}} ; 
+
+* {{Ouvrage|langue=fr|prénom1=Rémy|nom1=Belleau|traducteur=[[Florent Chrestien]]|titre=Sylva cui titulus Veritas fugiens ex R. Bellaquei gallicis versibus latina facta a Florente Christiano|lieu=Lutetiæ|éditeur=ex officina R. Stephani|année=1561|format livre=in-4° , 12 p.|bnf=300797734}}<br>{{Gallica|n=bpt6k1312931|t=Sylva cui titulus Veritas fugiens}} ;
+
+* {{Ouvrage|langue=fr|prénom1=Rémy|nom1=Belleau|titre=La bergerie|lieu=Paris|éditeur=G. Gilles|année=1565|nature ouvrage=Texte en moyen français|format livre=127 p. ; {{in-8o}}|bnf=300797614}}<br>{{Gallica|n=bpt6k70048d|t=La bergerie}} ;
+
+* ''Les amours et nouveaux eschanges des pierres précieuses : vertus et proprietez d'icelles ; Discours de la vanité, pris de l'Ecclesiaste ; Eclogues sacrées, prises du Cantique des Cantiques'', Paris, M. Patisson, 1576 ; ''Œuvres poétiques'', éd. Ch. Marty-Laveaux, A. Lemerre, 1878, t. II {{BNF|cb16507674r}}, {{Gallica|id=bpt6k522648}} ;
+
+* ''L'eschole de Salerne en vers burlesques. Et Poema macaronicum de bello huguenotico.'', traduit par Louis Martin  en 1660, Rouen chez Clement Malassis {{BNF|cb308959965}}.
+
+=== Traductions ===
+[[Fichier:Belleau Les odes d'Anacréon page 1.jpg|vignette|redresse|Page de titre des odes d'Anacréon, Paris, A. Wechel, 1556, 1 vol. ; {{in-8o}}.]]
+Rémy Belleau a traduit en vers :
+* {{Ouvrage|langue=fr|prénom1=Anacréon|lien auteur1=Anacréon|traducteur=Rémy Belleau|titre=Les odes d'[[Anacréon]]|sous-titre=traduites de grec en françois, par Rémy Belleau, ensemble de quelques petites hymnes de son invention|lieu=Paris|éditeur=A. Wechel|année=1556|format livre=1 vol. ; in-8|bnf=300176854|id=Anac}}<br>{{Gallica|n=bpt6k8708020j|t=Les odes d'Anacréon}} ;
+* L' ''Ecclésiaste'' ;
+* Le ''Cantique des cantiques''.
+
+=== Œuvres dramatiques ===
+Il jouait dans les pièces de son ami [[Étienne Jodelle|Jodelle]] et il a lui-même écrit une comédie intitulée ''la Reconnue'', publiée en 1578<ref>{{BNF data|cb39325315m|La Reconnue, comédie par Remy Belleau}}.</ref>.
+* ''[[La Reconnue]]'', comédie<ref>Remy Belleau, ''La Reconnue'', édition établie, présentée et annotée par Jean Braybrook, Genève, Droz, Textes Littéraires Français n° 375, 1989.</ref>.
+
+== Distinctions et honneurs ==
+* [[Camille Saint-Saëns]], ''Avril,'' poésie de Rémy Belleau mise en musique (1921) ;
+* L'astéroïde {{PM1|363504|Belleau}} a été [[éponymie|nommé en son honneur]] ;
+* Un lycée de sa ville natale, [[Nogent-le-Rotrou]], porte son nom ;
+* [[Chartres]] lui a attribué le nom d'une rue du faubourg La Grappe.
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage|langue=fr|prénom1=Rémy|nom1=Belleau|prénom2=Aristide|nom2=Gouverneur|responsabilité2=Éditeur scientifique|titre=Œuvres complètes de Rémy Belleau|sous-titre=nouv. éd. publ. d'après les textes primitifs avec variantes et notes par A. Gouverneur|lieu=Nendeln (Liechtenstein)|éditeur=Kraus reprint|année=19??|nature ouvrage=Fac-sim. de l'éd. de : Paris : {{s.n.}}, 1867 (Bibliothèque elzévirienne ; 7)|format livre=3 vol. (LVI-248, 366, 384 p.) ; 17 cm|bnf=37227862j}}<br>{{Gallica|n=bpt6k27685x|t=Œuvres complètes de Rémy Belleau, T. 1}}<br>{{Gallica|n=bpt6k276868|t=Œuvres complètes de Rémy Belleau, T. 2}}<br>{{Gallica|n=bpt6k27687m|t=Œuvres complètes de Rémy Belleau, T. 3}} ;
+* {{Ouvrage|auteur1=Jean-Jérôme de Souancé|titre=Rémy Belleau et le Parnasse nogentais|éditeur=Éditions de l’association des amis de Rémy Belleau|date=22 décembre 2022|pages totales=144}}<ref>{{Lien web |auteur=Stéphane Marchand |titre=Les Amis de Remy Belleau publient un ouvrage qui valorise l'influence du poète de la Pléiade originaire de Nogent-le-Rotrou |url=https://www.lechorepublicain.fr/nogent-le-rotrou-28400/loisirs/les-amis-de-remy-belleau-publient-un-ouvrage-qui-valorise-l-influence-du-poete-de-la-pleiade-originaire-de-nogent-le-rotrou_14237362/?xtor=EPR-41&_ope=eyJndWlkIjoiMjM1NDc0In0%3D |site=lechorepublicain.fr |date=22 décembre 2022}}.</ref>
+
+=== Articles connexes ===
+{{Autres projets|wikisource=Rémy Belleau|commons=Category:Rémy Belleau}}
+* ''[[La Reconnue]]'', comédie
+* [[Littérature française du XVIe siècle]]
+* [[Poésie française du XVIe siècle|Poésie française du {{s-|XVI}}]]
+* [[Liste d'écrivains de langue française par année de naissance]]
+
+=== Liens externes ===
+{{Liens}}
+
+== Références ==
+{{Références}}
+
+{{Portail|littérature française|Renaissance|poésie|Eure-et-Loir}}
+
+{{DEFAULTSORT:Belleau, Remy}}
+[[Catégorie:Écrivain français du XVIe siècle]]
+[[Catégorie:Poète français du XVIe siècle]]
+[[Catégorie:Écrivain normand]]
+[[Catégorie:Traducteur français du XVIe siècle]]
+[[Catégorie:Traducteur depuis le grec ancien vers le français]]
+[[Catégorie:Traducteur de poésie]]
+[[Catégorie:Naissance en 1528]]
+[[Catégorie:Naissance à Nogent-le-Rotrou]]
+[[Catégorie:Décès en mars 1577]]
+[[Catégorie:Poète de la Pléiade]]
+[[Catégorie:Éponyme d'un objet céleste]]

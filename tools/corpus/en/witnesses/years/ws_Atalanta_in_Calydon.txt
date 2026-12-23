@@ -1,0 +1,35 @@
+SOURCE: https://en.wikisource.org/w/index.php?title=Atalanta_in_Calydon&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{header
+ | title    = Atalanta in Calydon
+ | author   = Algernon Charles Swinburne
+ | section  = 
+ | previous = 
+ | next     = [[Atalanta in Calydon/Greek verse 1|Greek verse]]
+ | notes    = First published in 1865. Transcription is of the first edition.
+}}
+
+<pages index="Atalanta in Calydon - a tragedy (IA atalantaincalydo00swinrich).pdf" include=11 />
+{{page break}}
+<pages index="Atalanta in Calydon - a tragedy (IA atalantaincalydo00swinrich).pdf" include=13 />
+{{page break}}
+<pages index="Atalanta in Calydon - a tragedy (IA atalantaincalydo00swinrich).pdf" include=14 />
+{{page break}}
+<pages index="Atalanta in Calydon - a tragedy (IA atalantaincalydo00swinrich).pdf" include=15 />
+{{page break}}
+{{AuxTOC|width=25em|
+*[[Atalanta in Calydon/Greek verse 1|Greek verse]]
+*[[Atalanta in Calydon/Greek verse 2|Greek verse]]
+*[[Atalanta in Calydon/Persons|Persons]]
+*[[Atalanta in Calydon/Quotation|Quotation from Aeschylus]]
+*[[Atalanta in Calydon/Argument|Argument]]
+*[[Atalanta in Calydon/Text|Atalanta in Calydon]]
+}}
+{{default layout|Layout 2}}
+
+{{pd-old}}
+
+[[Category:Poetry]]
+[[Category:Tragedy]]

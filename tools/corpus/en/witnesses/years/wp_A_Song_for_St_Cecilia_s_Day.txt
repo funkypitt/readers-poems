@@ -1,0 +1,50 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=A_Song_for_St._Cecilia's_Day&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|Poem by John Dryden}}
+{{use dmy dates|date=May 2022}}
+{{Use British English|date=May 2022}}
+[[File:John Tenniel, 'St. Cecilia (Song for St. Cecilia's Day)', 1850, Poets Hall, Parliament, London, UK (flipped).jpg|thumb|[[John Tenniel]], ''St. Cecilia'' (1850) illustrating Dryden's ode, in the Parliament Poets' Hall|316x316px]]
+'''"A Song for St. Cecilia's Day"''' (1687) is the first of two [[ode]]s written by the English [[Poet Laureate of the United Kingdom|Poet Laureate]] [[John Dryden]] for the annual festival of [[Saint Cecilia]]'s Day observed in London every 22 November from 1683 to 1703. The ode was sponsored by the [[Musical Society of London]] and twice set to music. 
+
+== Background ==
+[[File:Иувал (БЭАН).png|thumb|"When [[Jubal (Bible)|Jubal]] struck the corded shell,<br>His list'ning brethren stood around"<br>(Stanza 2, lines 2–3)|225x225px]]
+[[Saint Cecilia]] was, according to her legend, a Roman virgin of rank, who flourished during the reign of [[Marcus Aurelius|Marcus Aurelius Antoninus]]. She was a Christian, and, by her purity of life, and constant employment in the praises of her Maker, while yet on earth, obtained intercourse with an angel. Being married to Valerianus, a Pagan, she not only prevailed upon him to abstain from using any familiarity with her person, but converted him and his brother to Christianity. They were all martyrs for the faith in the reign of [[Septimius Severus]]. [[Geoffrey Chaucer|Chaucer]] has celebrated this legend in the "Second Nonne's Tale", which is almost a literal translation from the "Golden Legend" of [[Jacobus Januensis]]. As all professions and fraternities, in ancient times, made choice of a tutelar saint, Cecilia was elected the protectress of music and musicians. It was even believed that she had invented the [[Organ (music)|organ]], although no good authority can be discovered for such an assertion. Her festival was celebrated from an early period by those of the profession over whom she presided.<ref>Scott 1808, p. 165.</ref>
+
+The revival of letters, with the Restoration, was attended with a similar resuscitation of the musical art; but the formation of a Musical Society, for the annual commemoration of St. Cecilia's day, did not take place until 1680. An ode, written for the occasion, was set to music, and rehearsed before the society and their stewards upon 22 November, the day dedicated to their patroness. The first effusions of this kind are miserable enough. [[Edmond Malone]] preserved a few verses of an ode, by an anonymous author, in 1633; that of 1684 was furnished by [[John Oldham (poet)|Oldham]], whom Dryden commemorated by an elegy; that of 1685 was written by [[Nahum Tate]]. There was no performance in 1686; and, in 1687, Dryden furnished this ode, which was set to music by [[Giovanni Battista Draghi (composer)|Draghi]], an eminent Italian composer.<ref>Scott 1808, pp. 165–166.</ref> Of the annual festival, [[Peter Anthony Motteux|Motteux]] gives the following account:
+
+{{Blockquote|text=The 22d of November, being St Cecilia's day, is observed throughout all Europe by the lovers of music. In Italy, Germany, France, and other countries, prizes are distributed on that day, in some of the most considerable towns, to such as make the best anthem in her praise. … On that day, or the next when it falls on a Sunday, … most of the lovers of music, whereof many are persons of the first rank, meet at Stationers' Hall in London, not through a principle of superstition, but to propagate the advancement of that divine science. A splendid entertainment is provided, and before it is always a performance of music, by the best voices and hands in town: the words, which are always in the patronesses praise, are set by some of the greatest masters. This year [1691] Dr John Blow, that famous musician, composed the music; and Mr D'Urfey, whose skill in things of that nature is well known, made the words. Six stewards are chosen for each ensuing year; four of which are either persons of quality or gentlemen of note, and the two last either gentlemen of their majesties music, or some of the chief masters in town. … This feast is one of the genteelest in the world; there are no formalities nor gatherings as at others, and the appearance there is always very splendid. Whilst the company is at table, the hautboys and trumpets play successively.<ref>Qtd in Scott 1808, p. 166.</ref>}}
+
+== Appraisal ==
+According to [[Samuel Johnson]]: "In his first ode for Cecilia's day, which is lost in the splendor of the second, there are passages which would have dignified any other poet. The first stanza is vigorous and elegant, though the word ''diapason'' is too technical, and the rhymes are too remote from one another."<ref>Johnson 1794, p. 147.</ref>
+{{Blockquote|text=From harmony, from heavenly harmony,<br>&nbsp;&nbsp;This universal frame began:<br>When nature underneath a heap of jarring atoms lay,<br>&nbsp;&nbsp;And could not heave her head,<br>The tuneful voice was heard from high,<br>&nbsp;&nbsp;Arise, ye more than dead.<br>Then cold and hot, and moist and dry,<br>In order to their stations leap,<br>
+And musick's power obey.<br>&nbsp;&nbsp;From harmony, from heavenly harmony,<br>This universal frame began:<br>&nbsp;&nbsp;From harmony to harmony<br>Through all the compass of the notes it ran,<br>&nbsp;&nbsp;The diapason closing full in man.}}
+He continues: "The conclusion is likewise striking, but it includes an image so awful in itself, that it can owe little to poetry; and I could wish the antithesis of ''musick untuning'' had found some other place."<ref>Johnson 1794, pp. 147–148.</ref>
+{{Blockquote|text=As from the power of sacred lays<br>&nbsp;&nbsp;The spheres began to move,<br>And sung the great Creator's praise<br>&nbsp;&nbsp;To all the bless'd above:<br>So, when the last and dreadful hour<br>This crumbling pageant shall devour,<br>The trumpet shall be heard on high,⁠<br>The dead shall live, the living die,<br>And musick shall untune the sky.}}
+
+== Settings ==
+Italian composer [[Giovanni Battista Draghi (composer)|Giovanni Battista Draghi]] wrote the first musical arrangement for "A Song for St. Cecilia's Day" in 1687. In the 1730s, [[Handel]] wrote new musical scores for both "A Song for St. Cecilia's Day" and Dryden's second ode on the same theme, "[[Alexander's Feast (Dryden poem)|Alexander's Feast]]" (1697).<ref>Trammell 2003.</ref> In 1958, American composer [[Norman Dello Joio]] once again put the ode to music in his cantata for mixed voices and piano or brass instruments, and called it "To Saint Cecilia".<ref>''YouTube''.</ref>
+
+== References ==
+{{reflist}}
+== Bibliography ==
+
+* Scott, Walter (1808). ''The Works of John Dryden, Now First Collected in Eighteen Volumes''. [[gutenberg:44050|Vol. 11]]. Edinburgh: James Ballantyne and Co. pp. 165–170. {{PD-notice}}
+* Falle, G. G. (2022). [https://rpo.library.utoronto.ca/content/song-st-cecilias-day-1687 "A Song for St. Cecilia's Day, 1687"]. ''RPO: Representative Poetry Online''. University of Toronto Libraries. Accessed 10 March 2022.
+* Bray, Roger (August 1997). [http://www.jstor.org/stable/737424 "Dryden and Draghi in Harmony in the 1687 'Song for St Cecilia's Day'"]. ''Music & Letters'', 78(3): pp. 319–336.
+* Johnson, Samuel (1794). [[s:The Lives of the Most Eminent English Poets/Volume 2/Dryden|"Dryden"]]. In ''[[Lives of the Most Eminent English Poets|The Lives of the Most Eminent English Poets]]''. New ed. Vol. 2. London: T. Cadell Strand. pp. 147–148.
+* Mambrol, Nasrullah (6 July 2020). [https://literariness.org/2020/07/06/analysis-of-john-drydens-alexanders-feast/ "Analysis of John Dryden's Alexander's Feast"]. ''Literariness: Literary Theory and Criticism''. Accessed 10 March 2022.
+* Scott, Horton (23 November 2007). [https://harpers.org/2007/11/a-song-for-st-cecilias-day/ "A Song for St Cecilia's Day"]. ''[[Harper's Magazine]]''. Accessed 10 March 2022.
+* Trammell, Jena (21 February 2003). [https://www.litencyc.com/php/sworks.php?rec=true&UID=6970 "A Song for Saint Cecilia's Day"]. ''The Literary Encyclopedia''. Anderson University. Accessed 10 March 2022.
+* [https://www.youtube.com/watch?v=aXxzdYPFDgU&ab_channel=OpenReel "Norman Dello Joio: To Saint Cecilia (1958)"]. ''YouTube''. 3 May 2020. Retrieved 26 December 2022.
+* [http://www.explore-parliament.net/nssMovies/01/0182/0182_.htm "St Cecilia, from A Song for St Cecilia's Day"]. ''Explore Parliament and the Royal Palace of Westminster''. Accessed 4 July 2022.
+
+{{John Dryden|state=collapsed}}
+{{Authority control}}
+{{DEFAULTSORT:Song for St. Cecilia's Day, A}}
+[[Category:1687 poems]]
+[[Category:1687 in England]]
+[[Category:1680s in London]]
+[[Category:Poetry by John Dryden]]
+[[Category:Historical poems]]

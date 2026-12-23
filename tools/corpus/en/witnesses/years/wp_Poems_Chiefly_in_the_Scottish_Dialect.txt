@@ -1,0 +1,104 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Poems,_Chiefly_in_the_Scottish_Dialect&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1786 poetry collection by Robert Burns}}
+{{Use dmy dates|date=April 2022}}
+{{Infobox book
+| name = Poems, Chiefly in the Scottish Dialect
+| image = Cover of Robert Burns' Poems, chiefly in the Scottish Dialect. Circa 1786.png
+| author = [[Robert Burns]]
+| language = [[Scots language|Scots]]
+| publication_place = [[Scotland]]
+| genre = [[Poetry]] and [[Lyrics]]
+| publisher = John Wilson of [[Kilmarnock]]
+| original_title = Kilmarnock Edition 
+| translator = 
+| cover_artist = 
+| publication_date = 1786
+| caption = First edition title-page, 1786.
+}}
+
+'''''Poems, Chiefly in the Scottish Dialect''''', commonly known as the '''Kilmarnock Edition''', is a collection of poetry by the Scottish poet [[Robert Burns]], first printed and issued by John Wilson of [[Kilmarnock, Scotland|Kilmarnock]] on 31 July 1786.<ref>{{cite book |title=Poems, Chiefly in the Scottish Dialect  |last=Burns   |first=Robert |year= 1786 |publisher= Printed for John Wilson |location=Kilmarnock |edition= First |isbn=978-0-665-39559-8 |url=https://archive.org/details/cihm_39559  |access-date=26 January 2016}} via Internet Archive</ref> It was the first published edition of Burns' work. In mid-April 1786, Burns sent out printed Proposals for what was then titled ''Scotch Poems'' asking for people to sign up as subscribers, printing began on 13 June, and the first copies were ready for distribution by 31 July. 612 copies were printed.<ref name="Egerer1964">{{Cite book|last=Egerer|first=J.W.|year=1964|title=A Bibliography of Robert Burns.|publisher=Oliver and Boyd}}</ref><ref name="peoesnfr">{{Cite book|last1=Allan Young|last2=Patrick Scott|year=2017|title=The Kilmarnock Edition. A Census.|publisher=University of South Carolina Libraries|isbn=978-1976245107}}</ref>  The book cost three&nbsp;[[shilling]]s, in a temporary paper binding that most purchasers soon had replaced. There is no formal dedication at the start of the book, but Burns includes a dedication poem to Gavin Hamilton at pp.&nbsp;185–191, and "[[The Cotter's Saturday Night]]" is "inscribed to R.A. Esq.," i.e. Robert Aitken.
+
+Besides satire, the Kilmarnock volume contains a number of poems such as "[[Halloween (poem)|Halloween]]" (written in 1785), "The Twa Dogs" and "[[The Cotter's Saturday Night]]", which are vividly descriptive of the Scots peasant life with which Burns was most familiar; and a group such as "Puir Mailie" and "[[To a Mouse]]", which, in the tenderness of their treatment of animals, revealed one of the most attractive sides of Burns' personality. In addition to the poems listed below under Contents, the book begins with a four-page preface in which Burns claims he lacks the benefits of "learned art," that none of his poems were written "with a view to the press," and that he "wrote a mid the toils and fatigues of a laborious life." It concludes with a five-page glossary (pp.&nbsp;236–240), focusing on Scottish words current in Burns's Ayrshire that might not be understood elsewhere in Scotland. Burns Other manuscripts are extant for many of the poems, but for six poems the manuscripts Burns gave to Wilson that Wilson used for the printer's copy are in the possession of the [[Irvine Burns Club]].
+
+==Surviving Copies==
+Of the 612 copies that Wilson printed, 84 are now known to survive.<ref name="RossKilm1933">{{Cite book|last=Ross|first=John D.|year=1933|title=The Story of the Kilmarnock Burns.|publisher=Aeneas Mackay}}</ref><ref name="peoesnfr" />  Five still have their original paper binding ("wrappers"); others still have the early replacement bindings, typically plain leather with a title label on the spine. At the end of the 19th century and early in the 20th, many copies were in poor condition, and collectors and book-dealers often had them put in new bindings, usually fine bindings of full leather with elaborate gilt tooling.<ref name="ScottKilart2017">{{cite magazine |last1=Scott |first1=Patrick |title=The Kilmarnock Burns and Book History |magazine=Bottle Imp |date=November 2017 |issue=22 |url=https://www.thebottleimp.org.uk/2017/11/kilmarnock-burns-book-history/ |access-date=May 5, 2024}}</ref> A few of the surviving copies have manuscript annotations where Burns has filled in names he had left blank in the printed text.
+
+==The first reprinting: the Edinburgh Edition==
+In 1787, Burns travelled to [[Edinburgh]] with the intention of organizing a second edition. He was introduced to publisher [[William Creech]] and printer [[William Smellie (encyclopedist)|William Smellie]], and agreed with them that the new edition should include many additional poems and commission the famous frontispiece portrait, engraved by John Beugo from a painting by Alexander Nasmyth. [[Poems, Chiefly in the Scottish Dialect (Edinburgh Edition)|''Poems, Chiefly in the Scottish Dialect'' (Edinburgh Edition)]] was published in April 1787. It contains an elaborate dedication to the Caledonian Hunt, an aristocratic society which had subscribed for 100 copies, in which Burns announces that he aims to be a National [i.e. Scottish] Bard, not just a regional one. There was still a glossary, but it too was much expanded from that in the first edition, now explaining Scottish words for readers who did not themselves speak Scots.  The new expanded edition cost 5 shillings, bound in paper-covered boards. The original print-run was for 2,000 copies, but pre-orders were heavy, including copies for a London bookseller Strahan, and the print-run was increased to 3,250 copies, necessitating reprinting some of the earlier sections. Later that year, Strahan would be the primary publisher of the first London edition, with the same title, though that was still printed by Smellie in Edinburgh.
+
+==Facsimiles==
+[[File:Centenary reprint and facsimile of the 'Kilmarnock Edition' 1886.jpg|250px|thumb|left|Centenary Facsimile with Jamies McKie's signature in a limited edition of 120 copies.]]
+Only 612 copies of the Poems, Chiefly in the Scottish Dialect were printed by John Wilson in 1786 and the publisher [[James McKie (publisher)|James McKie]] saw that most collectors of Robert Burns's works would be unable to acquire a copy and to satisfy this demand and satisfy his own interests as an admirer of Burns he produced the first facsimile edition for collectors in 1867 in a print run of 600 copies.<ref name="peoesnfr" /> Each copy was signed by James McKie, and, unlike most later facsimiles, these were bound in blue-gray paper covered boards with a buff paper spine, mistakenly imitating the binding of the Edinburgh edition rather than the wrappers of the Kilmarnock. 
+A miniature facsimile issued in a protective case with a magnifying glass in the 1890s and was of benefit to troops in the trenches in World War I due to its protective case and convenient size.
+[[File:Kilmarnock Edition, Robert Burns Facsimile Miniature and case.JPG|thumb|The miniature facsimile edition of Robert Burns 1786 volume of poems.|237x237px]]
+
+== Contents ==
+Source:<ref>{{Cite book|url=https://archive.org/details/poemschieflyins01burngoog|title=Poems, Chiefly in the Scottish Dialect|last=Robert Burns|date=1786|publisher=J. M'Kie|others=University of Michigan|language=en}}</ref>
+# '''''The Twa Dogs, a Tale'''''
+# '''''Scotch Drink'''''
+# '''''The Author's earnest cry and prayer, to the right honorable and honorable, the Scotch representatives in the House of Commons'''''
+# '''''The Holy Fair'''''
+# '''''[[Address to the Deil]]'''''
+# '''''The death and dying words of Poor Maillie'''''
+# '''''Poor Mallie's Elegy'''''
+# '''''To J. S****'''''
+# '''''A Dream'''''
+# '''''The Vision'''''
+# '''''[[Halloween (poem)|Halloween]]'''''
+# '''''The auld Farmer's new-year-morning Salutation, to his auld Mare, Maggy, on giving her the accustomed ripp of Corn to hansel in the new year'''''
+# '''''[[The Cotter's Saturday Night|The Cotter's Saturday Night, inscribed to R. A. Esq]]'''''
+# '''''[[To a Mouse|To a Mouse, on turning her up in her Nest, with the Plough, November, 1785]]'''''
+# '''''Epistle to Davie, a brother Poet'''''
+# '''''The Lament, occasioned by the unfortunate issue of a friend's amour'''''
+# '''''Despondency, an Ode'''''
+# '''''Man was made to mourn, a Dirge'''''
+# '''''Winter, a Dirge'''''
+# '''''A Prayer in the prospect of Death'''''
+# '''''[[To a Mountain Daisy|To a Mountain-Daisy, on turning one down, with the Plough, in April, 1786]]'''''
+# '''''To Ruin'''''
+# '''''Epistle to a young Friend'''''
+# '''''On a Scotch Bard gone to the West Indies'''''
+# '''''A Dedication to G. H. Esq'''''
+# '''''[[To a Louse|To a Louse, on seeing one on a Lady's bonnet at Church]]'''''
+# '''''Epistle to J. L*****k, an old Scotch Bard'''''
+# '''''Epistle to the same'''''
+# '''''Epistle to W. S*****n, Ochiltree'''''
+# '''''Epistle to J. R******, enclosing some Poems'''''
+# '''''Song, It was upon a Lammas night'''''
+# '''''Song, [[Now Westlin' Winds|Now westlin winds, and flaught'ring guns]]'''''
+# '''''Song, From thee, Eliza, I must go'''''
+# '''''The Farewell'''''
+# '''''Epitaphs and Epigrams'''''
+# '''''A Bard's Epitaph'''''
+
+== See also ==
+
+* [[Address to the Deil]]
+* [[To a Mountain Daisy]]
+* [[Epitaph for James Smith]]
+* [[Poems, Chiefly in the Scottish Dialect (Edinburgh Edition)]]
+* [[Poems, Chiefly in the Scottish Dialect (Second Edinburgh Edition)]]
+* [[Poems, Chiefly in the Scottish Dialect (London Edition)]]
+* [[Poems, Chiefly in the Scottish Dialect (Dublin Variant)]]
+* [[Robert Burns World Federation]]
+* [[Burns Clubs]]
+* [[Poems by David Sillar]]
+* [[Glenriddell Manuscripts]]
+
+==References==
+{{reflist}}
+
+==External links==
+*Digitised copy of [http://digital.nls.uk/74571116 Poems, chiefly in the Scottish dialect] from the ''Kilmarnock edition'' printed by John Wilson (1786) from [[National Library of Scotland]]. JPEG, PDF, XML versions.
+* [http://www.scottishcorpus.ac.uk/cmsw/burns/ Corpus of Modern Scottish Writing digital versions of the ''Kilmarnock edition'']
+
+{{Robert Burns}}
+
+{{Authority control}}
+
+[[Category:1786 books]]
+[[Category:Robert Burns]]
+[[Category:British poetry collections]]

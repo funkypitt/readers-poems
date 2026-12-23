@@ -1,0 +1,8 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=Now%20Sleeps%20the%20Crimson%20Petal
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"Now Sleeps the Crimson Petal" is a poem written by Alfred Tennyson. It is like a sonnet in having fourteen iambic lines, but it is not rhymed (except that the word "me" is repeated at the ends of key lines), and it does not follow either the Shakespearean or Petrarchan organization. It was first published in 1847, in The Princess: A Medley.
+The poem has been set to music several times, including settings by Benjamin Britten, Roger Quilter, Ned Rorem, Mychael Danna, Harry Burleigh and Paul Mealor.  It also appeared as a song in the 2004 film Vanity Fair (based on Thackeray's novel from 1848), sung by the character Becky Sharp.
+Writer and poet Oscar Wilde included a reference to Tennyson's poem in the last paragraph of his essay "The Decay of Lying": "The final revelation is that Lying, the telling of beautiful untrue things, is the proper aim of Art. But of this I think I have spoken at sufficient length. And now let us go out on the terrace, where 'droops the milk-white peacock [56/57] like a ghost', while the evening star 'washes the dusk with silver'. At twilight nature becomes a wonderfully suggestive effect, and is not without loveliness, though perhaps its chief use is to illustrate quotations from the poets. Come! We have talked long enough."
+Michel Faber adapted the first line of Tennyson's poem for his novel set in Victorian London, The Crimson Petal and the White, published in 2002.

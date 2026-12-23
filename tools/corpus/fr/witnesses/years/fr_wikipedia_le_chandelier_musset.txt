@@ -1,0 +1,88 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Le_Chandelier&action=raw
+FETCHED: 2026-12-23
+{{Voir homonymes|Chandelier (homonymie)}}
+{{Infobox Pièce de théâtre
+ | titre                        = Le Chandelier
+ | titre autre                  = 
+ | image                        = Bida - Le Chandelier (Musset).jpg
+ | légende                      = Illustration d’une des premières éditions du ''Le Chandelier'' (1888)
+ | auteur                       = [[Alfred de Musset]]
+ | genre                        = [[Comédie]]
+ | actes                        = 3 actes
+ | durée                        = 
+ | dates écriture               = 
+ | sources                      = 
+ | musique de scène             = 
+ | suite orchestrale            = 
+ | traducteur                   = 
+ | lieu parution                = [[Paris]]
+ | éditeur                      = ''[[Revue des deux Mondes]]'' 
+ | collection                   = 
+ | préface                      = 
+ | directeur                    = 
+ | date parution                = [[1835 en littérature|1835]]
+ | illustrateur                 = 
+ | illustrateur couverture      = 
+ | pages                        = 
+ | isbn                         = 
+ | date première                = [[1848 au théâtre|1848]]
+ | théatre première             = [[Paris]]
+ | compagnie première           = [[Théâtre-Historique]]
+ | metteur en scène             = 
+ | scénographe                  = 
+ | rôle principal               = 
+ | type support enregistrement  = 
+}}
+'''''Le Chandelier''''' est une [[pièce de théâtre]] en trois actes d'[[Alfred de Musset]]<ref>Alfred de Musset, ''Théâtre {{t.|II}}'', Paris, Hachette, Collection du Flambeau, 1954.</ref>, parue en [[1835 au théâtre|1835]].
+
+==Historique==
+''Le Chandelier'' est paru dans la ''[[Revue des deux Mondes]]'' en 1835. Il a ensuite été monté au [[Théâtre-Lyrique|Théâtre-Historique]] le {{date-|10 août 1848}}. Une jeune [[Acteur|actrice]] prometteuse, mademoiselle Maillet, remplissait le rôle de Jacqueline. Elle mourut quelques mois plus tard. La distribution des autres rôles était si défectueuse et l’exécution si insuffisante, que le public put à peine comprendre la pièce. C’était une œuvre trop délicate pour attirer la foule au [[boulevard du Temple]], elle disparut après quelques représentations. Le {{date-|29 juin 1850}}, il reparut sur l’affiche de la [[Comédie-Française]], avec [[Louis-Arsène Delaunay|Delaunay]] dans le rôle de Fortunio et [[Louise Rosalie Allan-Despréaux|Allan]] dans le rôle de Jacqueline, et cette fois elle fut jouée avec une rare perfection. C’est pourquoi on a considéré les artistes de la Comédie-Française comme ayant créé les rôles.
+
+La pièce a brièvement été interdite, au mois d'{{date-|octobre 1850}}, alors qu’on jouait encore ''le Chandelier'' avec un grand succès, par un ordre exprès du ministre de l’Intérieur [[Léon Faucher]]<ref>Alfred de Musset, ''Œuvres complètes'', [''Lorenzaccio ; Le Chandelier ; Il ne faut jurer de rien''], Paris, Charpentier, 1888.</ref>.
+
+== Argument ==
+Cette histoire est celle du chandelier qui brûle les doigts de celui qui l’avait allumé : le notaire maître André est courroucé contre sa femme, la jeune et jolie Jacqueline, car un de ses clercs a vu un homme escalader son balcon. Il veut en acquérir la preuve pour mener la coupable en justice. Il entre dans la chambre de sa femme qui dort ou fait semblant de dormir. Menacée du contenu du pot à eau de sa toilette, elle se réveille et se justifie des soupçons de son mari avec tant d’adresse et d’énergie que maître André tombe à ses genoux, lui demande pardon de ses injures et s’en retourne sans vouloir faire de perquisition dans la chambre à coucher. À peine est-il parti que Jacqueline ouvre vite une armoire pour en faire sortir, tout brisé, le capitaine Clavaroche, son amant. Il suggère à Jacqueline, pour détourner les soupçons de son mari, de choisir « un chandelier », c’est-à-dire un jeune homme dont elle se fera aimer en feignant pour lui un certain attachement et qui sera par suite surveillé, tandis que le véritable amant jouira en paix de sa conquête. Forcée d’avoir recours à cet expédient, Jacqueline choisit, pour tenir le rôle de l’obligeant porte-flambeau, Fortunio, troisième clerc de son mari. Or il se trouve justement que Fortunio aime Jacqueline à la folie. Il remplit donc parfaitement son rôle pendant que Clavaroche rit de sa naïveté, le fait chanter à table et le désigne perfidement à la jalousie de maitre André. Lorsqu’une conversation surprise par hasard lui révèle que Clavaroche est le véritable amant de Jacqueline, le désespoir envahit le jeune Fortunio. Comme le notaire, dont les pièges à loup mis pour surprendre l’amant de sa femme n’ont attrapé qu’un chat, a de nouveaux soupçons qu’il prétend éclaircir en se cachant la nuit dans l’étude, Clavaroche, qui s’est aperçu que Jacqueline commençait à s’éprendre du jeune clerc, conseille à celle-ci d’écrire à Fortunio pour lui donner, à minuit, rendez-vous au jardin. Jacqueline envoie le billet, mais émue par les déclarations de Fortunio, elle craint que maître André n’agisse trop brutalement avec lui et le fait venir dans sa chambre. Fortunio se présente et accable la jeune femme de reproches : il savait tout et, malgré cela, serait allé à minuit se dévouer et mourir pour elle. Touchée, Jacqueline ne peut résister à ce témoignage d’amour et se jette dans les bras du clerc qui, triomphant, dit à son tour à l’officier penaud : « Chantez donc, {{M.|Clavaroche}} ! »
+
+== Personnages ==
+* '''Maitre André''', notaire 
+* '''Jacqueline''', sa femme 
+* '''Clavaroche''', officier de dragons 
+* '''Fortunio''', clerc 
+* '''Guillaume''', clerc  
+* '''Landry''', clerc 
+* '''Une servante'''  
+* '''Un jardinier'''
+
+== Adaptations ==
+=== Opéra-comique ===
+* En 1861, [[Jacques Offenbach]], qui a écrit la musique de scène pour la production de la Comédie-Française, donne une suite à la pièce sous la forme d'un opéra-comique intitulé ''[[La Chanson de Fortunio]]''.
+* En 1907, [[André Messager]] écrit ''[[Fortunio (opéra-comique)|Fortunio]]'', un opéra-comique adapté de la pièce.
+* En 1914, [[Raul Koczalski]] écrit ''[[Jacqueline (opéra en un acte)|Jacqueline]]'', un opéra op. 73 adapté de la pièce.
+
+=== Cinéma ===
+* En 1910, [[André Calmettes (réalisateur)|André Calmettes]] réalise pour le cinéma une adaptation de la pièce sous le titre ''[[La Mésaventure du capitaine Clavaroche]]''.
+
+=== Télévision === 
+* [[Bernard Roland]] réalise ''[[Le Chandelier (téléfilm 1959)|Le Chandelier]]'', un téléfilm diffusé pour la première fois le {{date|23 novembre 1959|à la télévision}}
+* [[Paul Blouin]] réalise en 1974 le téléthéâtre ''Le Chandelier'' pour la [[SRC|télévision de Radio-Canada]], avec [[Daniel Gadouas]]. 
+* [[Claude Santelli]] réalise ''[[Le Chandelier (téléfilm)|Le Chandelier]]'', un téléfilm diffusé pour la première fois le {{date|17 décembre 1977|à la télévision}}.
+
+== Notes et références ==
+« Cet article est partiellement ou en totalité issu de l’ouvrage intitulé ''Histoire des théâtres de Paris : le Théâtre historique'', 1906, de [[Louis-Henry Lecomte]] »
+{{Références}}
+
+== Liens externes ==
+{{Liens}}
+
+{{Palette Alfred de Musset}}
+
+{{Portail|Littérature|Théâtre}}
+
+{{DEFAULTSORT:Chandelier}}
+[[Catégorie:Pièce de théâtre de 1848]]
+[[Catégorie:Pièce de théâtre française]]
+[[Catégorie:Comédie (théâtre)]]
+[[Catégorie:Pièce de théâtre d'Alfred de Musset]]
+[[Catégorie:Pièce de théâtre adaptée à l'opéra]]
+[[Catégorie:Pièce de théâtre adaptée à la télévision]]
+[[Catégorie:Pièce de théâtre adaptée au cinéma]]

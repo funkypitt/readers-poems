@@ -1,0 +1,123 @@
+SOURCE: https://fr.wikisource.org/w/index.php?title=Auteur%3AFran%C3%A7ois_de_Malherbe&action=raw
+FETCHED: 2026-12-23
+{{Auteur
+| cle = Malherbe, François de
+|contenu=
+
+
+== Œuvres ==
+:<small>[[:Catégorie:François de Malherbe|poèmes par ordre alphabétique]]</small>
+
+{{L2S|Les Larmes de sainct Pierre (1596)|Malherbe - Les Larmes de Saint-Pierre, 1596.pdf|Les Larmes de sainct Pierre}} (1587, éd. de 1596)
+
+
+{{L2s|Œuvres poétiques de Malherbe|Malherbe - Œuvres poétiques de Malherbe, éd. Blanchemain, 1897.djvu}} contenant :
+ 
+=== Odes ===
+* [[La prise de Marseille I (Malherbe)|Au roi, sur la prise de Marseille : Première ode]] 
+* [[À la reine, pour sa bienvenue en France]] (1600)
+* [[Sur l’attentat commis en la personne du roi, le 19 décembre 1605]] 
+* [[L’Heureux Succès du voyage de Sedan|Au roi, sur l’heureux succès du voyage de Sedan]] 
+* [[Les Heureux Succès de la Régence|À la reine, sur les heureux succès de sa régence]] 
+* [[À la reine, pendant sa régence]] 
+* [[La Rébellion des Rochellois|Pour le roi, allant châtier la rébellion des Rochellois, et chasser les Anglais qui en leur faveur étaient descendus en l’île de Rhé]]
+* [[Le Bouquet des fleurs de Sénèque]] {{2/4}}
+
+=== Stances ===
+* [[Dessein de quitter une dame qui ne le contentait que de promesses]]
+* [[Consolation à Caritée sur la mort de son mari]] (1599)
+* [[Consolation à M. du Perrier sur la mort de sa fille]] 
+* [[Prosopopée d’Ostende]]
+* [[Aux ombres de Damon]] 
+* [[Paraphrase du psaume VIII]] 
+* [[Pour les pairs de France, assaillants au combat de barrière]] 
+* [[Prière pour le roi Henri le grand|Prière pour le roi Henri le Grand, allant en Limozin]]
+* [[Aux dames, pour les demi-dieux marins conduits par Neptune]]
+* [[« Dure contrainte de partir »|Pour M. le duc de Bellegarde, à madame la princesse de Conti : « Dure contrainte de partir »]] 
+* [[La Renommée au roi Henri le Grand|La Renommée au roi Henri le Grand, dans le ballet de la reine]]
+* [[Ballet de Madame|Ballet de Madame. De petites nymphes, qui mènent l’Amour prisonnier au roi]]
+* [[Vers funèbres sur la mort de Henri le Grand]]
+* [[« Objet divin des âmes et des yeux »|À la reine, mère du roi, pendant sa régence : « Objet divin des âmes et des yeux »]] 
+* [[Paraphrase du psaume CXXVIII]] (1614)
+* [[Sur le mariage du roi et de la reine]]
+* [[Sur la guérison de Chrysante]]  
+* [[« Louez Dieu par toute la terre »]] 
+* [[« Quoi donc ! ma lâcheté sera si criminelle »]] 
+* [[Paraphrase du psaume CXLV]]
+* (Autres édition : [[Victoire de la constance]])
+
+=== Chansons ===
+* [[« Qu'autres que vous soient désirées »]] 
+* [[« Mes yeux, vous m'êtes superflus »]]
+* [[« C'est assez, mes désirs, qu'un aveugle penser »]] 
+* [[« C'est faussement qu'on estime »]] 
+* [[« Est-ce à jamais, folle Espérance »]]
+* (autre édition : [[« Sus, debout, la merveille des belles ! »]])
+* (autre édition : [[Chanson chantée au ballet du triomphe de Pallas]]
+
+=== Sonnets ===
+* [[À Rabel, peintre, sur un livre de fleurs]]
+* [[À madame la princesse douairière Charlotte de la Trimouille]]
+* [[« Je le connais, Destins, vous avez arrêté »|Au roi : « Je le connais, Destins, vous avez arrêté »]]
+* [[« Mon roi, s’il est ainsi »|Au roi : « Mon roi, s’il est ainsi »]]
+* [[À M. de Flurance, sur son livre de l’art d’embellir]]
+* [[« Quel astre malheureux ma fortune a batie »|Sur l’absence de la vicomtesse d’Auchy : « Quel astre malheureux ma fortune a batie »]]
+* [[« Il n’est rien de si beau que Caliste est belle »|Pour la vicomtesse d’Auchy : « Il n’est rien de si beau que Caliste est belle »]]
+* [[« Beauté de qui la grâce étonne la nature »|Pour la vicomtesse d’Auchy : « Beauté de qui la grâce étonne la nature »]] (1608) {{4/4}}
+* [[« Beaux et grands bâtiments d’éternelle structure »|Sur l’absence de la vicomtesse d’Auchy : « Beaux et grands bâtiments d’éternelle structure »]] 
+* [[« Caliste, en cet exil j’ai l’âme si gênée »|Sur l’absence de la vicomtesse d’Auchy : « Caliste, en cet exil j’ai l’âme si gênée »]]
+* [[« C’est fait, belle Caliste, il n’y faut plus penser »|À la vicomtesse d’Auchy : « C’est fait, belle Caliste, il n’y faut plus penser »]]
+* [[« Quoi donc ! c’est un arrêt qui n’épargne personne »|Au roi : « Quoi donc ! c’est un arrêt qui n’épargne personne »]]
+* [[À monseigneur le dauphin|À monseigneur le dauphin, depuis Louis XIII]]
+* [[Épitaphe de mademoiselle de Conti, Marie de Bourbon]] 
+* [[Pour le premier ballet de monseigneur le Dauphin|Au roi, pour le premier ballet de monseigneur le Dauphin]]
+* [[Au roi, après la guerre de 1621 et 1622, contre les huguenots]]
+* [[« Qu’avec une valeur à nulle autre seconde »|Au roi : « Qu’avec une valeur à nulle autre seconde »]]
+* [[Sur la mort du fils de l'auteur]]
+* [[Sur la mort d’un gentilhomme qui fut assassiné]]
+
+=== [[Poésies diverses (Malherbe)|Poésies diverses]] ===
+{{qpd/Crépet2}}
+
+=== Autres ===
+*{{L2s|« Infidèle mémoire »|Malherbe - Œuvres poétiques de Malherbe, éd. Blanchemain, 1897.djvu}}
+*{{L2s|Pour Mademoiselle de Conty|Malherbe - Œuvres poétiques de Malherbe, éd. Blanchemain, 1897.djvu}}
+
+=== Éditions ===
+:<small>[[Poésies (Malherbe)|concordance]]</small>
+* Éd. Chevrau, 1723 : [[Livre:Malherbe - Les Œuvres, éd. Chevreau, I.djvu|I]] - [[Livre:Malherbe - Les Œuvres, éd. Chevreau, II.djvu|II]] - [[Livre:Malherbe - Les Œuvres, éd. Chevreau, III.djvu|III]]
+*{{L2S|Poésies de François Malherbe|Poésies de Malherbe.djvu}}, éd. Latour, avec un commentaire par [[Auteur:André Chénier|André Chénier]], 1842
+*Éd. Lalanne, 1862 : [[Livre:Malherbe - Œuvres, éd. Lalanne, t1, 1862.djvu|I]] - [[Livre:Malherbe - Œuvres, éd. Lalanne, t2, 1862.djvu|II]] - [[Livre:Malherbe - Œuvres, éd. Lalanne, t3, 1862.djvu|III]] - [[Livre:Malherbe - Œuvres, éd. Lalanne, t4, 1862.djvu|IV]] - [[Livre:Malherbe - Œuvres, éd. Lalanne, t5, 1869.djvu|V]]
+* {{L2s|Œuvres poétiques de Malherbe|Malherbe - Œuvres poétiques de Malherbe, éd. Blanchemain, 1897.djvu}}, réimprimées sur l’édition de 1630, éd. [[Auteur:Prosper Blanchemain|Prosper Blanchemain]], 1877 (éd. 1897)
+
+=== Compilations ===
+*{{L2S|Les Chefs d’œuvre lyriques de Malherbe et de l’école classique|Malherbe - Chefs d’œuvre lyriques, 1909.djvu}}
+
+=== Correspondance ===
+
+* Lettres de Malherbe à Peiresc
+
+=== Manuscrits ===
+
+* Lettres et papiers de Malherbe (minutes, originaux et copies)
+
+== Voir aussi ==
+
+* [[Anciens poètes français/François Malherbe|Anciens poètes français — François Malherbe]], par [[Auteur:Antoine de Latour|Antoine de Latour]], {{RDDM2|3|1834|nocat}}
+* {{l2s|Remarques sur les poésies de Malherbe|Chevreau - Remarques sur les poésies de Malherbe, éd. Boissière, 1909}}, par [[Auteur:Urbain Chevreau|Urbain Chevreau]], 1660
+* De l’influence opérée par Malherbe sur la poésie et sur la langue française, Otto Neuendorff, 1871
+* Étude sur la langue et la versification de Malherbe, Emil August Beckmann, 1872
+* {{l2s|La Doctrine de Malherbe d’après son commentaire sur Desportes|Brunot - La Doctrine de Malherbe, 1891.djvu}}, par [[Auteur:Ferdinand Brunot|Ferdinand Brunot]], 1891
+* {{l2s|Malherbe et la Poésie française à la fin du XVIe siècle|Allais - Malherbe et la poésie française à la fin du XVIe siècle, 1892.djvu}}, par [[Auteur:Gustave Allais|Gustave Allais]], 1892
+* La Versification de Malherbe, Maurice Anatole Souriau, 1892
+* {{l2s|Malherbe, points obscurs et nouveaux de sa vie normande|Bourrienne - Malherbe, points obscurs et nouveaux de sa vie normande, 1895.djvu}}, par [[Auteur:V. Bourrienne|V. Bourrienne]], 1895
+* {{l2s|Tableau de la poésie française au XVIe siècle|Sainte-Beuve - Tableau de la poésie française au XVIe siècle, éd. Troubat, t1.djvu}}, par Sainte-Beuve
+* {{l2s|Malherbe|Broglie - Malherbe, 1897.djvu}}, par [[Auteur:Albert de Broglie|Albert de Broglie]], 1897
+*{{L2S|Anecdotes inédites sur Malherbe|Arnould - Anecdotes inédites sur Malherbe, 1893.djvu}}, par [[Auteur:Louis Arnould|Louis Arnould]], 1893
+* {{L2s|[[Malherbe et ses sources (Counson)|Malherbe et ses sources]]|Counson - Malherbe et ses sources, 1904.djvu}}, par [[Auteur:Albert Counson|Albert Counson]], 1904
+* [[Auteur:Jacques Madeleine|Jacques Madeleine]], [[Quelques poëtes français des XVIe et XVIIe siècles à Fontainebleau/François de Malherbe]]
+}}
+
+[[Catégorie:François de Malherbe| ]]
+[[Catégorie:Auteurs-Baroque]]
+[[Catégorie:Auteurs-Classicisme]]

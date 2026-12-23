@@ -1,0 +1,115 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Francisco_de_Quevedo&action=raw
+FETCHED: 2026-12-23
+NOTE: passage of the article (wikitext)
+
+26-2" /> 
+
+En 1613 terminó, pero no publicó su ''Heráclito cristiano'', que su autor revisó con el título de ''Lágrimas de un penitente''. Solo apareció en la edición impresa de 1670, veinticinco años después de su fallecimiento; allí se incluye el famoso soneto "Miré los muros de la Patria mía", corregido en la edición póstuma de sus obras.<ref name="Sin-nombre-p226-2" />
+
+El segundo intento dejó los poemas en manos de su amigo [[José Antonio González de Salas]] para hacer una edición póstuma, cuya primera parte salió en Madrid en 1648 con el título de ''El Parnaso español, monte en dos cumbres dividido, con las nueve Musas''. Afirmó en ella que había respetado la ordenación que había dejando Quevedo al morir. Era una clasificación temática en nueve apartados o "Musas". Clío acogía los poemas encomiásticos y dedicatorios a personas pasadas o presentes, o a ciudades; por ejemplo "Buscas en Roma a Roma, ¡oh peregrino!", que retrata la decadencia y ruina de la capital del Imperio romano. Polimnia contiene poemas morales, algunos entre los mejores del autor, como el soneto "¡Ah de la vida...! ¿Nadie me responde?" o la imprescindible ''Epístola satírica y censoria al Conde Duque de Olivares sobre las costumbres de los castella
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Parnaso_español&action=raw
+FETCHED: 2026-12-23
+NOTE: Wikisource page of the recueil
+
+{{Encabezado
+|título=Parnaso español
+|autor=Francisco de Quevedo y Villegas
+|año=1648
+}}
+
+{{índice auxiliar|título={{Anclaje+|Índice}}|
+* [[Parnaso español (Sonetos 1 al 50)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 51 al 100)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 101 al 150)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 151 al 200)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 201 al 250)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 251 al 300)]] [[Image:75%.png]]
+* [[Parnaso español (Sonetos 301 al 326)]] [[Image:75%.png]]
+}}
+
+[[Categoría:Sonetos]]
+[[Categoría:Sonetos de Francisco de Quevedo]]
+[[Categoría:Literatura Barroca]]
+[[Categoría:Obras por capítulos]]
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=Parnaso_español_013&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the Wikisource page of the sonnet on Osuna, filed under the recueil
+
+{{Encabezado
+|título=Memoria inmortal de Don Pedro Girón, Duque de Osuna, muerto en la prisión<br> <br>([[Parnaso español]])
+|autor=Francisco de Quevedo
+|sección=
+}}
+
+
+<div class="prose">
+Faltar pudo su patria al grande Osuna, <br>
+pero no a su defensa sus hazañas; <br>
+diéronle muerte y cárcel las Españas,<br> 
+de quien él hizo esclava la Fortuna. <br>
+
+
+Lloraron sus envidias una a una <br> 
+con las propias naciones
+
+
+==========
+SOURCE: https://es.wikipedia.org/w/index.php?title=A_una_nariz&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article. NB it says 1647 for the Parnaso español; the article on Quevedo and Wikisource say 1648
+
+'''''A una nariz''''' es un [[soneto]] [[sátira|satírico]] escrito en el {{siglo|XVII||s}} por [[Francisco de Quevedo]] parodiando la [[nariz]] de [[Luis de Góngora]].<ref>[https://online.scuola.zanichelli.it/contextosliterarios-files/antologia/9730_ConTextosLiterarios_Quevedo_GranNariz.pdf  Garzillo, Ciccotti, Gallego González, Pernas Izquierdo Corsos literarios]</ref> Una de las primeras versiones publicadas corresponde a la colección  ''Parnaso español'', la principal colección de poesía de Quevedo, aparecida póstumamente en 1647.
+
+== Métrica ==
+El soneto contiene catorce [[verso]]s de once sílabas: dos [[Cuarteto (estrofa)|cuartetos]] y dos [[terceto]]s:
+
+1 2 3 4 5 6 7 8 9 10 + 1 = 11
+
+Érase_un hombre_a_una nariz pe-'''ga'''do,
+
+1 2 3 4 5 6 7 8 9 10 + 1 = 11
+
+érase_una nariz superla-'''ti'''va,
+
+1 2 3 4 5 6 7 8 9 10 + 1 = 11
+
+érase_una nariz sayón y_es'''cri'''ba,
+
+1 2 3 4 5 6 7 8 9 10 + 1 = 11
+
+érase_un peje_espada muy bar'''ba'''do.
+
+
+La rima es [[rima consonante|consonante]], con el esquema ABBA ABBA CDC DCD:
+
+
+Érase un hombre a una nariz peg'''ado''', A
+
+érase una nariz superlat'''iva''', B
+
+érase una nariz [[Sayo|sayón]] y escr'''iba''', B
+
+érase un peje espada muy barb'''ado'''. A
+
+
+
+Érase un reloj de sol mal encar'''ado''', A
+
+érase una [[alquitara]] pensat'''iva''', B
+
+érase un elefante boca arr'''iba''', B
+
+era Ovidio Nasón más nariz'''ado'''. A
+
+
+Érase un [[Espolón (náutica)|espolón]] de una gal'''era''', C
+
+érase una pirámide de Eg'''ito''', D
+
+las doce Tribus 

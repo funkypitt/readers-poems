@@ -1,0 +1,77 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=Gabriel_de_la_Concepción_Valdés&action=raw
+FETCHED: 2026-12-23
+
+{{Ficha de persona
+|nombre = Diego Gabriel de la Concepción Valdés
+|imagen =
+|tamaño =  200px
+|descripción = Plácido.
+|fecha de nacimiento = 18 de marzo de 1809
+|lugar de nacimiento = [[La Habana]], {{CUB}}
+|fecha de fallecimiento = 28 de junio de 1844 (35 años)
+|lugar de fallecimiento = [[La Habana]], {{CUB}}
+|nacionalidad = {{CUB}}
+|ocupación = Poeta
+|cónyuge = 
+|hijos = 
+|padres = Diego Ferrer Matoso y Concepción Vázquez
+}}
+
+'''Diego Gabriel de la Concepción Valdés''' ([[La Habana]], 18 de marzo de 1809-[[ibídem]], 28 de junio de 1844), más conocido por su seudónimo '''Plácido''', fue un poeta e independentista [[afrocubano]].
+
+== Biografía ==
+
+Hijo de Concepción Vázquez, bailarina [[España|española]] procedente de la ciudad de [[Burgos]] (España) y de Diego Ferrer Matoso, barbero [[afrocubano]] (de raza negra). 
+
+El apellido “Valdés” le fue puesto en honor al [[Obispo Valdés]], fundador de la Casa Cuna, en la que su madre lo abandonó a los pocos días de haber nacido. Creció pobre y prejuiciado por ser mulato, en tiempos de esclavitud en la isla. Su niñez transcurrió en La Habana.
+
+== Estudios ==
+
+Su educación no se caracterizó por tener continuidad y estabilidad, a pesar de asistir a varios colegios a lo largo de su niñez. Años más tarde estudió en el taller de [[Vicente Escobar]], donde aprendió dibujo y caligrafía. Luego, en 1823, comenzó como aprendiz de tipógrafo en la imprenta de [[José Severino Boloñá]], donde sus dotes de poeta y la inspiración comenzaron a surgir, mas tuvo que abandonar este trabajo para hacer peinetas de [[carey]], en 1826 en la ciudad de [[Matanzas]], donde ganaba más dinero.
+
+== Obra ==
+Como poeta se le conoce como uno de los representantes del [[Romanticismo]] más importantes en Cuba. Participó en la tertulia de [[Ignacio Valdés Machuca]] "Desval" y colaboró en ''La Aurora'' de [[Matanzas]], ''El Pasatiempo'', y ''El Eco de Villaclara'' ([[Villa Clara (Cuba)|Villa Clara]]). Fue amigo del poeta [[Saturno López-Arriaga|Saturno López Arriaga]], quien escribió un ensayo sobre sus obras. Muchos de sus poemas son de carácter popular y destinados para fiestas familiares. Sus obras expresan la cotidianidad de la isla en aquellos momentos. Sus poesías no llegaron a tener la profundidad, calidad y cultura de maestros como [[José María Heredia]], quien le reconoció como un grande de la poesía criolla, mas destacó por la inspiración y la naturalidad de sus versos. "Plácido", seudónimo con el que firmaba sus obras, fue el poeta de mayor aceptación y divulgación en Cuba, además de ser considerado uno de los iniciadores del [[criollismo]] y el [[siboneyismo]] en el movimiento lírico cubano. Entre sus obras más reconocidas se encuentran ''La flor de caña'', ''A Gesler'', ''La flor de la piña'', ''Jicotencal'', ''La flor del [[café]]'', ''A una ingrata'', ''Al Yumurí'' y el poema en que se despide de la vida antes de ser fusilado.
+
+== Muerte ==
+Gabriel Valdés sufrió persecución en la década del 1840, y estuvo preso en al menos una ocasión. 
+Acusado de ser integrante de la falsa [[Conspiración de la Escalera]], fue fusilado el 28 de junio de 1844, a los 35&nbsp;años, en [[Matanzas (Cuba)|Matanzas]].
+
+==Enlaces externos==
+{{wikisource}}
+*[http://www.lajiribilla.co.cu/2001/n23_octubre/fuenteviva.html «La conspiración de la escalera»] {{Wayback|url=http://www.lajiribilla.co.cu/2001/n23_octubre/fuenteviva.html |date=20121114175544 }}, artículo de 2001 en la revista ''La Jiribilla'' (La Habana).
+
+{{NF|1809|1844|Valdes, Gabriel de la Concepcion}}
+
+[[Categoría:Poetas de Cuba]]
+[[Categoría:Literatura del Romanticismo]]
+[[Categoría:Nacidos en Matanzas (Cuba)]]
+[[Categoría:Nacidos en La Habana]]
+
+
+==========
+SOURCE: https://www.gutenberg.org/cache/epub/16059/pg16059.txt
+FETCHED: 2026-12-23
+NOTE: Hills & Morley, Modern Spanish Lyrics (1913), notes
+
+=190.=--"Placido": see note to p. 179.
+
+=Plegaria a Dios=: this beautiful prayer was written a few
+days before the poet's death. It is said that "Placido"
+recited aloud the last stanza on his way to the place of
+execution, and that he slipped to a friend in the crowd a
+scrap of cloth on which the prayer was written.
+
+
+==========
+SOURCE: https://www.gutenberg.org/ebooks/41810
+FETCHED: 2026-12-23
+NOTE: J. D. M. Ford, A Spanish Anthology (1901), notes; cached primary source of the poem
+
+PLÁCIDO (GABRIEL DE LA CONCEPCIÓN VALDÉS). Valdés, best known by his
+pseudonym of _Plácido_, was a Cuban mulatto of little training, but of
+true poetic instinct. He was tried and executed on a charge of
+conspiracy against the Spanish government of which he was entirely
+innocent. He is said to have composed in prison and recited on the way
+to his execution the mournful, resigned _Prayer_ here published. Cf. the
+edition of his _Poesías_, Palma de Mallorca, 1847: and see Menéndez y
+Pelayo, _Poetas hispano-americanos_, II, xxxiii ff. and 69 ff.

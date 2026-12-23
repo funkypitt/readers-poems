@@ -1,0 +1,44 @@
+SOURCE: https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Songs%20of%20Travel%20and%20Other%20Verses
+FETCHED: 2026-12-23
+CONTENT: rendered text of the page (HTML from the API, tags removed) (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+←
+front matter
+
+Songs of Travel and Other Verses (1896)
+by Robert Louis Stevenson
+
+→
+
+1931375Songs of Travel and Other Verses1896Robert Louis Stevenson
+
+​
+SONGS OF TRAVEL
+
+AND OTHER VERSES
+
+BY
+
+ROBERT LOUIS STEVENSON
+
+LONDON
+
+CHATTO & WINDUS, PICCADILLY
+
+1896
+
+ ​
+The following collection of verses, written at various times and places, principally after the author's final departure from England in 1887, was sent home by him for publication some months before his death. He had tried them in several different orders and under several different titles, as "Songs and Notes of Travel," "Posthumous Poems," etc., and in the end left their naming and arrangement to the present editor, with the suggestion that they should be added as Book III. to future editions of "Underwoods." This suggestion it is proposed to carry out; but in the meantime, for the benefit of those who possess "Underwoods" in its original form, it has been thought desirable to publish them separately in the present volume. They have already been included in the Edinburgh Edition of the author's works.
+
+S. C.
+
+ ​
+CONTENTS
+
+PAGE
+
+I.
+
+The Vagabond—Give to me the life I love
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 

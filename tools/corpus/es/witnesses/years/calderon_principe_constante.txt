@@ -1,0 +1,47 @@
+SOURCE: https://es.wikipedia.org/w/index.php?title=El_príncipe_constante&action=raw
+FETCHED: 2026-12-23
+NOTE: head of the article
+
+'''''El príncipe constante''''' es una «comedia famosa»<ref>Véase la portada de [https://archive.org/details/comediafamosaelp00cald/page/n3 esta edición]. Como «comedias» se presentan todas sus producciones dramáticas.</ref> (en realidad, tragedia) en tres jornadas (o actos) y en verso del dramaturgo español [[Pedro Calderón de la Barca]], escrita en 1629 y editada por primera vez en 1636.<ref>{{cita web|url=http://148.206.53.84/tesiuami/UAMI15696.pdf|título=Sobre el arte del actor: Texto y representación de ''El príncipe constante'' de Pedro Calderón de la Barca|editor=Jaime Jorge Prado, Universidad Autónoma Metropolitana|idioma=|fecha=2012|fechaacceso=|fechaarchivo=21 de mayo de 2015|urlarchivo=https://web.archive.org/web/20150521115637/http://148.206.53.84/tesiuami/UAMI15696.pdf|deadurl=yes}}</ref> En una edición suelta lleva el título de ''El príncipe constante y mártir de Portugal''.
+
+== Inspiración del texto ==
+El argumento tiene que ver con hechos relativos a la historia de Portugal. Después de que este reino conquistara [[Ceuta]] a los musulmanes en 1415, dos príncipes, Enrique y su hermano menor Fernando, llevaron a cabo en 1437 un asalto a la ciudad marroquí de [[Tánger]] y allí fueron derrotados y encarcelados. La obra se centra en la cautividad de Fernando desde 1437 a 1443 en [[Tánger]], [[Fez (Marruecos)|Fez]] y sus inmediaciones, y en su uso como rehén por parte del rey musulmán para obtener la cesión de [[Ceuta]]. Pedro Calderón refundió una obra anterior atribuida a [[Lope de Vega]], ''La fortuna adversa del infante Fernando de Portugal'',<ref>Véase ''The sources of Calderon's "El principe constante: with a critical edition of its immediate source "La Fortuna adversa del Infante don Fernando de Portugal" (a play attributed to Lope de Vega)'', ed. de Slo
+
+
+==========
+SOURCE: https://es.wikisource.org/w/index.php?title=A_las_flores_(Calderón_de_la_Barca)&action=raw
+FETCHED: 2026-12-23
+NOTE: Wikisource page of the sonnet
+
+{{Encabezado
+|título=A las flores
+|autor=Pedro Calderón de la Barca
+|notas=Este soneto forma parte de la obra '''El Príncipe constante'''
+}}
+
+{{bc|
+<poem>
+Éstas que fueron pompa y alegría 
+despertando al albor de la mañana, 
+a la tarde serán lástima vana 
+durmiendo en brazos de la noche fría. 
+
+Este matiz que al cielo desafía, 
+Iris listado de oro, nieve y grana, 
+será escarmiento de la vida humana: 
+¡tanto se emprende en término de un día! 
+
+A florecer las rosas madrugaron, 
+y para envejecerse florecieron: 
+cuna y sepulcro en un botón hallaron. 
+
+Tales los hombres sus fortunas vieron: 
+en un día nacieron y espiraron; 
+que pasados los siglos horas fueron. 
+</poem>
+}}
+
+[[Categoría:ES-A]]
+[[Categoría:Sonetos de Pedro Calderón de la Barca]]
+[[Categoría:Sonetos]]
+[[Categoría:Literatura española (Títulos)]]

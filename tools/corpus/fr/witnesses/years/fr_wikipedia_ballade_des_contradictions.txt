@@ -1,0 +1,20 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Ballade_des_contradictions&action=raw
+FETCHED: 2026-12-23
+{{titre en italique}}
+{{ébauche|littérature française|poésie}}
+La '''''Ballade des contradictions''''' est le titre collectif d'une dizaine de pièces poétiques composées en [[1458]]. Certaines sont passées à la postérité, les plus célèbres étant celles de [[Charles Ier d'Orléans|Charles d'Orléans]], maître des lieux, et de [[François Villon]], l'un de ses hôtes.
+
+Elle est dite aussi ''Ballade du concours de [[Blois]]'' car elle est la troisième d'une série de dix ballades proposées à ce concours, en 1458, au [[château de Blois]].
+
+Composées par divers auteurs, elles s'ouvrent toutes sur ce vers de Charles d'Orléans, duc d'Orléans, prince français, connu surtout pour son œuvre poétique réalisée lors de sa longue captivité anglaise : « Je meurs de soif auprès de la fontaine ».
+
+== Traduction du poème ==
+{{Autres projets
+| wikisource = Ballade du concours de Blois
+| wikisource2 = https://fr.wikisource.org/wiki/Ballades_(Charles_d’Orléans)/Ballade_II
+| wikisource titre2 = Ballade du concours de Blois
+}}cliquer ici pour avoir des explications plus simples sur la signification des vers : [https://sites.google.com/site/texteschoisis/home/francois-villon-4]{{Portail|poésie}}
+[[Catégorie:Œuvre poétique médiévale]]
+[[Catégorie:Œuvre médiévale française]]
+[[Catégorie:Œuvre littéraire médiévale en français]]
+[[Catégorie:Œuvre poétique de François Villon]]

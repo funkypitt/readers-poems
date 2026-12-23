@@ -1,0 +1,203 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=The_Minstrel_Boy&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page
+
+{{Short description|1813 Irish patriotic song by Thomas Moore}}
+{{about|the song|the novel by A. J. Cronin|The Minstrel Boy (novel)|the album by Donovan|Minstrel Boy (album)}}
+{{EngvarB|date=October 2013}}
+{{Use dmy dates|date=March 2025}}
+[[File:The cabinet of Irish literature; selections from the works of the chief poet, orators, and prose writers of Ireland (1903) (14785527103).jpg|thumb|The opening bars of "The Minstrel Boy".
+By request of Moore to James Power during publication, the harmonized air of the song (as found in the Gibson-Massie collection of the ''[[Irish Melodies]]'' at [[Queen's University Belfast]]) is in the key G major, whilst this, the solo of the song, is (in Moore's words) a "note lower" in [[F major]].{{sfn|McCleave|2017|p=55}}]]
+{{Listen
+| filename     = Minstrel Boy 2.ogg
+| title        = The Minstrel Boy
+| description  = As played on violin by wikipedian Endersslay
+| pos          = right
+}}
+"'''The Minstrel Boy'''" is an Irish song written by Irish [[poet]] [[Thomas Moore]] (1779–1852) and published as part of his ''[[Irish Melodies]]''.{{sfn|Leniston|1992|p=ix}}
+Moore himself came to be nicknamed "The Minstrel Boy",{{sfn|Simpson|2018|pp=384–385}} and indeed it is the title of [[Leonard Strong (writer)|Leonard Strong]]'s 1937 biography of Moore.
+
+It is [[Roud Folk Song Index]] no. 13867.<ref>{{cite web |url=https://www.vwml.org/search?q=13867&collectionfilter=RoudFS;RoudBS&is=1 |title=The Minstrel Boy |website=[[Vaughan Williams Memorial Library]]}}</ref>
+
+== Publication, sources and popularity ==
+The song was published in 1813 as part of Moore's ''Irish Melodies'' project, which spanned the years 1808 to 1834.{{sfn|McCleave|2017|p=47}}
+
+The record of the melody to which the song is set, '''''The Moreen''''', begins in 1813 with Moore's publication of it, which is the sole source of the statement that it is a traditional Irish [[air (music)|air]].{{sfn|Leniston|1992|p=ix}}
+There is no prior record, and no source for it has been firmly traced by the several scholars who have looked into the sources for Moore's work.{{sfn|Hunt|2017|p=160}}{{sfn|Leniston|1992|p=ix}}
+[[Charles Villiers Stanford]] published a "restored" collection of Irish songs in 1895, asserting a source for the tune; but scholars Veronica Ní Chinnéide in the 20th century and Una Hunt in the 21st century think Stanford to have not properly researched things, with corrections to several of his attributions having followed in 1898 in Alfred Moffatt's ''Minstrelsy of Ireland''.{{sfn|Hunt|2017|p=98}}
+Moore, according to Hunt's research, had greater access to manuscripts and to printed sources than previous researchers had believed.{{sfn|McCleave|2017|p=47}}
+
+Similarly according to Hunt's research, [[Aloys Fleischmann]] mistakenly claimed as sources several works that in fact post-date Moore's own publication.{{sfn|Hunt|2017|p=160}}
+The tune appears in [[George Thomson (musician)|George Thomson]]'s collection of Scottish and Irish airs in 1816, under Moore's title, leading to the suspicion, albeit no documentary evidence for which has been found, that Thomson sent the tune to Moore.{{sfn|Hunt|2017|p=160}}
+
+The ''Irish Melodies'' were overall immensely popular in Ireland and Great Britain when they were published, reaching a diverse audience, and "The Minstrel Boy" was one of the most famous songs from that collection.{{sfn|Moloney|2007|p=382}}
+After his death, large numbers of special editions of what were later re-titled ''Moore's Melodies'' were sold at premium prices, with lavish illustrations, expensive green leather bindings, and embossed images of [[shamrock]]s and golden harps.{{sfn|Campbell|2009|p=189}}
+These were also sold in North America, to which Moore's popularity also extended.{{sfn|Campbell|2009|p=189}}{{sfn|Moloney|2007|p=382}}
+
+==Theme and lyrics==
+Like with several other of the ''Irish Melodies'', "The Minstrel Boy" is melancholy and nostalgic.{{sfn|Brown|2012|pp=132–153}}{{sfn|Williams|1996|p=25}}
+Its central icon is the image of a harp, which is a romantic symbol for Ireland, torn asunder; but, in contrast to the Irish political songs of some of Moore's contemporaries, with no promise of restoration implied for the future.{{sfn|Brown|2012|pp=132–153}}
+A "warrior bard" is forced into silence by slavery.{{sfn|Vail|2018|p=65}}
+
+Some of Moore's more subtle expressions of his politics in his songs were lost on early American audiences, who favoured the overt themes of freedom and liberty in "The Minstrel Boy", much in tune with the contemporary romantic notions of democracy that were also popular, and skipped over its references to slavery.{{sfn|Williams|1996|p=24}}
+Moore himself, who had travelled through the United States and Canada the previous decade, had a low opinion of the slavery still (then) employed in the former, expressing in 1806 his disappointment and his casting aside all "hope for the future energy and greatness of America".{{sfn|Williams|1996|p=24}}{{sfn|Simpson|2018|p=384}}
+
+Matthew Campbell, professor of Modern Literature and editor of ''The Cambridge Companion to Contemporary Irish Poetry'' (2003), contends that the images of harp, sword, and "Land of song" are "over-egging a double cultural and political symbolism" and that the "histrionic" song's "[[bathos]]" contrasts with the "delicacy" of "[[The Last Rose of Summer]]".{{sfn|Campbell|2013|p=67}}
+In a contrasting view, [[George Bernard Shaw]] called the lyrics "visionary" in his preface to ''John Bull's Other Island''.{{sfn|Clare|2020|p=55}}
+
+The original lyrics are as follows:
+{{poemquote|
+{{pad|8em}}I
+The Minstrel-Boy to the war is gone,
+    In the ranks of death you'll find him;
+His father's sword he has girded on,
+    And his wild harp slung behind him.
+"Land of song!" said the warrior-bard,
+    "Tho' all the world betrays thee,
+''One'' sword, at least, thy rights shall guard,
+    ''One'' faithful harp shall praise thee!"
+
+{{pad|8em}}II
+The Minstrel fell!—but the foeman's chain
+    Could not bring that proud soul under;
+The harp he lov'd ne'er spoke again,
+    For he tore its chords asunder;
+And said, "No chains shall sully thee,
+    Thou soul of love and bravery!
+Thy songs were made for the pure and free,
+    They shall never sound in slavery."{{sfn|Moore|Stevenson|1813|p=30}}}}
+
+{{Interlanguage link|Rafael María de Mendive|es}} translated the whole of the ''Irish Melodies'' into Spanish and published them in 1863 in New York as the ''Melodías irlandesas de Tomás Moore''.{{sfn|Medina Calzada|2019|p=86}}{{sfn|de Mendive|1875|p=9–10}}
+His translations were informed by his own Cuban nationalism, and "El trovador" (the translation of "The Minstrel Boy") is equally as vehement in tone as Moore's original, translating "proud soul" to "espíritu patriota" (patriotic spirit) and retaining references to "esclavos" (slaves), which was in fact a directly relevant political topic in Cuba, slavery not being abolished there until some two decades later.{{sfn|Medina Calzada|2019|p=87}}
+The last four lines of de Mendive's translation are, for comparison:
+{{poemquote|
+¡No mancharán tus cuerdas los esclavos,
+Arpa de amor, cuando solemne vibres
+Tu acento solo escucharán los bravos
+pechos que encierren corazones libres!{{sfn|Medina Calzada|2019|p=87}}{{sfn|de Mendive|1875|p=10}}}}
+
+A concentrated, single verse version exists:
+{{poemquote|
+The minstrel boy to the war is gone,
+In the ranks of death ye may find him
+His father's sword he hath girded on,
+With his wild harp slung along behind him;
+Land of Song, the lays of the warrior bard,
+May some day sound for thee,
+But his harp belongs to the brave and free
+And shall never sound in slavery!{{sfn|King|2014|p=150}}}}
+
+During the [[American Civil War]] a third verse was written by an unknown author, and is sometimes included in renditions of the song:{{citation needed|date=January 2020}}
+{{poemquote|
+The Minstrel Boy will return we pray
+When we hear the news we all will cheer it,
+The minstrel boy will return one day,
+Torn perhaps in body, not in spirit.
+Then may he play on his harp in peace,
+In a world such as heaven intended,
+For all the bitterness of man must cease,
+And ev'ry battle must be ended.}}
+
+== Influences on other works and composers ==
+=== Britten ===
+[[Benjamin Britten]] referenced "The Minstrel Boy" in his opera ''[[Owen Wingrave]]'' several times, starting with the principal characters Lechmere and Owen not using exactly the original melody, but a slightly distorted version of it, in scene 1.{{sfn|Harper-Scott|2018|pp=51–52}}
+In the analysis of music history professor [[J. P. E. Harper-Scott|J. Harper-Scott]], Britten's assumption would have been that the opera's audience would either know the theme being referenced, or at least recognize its type.{{sfn|Harper-Scott|2018|p=52}}
+
+Lechmere's recital diverges from the original after the first [[arpeggio]] and progressively drops in pitch by semitones and tones at various points thereafter, ending a [[perfect fourth]] below where the original would have been.{{sfn|Harper-Scott|2018|p=52}}
+Owen's recital is even more divergent, and not only progressively drops in pitch from the original as well to a [[major third]] below, but even omits notes.{{sfn|Harper-Scott|2018|pp=52–53}}
+Lechemere uses the original words from Moore's song, given in quotation marks in the score for the opera;{{sfn|Harper-Scott|2018|p=52}} but, in contrast, in the final scene of the first act, the character Sir Philip uses the tune and adheres more closely to the original than Owen does, but applies it instead to the final two words of "for right and England".{{sfn|Harper-Scott|2018|p=53}}
+
+The tune is also used, distorted, at various other points throughout the opera, including Lechemere's conversation with Kate where he sings "But Kate, does he reject you?" to a less distorted version of the original melody.{{sfn|Harper-Scott|2018|p=53}}
+
+=== Stanford and Sousa ===
+[[Charles Villiers Stanford]] made overt political commentary on contemporary politics in Ireland in his music, including, amongst other places, the quotation of the first verse of "The Minstrel Boy" as preface to his score of his ''[[List of compositions by Charles Villiers Stanford#Irish Rhapsodies|Fourth Irish Rhapsody]]''.{{sfn|Allis|2012|p=87}}
+
+[[John Philip Sousa]], as director of the United States Marine Band, incorporated elements into the "Mother Hubbard March" (1885).<ref>{{Cite web|url=https://www.marineband.marines.mil/Audio-Resources/The-Complete-Marches-of-John-Philip-Sousa/Mother-Hubbard-March/|title=Mother Hubbard March}}</ref>
+
+=== Joyce, Yeats, parodies, and burlesque ===
+[[James Joyce]] parodied the song in ''[[Finnegans Wake]]'' as "The [[Leinster|Leinstrel]] boy to the wall has gone".{{sfn|Benjamin|2009|p=311}}
+In Joyce's ''[[Ulysses (novel)|Ulysses]]'' the character Henry Flower being described as "Steered by his rapier, he glides to the door, his wild harp slung behind him." is in part a direct quotation from the song, alluding to the character ([[Leopold Bloom]] under an alias) being like a minstrel who sings of lost loves.{{sfn|Bowen|1974|p=283}}
+Joyce referenced many of Moore's works in his own work, but he also showed them a little disrespect, in which he was not alone; [[W. B. Yeats]] did so as well.{{sfn|Clare|2020|p=55}}{{sfn|Campbell|2009|p=189}}
+
+[[William Brough (writer)|William Brough]] wrote a parody of the lyrics in his 1857 [[Victorian burlesque]] ''Lalla Rookh'' (named for Moore's ''[[Lalla Rookh]]''):{{sfn|Adams|1891|p=202}} {{poemquote|
+The minstrel boy through the town is known,
+    In each quiet street you'll find him,
+With his master's organ—it is ne'er his own,
+    And his monkey led behind him.
+"Straw laid down!" cries the minstrel boy,
+    "Some sick man here needs quiet;
+'Bobbin around' will this house annoy,
+    At any rate I'll try it!"
+
+The minstrel grinds, and his victims pay;—
+    To his claims he's forced compliance!
+To the poet's study then he takes his way—
+    To the men of art and science.
+And cries, "My friends, in vain you'd toil
+    At books, at pen, or easel;
+One roving vagabond your work shall spoil,"—
+    He plays "[[Pop goes the weasel]]".}}
+
+==Notable performances and recordings==
+{{more citations needed|section|date=April 2015}}
+Over the centuries since publication there have been numerous renditions of the ''Irish Melodies'' and of "The Minstrel Boy" in particular.{{sfn|McCleave|2017|p=47}}
+These include, in no particular order, popular recordings and performances by Irish tenor [[John McCormack (tenor)|John McCormack]], American actor/singer [[Paul Robeson]], Irish folk singer [[Tom Clancy (singer)|Tom Clancy]], Irish singer [[Shane MacGowan]], and British singer [[Joe Strummer]] with his band [[The Mescaleros]].{{sfn|McCleave|2017|p=47}}
+Strummer's version was arranged by [[Hans Zimmer]] and used in [[Black Hawk Down (soundtrack)|the soundtrack of the movie ''Black Hawk Down'']].{{sfn|McCleave|2017|p=47}}
+The others are in various collections of "Irish"/"Favourite" songs by the respective performers.{{sfn|McCleave|2017|p=47}}
+
+Other performances of note have been:
+* Sir [[John Pope Hennessy]] during his time in Hong Kong had the 27th Inniskillings Regiment play "The Minstrel Boy" at formal occasions, including receptions at Government House.{{sfn|MacKeown|2019|p=227}}
+* The song was played at the grand opening of the [[National September 11 Memorial & Museum|World Trade Center Memorial]] on 11 September 2011; the tenth anniversary of the [[9/11]] attacks.{{citation needed|date=January 2022}}
+* The song is featured in the 86th episode of [[Star Trek: The Next Generation]], "[[The Wounded (Star Trek: The Next Generation)|The Wounded]]," and is sung by [[Miles O'Brien (Star Trek)|Miles O'Brien]], portrayed by Irish actor [[Colm Meaney]] and Bob Gunton, who originated the role of Juan Peron in the original Broadway production of Evita.
+* Actors [[Sean Connery]] and [[Michael Caine]] sing renditions of the song in the 1975 film ''[[The Man Who Would Be King (film)|The Man Who Would Be King]]''.
+* [[Eleanor McEvoy]] recorded the song on her 2017 album ''The Thomas Moore Project'', a collection of reinterpretations of the songs of Thomas Moore.<ref>{{cite web | url=https://folkandtumble.com/audio/eleanor-mcevoy-the-thomas-moore-project/ | title=The Thomas Moore Project – Eleanor McEvoy }}</ref>
+
+==References==
+{{reflist}}
+
+=== Reference bibliography ===
+{{refbegin}}
+* {{cite book|author1-first=Una|author1-last=Hunt|title=Sources and style in Moore's ''Irish Melodies''|location=London|publisher=Routledge|year=2017|isbn=9780367231453}}
+* {{cite book|title=Popular Irish Songs|series=Dover Song Collections|author1-first=Florence|author1-last=Leniston|publisher=Courier Corporation|year=1992|isbn=9780486267555}}
+* {{cite book |last1=King |first1=Don W. |title=The Letters of Ruth Pitter: Silent Music |date=2014 |publisher=Rowman & Littlefield |isbn=978-1-61149-450-1 |page=150 |url=https://books.google.com/books?id=NyZBAwAAQBAJ&dq=%22Land%20of%20Song%2C%20the%20lays%20of%20the%20warrior%20bard%22&pg=PA150 |language=en}}
+* {{cite book |last1=Moore |first1=Thomas |author-link1=Thomas Moore |last2=Stevenson |first2=John |author-link2=John Andrew Stevenson |title=A Selection of Irish Melodies|volume=V |date=1813 |publisher=J. Power |location=London |page=[https://archive.org/details/MooreIrishMelodies17/page/n379 30]|url=https://archive.org/details/MooreIrishMelodies17}}
+* {{cite book|title=Ideology in Britten's Operas|series=Music since 1900|author1-first=J. P. E.|author1-last=Harper-Scott|publisher=Cambridge University Press|year=2018|isbn=9781108416368|author1-link=J. P. E. Harper-Scott}}
+* {{cite book|title=British Music and Literary Context: Artistic Connections in the Long Nineteenth Century|volume=8|series=Music in Britain, 1600&ndash;1900|issn=1752-1904|author1-first=Michael|author1-last=Allis|publisher=Boydell Press|year=2012|isbn=9781843837305|chapter=Stanford and Tennyson}}
+* {{cite journal|journal=James Joyce Quarterly|volume=46|issue=2|year=2009|title=Waking the King: Faction and Fission in Finnegans Wake|author1-first=Roy|author1-last=Benjamin|pages=305–320|publisher=University of Tulsa|doi=10.1353/jjq.0.0143|jstor=27820960|s2cid=153694008}}
+* {{cite book|title=The Oxford Handbook of British Romanticism|editor1-first=David|editor1-last=Duff|publisher=Oxford University Press|year=2018|isbn=9780199660896|author1-first=Erik|author1-last=Simpson|chapter=Orality and improvisation}}
+* {{cite book|title=Cheap Print and Popular Song in the Nineteenth Century|editor1-first=Paul|editor1-last=Watt|editor2-first=Derek B.|editor2-last=Scott|editor3-first=Patrick|editor3-last=Spedding|publisher=Cambridge University Press|year=2017|isbn=9781107159914|chapter=The genesis of Thomas Moore's ''Irish Melodies'', 1808&ndash;1834|author1-first=Sarah|author1-last=McCleave}}
+* {{cite book|title=Musical Allusions in the Works of James Joyce: Early Poetry through Ulysses|author1-first=Zack R.|author1-last=Bowen|publisher=SUNY Press|year=1974|isbn=9780873952484}}
+* {{cite book|title=Memory Ireland: Volume 2: Diaspora and Memory Practices|editor1-first=Oona|editor1-last=Frawley|publisher=Syracuse University Press|year=2012|isbn=9780815651710|author1-first=Katie|author1-last=Brown|chapter=The tone of defiance}}
+* {{cite book|title=The Cambridge Companion to Irish Poets|editor1-first=Gerald|editor1-last=Dawe|publisher=Cambridge University Press|year=2018|isbn=9781108420358|author1-first=Jeffery|author1-last=Vail|chapter=Thomas Moore 1779&ndash;1852}}
+* {{cite book|title=Irish Poetry under the Union, 1801&ndash;1924|author1-first=Matthew|author1-last=Campbell|publisher=Cambridge University Press|year=2013|isbn=9781107044845|chapter=From Moore to Mahony: The transmigration of intellect}}
+* {{cite book|title=Bernard Shaw and the Making of Modern Ireland|editor1-first=Audrey|editor1-last=McNamara|editor2-first=Nelson|editor2-last=O'Ceallaigh Ritschel|publisher=Springer Nature|year=2020|isbn=9783030421137|author1-first=David|author1-last=Clare|chapter=Shavian echoes in the work of Elizabeth Bowen}}
+* {{cite book|title=A Book of Burlesque, Sketches of English Stage Travestie and Parody|author1-first=William Davenport|author1-last=Adams|publisher=Henry and Company|year=1891|location=London|author1-link=William Davenport Adams|chapter=Burlesque of fiction and song}}
+* {{cite book|title=James Joyce in Context|editor1-first=John|editor1-last=McCourt|publisher=Cambridge University Press|year=2009|isbn=9780521886628|chapter=Nineteenth-century lyric nationalism|author1-first=Matthew|author1-last=Campbell}}
+* {{cite book|title=The Reputations of Thomas Moore: Poetry, Music, and Politics|series=Poetry and Song in the Age of Revolution|editor1-first=Sarah|editor1-last=McCleave|editor2-first=Triona|editor2-last=O'Hanlon|publisher=Routledge|year=2019|isbn=9781000650969|chapter=Thomas Moore in the Hispanic world|author1-first=Sarah|author1-last=Medina Calzada}}
+* {{cite book|title=Making the Irish American: History and Heritage of the Irish in the United States|editor1-first=J.J.|editor1-last=Lee|editor2-first=Marion|editor2-last=Casey|publisher=NYU Press|year=2007|isbn=9780814752180|author1-first=Mick|author1-last=Moloney|chapter=Irish-American popular music}}
+* {{cite book|title='Twas Only an Irishman's Dream: The Image of Ireland and the Irish in American Popular Song Lyrics, 1800&ndash;1920|volume=560|series=Music in American life|author1-first=W. H. A.|author1-last=Williams|publisher=University of Illinois Press|year=1996|isbn=9780252065514|chapter=Dear Harp of My Country: The Irish origins}}
+* {{cite book|title=A Stormy Petrel: The Life and Times of John Pope Hennessy|author1-first=P. Kevin|author1-last=MacKeown|publisher=City University of HK Press|year=2019|isbn=9789629373771|chapter=Opium and slavery – Hong Kong}}
+* {{cite book |last1=de Mendive |first1=Rafael M. |title=Melodías irlandesas de Tomás Moore (2a Edición) |date=1875 |publisher=N. Ponce de León, 40 and 42 Broadway, New York, New York. |url=https://books.google.com/books?id=E9bf-M51jZMC |access-date=12 May 2024 |language=Spanish}}
+{{refend}}
+
+== Further reading ==
+{{refbegin}}
+* {{cite journal|title=The Sources of Moore's Melodies|pages=109–134|author1-first=Veronica|author1-last=ní Chinnéide|jstor=25509361|journal=The Journal of the Royal Society of Antiquaries of Ireland|volume=89|issue=2|year=1959|publisher=Royal Society of Antiquaries of Ireland}}
+{{refend}}
+
+==External links==
+{{wikisource}}
+{{Refbegin}}
+*[http://ingeb.org/songs/minstre2.mid ''The Minstrel Boy'' in MIDI format]
+*[http://www.stephen-foster-songs.de/MP3/amsong72.mp3''The Minstrel Boy'' in mp3 format]
+*[http://www.libraryireland.com/Irish-Melodies/The-minstrel-boy-1.php Scan of "The Minstrel Boy" sheet music from 1895]
+* {{cite web|author1-link=Jack Butler Yeats|author1-first=Jack Butler|author1-last=Yeats|title=Singing "The Minstrel Boy"|url=https://www.themodel.ie/?artwork=singing-the-minstrel-boy-by-jack-b-yeats-1871-1957|year=1923}} &ndash; J.B. Yeats' oil on canvas of a singer on stage performing "The Minstrel Boy" held as part of the Niland collection at The Model in [[Sligo]]
+{{Refend}}
+{{Thomas Moore}}
+{{Authority control}}
+
+{{DEFAULTSORT:Minstrel Boy, The}}
+[[Category:Poetry by Thomas Moore]]
+[[Category:Ballads of the Irish Rebellion of 1798]]
+[[Category:Songs of the American Civil War]]
+[[Category:Irish patriotic songs]]

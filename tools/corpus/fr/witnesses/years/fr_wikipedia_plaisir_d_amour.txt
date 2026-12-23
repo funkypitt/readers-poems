@@ -1,0 +1,174 @@
+SOURCE: https://fr.wikipedia.org/w/index.php?title=Plaisir_d%27amour&action=raw
+FETCHED: 2026-12-23
+{{titre en italique}}
+{{voir homonymes|Plaisir d'amour (homonymie)}}
+{{Infobox Musique classique (œuvre)
+ | charte                       = vocal
+ | titre                        = ''Plaisir d'amour''
+ | catalogue                    = 
+ | titre autre                  = 
+ | image                        = Plaisir d'amour (éd. Bigolet), page 1 (cropped).jpg
+ | légende                      = Première page d'une édition de la partition (éd. Bigolet).
+ | alternative                  = 
+ | genre                        = [[Romance (musique)|romance]]
+ | mouvements                   = 
+ | actes                        = 
+ | musique                      = [[Jean-Paul-Égide Martini]]
+ | chorégraphie                 = 
+ | effectif                     = [[chant]] et [[piano]]
+ | texte                        = [[Jean-Pierre Claris de Florian]]
+ | langue                       = français
+ | sources                      = 
+ | durée                        = 
+ | composition                  = [[1784 en musique classique|1784]]
+ | dédicataire                  = 
+ | commanditaire                = 
+ | partition                    = 
+ | première publication date    = 
+ | éditeur                      = 
+ | première monde date          = 
+ | première monde lieu          = 
+ | première france date         = 
+ | première france lieu         = 
+ | interprètes création         = 
+}}
+[[Fichier:Jean Paul Egide Martini.jpg|vignette|Le compositeur allemand naturalisé français Jean-Paul-Égide Martini (1741-1816).]]
+'''''Plaisir d'amour''''' est une [[Romance (musique)|romance]] composée en [[1784 en musique classique|1784]] par [[Jean-Paul-Égide Martini]] sur des vers de [[Jean-Pierre Claris de Florian]]. La chanson, dès lors populaire, connaît depuis de nombreuses adaptations interprétées par divers artistes.
+
+== Présentation ==
+''Plaisir d'amour''<ref>{{Lien web|titre=Plaisir d'amour Martini,  Jean-Paul Schwarzendorf dit|url=https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0000374369|site=Bibliothèques spécialisées de la Ville de Paris|consulté le=2018-01-09}}</ref> est une romance dont les paroles sont extraites d'une [[nouvelle]] de [[Jean-Pierre Claris de Florian]], ''Célestine'', qui figure dans son recueil ''Les Nouvelles de {{M.|de Florian}}''<ref>{{Ouvrage|prénom1=Jean-Pierre|nom1=Claris de Florian|lien auteur1=Jean-Pierre Claris de Florian|titre=Les six nouvelles de {{M.|de Florian}}|lieu=Paris|éditeur=[[François-Ambroise Didot|Imprimerie de Didot l’aîné]]|année=1786|numéro d'édition=3|année première édition=1784|pages totales=232|passage=121|lire en ligne=https://books.google.fr/books?id=XVcQZbuC_akC&printsec=frontcover&dq=%22les+six+nouvelles%22+florian|consulté le={{date|24|mai|2013}}|titre chapitre=Célestine. Nouvelle espagnole}}.</ref> édité en 1784. Mise en musique la même année<ref>''Histoire de la chanson française - Vol. 2'', Claude Duneton, Éditions du Seuil, 1998.</ref>, à Nancy{{Sfn|Malfroy|1992|p=1607}}, par [[Jean-Paul-Égide Martini]]<ref group="N">Certains écrivent que [[Ange-Étienne-Xavier Poisson de La Chabeaussière|Poisson de La Chabeaussière]] est un troisième coauteur oublié. Dans un périodique de [[1785 en musique classique|1785]] elle parait sous le titre de {{Citation|''Romance nouvelle''}} sans autre appellation. Il est indiqué : {{citation|Accompagnement de guitare par {{M.|de La Chabeaussière}}}}. {{Cf.|maj}} {{Article|prénom1=Jean-Pierre|nom1=Claris de Florian|lien auteur1=Jean-Pierre Claris de Florian|prénom2=Jean Paul Égide|nom2=Martini|lien auteur2=Jean Paul Égide Martini|prénom3=Ange-Étienne-Xavier|nom3=de La Chabeaussière|lien auteur3=Ange-Étienne-Xavier Poisson de La Chabeaussière|titre=Romance nouvelle|périodique=Etrennes de Polymnie : recueil de chansons, romances, vaudevilles, etc.|pages=211-216|année=1785|url texte=https://gallica.bnf.fr/ark:/12148/bpt6k48414h/f223.image|consulté le=24 mai 2013}}.</ref>, maître de chapelle du prince de Condé{{Sfn|Malfroy|1992|p=1607}}, elle est initialement connue sous le titre ''La Romance du Chevrier''<ref group="N">La version première de cette romance est conservée par la [[Bibliothèque nationale de France]]. {{Cf.|maj}} {{BNF|42281735k}}. Elle fait partie d’un recueil comprenant un opéra-comique et trois romances. Son titre est : {{Citation|''Première romance. Romance du Chevrier dans Célestine, nouvelle de M. le Ch<sup>r</sup> de Florian''}}. L’éditeur précise : {{citation|L’auteur de la musique de cet ouvrage s’est vu obligé de faire lui-même des accompagnements de harpe ou de [[forte-piano]] […]. Outre les accompagnements de harpe ou de forte-piano il y  a des parties de violons, alto et basse pour les trois romances pour pouvoir être accompagnées avec l’orchestre.}} {{Cf.|maj}} {{article|prénom1=Maurice|nom1=Cauchie|lien auteur1=Maurice Cauchie|titre=La version authentique de la romance ''Plaisir d’amour''|périodique=[[Revue de musicologie]]|volume=18|numéro=61|pages=12-14|lieu={{s.l.}}|éditeur=Publié par Société Française de Musicologie|mois=février|année=1937|date=|résumé=https://www.jstor.org/discover/10.2307/924922?uid=3738016&uid=2134&uid=2&uid=70&uid=4&sid=21102058724553|consulté le=30 mai 2013}}.</ref>.
+
+La pièce est structurée selon un schéma traditionnel pour le genre{{Sfn|Malfroy|1992|p=1607}} : introduction au piano, partie A, [[ritournelle]] r1, partie B, ritournelle r2, A, partie C, A, enfin ritournelle r1{{Sfn|Malfroy|1992|p=1607}}. Dans l'édition originale, la romance est en [[Fa majeur|''fa'' majeur]] et [[Modulation (musique)|module]] en [[Do majeur|''ut'' majeur]] (partie B), ainsi qu'en [[Fa mineur|''fa'' mineur]] et [[La bémol majeur|''la'' bémol majeur]] dans C{{Sfn|Malfroy|1992|p=1607}}. Pour la musicologue Élisabeth Malfroy, {{citation|le piano, dans son apport harmonique, participe aussi à la qualité mélodique des ritournelles et de l'accompagnement du chant (fioritures et [[Note étrangère|notes étrangères]] à l'harmonie, doublement du chant, basse des accords en ligne mélodique){{Sfn|Malfroy|1992|p=1607}}}}.
+
+Malfroy relève que ''Plaisir d'amour'' est {{citation|considérée lors de sa composition comme le prototype immortel de la romance [...et] est encore aujourd'hui, grâce à de nombreuses adaptations [...], une œuvre célèbre{{Sfn|Malfroy|1992|p=1607}}}}.
+
+== Interprétations ==
+{{section à sourcer|date=septembre 2017}}
+Chanson très populaire reprise dans les cafés, elle compte comme interprètes<ref>{{Ouvrage|langue=fr|auteur1=Pierre Saka|titre=La chanson française à travers ses succès|lieu=Paris|éditeur=Larousse|année=1988|pages totales=351|passage=16|isbn=978-2-03-720026-4}}</ref> :
+<!--ordre chronologique (je ne crois pas, le début peut-être mais ça dérape ensuite)-->
+{{colonnes|nombre=4|* [[Albert Vaguet]] en 1907
+* [[André Baugé]] en 1930 
+* [[Yvonne Printemps]] en 1931
+* [[Beniamino Gigli]] en 1935
+* [[Rina Ketty]] en 1939
+* [[Tino Rossi]] en 1955 
+* [[Magda László]] en 1955
+* [[Joan Baez]] en 1961
+* [[Fritz Wunderlich]] en 1963
+* [[Marianne Faithfull]] en 1965
+* [[Brigitte Bardot]] avec [[Guy Marchand]] en 1971
+* [[Nana Mouskouri]] en 1971
+* [[George Chakiris]] en 1982
+* [[Dorothée (animatrice)|Dorothée]] en 1985
+* [[Marie Denise Pelletier]] en 2000
+* [[Monica Frassoni]]
+* [[Elisabeth Schwarzkopf]]
+* [[Barbara Hendricks]]
+* [[Andrea Bocelli]]
+* [[Renato Bruson]]
+* [[Ivan Rebroff]]
+* [[Eddy Mitchell]]<ref group="N">Eddy Mitchell interprète ''Plaisir d'amour'' le 28 mars 1964 à la télévision dans l'émission ''Douce France''. Cette reprise reste inédite au disque jusqu'en [[1979 en musique|1979]], année de sa parution en [[33 tours]] dans la collection ''Eddy Mitchell Story'' (disque [[Disques Barclay|Barclay]] 90351) / Source : [[Daniel Lesueur]], ''L'argus Eddy Mitchell'', Éditions Alternatives, 2004, p. 43.</ref>{{,}}<ref>{{Ouvrage|langue=en|auteur1=Steve Sullivan|titre=Encyclopedia of Great Popular Song Recordings|traduction titre=Encyclopédie de l’enregistrement des grands titres populaires|volume=1|lieu=Lanham|éditeur=Scarecrow Press, Inc.|année=2013|pages totales=1022|format livre=2 vol. ; 29 cm|passage=550 {{col.|2}}|isbn=978-0-8108-8295-9|consulté le=25 août 2016|numéro chapitre=6|titre chapitre=Hot Time in the Old Town, 1893-2008}}.</ref>
+* [[Franco Battiato]]
+* [[Michel Aumont]]
+* [[Emmylou Harris]]
+* [[Mary Hopkin]]
+* [[Gabriel Yacoub]] 
+* [[Vincent Dumestre]]
+}}
+
+La mélodie en est empruntée par :
+* [[Carter Family|Anita Carter]] pour sa chanson ''My love loves me''
+* [[Elvis Presley]] pour ''[[Can't Help Falling in Love]]''
+* [[Aphrodite's Child]] pour ''[[I Want To Live]]''
+* [[The Who]] pour ''[[Real Good Looking Boy]]''
+* [[Idir]] sous le titre ''Ssiy tafat''
+
+== Dans la culture ==
+{{Source cinéma|générique=oui|imdb=oui}}
+=== Cinéma ===
+<!--ordre chronologique-->
+* [[1939 au cinéma|1939]] : ''[[Elle et lui (film, 1939)|Elle et lui (Love Affair)]]'' de [[Leo McCarey]]. Chantée par [[Irene Dunne]].
+* [[1949 au cinéma|1949]] : ''[[L'Héritière (film, 1949)|L'Héritière]]'' de [[William Wyler]]. Interprétée par [[Montgomery Clift]], qui s'accompagne lui-même au piano.
+* [[1955 au cinéma|1955]] : ''[[Napoléon (film, 1955)|Napoléon - {{1re|époque}}]]'' de [[Sacha Guitry]]. Les trois premiers couplets sont chantés par [[Luis Mariano]], qui joue le rôle de [[Pierre-Jean Garat|Garat]], chanteur français (1762-1823).
+* [[1955 au cinéma|1955]] : ''[[La Cuisine des anges (film)|La Cuisine des anges]]'' (''We're No Angels''). Aux premiers instants du film, pour situer le film au bagne de l'[[île du Diable]], on entend chanter la mélodie sous le titre ''Ma France Bien-Aimée'', avec des paroles différentes, nostalgiques, écrites par {{Lien|langue=en|Roger Wagner}}.
+* [[1965 au cinéma|1965]] : ''[[Le Corniaud]]'' de [[Gérard Oury]]. Saroyan ([[Louis de Funès]]), qui a désigné l'air comme signe de ralliement à Mickey le bègue ([[Venantino Venantini]]), le siffle sous les remparts de [[Carcassonne]].
+* [[1966 au cinéma|1966]] : ''[[Batman (film, 1966)|Batman]]''. Interprétée par une chanteuse non créditée au générique.
+* [[1967 au cinéma|1967]] : ''[[Suzanne Simonin, la Religieuse de Diderot|La Religieuse]]'', d'après [[Denis Diderot|Diderot]]. Suzanne Simonin ([[Anna Karina]]) le chante à sa Supérieure pour montrer ses talents de pianiste et de chanteuse, entourée de religieuses, en vue d'être admise comme postulante.
+* [[1971 au cinéma|1971]] : ''[[Boulevard du rhum]]'' de [[Robert Enrico]]. Interprétée par [[Brigitte Bardot]] avec [[Guy Marchand]].
+* [[1972 au cinéma|1972]] : ''[[Elle cause plus... elle flingue]]'' de [[Michel Audiard]]. [[Darry Cowl]] et [[Annie Girardot]] chantent le refrain puis le début d'un couplet, qu'interrompt l'inspecteur de police joué par Darry Cowl.
+* [[1977 au cinéma|1977]] : ''[[Il était une fois la Légion]]'' de [[Dick Richards (réalisateur)|Dick Richards]]. Interprété par [[André Penvern]].
+* [[1979 au cinéma|1979]] : ''[[Et la tendresse ? Bordel !]]''. Une prostituée la reprend et en modifie les deux premiers vers (''Plaisir d'amour ne dure qu'un moment, la [[syphilis]] dure toute la vie'').
+*1991 : ''Plaisir d’Amour'', Nelly Kaplan.
+* [[2001 au cinéma|2001]] : ''[[L'Affaire du collier (film)|L'Affaire du collier]]''. [[Marie-Antoinette d'Autriche]] ([[Joely Richardson]]) l’interprète en public dans le [[théâtre de la Reine]].
+* [[2001 au cinéma|2001]] : ''[[Blanche comme la neige]]'' de [[Jan Troell]]
+* [[2003 au cinéma|2003]] : ''[[La Fleur du mal]]''. [[Suzanne Flon]] fredonne la chanson au début du film.
+* [[2011 au cinéma|2011]] : ''[[L'Apollonide : Souvenirs de la maison close]]'' de [[Bertrand Bonello]]. Interprétée par Éloïse Decazes, la chanson revient de manière récurrente.
+* [[2026]] : ''[[Les Braves|Coward]]'' de [[Lukas Dhont]]. Interprétée par Alexandre Moxhet-Renard (doublure chant de [[Valentin Campagne]]).
+
+=== Télévision ===
+<!--ordre chronologique-->
+* [[2001 à la télévision|2001]] :
+** ''[[Frères d'armes]]'' (mini-série), épisode 7. ''Plaisir d'amour'' est interprété après l'attaque de la ville de Foy.
+** ''[[Les Enquêtes de Prudence Petitpas]]'' (série), saison 1, épisode 20 (''Jojo et les Moucherons''). Les sœurs Béchamel l'interprétent à deux reprises (à chaque fois pendant quelques secondes).
+* [[2002 à la télévision|2002]] : ''[[Maigret (série télévisée, 1991)|Maigret]]'', épisode 40, ''La Maison de Félicie''. La musique est jouée au cours de l'épisode.
+* [[2008 à la télévision|2008]] : ''[[True Blood]]'' (série). ''Plaisir d'amour'' est le titre - en français dans le texte - de l'épisode 9 de la saison 1. Au cours de l'épisode, l'un des protagonistes interprète la chanson en français puis échange quelques propos à son sujet.
+* [[2011 à la télévision|2011]] : ''1920. Wojna i miłość'', série polonaise ayant pour cadre la [[guerre russo-polonaise de 1920]]. Le refrain y est chanté, en français.
+* [[2018 à la télévision|2018]] : ''[[Mélancolie ouvrière]]'' de [[Gérard Mordillat]]
+* [[2020 à la télévision|2020]] : ''To all the guys who loved me'' ([[drama coréen]]), la chanson est jouée par une boîte à musique en français.
+
+=== Littérature ===
+
+* [[1889 en littérature]] : ''La Loge sanglante'' de [[Fortuné du Boisgobey]]. La chanson y est interprétée dans un salon, puis les deux vers principaux sont cités régulièrement au cours du roman.
+
+=== Orchestration ===
+* Vers 1850, [[Jacques Offenbach]] en fait une orchestration.
+* En [[1859 en musique classique|1859]], [[Hector Berlioz]] l'instrumente pour petit orchestre ([[Liste des œuvres d'Hector Berlioz#H134|H 134]])<ref>{{BNF|14843914t}}.</ref>.
+* En 1931, [[Ray Ventura]] l'adapte pour son orchestre<ref>{{Lien web |titre=Encyclopédisque - Disque : Suzanne / Plaisir d'amour |url=http://www.encyclopedisque.fr/disque/63630.html |site=www.encyclopedisque.fr |consulté le=2022-03-17}}</ref>.
+
+== Paroles ==
+[[Fichier:Jean-Pierre Claris de Florian.jpg|vignette|Jean-Pierre Claris de Florian (1755-1794).]]
+<blockquote>
+:''Plaisir d'amour ne dure qu'un moment,''
+:''Chagrin d'amour dure toute la vie.''
+:''J'ai tout quitté pour l'ingrate Sylvie.''
+:''Elle me quitte et prend un autre amant.''
+:''Plaisir d'amour ne dure qu'un moment,''
+:''Chagrin d'amour dure toute la vie.''
+
+:''Tant que cette eau coulera doucement''
+:''Vers ce ruisseau qui borde la prairie,''
+:''Je t'aimerai, me répétait Sylvie,''
+:''L'eau coule encore, elle a changé pourtant.''
+:''Plaisir d'amour ne dure qu'un moment,''
+:''Chagrin d'amour dure toute la vie.''
+</blockquote>
+
+== Notes et références ==
+;Notes
+{{Références|colonnes=2|groupe=N}}
+
+;Références
+{{Références|colonnes=2}}
+
+== Bibliographie ==
+* {{Chapitre|langue=fr|auteur1=Élisabeth Malfroy|titre chapitre=Plaisir d'amour|auteurs ouvrage=[[Marc Honegger]] et Paul Prévost (dir.)|titre ouvrage=Dictionnaire des œuvres de l'art vocal|sous-titre ouvrage=P-Z|lieu=Paris|éditeur=[[éditions Bordas|Bordas]]|collection=Marc Honegger|année=1992|pages=|passage=1607|isbn=2-04-018533-X|lire en ligne=|id=Malfroy1992}}.
+
+== Liens externes ==
+{{Autres projets|wikisource = Plaisir d’amour|Commons=Category:Plaisir d'amour}}
+* {{Lien web|auteur=Denis Havard de la Montagne|url=http://www.musimem.com/martini.htm|titre=''Plaisir d’amour'', ou petite histoire d’une romance de plus de 200 ans|site=Musica et memoria}}
+* {{Lien web|url=http://www.musicme.com/#/Plaisir-D%27amour-t84721.html|titre=244 versions de ''Plaisir d'amour'' par 142 artistes [extraits]|site=Musica et memoria}}
+* {{YouTube|zqAxVrBwoqg|Plaisir d'amour - Jean-Paul-Égide Martini}}
+{{Liens}}
+
+{{Portail|musique classique|chanson|XVIIIe siècle|années 1930}}
+
+[[Catégorie:Musique classique vocale française]]
+[[Catégorie:Musique classique vocale en français]]
+[[Catégorie:Jean-Pierre Claris de Florian]]
+[[Catégorie:Œuvre musicale composée en 1784]]
+[[Catégorie:Chanson de 1931]]
+[[Catégorie:Chanson interprétée par Eddy Mitchell]]
+[[Catégorie:Chanson interprétée par Tino Rossi]]
+[[Catégorie:Chanson interprétée par Luis Mariano]]
+[[Catégorie:Chanson interprétée par Nana Mouskouri]]
+[[Catégorie:Chanson interprétée par Marianne Faithfull]]

@@ -1,0 +1,6 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=My%20Last%20Duchess
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"My Last Duchess" is a poem by Robert Browning, frequently anthologised as an example of the dramatic monologue. It first appeared in 1842 in Browning's Dramatic Lyrics. The poem is composed in 28 rhyming couplets of iambic pentameter (heroic couplet).
+In the first edition of Dramatic Lyrics, the poem was merely titled "Italy".

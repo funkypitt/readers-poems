@@ -1,0 +1,23 @@
+SOURCE: https://en.wikipedia.org/w/index.php?title=Ode_to_a_Nightingale&action=raw
+FETCHED: 2026-12-23
+CONTENT: wikitext of the page (EXCERPTS: the page is long; passages around the quoted sentences, separated by [...])
+
+{{short description|1819 poem by John Keats}}
+{{Use dmy dates|date=April 2022}}
+{{Infobox poem
+|name                = Ode to a Nightingale
+|image               = W. J. Neatby - Keats - Nightingale.jpg
+|image_size          = <!-- custom size for image (defaults to 220px)   -->
+|caption             = [[William James Neatby|W. J. Neatby]]'s 1899 illustration for<br /> "Ode to a Nightingale"
+|author              = [[John Keats]]
+|written             = 1819
+|country             = [[England]]
+|language            = [[English language|English]]
+|wikisource          = Ode to a Nightingale
+|italic title        = no
+}}
+"'''Ode to a Nightingale'''" is a poem by [[John Keats]], one of [[John Keats's 1819 odes|his 1819 odes]]. It was written either in the garden of the [[Spaniards Inn]], [[Hampstead]], London, or, according to Keats' friend [[Charles Armitage Brown]], under a [[plum]] tree in the garden of Keats' house at [[Keats House|Wentworth Place]], also in Hampstead. According to Brown, a [[Common nightingale|nightingale]] had built its nest near the house that he shared with Keats in the spring of 1819. Inspired by the bird's song, Keats composed the poem in one day. It was first published in ''Annals of the Fine Arts'' the following July. The poem is one of the most frequently anthologized in the English language.<ref>{{cite web|url=https://www.poetryfoundation.org/features/articles/detail/68445|title=Hit Singles by Joshua Weiner|date=11 April 2018|website=Poetry Foundation|access-date=11 April 2018|archive-date=2 August 2020|archive-url=https://web.archive.org/web/20200802121554/https://www.poetryfoundation.org/articles/68445/hit-singles|url-status=dead}}</ref>
+
+"Ode to a Nightingale" is a personal poem which describes Keats' journey into the state of [[negative capability]]. The tone rejects the optimistic pursuit of pleasure found within Keats's earlier poems and, instead, explores the themes of nature, [[wikt:transience|transience]] and mortality, the latter being particularly relevant to Keats. The nightingale described experiences a type of death but does not actually die. Instead, it is capable of living through its song, a fate that humans cannot expect. The poem ends with an acceptance that pleasure cannot last and that death is an inevitable part of life, as Keats imagines the loss of the physical world and sees himself dead—a "[[sod]]" over which the nightingale sings. 
+
+Many critics favor "Ode to a Nigh

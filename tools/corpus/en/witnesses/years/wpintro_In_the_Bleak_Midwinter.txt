@@ -1,0 +1,8 @@
+SOURCE: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&format=json&titles=In%20the%20Bleak%20Midwinter
+FETCHED: 2026-12-23
+CONTENT: plain-text extract of the article's introduction, as returned by the API
+
+"In the Bleak Midwinter" is a poem by the English poet Christina Rossetti. It was published under the title "A Christmas Carol" in the January 1872 issue of Scribner's Monthly, and first collected in book form in Goblin Market, The Prince's Progress and Other Poems (Macmillan, 1875).
+It has been set to music several times. Two settings, those by Gustav Holst and by Harold Darke, are popular and often sung as Christmas carols. Holst's is a hymn tune called Cranham, published in 1906 in The English Hymnal and simple enough to be sung by a congregation. Darke's is an anthem composed in 1909 and intended for a trained choir; it was named the best Christmas carol in a 2008 poll of leading choirmasters and choral experts.
+
+
