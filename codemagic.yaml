@@ -46,10 +46,9 @@ workflows:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           cd ios
           xcodegen generate
-      - name: Register Bundle IDs and install App Store profiles (App + WidgetKit)
+      - name: Apply the App Store profiles (app + WidgetKit)
         script: |
           set -e
-          python3 ios/scripts/setup_apple_signing.py
           xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
       - name: Build signed IPA
         script: |
@@ -87,10 +86,9 @@ workflows:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           cd ios
           xcodegen generate
-      - name: Register Bundle IDs and install App Store profiles (App + WidgetKit)
+      - name: Apply the App Store profiles (app + WidgetKit)
         script: |
           set -e
-          python3 ios/scripts/setup_apple_signing.py
           xcode-project use-profiles --project ios/ReadersPoems.xcodeproj
       - name: Build signed IPA
         script: |
