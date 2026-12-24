@@ -48,6 +48,14 @@ for kind in "iPhone 16 Pro Max" "iPad Pro 13-inch"; do
   sleep 4
   xcrun simctl io "$UDID" screenshot "shots/${TAG}-en-today.png"
 
+  # English set for the en-US listing (the French set serves fr-FR)
+  for scene in yesterday previous languages dark terracotta; do
+    xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
+    xcrun simctl launch "$UDID" "$BUNDLE" -poemLang en,fr -scene "$scene" -AppleLanguages "(en)" -AppleLocale "en_GB"
+    sleep 4
+    xcrun simctl io "$UDID" screenshot "shots/${TAG}-en-${scene}.png"
+  done
+
   xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "ReadersPoems"' --style compact 2>/dev/null | tail -40 > "shots/${TAG}-app.log" || true
   xcrun simctl shutdown "$UDID"
 done
