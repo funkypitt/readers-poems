@@ -21,8 +21,23 @@ for kind in "iPhone 16 Pro Max" "iPad Pro 13-inch"; do
   TAG=$(echo "$kind" | cut -d' ' -f1 | tr 'A-Z' 'a-z')
   echo "== Device: $kind -> $TYPE ($TAG)"
   UDID=$(xcrun simctl create "shots-$TAG" "$TYPE")
-  xcrun simctl boot "$UDID"
-  xcrun simctl bootstatus "$UDID" -b
+  # A fresh simulator sometimes hangs in "Waiting on Data Migration": give the boot 4 minutes,
+  # then erase and boot again (three tries).
+  for try in 1 2 3; do
+    xcrun simctl boot "$UDID" 2>/dev/null || true
+    xcrun simctl bootstatus "$UDID" -b > "boot-$TAG.log" 2>&1 &
+    BPID=$!
+    for i in $(seq 1 48); do kill -0 "$BPID" 2>/dev/null || break; sleep 5; done
+    if kill -0 "$BPID" 2>/dev/null; then
+      echo "Boot of $kind stuck (try $try), erasing"
+      kill "$BPID" 2>/dev/null || true
+      xcrun simctl shutdown "$UDID" 2>/dev/null || true
+      xcrun simctl erase "$UDID"
+      [ "$try" = 3 ] && { echo "Simulator never booted"; exit 1; }
+    else
+      echo "Booted $kind (try $try)"; break
+    fi
+  done
   xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
   xcrun simctl install "$UDID" "$APP"
   sleep "${SETTLE:-110}"
